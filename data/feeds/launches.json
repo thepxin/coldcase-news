@@ -11,7 +11,7 @@
   },
   {
    "mission": "USSF-380",
-   "net": "2026-11-29T04:39:03Z",
+   "net": "2026-11-29T06:26:45Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Second",
    "provider": "SpaceX",
@@ -20,9 +20,9 @@
   },
   {
    "mission": "Cygnus CRS-2 NG-25",
-   "net": "2026-11-29T15:47:00Z",
+   "net": "2026-11-29T15:47:23Z",
    "pad": "Cape Canaveral SFS, FL, USA",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-11-28T06:17:53Z"
+ "updated": "2026-11-28T18:17:49Z"
 }
