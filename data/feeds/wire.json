@@ -1,22 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-11-28T18:00:00Z",
+   "date": "2026-11-28T19:44:43Z",
+   "outlet": "9to5Mac",
+   "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+   "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/"
+  },
+  {
+   "date": "2026-11-28T19:30:00Z",
    "outlet": "Engadget",
-   "title": "The Reason NVIDIA's First GPU Was So Iconic",
-   "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/"
+   "title": "How you can spot and avoid scam ads on social media",
+   "url": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads/"
+  },
+  {
+   "date": "2026-11-28T19:15:00Z",
+   "outlet": "Engadget",
+   "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
+   "url": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/"
+  },
+  {
+   "date": "2026-11-28T19:06:11Z",
+   "outlet": "CoinDesk",
+   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+   "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+  },
+  {
+   "date": "2026-11-28T18:54:58Z",
+   "outlet": "The Verge",
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
   },
   {
    "date": "2026-11-28T17:46:47Z",
    "outlet": "TechCrunch",
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-  },
-  {
-   "date": "2026-11-28T17:45:00Z",
-   "outlet": "Engadget",
-   "title": "Apple Passwords vs. Google Password Manager: How are they different?",
-   "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/"
   },
   {
    "date": "2026-11-28T17:20:55Z",
@@ -29,26 +47,8 @@
    "outlet": "The Verge",
    "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
    "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale"
-  },
-  {
-   "date": "2026-11-28T16:51:03Z",
-   "outlet": "9to5Mac",
-   "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
-   "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/"
-  },
-  {
-   "date": "2026-11-28T16:43:39Z",
-   "outlet": "TechCrunch",
-   "title": "This new sports app is designed specifically for women’s sports",
-   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"
-  },
-  {
-   "date": "2026-11-28T16:37:14Z",
-   "outlet": "9to5Google",
-   "title": "I took two watches through a Spartan 10K, and now I understand the appeal of an ultralight smartwatch",
-   "url": "https://9to5google.com/2026/11/28/coros-pace-4-vs-amazfit-cheetah-2-ultra-spartan-race/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-28T18:17:48Z"
+ "updated": "2026-11-28T19:56:58Z"
 }
