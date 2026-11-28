@@ -1,22 +1,40 @@
 {
  "items": [
   {
+   "date": "2026-11-28T21:15:00Z",
+   "outlet": "The Verge",
+   "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+   "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
+  },
+  {
+   "date": "2026-11-28T21:00:00Z",
+   "outlet": "Engadget",
+   "title": "Infinity Vision vs. IMAX: what's the difference?",
+   "url": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/"
+  },
+  {
+   "date": "2026-11-28T20:45:00Z",
+   "outlet": "TechCrunch",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+   "date": "2026-11-28T20:45:00Z",
+   "outlet": "Engadget",
+   "title": "6 emergency gadgets you should keep in your car this winter",
+   "url": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/"
+  },
+  {
+   "date": "2026-11-28T20:04:57Z",
+   "outlet": "The Verge",
+   "title": "People are pissed about Shrek 5’s new look",
+   "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
+  },
+  {
    "date": "2026-11-28T19:44:43Z",
    "outlet": "9to5Mac",
    "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
    "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/"
-  },
-  {
-   "date": "2026-11-28T19:30:00Z",
-   "outlet": "Engadget",
-   "title": "How you can spot and avoid scam ads on social media",
-   "url": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads/"
-  },
-  {
-   "date": "2026-11-28T19:15:00Z",
-   "outlet": "Engadget",
-   "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
-   "url": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/"
   },
   {
    "date": "2026-11-28T19:06:11Z",
@@ -25,30 +43,12 @@
    "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
   },
   {
-   "date": "2026-11-28T18:54:58Z",
-   "outlet": "The Verge",
-   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-  },
-  {
    "date": "2026-11-28T17:46:47Z",
    "outlet": "TechCrunch",
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-  },
-  {
-   "date": "2026-11-28T17:20:55Z",
-   "outlet": "Tom's Hardware",
-   "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
-   "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028"
-  },
-  {
-   "date": "2026-11-28T17:15:00Z",
-   "outlet": "The Verge",
-   "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-   "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale"
   }
  ],
  "status": "ok",
- "updated": "2026-11-28T19:56:58Z"
+ "updated": "2026-11-28T21:17:48Z"
 }
