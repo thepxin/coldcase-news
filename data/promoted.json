@@ -711,8 +711,16 @@
   "telegram": "111",
   "youtube": "https://youtu.be/HCChQftNFxU"
  },
+ "2026-11-29-todoist-data-breach-six-percent-users": {
+  "at": "2026-11-29T03:06:33Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3gad3tvf72u",
+  "facebook": "1489437024244341_122112720447546323",
+  "instagram": "18121712968994345",
+  "telegram": "113",
+  "youtube": "https://youtu.be/J8f0Vpbq2ic"
+ },
  "_last_post": {
-  "facebook": "2026-11-28T14:53:18Z",
-  "instagram": "2026-11-28T14:54:02Z"
+  "facebook": "2026-11-29T03:06:03Z",
+  "instagram": "2026-11-29T03:06:31Z"
  }
 }
