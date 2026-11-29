@@ -1,27 +1,27 @@
 {
  "items": [
   {
+   "date": "2026-11-29T01:30:00Z",
+   "outlet": "Engadget",
+   "title": "5 charging mistakes that could ruin your phone's battery life",
+   "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/"
+  },
+  {
+   "date": "2026-11-29T01:00:00Z",
+   "outlet": "Engadget",
+   "title": "The pros and cons of using mechanical vs. membrane keyboards",
+   "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/"
+  },
+  {
    "date": "2026-11-29T00:05:55Z",
    "outlet": "9to5Google",
    "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
    "url": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/"
   },
   {
-   "date": "2026-11-29T00:00:00Z",
-   "outlet": "Engadget",
-   "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-   "url": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/"
-  },
-  {
-   "date": "2026-11-28T23:45:00Z",
-   "outlet": "Engadget",
-   "title": "Why you should consider using your old phone as a smart home remote",
-   "url": "https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/"
-  },
-  {
    "date": "2026-11-28T23:42:46Z",
    "outlet": "9to5Mac",
-   "title": "BMW explains why it’s skipping CarPlay Ultra: ‘We want to keep the data’",
+   "title": "BMW explains why it’s skipping CarPlay Ultra",
    "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/"
   },
   {
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-11-29T00:17:48Z"
+ "updated": "2026-11-29T02:01:43Z"
 }
