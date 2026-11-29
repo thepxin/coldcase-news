@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Unknown Payload",
-   "net": "2026-11-29T03:50:00Z",
-   "pad": "Taiyuan Satellite Launch Center, China",
-   "precision": "Hour",
-   "provider": "CASC (China)",
-   "rocket": "Long March 6C",
-   "status": "Go"
-  },
-  {
    "mission": "Cygnus CRS-2 NG-25",
    "net": "2026-11-29T15:47:23Z",
    "pad": "Cape Canaveral SFS, FL, USA",
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "TBC"
+  },
+  {
+   "mission": "CHORUS",
+   "net": "2026-12-04T12:55:00Z",
+   "pad": "Cape Canaveral SFS, FL, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-11-29T02:01:44Z"
+ "updated": "2026-11-29T06:17:47Z"
 }

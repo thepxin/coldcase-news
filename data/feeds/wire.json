@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-11-29T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+   "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+  },
+  {
    "date": "2026-11-29T01:30:00Z",
    "outlet": "Engadget",
    "title": "5 charging mistakes that could ruin your phone's battery life",
@@ -41,14 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
    "url": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery"
-  },
-  {
-   "date": "2026-11-28T21:15:00Z",
-   "outlet": "The Verge",
-   "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-   "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
   }
  ],
  "status": "ok",
- "updated": "2026-11-29T02:01:43Z"
+ "updated": "2026-11-29T06:17:46Z"
 }
