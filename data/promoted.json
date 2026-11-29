@@ -711,6 +711,14 @@
   "telegram": "111",
   "youtube": "https://youtu.be/HCChQftNFxU"
  },
+ "2026-11-29-amazon-renewable-energy-investment-india": {
+  "at": "2026-11-29T08:56:13Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3gttwxycb2u",
+  "facebook": "1489437024244341_122112838947546323",
+  "instagram": "18049221305829937",
+  "telegram": "114",
+  "youtube": "https://youtu.be/0hW-nq3qsDk"
+ },
  "2026-11-29-todoist-data-breach-six-percent-users": {
   "at": "2026-11-29T03:06:33Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3gad3tvf72u",
@@ -720,7 +728,7 @@
   "youtube": "https://youtu.be/J8f0Vpbq2ic"
  },
  "_last_post": {
-  "facebook": "2026-11-29T03:06:03Z",
-  "instagram": "2026-11-29T03:06:31Z"
+  "facebook": "2026-11-29T08:55:27Z",
+  "instagram": "2026-11-29T08:56:11Z"
  }
 }
