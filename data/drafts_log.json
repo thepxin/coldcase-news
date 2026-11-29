@@ -76,6 +76,13 @@
   "published": "2026-11-28T14:50:09Z",
   "status": "published"
  },
+ "published/2026-11-29-todoist_breach.md": {
+  "article": "content/posts/2026-11-29-todoist-data-breach-six-percent-users.md",
+  "first_seen": "2026-11-26T02:41:58Z",
+  "hash": "f18e8dc388dbf63a",
+  "published": "2026-11-29T03:01:09Z",
+  "status": "published"
+ },
  "ready/AI_Export.md": {
   "first_seen": "2026-11-26T11:29:36Z"
  },
@@ -86,13 +93,13 @@
   "first_seen": "2026-11-26T14:41:52Z"
  },
  "ready/Dept_justice.md": {
-  "checked": "2026-11-27T14:49:21Z",
+  "checked": "2026-11-29T02:53:50Z",
   "first_seen": "2026-11-26T02:41:58Z",
   "hash": "0bc807b575ace550",
   "reasons": [
-   "Too much would change (17 lines): the site could not read this source, so it cannot be used: https://www.justice.gov/usao-ri/pr/florida-data-recovery-company-co-founder-charged-defrauding-ransomware-victims. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it | date not found in sources: 2026-11-18."
+   "The site could not fix these lines: the site could not read this source, so it cannot be used: https://www.justice.gov/usao-ri/pr/florida-data-recovery-company-co-founder-charged-defrauding-ransomware-victims. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it."
   ],
-  "rules": 5,
+  "rules": 6,
   "status": "held",
   "waits": 2,
   "waits_hash": "0bc807b575ace550"
@@ -104,7 +111,9 @@
   "first_seen": "2026-11-28T02:41:48Z"
  },
  "ready/NIO_2030.md": {
-  "first_seen": "2026-11-26T02:41:58Z"
+  "first_seen": "2026-11-26T02:41:58Z",
+  "waits": 1,
+  "waits_hash": "41d5ef63ff5fadc3"
  },
  "ready/cloudfare_nginx.md": {
   "first_seen": "2026-11-27T14:41:49Z"
@@ -121,8 +130,5 @@
  },
  "ready/neurallink.md": {
   "first_seen": "2026-11-26T14:41:52Z"
- },
- "ready/todoist_breach.md": {
-  "first_seen": "2026-11-26T02:41:58Z"
  }
 }

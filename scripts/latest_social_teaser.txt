@@ -1,28 +1,28 @@
 ================================================================
-GG Technologies sues Apple in India for ₹15 billion over NameDrop feature
+Todoist confirms breach exposing data of approximately 6 per cent of its users
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (202/280):
-GG Technologies has sued Apple in India for ₹15 billion over the NameDrop feature. The 781-page filing is before the Bombay High Court.
+X (169/280):
+Todoist says about 6 per cent of its users had data taken in a breach. Affected passwords were disabled.
 
-Every line sourced: https://coldcasetech.com/posts/2026-11-28-gg-technologies-sues-apple-india-namedrop/
+Every line sourced: https://coldcasetech.com/posts/2026-11-29-todoist-data-breach-six-percent-users/
 
-#GG #GGTechnologies
+#Todoist #Software
 
 INSTAGRAM (post this caption with the image from the share kit):
-GG Technologies has sued Apple in India for ₹15 billion over the NameDrop feature. The 781-page filing is before the Bombay High Court.
+Todoist says about 6 per cent of its users had data taken in a breach. Affected passwords were disabled.
 
-GG Technologies has sued Apple in the Bombay High Court, alleging that the NameDrop feature on iPhones infringes its Indian patent.
+Todoist confirmed that an attacker downloaded email addresses and older password hashes for approximately 6 per cent of its users.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #gg #ggtechnologies #apple #india #namedrop #gadgets #technews #tech
+#coldcasetech #todoist #software #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. GG Technologies filed a lawsuit against Apple in the Bombay High Court in October, alleging that NameDrop infringes its Indian patent.
-2. The case has yet to be listed for a hearing, and Apple did not respond to a request for comment from TechCrunch.
-3. The company is seeking ₹15 billion in damages. Will the court restrict iPhones and Apple Watches preloaded with NameDrop in India?
+1. Todoist confirmed a breach of its production systems on November 24, 2026, affecting approximately 6 per cent of its users.
+2. The attacker gained access on November 23, 2026, and the company says it has blocked the access paths used in the attack.
+3. The company said its investigation found no changes to application code. How was the original credential obtained?

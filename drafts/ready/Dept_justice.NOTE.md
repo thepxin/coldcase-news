@@ -1,10 +1,10 @@
 # Not published yet: Dept_justice.md
 
-Checked 27 Nov 2026, 14:49 UTC. Nothing was published.
+Checked 29 Nov 2026, 02:53 UTC. Nothing was published.
 
 ## What to fix
 
-- Too much would change (17 lines): the site could not read this source, so it cannot be used: https://www.justice.gov/usao-ri/pr/florida-data-recovery-company-co-founder-charged-defrauding-ransomware-victims. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it | date not found in sources: 2026-11-18.
+- The site could not fix these lines: the site could not read this source, so it cannot be used: https://www.justice.gov/usao-ri/pr/florida-data-recovery-company-co-founder-charged-defrauding-ransomware-victims. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it.
 
 ## Links
 
