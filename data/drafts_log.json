@@ -83,6 +83,13 @@
   "published": "2026-11-29T08:47:11Z",
   "status": "published"
  },
+ "published/2026-11-29-neurallink.md": {
+  "article": "content/posts/2026-11-29-neuralink-fda-approval-link-pivotal-study.md",
+  "first_seen": "2026-11-26T14:41:52Z",
+  "hash": "43b928a15fdf7597",
+  "published": "2026-11-29T14:50:48Z",
+  "status": "published"
+ },
  "published/2026-11-29-todoist_breach.md": {
   "article": "content/posts/2026-11-29-todoist-data-breach-six-percent-users.md",
   "first_seen": "2026-11-26T02:41:58Z",
@@ -122,7 +129,14 @@
   "first_seen": "2026-11-28T02:41:48Z"
  },
  "ready/NIO_2030.md": {
+  "checked": "2026-11-29T14:46:03Z",
   "first_seen": "2026-11-26T02:41:58Z",
+  "hash": "41d5ef63ff5fadc3",
+  "reasons": [
+   "Too much would change (11 lines reworded): the site could not read this source, so it cannot be used: https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it | date not found in sources: month 11, day 11 | year not found in sources: 2021 | year not found in sources: 2025 | figure not found in any source: 3,700 | figure not found in any source: 4,000 | figure not found in any source: 4,252 | figure not found in any source: 52,000,000,000."
+  ],
+  "rules": 6,
+  "status": "held",
   "waits": 2,
   "waits_hash": "41d5ef63ff5fadc3"
  },
@@ -138,8 +152,5 @@
   ],
   "rules": 6,
   "status": "held"
- },
- "ready/neurallink.md": {
-  "first_seen": "2026-11-26T14:41:52Z"
  }
 }
