@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-11-29T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/bitluni-builds-a-20-cent-usb-gpu-from-a-single-microcontroller-uses-pwm-tricks-and-sram-caching-for-a-24x-speed-boost-outputs-rick-astley-animations-to-a-crt-tv"
+  },
+  {
+   "date": "2026-11-29T11:30:00Z",
+   "outlet": "Wired",
+   "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+   "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
+  },
+  {
+   "date": "2026-11-29T11:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "3D-printed molar clip turns silent mouth movements into AI prompts",
+   "url": "https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time"
+  },
+  {
+   "date": "2026-11-29T11:00:00Z",
+   "outlet": "Wired",
+   "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+   "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
+  },
+  {
+   "date": "2026-11-29T10:13:00Z",
+   "outlet": "The Register",
+   "title": "Bus display knows its name, but not when any services are arriving",
+   "url": "https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337"
+  },
+  {
    "date": "2026-11-29T09:08:00Z",
    "outlet": "The Register",
    "title": "BOFH: I've started, so I'll blame someone else",
@@ -17,38 +47,8 @@
    "outlet": "NASA",
    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
-  },
-  {
-   "date": "2026-11-29T01:30:00Z",
-   "outlet": "Engadget",
-   "title": "5 charging mistakes that could ruin your phone's battery life",
-   "url": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/"
-  },
-  {
-   "date": "2026-11-29T01:00:00Z",
-   "outlet": "Engadget",
-   "title": "The pros and cons of using mechanical vs. membrane keyboards",
-   "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/"
-  },
-  {
-   "date": "2026-11-29T00:05:55Z",
-   "outlet": "9to5Google",
-   "title": "I love my Govee Permanent Outdoor Lights, and now they’re down to $125",
-   "url": "https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/"
-  },
-  {
-   "date": "2026-11-28T23:42:46Z",
-   "outlet": "9to5Mac",
-   "title": "BMW explains why it’s skipping CarPlay Ultra",
-   "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/"
-  },
-  {
-   "date": "2026-11-28T22:28:01Z",
-   "outlet": "TechCrunch",
-   "title": "Iran reportedly used Starlink in military operations against U.S.",
-   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-29T09:17:51Z"
+ "updated": "2026-11-29T11:50:14Z"
 }
