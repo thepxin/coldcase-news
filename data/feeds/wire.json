@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-11-29T21:01:01Z",
+   "outlet": "The Verge",
+   "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+   "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review"
+  },
+  {
+   "date": "2026-11-29T21:00:00Z",
+   "outlet": "Engadget",
+   "title": "How do AI note-taking earbuds work?",
+   "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/"
+  },
+  {
+   "date": "2026-11-29T20:45:00Z",
+   "outlet": "Engadget",
+   "title": "How to use Gemini on Apple's CarPlay",
+   "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/"
+  },
+  {
    "date": "2026-11-29T20:20:12Z",
    "outlet": "TechCrunch",
    "title": "Is the newsletter business slowing down?",
@@ -13,22 +31,10 @@
    "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
   },
   {
-   "date": "2026-11-29T20:15:00Z",
-   "outlet": "Engadget",
-   "title": "How to check and fix your PlayStation Network connectivity issues",
-   "url": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/"
-  },
-  {
    "date": "2026-11-29T20:03:40Z",
    "outlet": "Tom's Hardware",
    "title": "Deep sale on Dell’s XPS 13 drops the price even lower to just $499.99",
    "url": "https://www.tomshardware.com/laptops/deep-sale-on-dells-xps-13-drops-the-price-even-lower-to-just-usd499-99-save-usd50-and-get-twice-as-much-storage-at-best-buy"
-  },
-  {
-   "date": "2026-11-29T20:00:00Z",
-   "outlet": "Engadget",
-   "title": "Security camera vs. video doorbell: Which is the better fit for your home?",
-   "url": "https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison/"
   },
   {
    "date": "2026-11-29T19:46:59Z",
@@ -41,14 +47,8 @@
    "outlet": "CoinDesk",
    "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
    "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
-  },
-  {
-   "date": "2026-11-29T18:25:14Z",
-   "outlet": "Electrek",
-   "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
-   "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-29T20:27:23Z"
+ "updated": "2026-11-29T21:17:47Z"
 }
