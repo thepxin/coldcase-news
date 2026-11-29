@@ -1,19 +1,10 @@
 {
  "items": [
   {
-   "mission": "Cygnus CRS-2 NG-25",
-   "net": "2026-11-29T15:47:23Z",
-   "pad": "Cape Canaveral SFS, FL, USA",
-   "precision": "Second",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "USSF-380",
-   "net": "2026-11-30T02:26:00Z",
+   "net": "2026-11-30T04:22:05Z",
    "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
+  },
+  {
+   "mission": "SatNet LEO Group",
+   "net": "2026-12-10T07:00:00Z",
+   "pad": "Wenchang Space Launch Site, China",
+   "precision": "Hour",
+   "provider": "CASC (China)",
+   "rocket": "Long March 12",
+   "status": "TBC"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-11-29T06:17:47Z"
+ "updated": "2026-11-29T18:17:51Z"
 }
