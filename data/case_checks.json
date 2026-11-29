@@ -45,7 +45,7 @@
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
   "checked": "2026-11-29",
-  "result": "new coverage found, but the writer was not available; first in line for the next run"
+  "result": "same coverage as the last check: nothing new in it"
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
   "checked": "2026-11-29",
@@ -90,7 +90,7 @@
  },
  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
   "checked": "2026-11-29",
-  "result": "new coverage found; first in line for the next run"
+  "result": "coverage found, but no new development"
  },
  "2026-11-22-guild-saga-vanished-worlds-ps5-may-2027": {
   "checked": "2026-11-29",
@@ -108,10 +108,6 @@
   "2026-11-17-google-wallet-launches-ios-us-no-tap-to-pay",
   "2026-11-17-xbox-25th-anniversary-bundle-series-x25",
   "2026-11-20-nvidia-rtx-spark-compact-desktops-available",
-  "2026-11-08-apple-health-app-redesign-ios-27-3-beta",
-  "2026-11-21-nvidia-vera-cpu-racks-early-2027",
-  "2026-11-26-anthropic-launches-claude-ship-github-code-reviews",
-  "2026-11-04-grand-theft-auto-vi-ps5-pre-download-november-19",
   "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19"
  ],
  "_seen": {
@@ -213,16 +209,26 @@
    "day": "2026-11-28"
   },
   "2026-11-04-grand-theft-auto-vi-ps5-pre-download-november-19": {
-   "stamp": "d805b5033503bbfe",
+   "stamp": "f6f0e8446604a1d7",
    "why": "failed checks",
    "tries": 1,
-   "day": "2026-11-28"
+   "day": "2026-11-29"
   },
   "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19": {
    "stamp": "d805b5033503bbfe",
    "why": "failed checks",
    "tries": 1,
    "day": "2026-11-28"
+  },
+  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
+   "stamp": "d74c0f7179f9abc3",
+   "why": "nothing new",
+   "day": "2026-11-29"
+  },
+  "2026-11-26-anthropic-launches-claude-ship-github-code-reviews": {
+   "stamp": "edec92d4139bbcf3",
+   "why": "nothing new",
+   "day": "2026-11-29"
   }
  }
 }

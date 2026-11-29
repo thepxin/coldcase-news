@@ -1,28 +1,28 @@
 ================================================================
-Todoist confirms breach exposing data of approximately 6 per cent of its users
+Amazon plans $7 billion renewable energy investment in India by 2030
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (169/280):
-Todoist says about 6 per cent of its users had data taken in a breach. Affected passwords were disabled.
+X (194/280):
+Amazon plans $7 billion in renewable energy projects in India by 2030. Four new wind and solar projects are part of the announcement.
 
-Every line sourced: https://coldcasetech.com/posts/2026-11-29-todoist-data-breach-six-percent-users/
+Every line sourced: https://coldcasetech.com/posts/2026-11-29-amazon-renewable-energy-investment-india/
 
-#Todoist #Software
+#Amazon #India
 
 INSTAGRAM (post this caption with the image from the share kit):
-Todoist says about 6 per cent of its users had data taken in a breach. Affected passwords were disabled.
+Amazon plans $7 billion in renewable energy projects in India by 2030. Four new wind and solar projects are part of the announcement.
 
-Todoist confirmed that an attacker downloaded email addresses and older password hashes for approximately 6 per cent of its users.
+Amazon plans to invest $7 billion in renewable energy projects in India by 2030 and has set a global goal for the carbon intensity of its electricity.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #todoist #software #technews #tech
+#coldcasetech #amazon #india #energy #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Todoist confirmed a breach of its production systems on November 24, 2026, affecting approximately 6 per cent of its users.
-2. The attacker gained access on November 23, 2026, and the company says it has blocked the access paths used in the attack.
-3. The company said its investigation found no changes to application code. How was the original credential obtained?
+1. Amazon announced $7 billion in renewable energy projects in India by 2030, in addition to $4 billion already contracted.
+2. No verdict yet. The plan runs to 2030, and the sources do not report any outcome so far.
+3. Amazon reports 14 utility-scale wind and solar projects in India already. Will the four new projects come online as planned?
