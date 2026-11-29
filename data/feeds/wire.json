@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-11-29T09:08:00Z",
+   "outlet": "The Register",
+   "title": "BOFH: I've started, so I'll blame someone else",
+   "url": "https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478"
+  },
+  {
+   "date": "2026-11-29T07:00:16Z",
+   "outlet": "Electrek",
+   "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+   "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/"
+  },
+  {
    "date": "2026-11-29T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
@@ -35,20 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Iran reportedly used Starlink in military operations against U.S.",
    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
-  },
-  {
-   "date": "2026-11-28T21:30:00Z",
-   "outlet": "Wired",
-   "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
-   "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/"
-  },
-  {
-   "date": "2026-11-28T21:18:30Z",
-   "outlet": "Tom's Hardware",
-   "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
-   "url": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery"
   }
  ],
  "status": "ok",
- "updated": "2026-11-29T06:17:46Z"
+ "updated": "2026-11-29T09:17:51Z"
 }
