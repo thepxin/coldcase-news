@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-11-29T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Enthusiast tries cooling a 16-core mini-PC by dunking it in 5 liters of baby oil",
+   "url": "https://www.tomshardware.com/pc-components/liquid-cooling/enthusiast-tries-cooling-a-16-core-mini-pc-by-dunking-it-in-5-liters-of-baby-oil-cheap-immersion-experiment-runs-12-5-c-hotter-than-water-in-time-spy"
+  },
+  {
+   "date": "2026-11-29T12:00:00Z",
+   "outlet": "Wired",
+   "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+   "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac/"
+  },
+  {
+   "date": "2026-11-29T12:00:00Z",
+   "outlet": "9to5Google",
+   "title": "Star Wars: Galactic Racer is the game I couldn’t stop playing this year – how to get it for free",
+   "url": "https://9to5google.com/2026/11/29/star-wars-galactic-racer-free-amazon-black-friday/"
+  },
+  {
    "date": "2026-11-29T11:30:00Z",
    "outlet": "Tom's Hardware",
    "title": "Bitluni builds a 20-cent USB GPU from a single microcontroller",
@@ -11,18 +29,6 @@
    "outlet": "Wired",
    "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
    "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/"
-  },
-  {
-   "date": "2026-11-29T11:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "3D-printed molar clip turns silent mouth movements into AI prompts",
-   "url": "https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time"
-  },
-  {
-   "date": "2026-11-29T11:00:00Z",
-   "outlet": "Wired",
-   "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-   "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/"
   },
   {
    "date": "2026-11-29T10:13:00Z",
@@ -41,14 +47,8 @@
    "outlet": "Electrek",
    "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
    "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank/"
-  },
-  {
-   "date": "2026-11-29T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-29T11:50:14Z"
+ "updated": "2026-11-29T12:17:51Z"
 }
