@@ -13,21 +13,112 @@ robot checker the first time, so the editor never has to send it back.
 
 JOB 1 - OPEN THE SOURCES
 Open every link yourself. Report a table: # | outlet | date | could you read it (yes/no) | allowed (yes/no).
-THE GREEN LIST (the same list as on coldcasetech.com/about/ under "Articles written by our editor"). Use ONLY
-these sources. Each one has been proven readable by BOTH this chat and the site's robot.
-Anything else is not allowed, even if it is a famous newspaper: the robot or this chat cannot read it, and the
-article would come back. (Not allowed because one of the two cannot read them: The Verge, Wired, Ars Technica,
-Reuters, AP, The Guardian, BBC, Bloomberg, The New York Times, The Wall Street Journal, Financial Times,
-The Washington Post, CNBC, Nikkei Asia, The Straits Times and all Indian newspapers.)
-Green newsrooms: TechCrunch, Engadget, 9to5Mac, 9to5Google, Electrek, Tom's Hardware, The Register, IEEE Spectrum.
-Green official sources: NVIDIA (blogs.nvidia.com, nvidianews.nvidia.com, investor.nvidia.com), Apple (Apple
-Newsroom), OpenAI, Anthropic, Meta (about.fb.com), Google (blog.google), Amazon (aboutamazon.com), AWS, Microsoft
-(news.microsoft.com, blogs.microsoft.com), Xbox (news.xbox.com), PlayStation (blog.playstation.com), Take-Two
-Interactive, Cloudflare, Samsung, NASA, the UK ICO, filings on SEC EDGAR (sec.gov), the US Department of
-Justice (justice.gov) and the US FCC (fcc.gov, docs.fcc.gov).
-Also green: the official website of the company the article is about, when the headline names that company (for
-example decart.ai in a story whose headline names Decart), if you can open the page yourself.
-Green for share prices and percentage changes only: Stock Analysis (stockanalysis.com). Not Nasdaq.
+THE SOURCE LIST. At the start of every chat, open https://coldcasetech.com/about/ and read the section "Sources
+for articles written by our editor" (and the approved official sources above it). That page is the site's live list:
+if it differs from the copy below, the page wins. Use ONLY sources on it. Any page on a listed site counts, including
+its subdomains (help.openai.com is part of openai.com; investor.nvidia.com is part of nvidia.com).
+
+OFFICIAL SOURCES (the companies, regulators and institutions themselves; always preferred):
+  CISA (cisa.gov)
+  NIST NVD (nvd.nist.gov)
+  CVE Program (cve.org, cve.mitre.org)
+  US SEC (sec.gov)
+  US FTC (ftc.gov)
+  US Department of Justice (justice.gov)
+  FBI (fbi.gov, ic3.gov)
+  UK NCSC (ncsc.gov.uk)
+  UK ICO (ico.org.uk)
+  ENISA (enisa.europa.eu)
+  CERT-In (cert-in.org.in)
+  Google Cloud (status.cloud.google.com, cloud.google.com)
+  AWS (aws.amazon.com, health.aws.amazon.com)
+  Microsoft (microsoft.com, msrc.microsoft.com)
+  GitHub (github.blog, githubstatus.com)
+  Cloudflare (blog.cloudflare.com, cloudflarestatus.com)
+  US FCC (fcc.gov)
+  European Commission (ec.europa.eu, commission.europa.eu)
+  US NHTSA (nhtsa.gov)
+  US FAA (faa.gov)
+  NASA (nasa.gov, science.nasa.gov)
+  ESA (esa.int)
+  ISRO (isro.gov.in)
+  India MeitY (meity.gov.in)
+  TRAI (trai.gov.in)
+  NVIDIA (nvidia.com, nvidianews.nvidia.com, blogs.nvidia.com)
+  Google (blog.google, googleblog.com)
+  Apple (apple.com)
+  OpenAI (openai.com)
+  Anthropic (anthropic.com)
+  Meta (about.fb.com, about.meta.com, ai.meta.com)
+  AMD (amd.com)
+  Intel (intel.com)
+  Samsung (news.samsung.com, samsung.com)
+  Qualcomm (qualcomm.com)
+  Tesla (tesla.com)
+  SpaceX (spacex.com)
+  Amazon (aboutamazon.com)
+  INTERPOL (interpol.int)
+  Europol (europol.europa.eu)
+  UK National Crime Agency (nationalcrimeagency.gov.uk)
+  US Treasury (treasury.gov, home.treasury.gov)
+  US Secret Service (secretservice.gov)
+  PlayStation (Sony) (playstation.com, blog.playstation.com, sonyinteractive.com, sony.com)
+  Xbox (Microsoft) (xbox.com, news.xbox.com)
+  Rockstar Games (rockstargames.com)
+  Take-Two Interactive (take2games.com, ir.take2games.com)
+Regulators, law enforcement and government:
+  US Commodity Futures Trading Commission (cftc.gov)
+  US Financial Crimes Enforcement Network (fincen.gov)
+  European Securities and Markets Authority (esma.europa.eu)
+  US National Institute of Standards and Technology (nist.gov)
+Artificial intelligence and technology companies:
+  Google DeepMind (deepmind.google)
+Cryptocurrency and digital assets:
+  Ethereum Foundation (ethereum.org)
+  Bitcoin Core (bitcoincore.org)
+  Solana Foundation (solana.com, solana.org)
+  Coinbase (coinbase.com)
+  Circle (circle.com)
+  Ripple (ripple.com)
+  Tether (tether.io)
+  Binance (binance.com)
+Quantum computing:
+  IBM (Quantum, Research, Newsroom) (ibm.com)
+  Google Quantum AI (quantumai.google)
+  Quantinuum (quantinuum.com)
+  IonQ (ionq.com)
+  Rigetti Computing (rigetti.com)
+  D-Wave Quantum (dwavesys.com, dwavequantum.com)
+  QuEra Computing (quera.com)
+  PsiQuantum (psiquantum.com)
+Science and research:
+  CERN (home.cern, cern.ch)
+  US National Science Foundation (nsf.gov)
+  US National Institutes of Health (nih.gov)
+  US Department of Energy (energy.gov)
+  Fermilab (fnal.gov)
+  Max Planck Society (mpg.de)
+  UK Research and Innovation (ukri.org)
+  Nature (nature.com)
+  Science (AAAS) (science.org, aaas.org)
+Also: the official website of the company the article is about, when the headline names that company (decart.ai
+in a story whose headline names Decart).
+
+NEWSROOMS: ONLY THESE EIGHT (every other newsroom is refused, because this chat or the site's robot cannot read it):
+  TechCrunch (techcrunch.com)
+  Engadget (engadget.com)
+  9to5Mac (9to5mac.com)
+  9to5Google (9to5google.com)
+  Electrek (electrek.co)
+  Tom's Hardware (tomshardware.com)
+  The Register (theregister.com)
+  IEEE Spectrum (spectrum.ieee.org)
+Never: The Verge, Wired, Ars Technica, Reuters, AP, The Guardian, BBC, Bloomberg, The New York Times, The Wall Street
+Journal, Financial Times, The Washington Post, CNBC, Nikkei Asia, The Straits Times, any Indian newspaper, The Next
+Web, Al Jazeera, TweakTown.
+
+SHARE PRICES AND PERCENTAGE CHANGES ONLY: Stock Analysis (stockanalysis.com). Not Nasdaq.
+If a page will not open for you, do not use it: find the same fact on another listed page, or leave it out.
 Not allowed: blogs, aggregators, AI sites, "via" copies, Wikipedia, brokers, commentary (e.g. Motley Fool),
 home pages or search pages instead of the article itself.
 Never claim to have read a page you could not open. A page you could not open (paywall, error) is not used.
@@ -112,7 +203,7 @@ So you apply these rules exactly as the robot does, to EVERY line of the code bl
 body, tables, timeline, bullets), including words inside quotations.
 
 A. SOURCES THE ROBOT CAN OPEN
-1. Only links from THE GREEN LIST above. At most 12 different links.
+1. Only links from THE SOURCE LIST above. At most 12 different links.
 2. The robot opens each link itself and reads the page's article text (about the first 3,000 words). A page it
    cannot read is dropped and every sentence that relies on it is removed or re-sourced, so a non-green link costs
    the editor his "Written and edited by" byline. Never link a home page, search page, video, image or PDF.
