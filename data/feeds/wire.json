@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-11-30T15:16:19Z",
-   "outlet": "9to5Mac",
-   "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
-   "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak/"
-  },
-  {
-   "date": "2026-11-30T15:15:00Z",
+   "date": "2026-11-30T18:07:00Z",
    "outlet": "9to5Google",
-   "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
-   "url": "https://9to5google.com/2026/11/30/fairphone-android-17-update/"
+   "title": "Motorola’s ‘Razr Flex’ foldable leaks in real-life images with Fold 8 shape, almost no crease",
+   "url": "https://9to5google.com/2026/11/30/motorolas-razr-flex-foldable-leaks-in-real-life-images-with-fold-8-shape-almost-no-crease/"
   },
   {
-   "date": "2026-11-30T15:12:34Z",
-   "outlet": "9to5Google",
-   "title": "Motorola Signature 27 is still getting GrapheneOS, but next year after ‘early’ launch",
-   "url": "https://9to5google.com/2026/11/30/motorola-signature-27-is-still-getting-grapheneos-but-next-year-after-early-launch/"
+   "date": "2026-11-30T18:02:03Z",
+   "outlet": "Wired",
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
   },
   {
-   "date": "2026-11-30T15:10:04Z",
-   "outlet": "The Verge",
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+   "date": "2026-11-30T17:56:45Z",
+   "outlet": "Electrek",
+   "title": "Electrify America is gearing up for 800 kW EV charging",
+   "url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/"
   },
   {
-   "date": "2026-11-30T15:08:11Z",
-   "outlet": "CoinDesk",
-   "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-   "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing"
+   "date": "2026-11-30T17:45:00Z",
+   "outlet": "Engadget",
+   "title": "How camera optics make you look different in photos compared to a mirror",
+   "url": "https://www.engadget.com/2327926/how-camera-optics-change-your-look-vs-mirror/"
   },
   {
-   "date": "2026-11-30T15:03:11Z",
-   "outlet": "The Verge",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+   "date": "2026-11-30T17:39:34Z",
+   "outlet": "Ars Technica",
+   "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+   "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/"
   },
   {
-   "date": "2026-11-30T15:00:58Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-   "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
+   "date": "2026-11-30T17:36:00Z",
+   "outlet": "Engadget",
+   "title": "Amazon's AI workspace launches docs, sheets and slides apps",
+   "url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/"
   },
   {
-   "date": "2026-11-30T15:00:00Z",
-   "outlet": "Google",
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+   "date": "2026-11-30T17:30:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+   "url": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/"
+  },
+  {
+   "date": "2026-11-30T17:22:08Z",
+   "outlet": "Ars Technica",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-30T15:17:55Z"
+ "updated": "2026-11-30T18:17:51Z"
 }
