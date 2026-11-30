@@ -107,9 +107,7 @@
   "2026-11-10-anthropic-claude-fable-5-2-launch-price",
   "2026-11-17-google-wallet-launches-ios-us-no-tap-to-pay",
   "2026-11-17-xbox-25th-anniversary-bundle-series-x25",
-  "2026-11-20-nvidia-rtx-spark-compact-desktops-available",
-  "2026-11-04-grand-theft-auto-vi-ps5-pre-download-november-19",
-  "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19"
+  "2026-11-20-nvidia-rtx-spark-compact-desktops-available"
  ],
  "_seen": {
   "2026-11-13-xbox-doom-dark-ages-slaughter-mode-november-16": {
@@ -212,14 +210,14 @@
   "2026-11-04-grand-theft-auto-vi-ps5-pre-download-november-19": {
    "stamp": "f6f0e8446604a1d7",
    "why": "failed checks",
-   "tries": 1,
-   "day": "2026-11-29"
+   "tries": 2,
+   "day": "2026-11-30"
   },
   "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19": {
    "stamp": "f6f0e8446604a1d7",
    "why": "failed checks",
-   "tries": 1,
-   "day": "2026-11-29"
+   "tries": 2,
+   "day": "2026-11-30"
   },
   "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
    "stamp": "d74c0f7179f9abc3",
