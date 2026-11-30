@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-11-30T13:27:12Z",
-   "outlet": "The Verge",
-   "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
-   "url": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag"
-  },
-  {
-   "date": "2026-11-30T13:19:06Z",
+   "date": "2026-11-30T15:16:19Z",
    "outlet": "9to5Mac",
-   "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
-   "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/"
+   "title": "iOS 27.3’s powerful recap feature is getting more upgrades soon, per leak",
+   "url": "https://9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak/"
   },
   {
-   "date": "2026-11-30T13:14:30Z",
+   "date": "2026-11-30T15:15:00Z",
+   "outlet": "9to5Google",
+   "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
+   "url": "https://9to5google.com/2026/11/30/fairphone-android-17-update/"
+  },
+  {
+   "date": "2026-11-30T15:12:34Z",
+   "outlet": "9to5Google",
+   "title": "Motorola Signature 27 is still getting GrapheneOS, but next year after ‘early’ launch",
+   "url": "https://9to5google.com/2026/11/30/motorola-signature-27-is-still-getting-grapheneos-but-next-year-after-early-launch/"
+  },
+  {
+   "date": "2026-11-30T15:10:04Z",
    "outlet": "The Verge",
-   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
   },
   {
-   "date": "2026-11-30T13:11:34Z",
+   "date": "2026-11-30T15:08:11Z",
    "outlet": "CoinDesk",
-   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-   "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+   "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+   "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing"
   },
   {
-   "date": "2026-11-30T13:10:00Z",
-   "outlet": "MIT Technology Review",
-   "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-   "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
+   "date": "2026-11-30T15:03:11Z",
+   "outlet": "The Verge",
+   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
   },
   {
-   "date": "2026-11-30T13:00:00Z",
-   "outlet": "MIT Technology Review",
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+   "date": "2026-11-30T15:00:58Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
+   "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25/"
   },
   {
-   "date": "2026-11-30T12:59:11Z",
-   "outlet": "Apple",
-   "title": "Apple unveils all-new (RED) collection of products",
-   "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/"
-  },
-  {
-   "date": "2026-11-30T12:54:34Z",
-   "outlet": "9to5Mac",
-   "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
-   "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
+   "date": "2026-11-30T15:00:00Z",
+   "outlet": "Google",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-30T13:27:52Z"
+ "updated": "2026-11-30T15:17:55Z"
 }
