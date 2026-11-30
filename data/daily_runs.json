@@ -5,10 +5,10 @@
   "tech": "published"
  },
  "ai_day": "2026-11-30",
- "ai_calls": 5,
- "gemini_day": "2026-11-29",
+ "ai_calls": 10,
+ "gemini_day": "2026-11-30",
  "gemini_calls": 0,
- "tech_published": 1,
+ "tech_published": 2,
  "tech_fields": [
   "cloud and infrastructure"
  ]

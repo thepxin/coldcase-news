@@ -108,9 +108,6 @@
   "2026-11-17-google-wallet-launches-ios-us-no-tap-to-pay",
   "2026-11-17-xbox-25th-anniversary-bundle-series-x25",
   "2026-11-20-nvidia-rtx-spark-compact-desktops-available",
-  "2026-11-25-nvidia-reinstates-jensen-huang-chief-executive",
-  "2026-11-27-jensen-huang-reinstated-nvidia-staff-meeting",
-  "2026-11-27-nvidia-national-security-oversight-committee-huang",
   "2026-11-04-grand-theft-auto-vi-ps5-pre-download-november-19",
   "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19"
  ],
@@ -233,6 +230,24 @@
    "stamp": "edec92d4139bbcf3",
    "why": "nothing new",
    "day": "2026-11-29"
+  },
+  "2026-11-25-nvidia-reinstates-jensen-huang-chief-executive": {
+   "stamp": "57fcd4d8a5cd68e0",
+   "why": "failed checks",
+   "tries": 1,
+   "day": "2026-11-30"
+  },
+  "2026-11-27-jensen-huang-reinstated-nvidia-staff-meeting": {
+   "stamp": "57fcd4d8a5cd68e0",
+   "why": "failed checks",
+   "tries": 1,
+   "day": "2026-11-30"
+  },
+  "2026-11-27-nvidia-national-security-oversight-committee-huang": {
+   "stamp": "57fcd4d8a5cd68e0",
+   "why": "failed checks",
+   "tries": 1,
+   "day": "2026-11-30"
   }
  }
 }
