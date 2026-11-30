@@ -28,7 +28,7 @@ ShowBreadCrumbs: false
 ### How we verify
 ColdCaseTech does not draw conclusions or add opinions. Every article reports only what the sources listed below state.
 
-1. **Approved sources only.** Articles by the ColdCaseTech desk are built only from the approved sources listed below. Articles written by our editor use a shorter list, also below: only sources that both his research tools and our checks can read in full. Nothing else is used or linked.
+1. **Approved sources only.** Articles by the ColdCaseTech desk are built only from the approved sources listed below. Articles written by our editor use every official source (the companies, regulators and institutions themselves, listed below) and a shorter list of newsrooms: only those that both his research tools and our checks can read in full. Nothing else is used or linked.
 2. **Corroboration.** An article needs either an official source (the company's own statement or an official body) or at least two different respected outlets.
 3. **Then vs. now.** A verdict needs sources from at least two different days, so the change is documented, not assumed. Without that, it is published as a news report or an open case instead.
 4. **Claims are not facts.** A company's own words are reported as its claim, never as proof that something was delivered or works as claimed.
