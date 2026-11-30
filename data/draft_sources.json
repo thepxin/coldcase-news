@@ -1,11 +1,255 @@
 {
-  "_readme": "The editor's sources. Articles written by the editor may use ONLY the outlets named in editor_list (they are defined in data/sources.json), the official website of the company the article is about (when the headline names it), entries here with kind 'company', and 'market data' (share-price tables, for prices, closes and percentage changes only; they never count toward the rule 'one official source or two different outlets'). editor_list holds only sources proven readable by both the chat desk and the site's robot. AI-written articles use data/sources.json alone. To add an outlet to editor_list, first check that the chat desk and the robot can both read it. The About page shows this list automatically.",
+  "_readme": "The editor's sources. Articles written by the editor may use: (1) EVERY official source (tier A) in data/sources.json; (2) the official sources listed here with kind 'official'; (3) only the newsrooms named in editor_list (sources proven readable by both the chat desk and the site's robot); (4) the official website of the company the article is about (when the headline names it), and entries with kind 'company'; (5) 'market data' (share-price tables, for prices only; they never count toward the rule 'one official source or two different outlets'). Any subdomain of a listed domain counts (help.openai.com counts as openai.com). AI-written articles use data/sources.json alone. The About page and the chat desk's prompts read this list, so add a source here once.",
   "outlets": [
     {
       "name": "Stock Analysis",
       "kind": "market data",
       "domains": [
         "stockanalysis.com"
+      ]
+    },
+    {
+      "name": "US Commodity Futures Trading Commission",
+      "kind": "official",
+      "group": "Regulators, law enforcement and government",
+      "domains": [
+        "cftc.gov"
+      ]
+    },
+    {
+      "name": "US Financial Crimes Enforcement Network",
+      "kind": "official",
+      "group": "Regulators, law enforcement and government",
+      "domains": [
+        "fincen.gov"
+      ]
+    },
+    {
+      "name": "European Securities and Markets Authority",
+      "kind": "official",
+      "group": "Regulators, law enforcement and government",
+      "domains": [
+        "esma.europa.eu"
+      ]
+    },
+    {
+      "name": "US National Institute of Standards and Technology",
+      "kind": "official",
+      "group": "Regulators, law enforcement and government",
+      "domains": [
+        "nist.gov"
+      ]
+    },
+    {
+      "name": "Google DeepMind",
+      "kind": "official",
+      "group": "Artificial intelligence and technology companies",
+      "domains": [
+        "deepmind.google"
+      ]
+    },
+    {
+      "name": "Ethereum Foundation",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "ethereum.org"
+      ]
+    },
+    {
+      "name": "Bitcoin Core",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "bitcoincore.org"
+      ]
+    },
+    {
+      "name": "Solana Foundation",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "solana.com",
+        "solana.org"
+      ]
+    },
+    {
+      "name": "Coinbase",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "coinbase.com"
+      ]
+    },
+    {
+      "name": "Circle",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "circle.com"
+      ]
+    },
+    {
+      "name": "Ripple",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "ripple.com"
+      ]
+    },
+    {
+      "name": "Tether",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "tether.io"
+      ]
+    },
+    {
+      "name": "Binance",
+      "kind": "official",
+      "group": "Cryptocurrency and digital assets",
+      "domains": [
+        "binance.com"
+      ]
+    },
+    {
+      "name": "IBM (Quantum, Research, Newsroom)",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "ibm.com"
+      ]
+    },
+    {
+      "name": "Google Quantum AI",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "quantumai.google"
+      ]
+    },
+    {
+      "name": "Quantinuum",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "quantinuum.com"
+      ]
+    },
+    {
+      "name": "IonQ",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "ionq.com"
+      ]
+    },
+    {
+      "name": "Rigetti Computing",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "rigetti.com"
+      ]
+    },
+    {
+      "name": "D-Wave Quantum",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "dwavesys.com",
+        "dwavequantum.com"
+      ]
+    },
+    {
+      "name": "QuEra Computing",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "quera.com"
+      ]
+    },
+    {
+      "name": "PsiQuantum",
+      "kind": "official",
+      "group": "Quantum computing",
+      "domains": [
+        "psiquantum.com"
+      ]
+    },
+    {
+      "name": "CERN",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "home.cern",
+        "cern.ch"
+      ]
+    },
+    {
+      "name": "US National Science Foundation",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "nsf.gov"
+      ]
+    },
+    {
+      "name": "US National Institutes of Health",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "nih.gov"
+      ]
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "energy.gov"
+      ]
+    },
+    {
+      "name": "Fermilab",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "fnal.gov"
+      ]
+    },
+    {
+      "name": "Max Planck Society",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "mpg.de"
+      ]
+    },
+    {
+      "name": "UK Research and Innovation",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "ukri.org"
+      ]
+    },
+    {
+      "name": "Nature",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "nature.com"
+      ]
+    },
+    {
+      "name": "Science (AAAS)",
+      "kind": "official",
+      "group": "Science and research",
+      "domains": [
+        "science.org",
+        "aaas.org"
       ]
     }
   ],
@@ -17,25 +261,6 @@
     "Electrek",
     "Tom's Hardware",
     "The Register",
-    "IEEE Spectrum",
-    "NVIDIA",
-    "Apple",
-    "OpenAI",
-    "Anthropic",
-    "Meta",
-    "Google",
-    "Amazon",
-    "AWS",
-    "Microsoft",
-    "Xbox (Microsoft)",
-    "PlayStation (Sony)",
-    "Take-Two Interactive",
-    "Cloudflare",
-    "Samsung",
-    "NASA",
-    "UK ICO",
-    "US SEC",
-    "US Department of Justice",
-    "US FCC"
+    "IEEE Spectrum"
   ]
 }
