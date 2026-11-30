@@ -8,9 +8,18 @@
   <ul>{{ range where $o "tier" "B" }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}</ul>
   {{- with hugo.Data.draft_sources }}
   {{- $all := hugo.Data.sources.outlets }}
-  <h4>Articles written by our editor: only these sources</h4>
-  <ul>{{ range .editor_list }}{{ range first 1 (where $all "name" .) }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}{{ end }}
-    <li>The official website of the company the article is about (the company named in the headline)</li>{{ range where .outlets "kind" "company" }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}</ul>
+  <h3 id="editor-sources">Sources for articles written by our editor</h3>
+  <p>Any page on these sites counts, including their subdomains (for example help.openai.com is part of openai.com).</p>
+  <h4>Official sources: every official source listed above, and these</h4>
+  {{- $groups := slice }}{{ range where .outlets "kind" "official" }}{{ $groups = $groups | append .group }}{{ end }}
+  {{- $outs := .outlets }}
+  {{- range ($groups | uniq) }}{{ $g := . }}
+  <p class="src-group">{{ $g }}</p>
+  <ul>{{ range where (where $outs "kind" "official") "group" $g }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}</ul>
+  {{- end }}
+  <ul><li>The official website of the company the article is about (the company named in the headline)</li>{{ range where .outlets "kind" "company" }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}</ul>
+  <h4>Newsrooms: only these</h4>
+  <ul>{{ range .editor_list }}{{ range first 1 (where $all "name" .) }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}{{ end }}</ul>
   {{- with where .outlets "kind" "market data" }}
   <h4>Share-price tables (for prices only)</h4>
   <ul>{{ range . }}<li>{{ .name }} <span>({{ delimit .domains ", " }})</span></li>{{ end }}</ul>
