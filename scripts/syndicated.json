@@ -678,5 +678,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/aws-lambda-doubles-on-demand-timeout-to-30-minutes-and-adds-graphics-processor-instances-fbn",
   "done": true
+ },
+ "content/posts/2026-11-30-cloudflare-nginx2root-five-flaws-proxy-protection.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/cloudflare-details-five-nginx2root-flaws-in-nginx-and-which-ones-its-proxy-protects-against-1nh7",
+  "done": true
  }
 }
