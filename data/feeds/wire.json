@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-11-30T12:11:07Z",
+   "date": "2026-11-30T13:27:12Z",
+   "outlet": "The Verge",
+   "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
+   "url": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag"
+  },
+  {
+   "date": "2026-11-30T13:19:06Z",
    "outlet": "9to5Mac",
-   "title": "Should revamped iPhone notifications allow us to block promos? [Poll]",
-   "url": "https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll/"
+   "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
+   "url": "https://9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more/"
   },
   {
-   "date": "2026-11-30T12:10:44Z",
+   "date": "2026-11-30T13:14:30Z",
+   "outlet": "The Verge",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+  },
+  {
+   "date": "2026-11-30T13:11:34Z",
    "outlet": "CoinDesk",
-   "title": "Live updates: Tech futures rise premarket as bitcoin holds near $59,000",
-   "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
+   "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+   "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
   },
   {
-   "date": "2026-11-30T12:00:18Z",
-   "outlet": "Ars Technica",
-   "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-   "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/"
+   "date": "2026-11-30T13:10:00Z",
+   "outlet": "MIT Technology Review",
+   "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+   "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
   },
   {
-   "date": "2026-11-30T12:00:00Z",
-   "outlet": "9to5Google",
-   "title": "Your second phone case is free during Otterbox’s Cyber Week BOGO sale",
-   "url": "https://9to5google.com/2026/11/30/your-second-phone-case-is-free-during-otterboxs-cyber-week-bogo-sale/"
+   "date": "2026-11-30T13:00:00Z",
+   "outlet": "MIT Technology Review",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
   },
   {
-   "date": "2026-11-30T11:51:51Z",
-   "outlet": "Tom's Hardware",
-   "title": "Grab this CyberPowerPC 9800X3D gaming rig at a nearly pre-AI shortage price",
-   "url": "https://www.tomshardware.com/desktops/gaming-pcs/grab-this-cyberpowerpc-9800x3d-gaming-rig-at-a-nearly-pre-ai-shortage-price-radeon-rx-9070-gre-powered-gaming-pc-is-just-usd1599"
+   "date": "2026-11-30T12:59:11Z",
+   "outlet": "Apple",
+   "title": "Apple unveils all-new (RED) collection of products",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/"
   },
   {
-   "date": "2026-11-30T11:36:36Z",
-   "outlet": "Tom's Hardware",
-   "title": "Upgrade your home network for $6.99 with this 5-port network switch, the cheapest ever",
-   "url": "https://www.tomshardware.com/pc-components/upgrade-your-home-network-for-usd6-99-with-this-5-port-network-switch-the-cheapest-ever-gigabit-ethernet-unmanaged-switch-is-61-percent-off-ends-today"
-  },
-  {
-   "date": "2026-11-30T11:30:00Z",
-   "outlet": "CoinDesk",
-   "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-   "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
-  },
-  {
-   "date": "2026-11-30T11:00:00Z",
-   "outlet": "Wired",
-   "title": "Trump Media Is in a World of Trouble",
-   "url": "https://www.wired.com/story/trump-media-is-in-a-world-of-trouble/"
+   "date": "2026-11-30T12:54:34Z",
+   "outlet": "9to5Mac",
+   "title": "UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch",
+   "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-30T12:17:52Z"
+ "updated": "2026-11-30T13:27:52Z"
 }
