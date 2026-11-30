@@ -25,7 +25,7 @@
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
-   "status": "TBC"
+   "status": "Go"
   },
   {
    "mission": "CHORUS",
@@ -37,6 +37,15 @@
    "status": "Go"
   },
   {
+   "mission": "OneWeb 21",
+   "net": "2026-12-06T15:44:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "TBC"
+  },
+  {
    "mission": "SatNet LEO Group",
    "net": "2026-12-10T07:00:00Z",
    "pad": "Wenchang Space Launch Site, China",
@@ -44,19 +53,10 @@
    "provider": "CASC (China)",
    "rocket": "Long March 12",
    "status": "TBC"
-  },
-  {
-   "mission": "Metop-SG B1",
-   "net": "2026-12-18T00:36:00Z",
-   "pad": "Guiana Space Centre, French Guiana",
-   "precision": "Minute",
-   "provider": "Arianespace",
-   "rocket": "Ariane 62",
-   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-11-30T06:17:46Z"
+ "updated": "2026-11-30T21:17:48Z"
 }
