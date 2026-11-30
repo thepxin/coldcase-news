@@ -1,21 +1,21 @@
 ================================================================
-Cloudflare details five nginx2root flaws in nginx and which ones its proxy protects against
+Microsoft makes Execution Containers generally available for artificial intelligence agents
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (207/280):
-Cloudflare analysed the five nginx2root memory corruption flaws in nginx and set out which of them its proxy keeps away from customer origins.
+X (184/280):
+Microsoft made Microsoft Execution Containers, a containment layer for artificial intelligence agents, generally available.
 
-Every line sourced: https://coldcasetech.com/posts/2026-11-30-cloudflare-nginx2root-five-flaws-proxy-protection/
+Every line sourced: https://coldcasetech.com/posts/2026-11-30-microsoft-execution-containers-generally-available/
 
-#Cloudflare #Cloud
+#Microsoft #AI
 
 INSTAGRAM (post this caption with the image from the share kit):
-Cloudflare analysed the five nginx2root memory corruption flaws in nginx and set out which of them its proxy keeps away from customer origins.
+Microsoft made Microsoft Execution Containers, a containment layer for artificial intelligence agents, generally available.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #cloudflare #cloud #technews #tech
+#coldcasetech #microsoft #ai #technews #tech

@@ -111,6 +111,13 @@
   "published": "2026-11-30T08:46:24Z",
   "status": "published"
  },
+ "published/2026-11-30-microsoft_update.md": {
+  "article": "content/posts/2026-11-30-microsoft-execution-containers-generally-available.md",
+  "first_seen": "2026-11-25T08:41:49Z",
+  "hash": "013fa3b62cf27dbf",
+  "published": "2026-11-30T14:45:34Z",
+  "status": "published"
+ },
  "ready/AI_Export.md": {
   "checked": "2026-11-29T08:42:05Z",
   "first_seen": "2026-11-26T11:29:36Z",
@@ -120,6 +127,9 @@
   ],
   "rules": 6,
   "status": "held"
+ },
+ "ready/Cygnus_XL.md": {
+  "first_seen": "2026-11-30T14:41:49Z"
  },
  "ready/Dept_justice.md": {
   "checked": "2026-11-29T02:53:50Z",
@@ -138,6 +148,9 @@
   "waits": 1,
   "waits_hash": "ec3a4a741b04e326"
  },
+ "ready/Microsoft_Sentinel.md": {
+  "first_seen": "2026-11-30T14:41:49Z"
+ },
  "ready/NASA_lunar.md": {
   "first_seen": "2026-11-28T02:41:48Z"
  },
@@ -152,15 +165,5 @@
   "status": "held",
   "waits": 2,
   "waits_hash": "41d5ef63ff5fadc3"
- },
- "ready/microsoft_update.md": {
-  "checked": "2026-11-28T02:45:14Z",
-  "first_seen": "2026-11-25T08:41:49Z",
-  "hash": "7bee94205eb85951",
-  "reasons": [
-   "The site could not fix these lines: date not found in sources: month 9, day 23."
-  ],
-  "rules": 6,
-  "status": "held"
  }
 }
