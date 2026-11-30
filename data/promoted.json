@@ -743,8 +743,15 @@
   "telegram": "116",
   "youtube": "https://youtu.be/OIbxTbvkkMg"
  },
+ "2026-11-30-cloudflare-nginx2root-five-flaws-proxy-protection": {
+  "at": "2026-11-30T08:56:04Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3jedorqri2j",
+  "facebook": "1489437024244341_122113235919546323",
+  "instagram": "18118578743041942",
+  "telegram": "117"
+ },
  "_last_post": {
-  "facebook": "2026-11-30T02:54:25Z",
-  "instagram": "2026-11-30T02:55:05Z"
+  "facebook": "2026-11-30T08:55:56Z",
+  "instagram": "2026-11-30T08:56:04Z"
  }
 }
