@@ -26,7 +26,7 @@ PUBLISHED_DIR = os.path.join(DRAFTS_DIR, "published")
 READY_DIR = os.path.join(DRAFTS_DIR, "ready")   # articles the editor already approved (from the chat desk)
 LOG_PATH = os.path.join("data", "drafts_log.json")
 # Raise this when the site's own checks are fixed: every held draft is then tried once more without being edited.
-RULES = 6
+RULES = 7
 FETCH_TRIES = 2          # each source page is tried twice in a run, RETRY_PAUSE seconds apart
 RETRY_PAUSE = 10
 MAX_WAITS = 2            # a page that will not open makes the article wait this many runs before it is re-sourced
@@ -267,14 +267,14 @@ def gather(links: list[str], cfg, fetch_html, extract, outlet_for, host_of, pars
     for raw in links[:MAX_LINKS]:
         url = strip_tracking(raw)
         o = outlet_for(url, cfg)
-        if o and editor and o["name"] not in editor:
-            o = None   # approved for the AI desk, but not on the editor's list (the chat desk or the robot cannot read it)
+        if o and editor and o.get("tier") != "A" and o["name"] not in editor:
+            o = None   # a newsroom approved for the AI desk but not on the editor's list (the chat desk cannot read it)
         kind = None
         if o:
             kind = "official" if o["tier"] == "A" else "newsroom"
         else:
             x = extra_outlet(url, extra, host_of)
-            if x and x.get("kind") == "company":
+            if x and x.get("kind") in ("company", "official"):
                 o, kind = {"name": x["name"], "tier": "A"}, "official"
             elif x:
                 o = {"name": x["name"], "tier": "B"}

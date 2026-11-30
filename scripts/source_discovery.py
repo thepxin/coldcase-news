@@ -179,6 +179,14 @@ def http_get(url):
 _TRAF_CONFIG = None
 
 
+READER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; ColdCaseTechFactCheck/1.0; +https://coldcasetech.com/about/)",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,text/plain;q=0.8,*/*;q=0.7",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Accept-Encoding": "gzip, deflate",
+}
+BLOCK_PAGE = re.compile(r"access denied|request blocked|attention required|just a moment\.\.\.|enable javascript and cookies|"
+                        r"are you a robot|captcha", re.I)
 SEC_UA = "ColdCaseTech research editor@coldcasetech.com"   # the SEC blocks automated readers that don't name themselves
 
 
@@ -201,7 +209,21 @@ def fetch_html(url):
             _TRAF_CONFIG.set("DEFAULT", "DOWNLOAD_TIMEOUT", FETCH_TIMEOUT)
         except Exception:
             _TRAF_CONFIG = False
-    return trafilatura.fetch_url(url, config=_TRAF_CONFIG) if _TRAF_CONFIG else trafilatura.fetch_url(url)
+    try:
+        html = trafilatura.fetch_url(url, config=_TRAF_CONFIG) if _TRAF_CONFIG else trafilatura.fetch_url(url)
+    except Exception:
+        html = None
+    if html and len(html) > 5000 and not BLOCK_PAGE.search(html[:20000]):
+        return html
+    # Many sites refuse requests that lack ordinary browser headers. Ask again the way a browser does, while naming
+    # ourselves honestly, and keep whichever answer has more to read.
+    try:
+        r = requests.get(url, headers=READER_HEADERS, timeout=int(FETCH_TIMEOUT) + 10, allow_redirects=True)
+        if r.ok and r.text and len(r.text) > len(html or "") and not BLOCK_PAGE.search(r.text[:20000]):
+            return r.text
+    except Exception:
+        pass
+    return html
 
 
 SEC_BLOCK_PAGE = re.compile(r"undeclared automated tool|request rate threshold|access denied", re.I)
