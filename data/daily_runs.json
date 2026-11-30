@@ -1,17 +1,15 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "jobs": {
   "updates": "done",
   "tech": "published"
  },
- "ai_day": "2026-11-29",
- "ai_calls": 21,
+ "ai_day": "2026-11-30",
+ "ai_calls": 5,
  "gemini_day": "2026-11-29",
  "gemini_calls": 0,
- "tech_published": 3,
+ "tech_published": 1,
  "tech_fields": [
-  "devices",
-  "energy",
-  "software"
+  "cloud and infrastructure"
  ]
 }
