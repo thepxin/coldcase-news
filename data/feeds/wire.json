@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-01T09:00:00Z",
-   "outlet": "Wired",
-   "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
-   "url": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/"
+   "date": "2026-12-01T12:11:49Z",
+   "outlet": "CoinDesk",
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
   },
   {
-   "date": "2026-12-01T08:30:00Z",
-   "outlet": "TechCrunch",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
-  },
-  {
-   "date": "2026-12-01T08:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-  },
-  {
-   "date": "2026-12-01T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
-   "url": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards"
-  },
-  {
-   "date": "2026-12-01T08:00:00Z",
+   "date": "2026-12-01T12:01:12Z",
    "outlet": "9to5Mac",
-   "title": "Strava’s 2026 fitness report reveals the year’s biggest workout trends",
-   "url": "https://9to5mac.com/2026/12/01/stravas-2026-fitness-report-reveals-the-years-biggest-workout-trends/"
+   "title": "Ikea’s Kulturell is a funky Bluetooth speaker with lighting to fit Billy and Kallax cubes",
+   "url": "https://9to5mac.com/2026/12/01/ikeas-kulturell-is-a-funky-bluetooth-speaker-with-lighting-to-fit-billy-and-kallax-cubes/"
   },
   {
-   "date": "2026-12-01T06:35:42Z",
-   "outlet": "CoinDesk",
-   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+   "date": "2026-12-01T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo"
   },
   {
-   "date": "2026-12-01T05:51:17Z",
+   "date": "2026-12-01T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "This car really sucks",
+   "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce"
+  },
+  {
+   "date": "2026-12-01T11:48:41Z",
+   "outlet": "The Verge",
+   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+   "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
+  },
+  {
+   "date": "2026-12-01T11:45:00Z",
    "outlet": "The Register",
-   "title": "AWS gives itself kick in the PaaS by adding agents for easier deployments",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-gives-itself-kick-in-the-paas-by-adding-agents-for-easier-deployments/5313574"
+   "title": "Microsoft's advent calendar opens with a Windows Mixed Reality funeral",
+   "url": "https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595"
   },
   {
-   "date": "2026-12-01T05:41:39Z",
+   "date": "2026-12-01T11:43:15Z",
    "outlet": "CoinDesk",
-   "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-   "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
+   "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
+   "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
+  },
+  {
+   "date": "2026-12-01T11:34:32Z",
+   "outlet": "Engadget",
+   "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
+   "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-01T09:17:47Z"
+ "updated": "2026-12-01T12:17:50Z"
 }
