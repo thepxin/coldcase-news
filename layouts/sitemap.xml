@@ -6,6 +6,7 @@
   {{ range where .Pages "Sitemap.Disable" "ne" true }}
     {{- $skip := false }}{{ $lastmod := .Lastmod }}
     {{- with .Params.company }}{{ $t := partialCached "tracker_items.html" . . }}{{ if lt (len $t.items) 2 }}{{ $skip = true }}{{ else }}{{ $lastmod = $t.last }}{{ end }}{{ end }}
+    {{- if eq .Params.noindex true }}{{ $skip = true }}{{ end }}
     {{- if and .Permalink (not $skip) -}}
   <url>
     <loc>{{ .Permalink }}</loc>{{ if not $lastmod.IsZero }}

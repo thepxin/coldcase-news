@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 {{- $cut := now.AddDate 0 0 -2 }}
 {{- range first 1000 (where site.RegularPages "Section" "posts").ByPublishDate.Reverse }}
-{{- if and (.PublishDate.After $cut) (not .Draft) (partial "is_case.html" .) }}
+{{- if and (.PublishDate.After $cut) (not .Draft) (ne .Params.noindex true) (partial "is_case.html" .) }}
   <url>
     <loc>{{ .Permalink }}</loc>
     <news:news>
