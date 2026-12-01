@@ -6,11 +6,12 @@
   "backlog": "done"
  },
  "ai_day": "2026-12-01",
- "ai_calls": 7,
- "gemini_day": "2026-11-30",
+ "ai_calls": 11,
+ "gemini_day": "2026-12-01",
  "gemini_calls": 0,
- "tech_published": 1,
+ "tech_published": 2,
  "tech_fields": [
-  "energy"
+  "energy",
+  "policy and privacy"
  ]
 }

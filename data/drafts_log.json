@@ -118,22 +118,19 @@
   "published": "2026-11-30T14:45:34Z",
   "status": "published"
  },
+ "published/2026-12-01-AI_Export.md": {
+  "article": "content/posts/2026-12-01-nvidia-halts-server-shipments-southeast-asia.md",
+  "first_seen": "2026-11-26T11:29:36Z",
+  "hash": "18ca11f2cda0162c",
+  "published": "2026-12-01T08:49:55Z",
+  "status": "published"
+ },
  "published/2026-12-01-NIO_2030.md": {
   "article": "content/posts/2026-12-01-nio-sets-2030-battery-swap-station-goal.md",
   "first_seen": "2026-11-26T02:41:58Z",
   "hash": "2e6db81d309f7777",
   "published": "2026-12-01T02:55:25Z",
   "status": "published"
- },
- "ready/AI_Export.md": {
-  "checked": "2026-11-29T08:42:05Z",
-  "first_seen": "2026-11-26T11:29:36Z",
-  "hash": "e42cc365f464ba99",
-  "reasons": [
-   "Only one newsroom (Tom's Hardware) could be read; the rule is one official source or two different outlets."
-  ],
-  "rules": 6,
-  "status": "held"
  },
  "ready/Cygnus_XL.md": {
   "first_seen": "2026-11-30T14:41:49Z"
@@ -147,7 +144,7 @@
   ],
   "rules": 6,
   "status": "held",
-  "waits": 1,
+  "waits": 2,
   "waits_hash": "a5dc6ec961a757ed"
  },
  "ready/Huawei_convicted.md": {
