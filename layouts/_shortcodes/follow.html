@@ -1,0 +1,3 @@
+{{- /* {{< follow >}}: the "Follow the verdicts" box; {{< follow inline >}}: the accounts as one line of links.
+       Both read data/social.yaml through layouts/_partials/follow_links.html. */ -}}
+{{ partial "follow_links.html" (dict "place" (.Get 0 | default "about")) }}
