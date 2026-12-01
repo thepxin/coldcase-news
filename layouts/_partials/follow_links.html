@@ -1,0 +1,23 @@
+{{- /* "Follow the verdicts": ColdCaseTech's social accounts from data/social.yaml (only active ones).
+       Pass (dict "place" "article" | "about" | "footer" | "inline"). */ -}}
+{{- $place := .place | default "article" -}}
+{{- $accts := where hugo.Data.social "active" true -}}
+{{- if eq $place "inline" -}}
+{{- range $i, $a := $accts }}{{ if $i }} · {{ end }}<a href="{{ $a.url }}" target="_blank" rel="noopener me">{{ $a.name }}</a>{{ end -}}
+{{- else if eq $place "footer" -}}
+<nav class="cct-social-foot" aria-label="ColdCaseTech on social media">
+  {{- range $accts }}
+  <a href="{{ .url }}" target="_blank" rel="noopener me" title="ColdCaseTech on {{ .name }}" aria-label="ColdCaseTech on {{ .name }}">{{ partial "svg.html" (dict "name" .icon) }}</a>
+  {{- end }}
+</nav>
+{{- else -}}
+<section class="cct-social cct-social--{{ $place }}" aria-labelledby="cct-social-h-{{ $place }}">
+  <p class="cct-social-kicker" id="cct-social-h-{{ $place }}">Follow the verdicts</p>
+  <p class="cct-social-text">A new verdict every morning: one promise, what actually happened, and every claim sourced.</p>
+  <ul class="cct-social-list">
+    {{- range $accts }}
+    <li><a href="{{ .url }}" target="_blank" rel="noopener me">{{ partial "svg.html" (dict "name" .icon) }}<span>{{ .name }}</span></a></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end -}}
