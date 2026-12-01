@@ -1,14 +1,20 @@
 {{- /* Affiliate picks matched to the newest articles' fields (from data/affiliates.json). */ -}}
 {{- $d := hugo.Data.affiliates -}}
 {{- $keys := slice }}{{ $from := dict -}}
+{{- /* services and software are not "gear": they never show here */ -}}
+{{- $services := slice "contabo-storage" "contabo-dedicated" "contabo-vps" "contabo-ai" "surfshark-id" "surfshark-vpn" "gearup" "elevenlabs" "corel" -}}
 {{- range first 3 (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
   {{- $p := . -}}
+  {{- if not (partial "affiliate/risky.html" .) -}}
   {{- $key := .Params.toolkit | default "general" -}}
   {{- with .File }}{{ with index $d.overrides .ContentBaseName }}{{ $key = . }}{{ end }}{{ end -}}
   {{- if eq $key "general" -}}{{- with index (.Params.tags | default slice) 1 -}}{{- with index $d.fields (lower .) -}}{{- $key = . -}}{{- end -}}{{- end -}}{{- end -}}
   {{- with index $d.categories $key -}}
-    {{- $k := .card -}}
-    {{- if and $k (not (in $keys $k)) }}{{ $keys = $keys | append $k }}{{ $from = merge $from (dict $k $p) }}{{ end -}}
+    {{- /* the first physical product for this field: the main pick, else one from its toolkit */ -}}
+    {{- $k := "" -}}
+    {{- range (slice .card | append .toolkit) -}}{{- if and . (not $k) (not (in $services .)) (not (in $keys .)) -}}{{- $k = . -}}{{- end -}}{{- end -}}
+    {{- with $k }}{{ $keys = $keys | append . }}{{ $from = merge $from (dict . $p) }}{{ end -}}
+  {{- end -}}
   {{- end -}}
 {{- end -}}
 {{- with $keys }}

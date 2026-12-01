@@ -3,7 +3,11 @@
 {{- $kind := . -}}
 {{- $seen := slice -}}{{- $rows := slice -}}
 {{- range (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
-  {{- if and (or (eq $kind "all") (eq .Params.product_kind $kind)) .Params.products (.Date.After (now.AddDate 0 0 -21)) -}}
+  {{- /* skip stories where a "Price" button would read as an endorsement or makes no sense: breaches, lawsuits,
+         regulators, recalls, and AI/software services that are not sold as products */ -}}
+  {{- $bad := partial "affiliate/risky.html" . -}}
+  {{- $soft := in (.Params.tags | default slice) "AI" | or (in (.Params.tags | default slice) "Software") -}}
+  {{- if and (or (eq $kind "all") (eq .Params.product_kind $kind)) .Params.products (.Date.After (now.AddDate 0 0 -21)) (not $bad) (not $soft) -}}
     {{- $p := . -}}
     {{- range .Params.products -}}
       {{- if not (in $seen (lower .)) -}}
