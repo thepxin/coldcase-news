@@ -1938,6 +1938,9 @@ def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None,
 TRENDING_NOW = {}   # {word: weight} from trends.Hot, set when a desk run starts
 MAX_DUE_CHECKS = int(os.environ.get("MAX_DUE_CHECKS", "6"))   # past-due cases given the deeper check per run
 ARTICLES_PER_DAY = int(os.environ.get("ARTICLES_PER_DAY", "3"))
+# New AI-written articles (the tech desk and case updates) are paused since the 1 Dec 2026 search review: Google
+# was holding back the whole site. Only the editor's articles are published. AI_ARTICLES=on turns them back on.
+AI_ARTICLES_PAUSED = os.environ.get("AI_ARTICLES", "off").strip().lower() != "on"
 # One article per slot, spread over the day (UTC; the workflow's cron times must match):
 #   02:41 UTC = 08:11 IST (morning), 08:41 UTC = 14:11 IST (afternoon), 14:41 UTC = 20:11 IST (night).
 # The 17:47 UTC (23:17 IST) catch-up run publishes whatever an earlier slot could not.
@@ -2389,6 +2392,11 @@ if __name__ == "__main__":
                   "The catch-up run will try it again.")
             run_log["jobs"][job] = "cut"
             continue
+        if AI_ARTICLES_PAUSED and job in ("updates", "duewatch", "backlog"):
+            print(f"'{job}': paused. New AI-written articles are off (1 Dec 2026 search review); only the editor's "
+                  "articles are published. Set AI_ARTICLES=on in the workflow to turn them back on.")
+            run_log["jobs"][job] = "done"
+            continue
         if job == "backlog":
             owed = 0 if forced == "tech" else max(0, ARTICLES_PER_DAY - done_today)
             share = share_for(job, plan, owed)
@@ -2419,7 +2427,10 @@ if __name__ == "__main__":
         start = AI_CALLS
         out = run_drafts(used_urls, share, known, want=want_tech, fields_today=fields_today)
         still = want_tech - len(out)
-        if still > 0 and not (AI_EXHAUSTED or AI_BUSY):
+        if still > 0 and AI_ARTICLES_PAUSED:
+            print(f"[tech] {still} slot(s) left empty: new AI-written articles are paused; only the editor's articles "
+                  "are published.")
+        elif still > 0 and not (AI_EXHAUSTED or AI_BUSY):
             out += run_desk("tech", used_urls, max(0, share - (AI_CALLS - start)), known, want=still,
                             fields_today=fields_today, focus=slot_focus(run_kind))
         result["tech"] = [o[0] for o in out]
