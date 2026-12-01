@@ -1,4 +1,12 @@
-{{- /* The round seal on articles: News report, Open case, or the verdict. Pass (dict "page" . "small" true). */ -}}
+{{- /* The round seal: News report, Open case, or the verdict. Pass (dict "page" . "small" true "href" "/link/").
+       With "href" the seal is a link (and lifts slightly on hover); without it, it is just a picture.
+       Cards link the seal to their case; the article page links it to all cases of that kind. */ -}}
 {{- $s := partial "seal_kind.html" .page -}}
-<div class="rec-seal rec-seal--{{ $s.k }}{{ if .small }} rec-seal--sm{{ end }}" role="img" aria-label="{{ trim (print $s.top " " $s.bot) " " }}"><span>{{ with $s.top }}{{ . }}<br>{{ end }}{{ $s.bot }}</span></div>
+{{- $label := trim (print $s.top " " $s.bot) " " -}}
+{{- $cls := printf "rec-seal rec-seal--%s%s" $s.k (cond .small " rec-seal--sm" "") -}}
+{{- with .href }}
+<a class="{{ $cls }}" href="{{ . }}" aria-label="{{ $label }}{{ with $.go }}: {{ . }}{{ end }}"><span aria-hidden="true">{{ with $s.top }}{{ . }}<br>{{ end }}{{ $s.bot }}</span></a>
+{{- else }}
+<div class="{{ $cls }}" role="img" aria-label="{{ $label }}"><span>{{ with $s.top }}{{ . }}<br>{{ end }}{{ $s.bot }}</span></div>
+{{- end -}}
 {{- /**/ -}}

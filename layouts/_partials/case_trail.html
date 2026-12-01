@@ -1,0 +1,50 @@
+{{- /* "The case continues": up to three next reads at the end of an article, each one a different reason to click.
+       1. More from the same company (its other cases), 2. the next promise coming due, 3. the newest verdict.
+       Nothing repeats, and nothing points back to this page. */ -}}
+{{- $me := . -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $co := "" -}}
+{{- range .Params.sources }}{{ if and (not $co) (eq .tier "A") }}{{ $co = index (split .outlet " (") 0 }}{{ end }}{{ end -}}
+{{- $picks := slice }}{{ $used := slice $me.RelPermalink -}}
+{{- /* 1. same company */ -}}
+{{- with $co -}}
+  {{- $name := . -}}
+  {{- range $posts.ByDate.Reverse -}}
+    {{- if and (lt (len $picks) 1) (not (in $used .RelPermalink)) (partial "is_case.html" .) -}}
+      {{- $c := "" }}{{ range .Params.sources }}{{ if and (not $c) (eq .tier "A") }}{{ $c = index (split .outlet " (") 0 }}{{ end }}{{ end -}}
+      {{- if eq $c $name -}}
+        {{- $picks = $picks | append (dict "label" (printf "More from %s" $name) "p" .) }}{{ $used = $used | append .RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* 2. the next promise coming due (not past due) */ -}}
+{{- $next := "" }}{{ $nextDays := 0 -}}
+{{- range sort (where $posts "Params.status" "open") "Params.due_by" "asc" -}}
+  {{- if and (not $next) .Params.due_by (not (in $used .RelPermalink)) -}}
+    {{- $d := (time.AsTime .Params.due_by).Sub now -}}
+    {{- if ge $d.Hours -24.0 }}{{ $next = . }}{{ $nextDays = math.Max 0 (math.Ceil (div $d.Hours 24.0)) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $next -}}
+  {{- $when := cond (eq $nextDays 0.0) "today" (cond (eq $nextDays 1.0) "tomorrow" (printf "in %d days" (int $nextDays))) -}}
+  {{- $picks = $picks | append (dict "label" (printf "Coming due %s" $when) "p" . "open" true) }}{{ $used = $used | append .RelPermalink -}}
+{{- end -}}
+{{- /* 3. the newest verdict */ -}}
+{{- range first 1 (where (where $posts "Params.status" "closed") "RelPermalink" "not in" $used).ByDate.Reverse -}}
+  {{- $picks = $picks | append (dict "label" "Latest verdict" "p" .) -}}
+{{- end -}}
+{{- with $picks }}
+<nav class="rec-trail" aria-labelledby="rec-trail-h">
+  <h2 id="rec-trail-h">The case continues</h2>
+  <ol>
+    {{- range . }}{{ $sk := partial "seal_kind.html" .p }}
+    <li><a href="{{ .p.RelPermalink }}">
+      <span class="rec-trail-k">{{ .label }}</span>
+      <span class="rec-trail-t">{{ .p.Title }}</span>
+      <span class="rec-trail-s rec-trail-s--{{ $sk.k }}">{{ if .open }}Open case{{ else }}{{ $sk.top }} {{ $sk.bot }}{{ end }}</span>
+    </a></li>
+    {{- end }}
+  </ol>
+</nav>
+{{- end -}}

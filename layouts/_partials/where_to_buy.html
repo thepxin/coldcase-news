@@ -1,6 +1,7 @@
 {{- /* "Where to buy": the products this article is about (names verified against its sources), as affiliate links.
        Placed after the reporting, never inside it. */ -}}
-{{- with .Params.products }}
+{{- /* not on breach, lawsuit, regulator, safety or clinical stories (ground rule 2) */ -}}
+{{- if not (partial "affiliate/risky.html" .) }}{{ with .Params.products }}
 <aside class="cct-buy" aria-labelledby="cct-buy-h">
   <h2 id="cct-buy-h">Where to buy</h2>
   <ul>
@@ -10,4 +11,4 @@
   </ul>
   <p class="cct-buy-note">Opens Amazon.in in India, Amazon.com elsewhere. Affiliate link: we may earn a commission at no extra cost to you. It never affects what we report.</p>
 </aside>
-{{- end -}}
+{{- end -}}{{ end }}
