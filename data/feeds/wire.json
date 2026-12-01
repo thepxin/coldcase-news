@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-11-30T21:00:00Z",
+   "date": "2026-12-01T00:13:12Z",
+   "outlet": "Wired",
+   "title": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
+   "url": "https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/"
+  },
+  {
+   "date": "2026-12-01T00:00:00Z",
    "outlet": "Engadget",
-   "title": "Apple Calendar users are getting two new features with iOS 27.3",
-   "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/"
+   "title": "3 ways to get your phone ready for a holiday road trip",
+   "url": "https://www.engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip/"
   },
   {
-   "date": "2026-11-30T20:59:55Z",
-   "outlet": "TechCrunch",
-   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+   "date": "2026-12-01T00:00:00Z",
+   "outlet": "The Verge",
+   "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+   "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale"
   },
   {
-   "date": "2026-11-30T20:57:05Z",
-   "outlet": "Engadget",
-   "title": "Google is adding a new way to opt out of its AI training programs",
-   "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/"
-  },
-  {
-   "date": "2026-11-30T20:53:30Z",
-   "outlet": "Electrek",
-   "title": "Kia is overhauling the EV5 with a new style and high-tech interior [Video]",
-   "url": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/"
-  },
-  {
-   "date": "2026-11-30T20:45:27Z",
+   "date": "2026-11-30T23:46:31Z",
    "outlet": "9to5Mac",
-   "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
-   "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/"
+   "title": "MacBook Neo vs MacBook Air: Which should you buy right now?",
+   "url": "https://9to5mac.com/2026/11/30/macbook-air-vs-macbook-neo-buying-guide/"
   },
   {
-   "date": "2026-11-30T20:38:01Z",
+   "date": "2026-11-30T23:30:00Z",
+   "outlet": "Engadget",
+   "title": "Apple's Spotlight can do a lot more than just search for apps",
+   "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/"
+  },
+  {
+   "date": "2026-11-30T23:30:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Find a Place for 17,437 Items in Bunker Tidy Up",
+   "url": "https://news.xbox.com/en-us/2026/11/30/find-a-place-for-17437-items/"
+  },
+  {
+   "date": "2026-11-30T23:29:27Z",
    "outlet": "CoinDesk",
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
   },
   {
-   "date": "2026-11-30T20:13:36Z",
+   "date": "2026-11-30T23:29:26Z",
    "outlet": "Ars Technica",
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
-  },
-  {
-   "date": "2026-11-30T20:09:28Z",
-   "outlet": "TechCrunch",
-   "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-   "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+   "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+   "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
   }
  ],
  "status": "ok",
- "updated": "2026-11-30T21:17:48Z"
+ "updated": "2026-12-01T00:17:47Z"
 }
