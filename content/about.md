@@ -16,8 +16,8 @@ ShowBreadCrumbs: false
   <div><dt>Ownership</dt><dd>Independently owned. No company we report on owns ColdCaseTech or has any say in what we publish.</dd></div>
   {{< editor >}}
   <div><dt>Corrections</dt><dd>Write to the editor with the article link. Every correction is noted on the article, with its date.</dd></div>
-  <div><dt>Follow</dt><dd><a href="https://x.com/coldcasetech">X</a> · <a href="https://bsky.app/profile/coldcasetech.com">Bluesky</a> · <a href="https://t.me/coldcasetechh">Telegram</a> · <a href="https://www.instagram.com/coldcasetech/">Instagram</a> · <a href="/index.xml">RSS</a></dd></div>
-  <div><dt>Tips &amp; press</dt><dd><a href="mailto:editor@coldcasetech.com">editor@coldcasetech.com</a> · <a href="https://x.com/coldcasetech">X (@coldcasetech)</a></dd></div>
+  <div><dt>Follow</dt><dd>{{< follow inline >}} · <a href="/index.xml">RSS</a></dd></div>
+  <div><dt>Tips &amp; press</dt><dd><a href="mailto:editor@coldcasetech.com">editor@coldcasetech.com</a> · <a href="https://www.instagram.com/coldcasetech/">Instagram (@coldcasetech)</a></dd></div>
 </dl>
 
 ### Three kinds of articles
@@ -45,6 +45,10 @@ ColdCaseTech does not draw conclusions or add opinions. Every article reports on
 {{< approved-sources >}}
 
 Articles published before 23 October 2026 were made with an earlier process and may cite other sources.
+
+### Follow the verdicts
+
+{{< follow >}}
 
 ### Affiliate & Ethics Disclosure
 ColdCaseTech is reader-supported. Some links to products, gear and services are affiliate links: we may earn a commission at no extra cost to you. Affiliate links are never placed inside the reporting itself, and we never accept payment to change an article or a verdict.
