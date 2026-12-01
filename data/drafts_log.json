@@ -118,6 +118,13 @@
   "published": "2026-11-30T14:45:34Z",
   "status": "published"
  },
+ "published/2026-12-01-NIO_2030.md": {
+  "article": "content/posts/2026-12-01-nio-sets-2030-battery-swap-station-goal.md",
+  "first_seen": "2026-11-26T02:41:58Z",
+  "hash": "2e6db81d309f7777",
+  "published": "2026-12-01T02:55:25Z",
+  "status": "published"
+ },
  "ready/AI_Export.md": {
   "checked": "2026-11-29T08:42:05Z",
   "first_seen": "2026-11-26T11:29:36Z",
@@ -140,8 +147,8 @@
   ],
   "rules": 6,
   "status": "held",
-  "waits": 2,
-  "waits_hash": "0bc807b575ace550"
+  "waits": 1,
+  "waits_hash": "a5dc6ec961a757ed"
  },
  "ready/Huawei_convicted.md": {
   "first_seen": "2026-11-27T14:41:49Z",
@@ -153,17 +160,5 @@
  },
  "ready/NASA_lunar.md": {
   "first_seen": "2026-11-28T02:41:48Z"
- },
- "ready/NIO_2030.md": {
-  "checked": "2026-11-29T14:46:03Z",
-  "first_seen": "2026-11-26T02:41:58Z",
-  "hash": "41d5ef63ff5fadc3",
-  "reasons": [
-   "Too much would change (11 lines reworded): the site could not read this source, so it cannot be used: https://electrek.co/2026/11/25/nio-10000-battery-swap-stations-52-billion-batteries-2030/. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it | date not found in sources: month 11, day 11 | year not found in sources: 2021 | year not found in sources: 2025 | figure not found in any source: 3,700 | figure not found in any source: 4,000 | figure not found in any source: 4,252 | figure not found in any source: 52,000,000,000."
-  ],
-  "rules": 6,
-  "status": "held",
-  "waits": 2,
-  "waits_hash": "41d5ef63ff5fadc3"
  }
 }

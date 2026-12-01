@@ -1,21 +1,28 @@
 ================================================================
-Microsoft makes Execution Containers generally available for artificial intelligence agents
+NIO sets 2030 goal of more than 10,000 battery swap stations after missing its last target
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (184/280):
-Microsoft made Microsoft Execution Containers, a containment layer for artificial intelligence agents, generally available.
+X (159/280):
+NIO targets more than 10,000 battery swap stations by 2030 after missing its last swap station goal.
 
-Every line sourced: https://coldcasetech.com/posts/2026-11-30-microsoft-execution-containers-generally-available/
+Every line sourced: https://coldcasetech.com/posts/2026-12-01-nio-sets-2030-battery-swap-station-goal/
 
-#Microsoft #AI
+#NIO #Energy
 
 INSTAGRAM (post this caption with the image from the share kit):
-Microsoft made Microsoft Execution Containers, a containment layer for artificial intelligence agents, generally available.
+NIO targets more than 10,000 battery swap stations by 2030 after missing its last swap station goal.
+
+NIO says its NIO Power unit expects to operate more than 10,000 battery swap stations and manage over 350 billion renminbi in battery assets by 2030.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #microsoft #ai #technews #tech
+#coldcasetech #nio #energy #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. The receipt: NIO announced on November 25, 2026, at NIO IN 2026 in Guangzhou, that NIO Power will operate more than 10,000 battery swap stations by 2030.
+2. The clock: the goal runs to 2030, and Electrek reports that NIO already missed its earlier goal of more than 4,000 stations by the end of 2025.
+3. One fact: the network stood at 4,252 battery swap stations in China as of November 11. How quickly will NIO Power add the stations needed for 2030?

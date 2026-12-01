@@ -4,30 +4,28 @@
   "result": "updated"
  },
  "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-  "checked": "2026-11-30",
-  "result": "new coverage only from 9to5Mac: needs an official source or a second outlet"
+  "checked": "2026-12-01",
+  "result": "coverage found, but no new development"
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "checked": "2026-11-30",
-  "result": "past-due check: the company's pages do not state the outcome yet",
-  "evidence": "3fa94f2c4710dd3a"
+  "checked": "2026-12-01",
+  "result": "past-due check: read 5 official post(s) and 0 official page(s); none of them is about this case yet"
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "checked": "2026-11-30",
-  "result": "past-due check: the company's pages have not changed since the last check (no outcome stated yet)",
-  "evidence": "e2f5eebc832161c8"
+  "checked": "2026-12-01",
+  "result": "past-due check: coverage only from 9to5Mac, and no official page about this case yet (5 official post(s), 4 official page(s) read)"
  },
  "2026-10-30-apple-macbook-pro-proled-xdr-november-6": {
-  "checked": "2026-11-30",
-  "result": "past-due check: coverage only from 9to5Mac, and no official page about this case yet (0 official post(s), 4 official page(s) read)"
+  "checked": "2026-12-01",
+  "result": "past-due check: read 4 official post(s) and 4 official page(s); none of them is about this case yet"
  },
  "2026-10-31-world-of-warcraft-forever-geforce-now-nov-4": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "past-due check: the company's pages have not changed since the last check (no outcome stated yet)",
   "evidence": "434af1ed928517c1"
  },
  "2026-11-01-xbox-new-games-november-2-to-6": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "past-due check: the company's pages have not changed since the last check (no outcome stated yet)",
   "evidence": "2bbe61a1bcd3a2ea"
  },
@@ -36,40 +34,39 @@
   "result": "updated"
  },
  "2026-11-06-blue-origin-new-glenn-return-january-2027": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
  },
  "2026-11-06-tesla-cybertruck-production-wind-down-mid-2027": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "new coverage only from Electrek: needs an official source or a second outlet"
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "checked": "2026-11-30",
-  "result": "same coverage as the last check: nothing new in it"
+  "checked": "2026-12-01",
+  "result": "new coverage only from 9to5Mac: needs an official source or a second outlet"
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "checked": "2026-11-30",
-  "result": "coverage found, but no new development"
+  "checked": "2026-12-01",
+  "result": "same coverage as the last check: nothing new in it"
  },
  "2026-11-11-ring-robotics-rover-cam-drone-cam-dates": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
  },
  "2026-11-12-google-intelligent-eyewear-pre-orders-december-10": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "same coverage as the last check: nothing new in it"
  },
  "2026-11-13-xbox-doom-dark-ages-slaughter-mode-november-16": {
-  "checked": "2026-11-30",
-  "result": "past-due check: the company's pages have not changed since the last check (no outcome stated yet)",
-  "evidence": "9fef8d473be82593"
- },
- "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "coverage found, but no new development"
  },
+ "2026-11-14-apple-arcade-four-new-games-december-3": {
+  "checked": "2026-12-01",
+  "result": "no new coverage in approved feeds"
+ },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "new coverage only from Electrek: needs an official source or a second outlet"
  },
  "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19": {
@@ -77,27 +74,27 @@
   "result": "updated"
  },
  "2026-11-18-nvidia-kinsus-substrate-capacity-2028": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
  },
  "2026-11-19-aawireless-nexus-nano-adapters-december-8": {
-  "checked": "2026-11-30",
-  "result": "no new coverage in approved feeds"
+  "checked": "2026-12-01",
+  "result": "new coverage only from 9to5Google: needs an official source or a second outlet"
  },
  "2026-11-20-apple-tv-f1-academy-us-streaming-2027": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
  },
  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
-  "checked": "2026-11-30",
-  "result": "new coverage only from Tom's Hardware: needs an official source or a second outlet"
+  "checked": "2026-12-01",
+  "result": "no new coverage in approved feeds"
  },
  "2026-11-22-guild-saga-vanished-worlds-ps5-may-2027": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
  },
  "2026-11-23-nintendo-switch-2-bundle-50-off-december-5": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
  },
  "_queue": [
@@ -107,13 +104,18 @@
   "2026-11-10-anthropic-claude-fable-5-2-launch-price",
   "2026-11-17-google-wallet-launches-ios-us-no-tap-to-pay",
   "2026-11-17-xbox-25th-anniversary-bundle-series-x25",
-  "2026-11-20-nvidia-rtx-spark-compact-desktops-available"
+  "2026-11-20-nvidia-rtx-spark-compact-desktops-available",
+  "2026-11-25-nvidia-reinstates-jensen-huang-chief-executive",
+  "2026-11-27-jensen-huang-reinstated-nvidia-staff-meeting",
+  "2026-11-27-nvidia-national-security-oversight-committee-huang",
+  "2026-11-04-grand-theft-auto-vi-ps5-pre-download-november-19",
+  "2026-11-16-grand-theft-auto-vi-ps5-preload-november-19"
  ],
  "_seen": {
   "2026-11-13-xbox-doom-dark-ages-slaughter-mode-november-16": {
-   "stamp": "128975588e009be6",
+   "stamp": "b5100c3c0a8bf63e",
    "why": "nothing new",
-   "day": "2026-11-25"
+   "day": "2026-12-01"
   },
   "2026-10-31-world-of-warcraft-forever-geforce-now-nov-4": {
    "stamp": "bac9e080d06b0798",
@@ -157,9 +159,9 @@
    "day": "2026-11-26"
   },
   "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-   "stamp": "2f90fca5d221fa2d",
+   "stamp": "34df60a414edd1c1",
    "why": "nothing new",
-   "day": "2026-11-28"
+   "day": "2026-12-01"
   },
   "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
    "stamp": "de0258dac0f81929",
@@ -246,6 +248,11 @@
    "why": "failed checks",
    "tries": 1,
    "day": "2026-11-30"
+  },
+  "2026-11-28-openai-begins-merging-chat-and-work-in-chatgpt": {
+   "stamp": "e945e6d5373f2aa3",
+   "why": "nothing new",
+   "day": "2026-12-01"
   }
  }
 }
