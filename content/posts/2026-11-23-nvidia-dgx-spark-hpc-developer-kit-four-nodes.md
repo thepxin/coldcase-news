@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "NVIDIA DGX Spark HPC Developer Kit links four nodes for 512GB of memory"
 date: "2026-11-23T14:47:24Z"
 description: "NVIDIA introduced the DGX Spark HPC Developer Kit at SC26, a four-node cluster of DGX Spark systems with 512GB of combined memory, on sale now."

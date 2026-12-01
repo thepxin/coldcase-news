@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Grand Theft Auto VI pre-load opens on PS5, with launch due November 19"
 date: "2026-11-16T23:37:46Z"
 description: "PlayStation opened pre-loading of Grand Theft Auto VI on PS5 on November 10, with a rolling midnight launch by country due on November 19."

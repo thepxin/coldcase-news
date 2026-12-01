@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Cloudflare DNS Zone Builder cuts peak memory 85% and halves build delay"
 date: "2026-11-02T18:50:43Z"
 description: "Cloudflare says a targeted build planner and new scheduler cut peak memory in its DNS Zone Builder by 85% and halved the delay before DNS data reaches Quicksilver."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Wired reviews Meta's camera-free Ray-Ban Meta Audio glasses announced in September"
 date: "2026-10-25T17:49:41Z"
 description: "Wired reviewed Meta's camera-free Ray-Ban Meta Audio glasses, announced in September, and reported the lack of a camera is the only big change."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Guild Saga: Vanished Worlds is due on PS5 in May 2027"
 date: "2026-11-22T14:48:55Z"
 description: "PlayStation announced that the tactical RPG Guild Saga: Vanished Worlds launches on PS5 in May 2027, with the exact release date still to come."

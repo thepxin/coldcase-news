@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Minisforum Elite Mini M2 Air-304 reviewed: quiet, 0.47 liters, light workloads"
 date: "2026-11-16T19:12:39Z"
 description: "Tom's Hardware reviewed the Minisforum Elite Mini M2 Air-304, a 0.47-liter mini PC with Intel's Core 3 processor 304, starting at $263 barebones."

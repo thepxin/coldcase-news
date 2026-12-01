@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "CodeRabbit uses OpenAI GPT-6.1 Sol as primary model in its security agent"
 date: "2026-10-29T15:35:41Z"
 description: "OpenAI announced that CodeRabbit uses GPT-6.1 Sol as the primary model in its security agent to review risks across complex codebases."

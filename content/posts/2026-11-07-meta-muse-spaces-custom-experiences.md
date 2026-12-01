@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Meta Muse adds spaces, letting users build custom app-like tools by describing them"
 date: "2026-11-07T09:29:26Z"
 description: "Meta introduced spaces in its Muse app, a feature that builds custom trackers, planners and games from a user's description, available wherever Muse is."

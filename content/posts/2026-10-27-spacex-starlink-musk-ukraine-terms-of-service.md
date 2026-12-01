@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "SpaceX Starlink: Musk says Ukraine broke terms of service, Kyiv denies it"
 date: "2026-10-27T21:30:45Z"
 description: "Elon Musk accused Ukraine's military of violating SpaceX Starlink terms with drone strikes; Ukrainian officials denied it and Zelenskyy said restrictions were lifted."

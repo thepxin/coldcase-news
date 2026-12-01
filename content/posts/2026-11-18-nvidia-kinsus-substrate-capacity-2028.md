@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Nvidia Kinsus deal targets 3.5x substrate capacity by Q3 2028"
 date: "2026-11-18T02:56:58Z"
 description: "Nvidia announced a multiyear deal with Kinsus to expand ABF substrate capacity dedicated to it by more than 3.5x, with the added capacity targeted for Q3 2028."

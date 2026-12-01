@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple TV F1 Academy: all-female series streams in the U.S. from 2027"
 date: "2026-11-20T03:02:26Z"
 description: "Apple announced that F1 Academy, the all-female racing series, will stream on Apple TV in the United States beginning in 2027, with every qualifying session and race."

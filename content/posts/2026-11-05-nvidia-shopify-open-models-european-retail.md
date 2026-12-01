@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "NVIDIA open models: Shopify reports 90% lower serving costs in Sidekick"
 date: "2026-11-05T21:16:35Z"
 description: "NVIDIA detailed how Shopify, Zooplus, Mirakl and other European retailers use its open models, citing a 90% serving cost cut at Shopify on an internal benchmark."

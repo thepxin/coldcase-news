@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Anthropic Claude: mathematician claims Riemann hypothesis proof, Lean check passes"
 date: "2026-11-22T02:55:46Z"
 description: "Anthropic mathematician Levent Alp\u00f6ge claims a Riemann hypothesis proof found with Claude; participants in a chat report that its Lean version compiles."

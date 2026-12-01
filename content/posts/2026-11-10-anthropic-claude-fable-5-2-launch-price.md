@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Anthropic Claude Fable 5.2 launches at $8 per million input tokens"
 date: "2026-11-10T01:01:36Z"
 description: "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2, priced at $8 per million input tokens and $40 per million output tokens for Fable."

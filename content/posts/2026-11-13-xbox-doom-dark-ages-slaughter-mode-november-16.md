@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Xbox DOOM: The Dark Ages Slaughter Mode due November 16 as XBOX turns 25"
 date: "2026-11-13T16:50:50Z"
 description: "Xbox announced that Slaughter Mode arrives in DOOM: The Dark Ages on November 16, alongside anniversary items and a Candy Crush Saga season."

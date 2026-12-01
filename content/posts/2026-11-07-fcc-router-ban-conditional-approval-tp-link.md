@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "FCC router ban: Netgear, Eero and Asus win Conditional Approval, TP-Link has not"
 date: "2026-11-07T15:12:24Z"
 description: "Wired reports Netgear, Eero and Asus have secured FCC Conditional Approval under the foreign-made router ban, while TP-Link has so far been unsuccessful."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "PlugShare 8.0 for iPhone adds dark mode and a rebuilt Apple Watch app"
 date: "2026-11-11T21:40:19Z"
 description: "PlugShare released version 8.0 of its EV charging app for iPhone on November 10, adding dark mode, a trip planner change and a rebuilt Apple Watch app."

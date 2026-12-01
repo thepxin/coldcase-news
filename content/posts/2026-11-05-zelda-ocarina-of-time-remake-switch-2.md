@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Nintendo Zelda: Ocarina of Time remake arrives on Switch 2, with a new look for Link"
 date: "2026-11-05T16:48:39Z"
 description: "Nintendo's remake of The Legend of Zelda: Ocarina of Time arrives Thursday exclusively on the Switch 2, and fans are debating the redesigned child Link."

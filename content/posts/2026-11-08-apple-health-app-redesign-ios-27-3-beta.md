@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple Health app redesign in iOS 27.3 beta, with public rollout promised later this year"
 date: "2026-11-08T21:35:43Z"
 description: "Apple put its redesigned Health app in the iOS 27.3 developer beta on November 3 and promises a free update to users later this year."

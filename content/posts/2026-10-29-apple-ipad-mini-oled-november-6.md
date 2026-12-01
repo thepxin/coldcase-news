@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple iPad mini with 8.5-inch OLED display starts at $699, due November 6"
 date: "2026-10-29T08:59:30Z"
 description: "Apple announced an iPad mini with an 8.5-inch OLED display and A20 chip from $699, with wide availability scheduled for November 6, Engadget reports."

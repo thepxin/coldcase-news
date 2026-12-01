@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "GTA 6 fills Vice City with EVs. Electrify America wishes ReVolt America well."
 date: "2026-11-22T08:51:15Z"
 description: "Electrek reports that Rockstar's GTA 6 puts EVs in everyday Vice City traffic, and Electrify America responded to the game's ReVolt America chargers."

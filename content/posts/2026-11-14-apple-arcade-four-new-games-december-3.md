@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple Arcade adds four games on December 3, including Plants vs. Zombies: Replanted"
 date: "2026-11-14T19:33:58Z"
 description: "Apple announced that four new games, including Plants vs. Zombies: Replanted, arrive on Apple Arcade on December 3, with Football Manager 27 Touch available now."

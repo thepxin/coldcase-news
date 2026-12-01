@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Waymo school bus recall: NHTSA opens query into whether the fix worked"
 date: "2026-11-10T01:26:54Z"
 description: "NHTSA opened a recall query into Waymo's robotaxi software remedy after reporting that most school bus passing incidents occurred after the update."

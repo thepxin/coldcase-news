@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "OpenAI says Codex cut custom code roughly 90% in FDE projects"
 date: "2026-10-26T21:56:32Z"
 description: "OpenAI described its Forward Deployed Engineering team and reported that Codex let it remove roughly 90% of custom code from each customer project."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Uber Recorded Rides pilot starts in four US cities"
 date: "2026-11-24T10:13:30Z"
 description: "Uber is piloting Recorded Rides in four U.S. cities, letting riders book trips where the driver's phone records the drive with Record My Ride."

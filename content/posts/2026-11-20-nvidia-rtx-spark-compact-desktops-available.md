@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Nvidia RTX Spark compact desktops go on sale, MSI EdgeMesa N AI+ at $7,499.99"
 date: "2026-11-20T14:46:29Z"
 description: "Nvidia says RTX Spark compact desktops from ASUS, Dell and MSI are available, and Tom's Hardware reviewed the $7,499.99 MSI EdgeMesa N AI+."

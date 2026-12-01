@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Google Wallet arrives on iOS in the U.S. Tap to pay is not included."
 date: "2026-11-17T18:19:06Z"
 description: "Google Wallet is now available to iOS users across the U.S., but Google says tap-to-pay functionality is not supported on iOS at this time."

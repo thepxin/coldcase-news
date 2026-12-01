@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Tesla Cybertruck turning update arrives for 2027 model year trucks only"
 date: "2026-11-27T14:54:29Z"
 description: "Tesla is rolling out a software update that tightens the Cybertruck turning circle, but it applies only to model year 2027 trucks, Electrek reported."

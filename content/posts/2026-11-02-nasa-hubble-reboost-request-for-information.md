@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "NASA Hubble rescue call goes out. The telescope has no onboard propulsion."
 date: "2026-11-02T09:59:45Z"
 description: "NASA released a Request for Information asking companies for ideas to reboost, service or deorbit the Hubble Space Telescope, with responses due November 30."

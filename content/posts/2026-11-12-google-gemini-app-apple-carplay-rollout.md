@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Google Gemini arrives on Apple CarPlay. It was already there, inside Google Maps."
 date: "2026-11-12T10:27:43Z"
 description: "Google announced the Gemini app for Apple CarPlay on November 11, bringing Gemini Live conversations to iOS users in every supported Gemini Live language."

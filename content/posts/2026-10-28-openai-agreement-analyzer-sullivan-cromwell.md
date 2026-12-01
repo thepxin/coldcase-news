@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "OpenAI Agreement Analyzer: Sullivan & Cromwell builds AI contract review tool"
 date: "2026-10-28T15:35:50Z"
 description: "OpenAI detailed how Sullivan & Cromwell built Agreement Analyzer, an AI tool for reviewing draft agreements, and how AT&T is building on LegalEdge with OpenAI."

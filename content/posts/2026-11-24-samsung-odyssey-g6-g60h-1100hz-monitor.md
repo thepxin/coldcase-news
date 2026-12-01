@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Samsung Odyssey G6 G60H hits 1,100Hz. The resolution is 1,280 x 720."
 date: "2026-11-24T02:55:38Z"
 description: "Samsung announced the 27-inch Odyssey G6 G60H gaming monitor, which reaches 1,100Hz in HD mode and 600Hz at QHD, with price and release date still to come."

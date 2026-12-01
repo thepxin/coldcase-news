@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Blue Origin New Glenn now returns in January 2027, not this year"
 date: "2026-11-06T20:43:40Z"
 description: "Blue Origin CEO Dave Limp told staff in an internal memo that the next New Glenn launch is not expected until January 2027, after a May pad explosion."

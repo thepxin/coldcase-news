@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple Sports adds live UFC stats, starting with UFC 334"
 date: "2026-11-13T10:11:25Z"
 description: "Apple added UFC to its free Apple Sports app, with live stats for every bout on a card and Live Activities on iPhone and Apple Watch."

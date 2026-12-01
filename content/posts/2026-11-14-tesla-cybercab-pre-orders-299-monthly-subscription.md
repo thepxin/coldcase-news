@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Tesla Cybercab costs $29,990. It will not operate without $299 a month."
 date: "2026-11-14T21:49:29Z"
 description: "Tesla opened Cybercab pre-orders to select customers at $29,990, plus a $299 monthly subscription, with Austin delivery estimated for December 2026."

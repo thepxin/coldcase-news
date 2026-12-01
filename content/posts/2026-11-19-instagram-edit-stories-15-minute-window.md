@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Instagram now lets you edit Stories after posting. The window is 15 minutes."
 date: "2026-11-19T08:54:05Z"
 description: "Instagram head Adam Mosseri announced that users can edit Stories for up to 15 minutes after sharing, keeping views, likes and replies."

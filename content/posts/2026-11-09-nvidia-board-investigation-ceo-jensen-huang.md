@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Nvidia board opens independent investigation into CEO Jensen Huang"
 date: "2026-11-09T10:30:07Z"
 description: "Nvidia's board announced an independent investigation after reports that CEO Jensen Huang was targeted by a foreign intelligence effort."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "US midterm voters back data center limits as 33 measures win"
 date: "2026-11-07T19:08:56Z"
 description: "Tom's Hardware and TechCrunch report US midterm voters backed data center restrictions, though the two outlets give different counts of measures on the ballot."

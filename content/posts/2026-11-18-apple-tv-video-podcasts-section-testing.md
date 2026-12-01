@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple TV starts testing a video podcasts section, free rollout promised soon"
 date: "2026-11-18T14:54:37Z"
 description: "Apple began testing a video podcasts section in Apple TV with developers on Monday, with a free rollout to all users promised soon, 9to5Mac reported."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple macOS 27.3 beta 2 splits Mac Device Control and Data Access in two"
 date: "2026-11-20T08:58:00Z"
 description: "Apple macOS 27.3 beta 2 splits Device Control and Data Access into two settings and adds more granular Full Disk Access options for Mac users."

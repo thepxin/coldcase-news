@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Nvidia Vera CPU racks due from Dell, HPE, Lenovo and Supermicro in early 2027"
 date: "2026-11-21T08:50:22Z"
 description: "Nvidia announced its Vera CPU rack-scale platform for HPC on November 16, 2026, with racks expected from Dell, HPE, Lenovo and Supermicro in early 2027."

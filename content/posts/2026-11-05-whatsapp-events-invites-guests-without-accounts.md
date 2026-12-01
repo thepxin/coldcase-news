@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "WhatsApp Events now invites friends who are not on WhatsApp"
 date: "2026-11-05T22:56:07Z"
 description: "Meta's WhatsApp is rolling out an Events update that lets hosts invite guests without WhatsApp accounts and adds an Events hub in Settings."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple HomeView goes on sale at $299 with Siri AI, but not in the EU"
 date: "2026-11-17T18:13:57Z"
 description: "Apple began selling the HomeView smart display on November 13 for $299 in the U.S., powered by Siri AI, in select regions but not in the EU."

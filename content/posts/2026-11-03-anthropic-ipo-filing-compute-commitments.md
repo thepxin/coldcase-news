@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Anthropic IPO filing runs 614 pages, with over $800 billion in compute commitments"
 date: "2026-11-03T00:08:58Z"
 description: "Anthropic made its 614-page IPO filing public; The Register's podcast reviewed its revenue, losses and compute commitments of upwards of $800 billion."

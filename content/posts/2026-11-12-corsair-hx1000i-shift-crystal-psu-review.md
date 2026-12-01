@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Corsair HX1000i Shift Crystal PSU reviewed: fanless up to 500W, loud when hot"
 date: "2026-11-12T17:16:51Z"
 description: "Tom's Hardware reviewed the Corsair HX1000i Shift Crystal 1000W power supply, which Corsair lists at $339.99 with a ten-year warranty."

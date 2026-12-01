@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Google Play names Arknights: Endfield best game in its Best of Play 2026 awards"
 date: "2026-11-18T08:51:00Z"
 description: "Google Play named Arknights: Endfield its best game of 2026 in the Best of Play awards, with Moonlight Peaks winning best cross-device game."

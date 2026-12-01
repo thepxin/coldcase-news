@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Google Intelligent Eyewear opens pre-orders from $395, due in stores December 10"
 date: "2026-11-12T21:51:10Z"
 description: "Google opened pre-orders for Intelligent Eyewear with Warby Parker and Gentle Monster from $395 and says the glasses reach stores and online on December 10."

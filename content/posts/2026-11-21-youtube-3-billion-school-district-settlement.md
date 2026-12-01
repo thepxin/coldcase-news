@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "YouTube reportedly set to pay $3 billion to settle school district addiction claims"
 date: "2026-11-21T02:55:04Z"
 description: "YouTube is reportedly preparing to pay around $3 billion to US school districts to settle claims over addictive design, with new teen safeguards."

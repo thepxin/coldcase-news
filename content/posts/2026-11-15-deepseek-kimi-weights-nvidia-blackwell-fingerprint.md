@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "DeepSeek V4 and Kimi K3 weights match Nvidia Blackwell chips, researchers allege"
 date: "2026-11-15T22:13:56Z"
 description: "Unemployment Labs says DeepSeek V4, Kimi K3 and other open-weight Chinese models bear fingerprints of training on export-banned Nvidia Blackwell chips."

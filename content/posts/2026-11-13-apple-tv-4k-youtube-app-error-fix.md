@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple TV 4K arrives. YouTube says it is not yet available on this device."
 date: "2026-11-13T23:00:22Z"
 description: "The first new Apple TV 4K units showed a YouTube error on November 13, and The Verge and 9to5Mac listed a tvOS 27.2 update and reinstall as the fix."

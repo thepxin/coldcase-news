@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "PHP phpAfterShell flaw rated 9.2 critical, fixed the day it was disclosed"
 date: "2026-11-24T08:55:17Z"
 description: "PHP fixed the phpAfterShell flaw, rated 9.2 under CVSS 4.0, on November 19, 2026, and Cloudflare said its WAF blocks known attack patterns."

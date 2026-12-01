@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Amplitude Wave AI agent can ship product fixes in 1-2 days, OpenAI story says"
 date: "2026-11-21T14:48:12Z"
 description: "Amplitude estimates its Wave product agent, built mostly on OpenAI models, can ship product improvements in 1-2 days, down from roughly a month."

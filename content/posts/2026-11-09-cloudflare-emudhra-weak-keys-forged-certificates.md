@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Cloudflare eMudhra weak keys: forged certificates appeared within hours of disclosure"
 date: "2026-11-09T23:41:39Z"
 description: "Cloudflare reported about 22,000 handshakes using eMudhra's weak keys and said it has seen no evidence of interception of its own connections so far."

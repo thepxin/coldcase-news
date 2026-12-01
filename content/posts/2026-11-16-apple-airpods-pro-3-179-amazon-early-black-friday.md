@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Apple AirPods Pro 3 fall to $179 at Amazon, against a $249 list price"
 date: "2026-11-16T10:28:43Z"
 description: "Apple AirPods Pro 3 dropped to $179.99 shipped at Amazon on November 15, from a $249 list price, 9to5Mac reported in the early Black Friday sale."

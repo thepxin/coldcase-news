@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "NASA ESCAPADE completes Earth flybys and is due at Mars in September 2027"
 date: "2026-11-09T19:23:58Z"
 description: "NASA's twin ESCAPADE spacecraft completed powered Earth flybys on Nov. 7 and Nov. 9, 2026, and are on target to reach Mars in September 2027."

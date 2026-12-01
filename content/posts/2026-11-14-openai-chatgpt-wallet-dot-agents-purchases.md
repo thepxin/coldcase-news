@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "OpenAI ChatGPT Wallet lets dot agents buy for US Pro users"
 date: "2026-11-14T09:40:42Z"
 description: "OpenAI launched ChatGPT Wallet on November 13, letting its dot agents complete purchases for US ChatGPT Pro subscribers after a biometric security check."

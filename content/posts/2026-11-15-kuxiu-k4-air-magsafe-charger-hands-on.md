@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Kuxiu K4 Air charger folds to 8.5 mm, against 8.25 mm for an iPhone 17 Pro"
 date: "2026-11-15T16:00:25Z"
 description: "9to5Mac's hands-on with the Kuxiu K4 Air 3-in-1 MagSafe charger covers its 8.5 mm folded thickness, 25W iPhone charging and $79 price."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Tesla Cybertruck production to wind down around mid-2027, Musk announces"
 date: "2026-11-06T22:28:38Z"
 description: "Tesla CEO Elon Musk announced on X that Cybertruck production at Gigafactory Texas will wind down around the middle of 2027 to make room for the Cybercab."

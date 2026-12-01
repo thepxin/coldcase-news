@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "SpaceX Starship Flight 15: the ship was caught, the booster was not"
 date: "2026-11-15T10:06:26Z"
 description: "SpaceX caught the Starship upper stage with its launch tower for the first time on Flight 15, but the Super Heavy V3 booster aborted its catch."

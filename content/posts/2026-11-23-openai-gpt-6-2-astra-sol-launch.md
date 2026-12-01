@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "OpenAI GPT-6.2 Astra launches at $8 per million input tokens"
 date: "2026-11-23T08:50:34Z"
 description: "OpenAI introduced GPT-6.2 Astra and GPT-6.2 Sol on November 17, with Astra API input priced at $8 per million tokens."

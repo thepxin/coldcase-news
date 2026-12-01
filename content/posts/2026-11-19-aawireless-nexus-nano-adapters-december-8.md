@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "AAWireless Nexus and Nano Android Auto adapters due December 8"
 date: "2026-11-19T15:02:27Z"
 description: "AAWireless opened pre-registration for its smaller Nexus and Nano wireless Android Auto adapters, with a release date of December 8 and a $69.99 price."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Xbox turns 25 with a 25-game PC bundle and an $899 Series X25"
 date: "2026-11-17T11:18:42Z"
 description: "Microsoft marked 25 years of Xbox with a 25-game bundle for new Windows PCs and a limited-edition Xbox Series X25 priced at $899 at Best Buy."

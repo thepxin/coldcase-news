@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Ring Rover Cam ships December 16. Ring Drone Cam first needs the FCC."
 date: "2026-11-11T10:00:06Z"
 description: "Amazon's Ring unveiled Ring Robotics on November 10, with the Rover Cam shipping December 16 and the Drone Cam due January 27, 2027, pending FCC authorization."

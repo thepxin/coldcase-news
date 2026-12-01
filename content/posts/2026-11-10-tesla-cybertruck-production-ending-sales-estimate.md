@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Tesla Cybertruck: Musk cited 1 million reservations. Experts estimate 71,000 sold."
 date: "2026-11-10T01:16:17Z"
 description: "Tesla CEO Elon Musk said Cybertruck production ends in about eight months, after he predicted 250,000 annual sales and industry experts estimate about 71,000 sold."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "NASA Moon Base Student Challenge opens with $1 million for student teams"
 date: "2026-11-08T21:43:01Z"
 description: "NASA opened its $1 million Moon Base Student Challenge to U.S. high school and post-secondary teams, with registration open until Jan. 25, 2027."

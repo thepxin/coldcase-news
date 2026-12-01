@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Google Gemini Robotics 2.5 hits 96% in Mercedes-Benz pilot. DeepMind calls the last 4% steep."
 date: "2026-11-11T16:42:44Z"
 description: "Google DeepMind unveiled Gemini Robotics 2.5, reporting a 96% success rate for Apptronik Apollo 2 robots in a Mercedes-Benz parts-kitting pilot."

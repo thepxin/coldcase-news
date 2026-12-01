@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Anthropic Claude Personal Finance launches in the US with read-only bank access"
 date: "2026-11-08T09:37:17Z"
 description: "Anthropic launched Personal Finance in Claude on November 5, 2026, letting US paid subscribers connect bank accounts through Plaid with read-only access."

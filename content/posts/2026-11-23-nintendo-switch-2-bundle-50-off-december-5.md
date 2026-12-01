@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "Nintendo Switch 2 Mario Kart World bundle falls $50 to $499.99 through December 5"
 date: "2026-11-23T02:52:30Z"
 description: "Nintendo has cut $50 from its Switch 2 Mario Kart World bundle from November 22 through December 5, temporarily rolling back its September price increase."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (1 Dec 2026 search review)
 title: "NASA Voyager 1 reaches one light-day on schedule. Its reply takes 24 hours."
 date: "2026-11-19T02:55:04Z"
 description: "NASA's Voyager 1 reached one light-day from Earth on Nov. 18, 2026, the date NASA gave in August, according to newsroom reports."
