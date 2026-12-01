@@ -383,6 +383,8 @@ def make(path, fonts, tmp, today=None):
     frame = renderer(fonts, p)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
+                           # Meta's Reel spec: fixed frame rate, closed GOP of 2-5 s (a key frame every 2 s here)
+                           "-g", str(2 * FPS), "-keyint_min", str(2 * FPS), "-sc_threshold", "0",
                            "-pix_fmt", "yuv420p", video], stdin=subprocess.PIPE)
     for i in range(int(total * FPS)):
         ff.stdin.write(frame(i / FPS).tobytes())
@@ -396,7 +398,7 @@ def make(path, fonts, tmp, today=None):
     else:
         mix = ["-i", mpath, "-filter_complex", "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video] + mix + [
-                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
+                        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
                         "-shortest", "-movflags", "+faststart", out], capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError("ffmpeg could not add the sound: " + r.stderr[-300:])
