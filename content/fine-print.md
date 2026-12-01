@@ -13,6 +13,7 @@ hideMeta: true
 ShowBreadCrumbs: false
 ShowReadingTime: false
 ShowWordCount: false
+disableShare: true   # no share bar on this page
 ---
 
 <p class="rec-guide-intro">Launch pages are written to sound like promises. Most are carefully worded so they are not. Keep this page next to the next keynote you watch. <button class="rec-print" type="button" onclick="window.print()">Print or save as PDF</button></p>

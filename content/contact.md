@@ -6,6 +6,7 @@ layout: "single"
 ShowToc: false
 hideMeta: true
 ShowBreadCrumbs: false
+disableShare: true   # no share bar on this page
 ---
 
 ColdCaseTech is a small, independent desk. Every message sent to the address below reaches the editor.

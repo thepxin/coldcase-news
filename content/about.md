@@ -6,6 +6,7 @@ layout: "single"
 ShowToc: false
 hideMeta: true
 ShowBreadCrumbs: false
+disableShare: true   # no share bar on this page
 ---
 
 **ColdCaseTech** is an independent record of technology's promises. Every day we report what's new across tech (AI, chips, devices, software, platforms, policy, crypto, EVs, space, quantum, robotics, energy, telecom, gaming and cloud) using only sources you already trust. When a company makes a promise, we keep the case open, and when the promise comes due, we give one clear verdict: what they promised, and what actually happened.

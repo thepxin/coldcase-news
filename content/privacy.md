@@ -5,6 +5,7 @@ url: "/privacy/"
 layout: "single"
 ShowToc: true
 TocOpen: true
+disableShare: true   # no share bar on this page
 ---
 
 *Last Updated: November 2026*
