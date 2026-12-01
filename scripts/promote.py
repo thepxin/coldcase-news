@@ -6,13 +6,17 @@ For every article published in the last MAX_AGE_HOURS that is not yet in data/pr
   Telegram  a photo post in your channel: the share image, the headline, the hook, and a "Read the full story" button.
   Facebook  a link post on the ColdCaseTech Page: the hook and status, with the article's link preview.
   Instagram a photo post: the site's 4:5 Instagram image (JPEG) and the article's ready-made Instagram caption.
-Both use only text that already passed the fact-check (the article's hook, headline and summary).
+ONE REEL A DAY ("The Verdict", made by scripts/reel.py): in the run at 00:41 UTC (6:11 am in India, the US evening)
+the best recent article with a video (a verdict first, then an open case, then a report; the editor's articles first)
+goes out as an Instagram Reel, a YouTube Short and a Facebook Reel. The 04:41 run retries any platform that failed.
+All of it uses only text that already passed the fact-check (the article's hook, headline and summary).
 
 Each platform turns on when its secrets exist and stays off otherwise:
   Bluesky:  BLUESKY_HANDLE (e.g. coldcasetech.bsky.social) and BLUESKY_APP_PASSWORD (Settings > App passwords)
   Telegram: TELEGRAM_BOT_TOKEN (from @BotFather) and TELEGRAM_CHAT_ID (e.g. @coldcasetech; the bot must be a channel admin)
   Facebook: META_PAGE_TOKEN (a Page access token that never expires) and META_PAGE_ID
   Instagram: META_PAGE_TOKEN and META_IG_USER_ID (the Instagram professional account linked to that Page)
+  YouTube:  YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN (the daily Short)
 
 Modes (env PROMOTE_MODE): post (default) | dry-run (show what would be posted) | skip-existing (mark current articles as
 done without posting, e.g. on the first run). Nothing is ever posted twice: data/promoted.json records each post.
@@ -37,7 +41,9 @@ TG = os.environ.get("TELEGRAM_BASE", "https://api.telegram.org").rstrip("/")
 META = os.environ.get("META_GRAPH_BASE", "https://graph.facebook.com/v27.0").rstrip("/")
 IG_WAIT_SECONDS = int(os.environ.get("IG_WAIT_SECONDS", "120"))   # Instagram needs a moment to fetch the image
 REEL_WAIT_SECONDS = int(os.environ.get("REEL_WAIT_SECONDS", "420"))   # and longer to process a video
-YT_MAX_PER_RUN = int(os.environ.get("YT_MAX_PER_RUN", "1"))   # Shorts per run
+RUPLOAD = os.environ.get("META_RUPLOAD_BASE", "https://rupload.facebook.com/video-upload/v27.0").rstrip("/")
+REEL_WINDOW_END_UTC = int(os.environ.get("REEL_WINDOW_END_UTC", "8"))   # Reels only in runs before 08:00 UTC
+REEL_PICK_HOURS = int(os.environ.get("REEL_PICK_HOURS", "36"))   # the pick comes from the last 36 hours
 REELS_DIR = "static/reels"   # made by scripts/reel.py in the daily run; served at <site>/reels/<article>.mp4
 # Go gently on Facebook and Instagram (new accounts get security checks when they post in bursts):
 META_MAX_PER_RUN = int(os.environ.get("META_MAX_PER_RUN", "1"))        # posts per platform per run
@@ -337,12 +343,11 @@ def ig_publish(ig, container, token, waits=IG_PUBLISH_WAITS):
     return "", "publish: " + meta_error(r)
 
 
-def reel_caption(caption):
-    """The Reel's caption: the Instagram caption, plus the honest note that the voice is an AI voice."""
-    lines = caption.split("\n")
-    at = len(lines) - 1 if lines and lines[-1].startswith("#") else len(lines)
-    lines[at:at] = ["Narration: AI voice.", ""] if at < len(lines) else ["", "Narration: AI voice."]
-    return "\n".join(lines).replace("\n\n\n", "\n\n")[:2200]
+def reel_caption(p):
+    """The daily Reel's caption: line 1 the hook, line 2 the verdict or status, line 3 where the receipts are."""
+    tags = social.tag_line(p["names"], p["field_tag"], 5, brand=True, lower=True)
+    return "\n\n".join(x for x in [p["hook"], p["status"], "Full case, every source: link in bio.",
+                                     "ColdCaseTech · An independent record of technology's promises", tags] if x)[:2200]
 
 
 def instagram_reel(p, item, slug, ig, token):
@@ -356,7 +361,7 @@ def instagram_reel(p, item, slug, ig, token):
     if not live:   # the site is still deploying: try again on the next run rather than post the picture
         return "", "the Reel video isn't on the site yet; it will be tried again next run", False
     r = requests.post(f"{META}/{ig}/media", timeout=90, data={
-        "media_type": "REELS", "video_url": url, "caption": reel_caption(instagram_caption(p, item)),
+        "media_type": "REELS", "video_url": url, "caption": reel_caption(p),
         "share_to_feed": "true", "access_token": token})
     if not r.ok:
         return "", "Reel step 1 (send video): " + meta_error(r), True
@@ -373,11 +378,6 @@ def instagram_post(p, item, slug=""):
     if not instagram_caption(p, item):
         return "", "this article has no Instagram caption"
     ig, token = os.environ["META_IG_USER_ID"].strip(), os.environ["META_PAGE_TOKEN"].strip()
-    if slug and os.path.exists(os.path.join(REELS_DIR, f"{slug}.mp4")):
-        ref, err, fall_back = instagram_reel(p, item, slug, ig, token)
-        if ref or not fall_back:
-            return ref, err
-        print(f"  instagram: the Reel didn't work ({err}); posting the picture instead.")
     if not image:
         return "", "the site has no Instagram image for this article"
     r = requests.post(f"{META}/{ig}/media", timeout=90,
@@ -413,13 +413,13 @@ def youtube_meta(p):
     if len(title) > 100 - len(" #Shorts"):
         title = title[:100 - len(" #Shorts") - 1].rsplit(" ", 1)[0] + "…"
     desc = "\n\n".join(x for x in [
-        clean(p["hook"]), clean(p["status"]), f"Every line sourced: {p['url']}",
-        "ColdCaseTech, an independent record of technology's promises.", "Narration: AI voice.",
+        clean(p["hook"]), clean(p["status"]), "Follow for the next verdict.", f"Every line sourced: {p['url']}",
+        "ColdCaseTech, an independent record of technology's promises. Music: original, made by ColdCaseTech.",
         "#Shorts " + " ".join("#" + re.sub(r"\W", "", n) for n in p["names"][:3] if re.sub(r"\W", "", n))] if x)
     return {"snippet": {"title": title + " #Shorts", "description": desc[:4900], "categoryId": "28",
                         "tags": [n for n in p["names"][:8]] + ["tech news"], "defaultLanguage": "en",
                         "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True,
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False,
                        "embeddable": True}}
 
 
@@ -442,6 +442,98 @@ def youtube_post(p, slug, token):
     return (f"https://youtu.be/{vid}" if vid else "posted"), ""
 
 
+# ---------------- Facebook Reels ----------------
+def facebook_reel(p, slug):
+    """The day's Reel on the Facebook Page (Graph API video_reels: start, upload from the site's URL, publish),
+    then the link as the first comment."""
+    page, token = os.environ["META_PAGE_ID"].strip(), os.environ["META_PAGE_TOKEN"].strip()
+    url = f"{SITE}/reels/{slug}.mp4"
+    r = requests.post(f"{META}/{page}/video_reels", timeout=60, data={"upload_phase": "start", "access_token": token})
+    if not r.ok or not r.json().get("video_id"):
+        return "", "Facebook Reel step 1 (start): " + meta_error(r)
+    vid = r.json()["video_id"]
+    up = requests.post(f"{RUPLOAD}/{vid}", timeout=120, headers={"Authorization": f"OAuth {token}", "file_url": url})
+    if not up.ok:
+        return "", "Facebook Reel step 2 (send video): " + meta_error(up)
+    tags = social.tag_line(p["names"], p["field_tag"], 3)
+    text = "\n\n".join(x for x in [p["hook"], p["status"], "Every line sourced: link in the first comment.", tags] if x)
+    fin = requests.post(f"{META}/{page}/video_reels", timeout=90, data={
+        "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": text, "access_token": token})
+    if not fin.ok:
+        return "", "Facebook Reel step 3 (publish): " + meta_error(fin)
+    c = requests.post(f"{META}/{vid}/comments", timeout=60, data={
+        "message": f"Every line, with its source: {p['url']}", "access_token": token})
+    if not c.ok:
+        print(f"  facebook reel: posted, but the link comment failed ({meta_error(c)}).")
+    return vid, ""
+
+
+def reel_rank(a):
+    """Which article makes the day's Reel: a verdict first, then an open case, then a news report; the editor's
+    articles before AI-written ones; then the newest."""
+    fm = a["fm"]
+    kind = 0 if fm.get("verdict") and fm.get("status") not in ("open", "report") else 1 if fm.get("status") == "open" else 2
+    return (kind, 0 if fm.get("origin") == "editor" else 1, -a["date"].timestamp())
+
+
+def reel_window():
+    """The Reel goes out in the run at 00:41 UTC (6:11 am in India, the US evening); the 04:41 run retries."""
+    return now().hour < REEL_WINDOW_END_UTC or os.environ.get("REEL_NOW", "").strip() == "1"
+
+
+def reel_of_the_day(log, articles, on, yt_token, mode="post"):
+    """Posts ONE Reel a day, the best recent article with a video, to Instagram (Reel), YouTube (Short) and
+    Facebook (Reel). Each platform is retried on the next run of the window if it fails. Returns failures."""
+    chans = [c for c in ("instagram", "youtube", "facebook") if c in on]
+    if not chans or not reel_window():
+        return 0
+    today = now().strftime("%Y-%m-%d")
+    day = log.setdefault("_reels", {}).setdefault(today, {})
+    left = [c for c in chans if not day.get(c)]
+    if not left:
+        return 0
+    pick_slug = day.get("pick")
+    if not pick_slug:
+        cands = [a for a in articles if os.path.exists(os.path.join(REELS_DIR, f"{a['slug']}.mp4"))
+                 and not any(a["slug"] == d.get("pick") for d in log["_reels"].values() if isinstance(d, dict))
+                 and not str(log.get(a["slug"], {}).get("youtube", "")).startswith("https://youtu.be")   # a Short already
+                 and a["date"] > now() - timedelta(hours=REEL_PICK_HOURS)]
+        if not cands:
+            print("Reel of the day: no recent article with a video; none today.")
+            return 0
+        pick_slug = sorted(cands, key=reel_rank)[0]["slug"]
+        day["pick"] = pick_slug
+    a = next((x for x in articles if x["slug"] == pick_slug), None)
+    if not a:
+        return 0
+    p = pieces(a)
+    print(f"Reel of the day: {pick_slug} -> {', '.join(left)}")
+    if mode == "dry-run":
+        print("INSTAGRAM / FACEBOOK REEL CAPTION:\n" + reel_caption(p) + "\n\nYOUTUBE:\n" + json.dumps(youtube_meta(p), indent=1)[:900])
+        return 0
+    failed = 0
+    for ch in left:
+        try:
+            if ch == "instagram":
+                ref, err, _ = instagram_reel(p, {}, pick_slug, os.environ["META_IG_USER_ID"].strip(),
+                                            os.environ["META_PAGE_TOKEN"].strip())
+            elif ch == "youtube":
+                ref, err = youtube_post(p, pick_slug, yt_token) if yt_token else ("", "no YouTube login")
+            else:
+                ref, err = facebook_reel(p, pick_slug)
+        except requests.RequestException as e:
+            ref, err = "", f"network problem: {str(e)[:160]}"
+        if ref:
+            day[ch] = ref
+            log.setdefault(pick_slug, {})[ch + "_reel"] = ref
+            print(f"  {ch}: REEL POSTED {pick_slug}")
+        else:
+            failed += 1
+            print(f"  {ch}: Reel NOT posted ({err}). The next run in the window tries again.")
+    save_log(log)
+    return failed
+
+
 def main():
     mode = (os.environ.get("PROMOTE_MODE") or "post").strip().lower()
     meta = bool(os.environ.get("META_PAGE_TOKEN", "").strip())
@@ -456,22 +548,9 @@ def main():
         return 0
     log = load_log()
     articles = recent_articles()
-    def no_video_for_good(slug):
-        """True when an article has no Reel and won't get one: older than 2 days (the daily run makes missing videos
-        for the last 2 days, so a newer article may still get its video)."""
-        if os.path.exists(os.path.join(REELS_DIR, f"{slug}.mp4")):
-            return False
-        try:
-            return (now().date() - datetime.strptime(slug[:10], "%Y-%m-%d").date()).days > 2
-        except ValueError:
-            return True
-    if "youtube" in on:   # YouTube gets only the Reel video: articles that won't have one are marked, not retried
-        for a in articles:
-            e = log.get(a["slug"], {})
-            if e and not e.get("youtube") and no_video_for_good(a["slug"]):
-                e["youtube"] = "no video"
-    waiting = lambda a, ch: ch == "youtube" and not os.path.exists(os.path.join(REELS_DIR, f"{a['slug']}.mp4"))
-    todo = [a for a in articles if any(not log.get(a["slug"], {}).get(ch) and not waiting(a, ch) for ch in (on or want))]
+    # YouTube gets only the daily Reel (reel_of_the_day), never one Short per article.
+    per_article = [c for c in (on or [k for k in want]) if c != "youtube"]
+    todo = [a for a in articles if any(not log.get(a["slug"], {}).get(ch) for ch in per_article)]
     print(f"Connected: {', '.join(on) or 'none'}. {len(articles)} recent article(s); {len(todo)} still to share.")
     if mode == "skip-existing":
         for a in todo:
@@ -485,6 +564,7 @@ def main():
         if "youtube" in on:   # test the YouTube key without uploading anything
             yt_token, why = youtube_token()
             print("YouTube login: OK (the saved key works; nothing was uploaded)" if yt_token else "YouTube login: FAILED. " + why)
+        reel_of_the_day(log, articles, on, "", mode="dry-run")
         for a in todo[:MAX_PER_RUN]:
             p, item = pieces(a), cards.get(a["slug"], {})
             print(f"\n--- {a['slug']}\ncard: {item.get('card', '(not listed yet)')}\n"
@@ -499,8 +579,8 @@ def main():
         print("Bluesky: " + why)
         on.remove("bluesky")
         failed += 1
-    yt_token, yt_tries = "", 0
-    if "youtube" in on and any(not log.get(a["slug"], {}).get("youtube") for a in todo):
+    yt_token = ""
+    if "youtube" in on and reel_window():
         yt_token, why = youtube_token()
         if not yt_token:
             print("  youtube: " + why)
@@ -522,24 +602,15 @@ def main():
         card = item.get("card", "")
         entry = log.setdefault(a["slug"], {})
         for ch in on:
-            if entry.get(ch):
+            if ch == "youtube" or entry.get(ch):
                 continue
             if ch in tries:
                 if tries[ch] >= META_MAX_PER_RUN:
                     continue   # this article goes to this platform on a later run
                 tries[ch] += 1
-            if ch == "youtube":
-                if not os.path.exists(os.path.join(REELS_DIR, f"{a['slug']}.mp4")):
-                    if no_video_for_good(a["slug"]):
-                        entry["youtube"] = "no video"   # no Reel for this article, and none coming
-                    continue   # otherwise its video may come with the next daily run
-                if yt_tries >= YT_MAX_PER_RUN:
-                    continue
-                yt_tries += 1
             try:
                 ref, err = {"bluesky": lambda: bluesky_post(sess, p, card), "telegram": lambda: telegram_post(p, card),
-                            "facebook": lambda: facebook_post(p, card), "instagram": lambda: instagram_post(p, item, a["slug"]),
-                            "youtube": lambda: youtube_post(p, a["slug"], yt_token)}[ch]()
+                            "facebook": lambda: facebook_post(p, card), "instagram": lambda: instagram_post(p, item)}[ch]()
             except requests.RequestException as e:
                 ref, err = "", f"network problem: {str(e)[:160]}"
             if ref:
@@ -553,6 +624,7 @@ def main():
         if entry:
             entry["at"] = iso(now())
         save_log(log)
+    failed += reel_of_the_day(log, articles, on, yt_token)
     return 1 if failed else 0
 
 

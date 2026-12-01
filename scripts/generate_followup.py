@@ -64,7 +64,7 @@ class FollowUpArticle(BaseModel):
     reddit_teaser: str
     social_hook: str   # one-sentence teaser for social posts; checked like the article, replaced by the summary if not supported
     x_replies: list[str]   # 3 replies to post under big X accounts' posts about this story (receipt, clock, question); checked like social_hook
-    reel_lines: list[str]   # 3 short spoken lines for the article's Reel (shown on screen and read by the AI voice); checked like social_hook
+    reel_lines: list[str]   # 3 short lines for the article's Reel (shown on screen as cards); checked like social_hook
     case_status: str   # "closed" = has a verdict; "open" = promise with a future date, no verdict yet
     due_text: str      # open cases: the promised date, in the source's words (e.g. "December 2026"); else ""
     due_date: str      # open cases: YYYY-MM-DD, the last day of that promised period; else ""
@@ -466,8 +466,8 @@ STEP 5: social text (only when true)
   anyone. Only facts the SOURCES state, attributed if they are a company's claim. No links, no hashtags, no
   @mentions, no emojis, no exclamation marks, no hype words, no "follow us", "read more", "thread" or "link in bio",
   and never the name ColdCaseTech. Plain everyday words.
-- reel_lines: exactly 3 short lines for a 15-second vertical video about this story. Each line is shown on screen AND
-  read aloud by a voice, so write them to be spoken: plain words, short sentences, each under 90 characters.
+- reel_lines: exactly 3 short lines for a 15-25 second vertical video about this story. Each line is shown on screen
+  as a big card (most people watch with the sound off): plain words, short sentences, each under 90 characters.
   1. The promise or the news, with who said it and when ("NASA said Voyager 1 would reach one light-day from Earth on
      Nov. 18."). Report: the news itself, attributed.
   2. Closed case: what actually happened, in plain words ("It did. On schedule."). Open case: where it stands now.
@@ -555,7 +555,7 @@ SOCIAL TEXT (same rules as every ColdCaseTech article; only facts the SOURCES st
   (open: the promised date then "We check on the day."; closed: the verdict and the fact behind it; report: the
   detail that matters most to an owner), 3. one stated fact then one short neutral question. Each under 200
   characters. No links, hashtags, @mentions, emojis, exclamation marks, and never the name ColdCaseTech.
-- reel_lines: exactly 3 short spoken lines under 90 characters each (the news with who said it; where it stands or
+- reel_lines: exactly 3 short on-screen lines under 90 characters each (the news with who said it; where it stands or
   what happened; one striking stated fact). No questions, hashtags, links, and never the name ColdCaseTech.
 
 OUTPUT
@@ -608,7 +608,7 @@ FIELDS
 - social_hook: one or two short sentences under 150 characters. No question marks.
 - x_replies: exactly 3 replies (the receipt; the clock or the verdict; one fact then one short neutral question),
   each under 200 characters, no links, hashtags, @mentions, emojis, exclamation marks or the name ColdCaseTech.
-- reel_lines: exactly 3 spoken lines under 90 characters (the news with who said it; where it stands; one striking
+- reel_lines: exactly 3 short on-screen lines under 90 characters (the news with who said it; where it stands; one striking
   stated fact). No questions, hashtags, links or the name ColdCaseTech.
 Rules: no opinions, no maths, no em dashes, no facts beyond the ARTICLE and SOURCES. Every number and date you
 write must appear in them exactly. Write everything out in full in the house voice, as the article does: no
