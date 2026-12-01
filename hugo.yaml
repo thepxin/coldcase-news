@@ -32,9 +32,10 @@ params:
   title: "ColdCaseTech"
   description: "The daily record of tech promises: what's new across AI, chips, devices, software, space, EVs and energy, checked line by line against trusted sources, with one clear verdict when a promise comes due."
   defaultTheme: auto
-  disableThemeToggle: true
+  disableThemeToggle: false   # light/dark switch in the menu; first visit follows the device setting
   ShowReadingTime: true
   ShowShareButtons: true
+  ShareButtons: ["whatsapp", "telegram", "facebook", "linkedin", "reddit"]   # share bar on articles (X parked)
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
@@ -45,7 +46,9 @@ params:
   # The editor's name and a one-line bio, shown on every article ("Editor: ...") and on the About page.
   # Leave editor empty to hide them.
   editor: "Rishit K."
-  editorBio: "Sets the sourcing rules every article follows, keeps the list of approved sources, and handles corrections"
+  editorTitle: "Founder & Editor"   # sole owner; shown on the About page and in Google's data about the site
+  editorBio: "Researcher, writer and editor. Works from the original sources and reports what they show: a company's promise stays a claim until a source shows it happened"
+  editorNote: "Articles under his name are edited into house style with AI assistance and checked against the sources before publishing."   # fine print under the bio; leave empty to hide
 
   mainSections: ["posts"]
   homeInfoParams:
