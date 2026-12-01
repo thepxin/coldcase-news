@@ -97,6 +97,7 @@
   {{- if not (in .Content "cct-rec-card") }}{{ partial "affiliate/card.html" . }}{{ end }}
   {{- partial "affiliate/toolkit.html" . }}
   {{- partial "google_source.html" . }}
+  {{- partial "follow_links.html" (dict "place" "article") }}
   {{- partial "newsletter.html" (dict "place" "post-end") }}
   {{- end }}
   {{- partial "extend_post_content.html" . }}
