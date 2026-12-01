@@ -511,3 +511,18 @@ a.so-what:hover{text-decoration:underline;text-underline-offset:3px}
 .cct-gsrc a:hover{text-decoration:underline;text-underline-offset:3px}
 .cct-gsrc svg{color:var(--brass);flex:none}
 .cct-gsrc span{font:12.5px/1.5 var(--mono);color:var(--muted)}
+
+/* ---------- Follow the verdicts (layouts/_partials/follow_links.html) ---------- */
+.cct-social{margin:30px 0;padding:18px 22px;border-top:2px solid var(--brass);border-bottom:1px solid var(--rule)}
+.cct-social--about{margin-top:10px}
+.cct-social-kicker{font:12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--brass);margin:0 0 6px}
+.cct-social-text{color:var(--ink-2);font-size:16px;line-height:1.5;margin:0 0 14px;max-width:62ch}
+.cct-social-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.cct-social-list li{margin:0}
+.cct-social-list a{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid var(--rule);border-radius:999px;
+  font:13.5px var(--mono);color:var(--ink);text-decoration:none;background:var(--surface);transition:border-color .15s,color .15s}
+.cct-social-list a:hover{border-color:var(--brass);color:var(--brass)}
+.cct-social-list svg,.cct-social-foot svg{width:18px;height:18px;flex:none}
+.cct-social-foot{display:flex;justify-content:center;gap:18px;margin:0 0 12px}
+.cct-social-foot a{color:var(--muted);display:inline-flex}
+.cct-social-foot a:hover{color:var(--brass)}
