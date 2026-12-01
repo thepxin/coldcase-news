@@ -526,3 +526,141 @@ a.so-what:hover{text-decoration:underline;text-underline-offset:3px}
 .cct-social-foot{display:flex;justify-content:center;gap:18px;margin:0 0 12px}
 .cct-social-foot a{color:var(--muted);display:inline-flex}
 .cct-social-foot a:hover{color:var(--brass)}
+/* About masthead: fine print under the editor bio */
+.rec-masthead .rec-fine{display:block;margin-top:6px;font-size:13px;line-height:1.45;opacity:.72}
+
+/* ---------- Dec 2026: light/dark switch, motion, small fixes ---------- */
+/* Due soon: the "All open cases" link sat inside the countdown grid and wrapped one word per line */
+.rec-due-box .cct-feed-foot a{display:inline}
+/* Light/dark switch, last item of the menu */
+.rec-menu .cct-theme-li{display:flex;align-items:center}
+#theme-toggle{background:none;border:1px solid var(--rule);border-radius:50%;width:30px;height:30px;display:inline-grid;place-items:center;color:var(--ink-2);cursor:pointer;padding:0;margin:0}
+#theme-toggle:hover,#theme-toggle:focus-visible{color:var(--ink);border-color:var(--brass)}
+#theme-toggle svg{width:15px;height:15px}
+#theme-toggle .sun,:root[data-theme="dark"] #theme-toggle .moon{display:none}
+:root[data-theme="dark"] #theme-toggle .sun{display:block}
+html.cct-theme-anim,html.cct-theme-anim *{transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease!important}
+/* Verdict stamp lands once when an article opens */
+@keyframes cct-stamp{0%{opacity:0;transform:scale(1.8) rotate(-16deg)}55%{opacity:1;transform:scale(.93) rotate(3deg)}78%{transform:scale(1.03) rotate(-1deg)}100%{opacity:1;transform:none}}
+.rec-art-title .rec-seal--ok,.rec-art-title .rec-seal--warn,.rec-art-title .rec-seal--bad{animation:cct-stamp .6s cubic-bezier(.2,.8,.3,1) .3s both}
+/* Reading bar: a thin brass line at the top of articles */
+.cct-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:200;pointer-events:none}
+.cct-progress i{display:block;height:100%;background:var(--brass);transform-origin:0 50%;transform:scaleX(0)}
+/* Scoreboard bars fill in when first seen (without JS they are simply shown) */
+.cct-js .rec-sb .rec-bar i{transform-origin:0 50%;transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.cct-js .rec-sb.cct-in .rec-bar i{transform:none}
+.cct-js .rec-sb li:nth-child(2) .rec-bar i{transition-delay:.08s}.cct-js .rec-sb li:nth-child(3) .rec-bar i{transition-delay:.16s}
+.cct-js .rec-sb li:nth-child(4) .rec-bar i{transition-delay:.24s}.cct-js .rec-sb li:nth-child(n+5) .rec-bar i{transition-delay:.32s}
+/* Phones: headline first, the case file details after the byline, on two short lines */
+@media (max-width:620px){
+  .rec-art-h{display:flex;flex-direction:column}
+  .rec-art-h>.rec-file{order:1;margin:4px 0 14px;border-top:1px solid var(--rule)}
+  .rec-art-h>.cct-disc-top,.rec-art-h>.rec-ledger{order:2}
+}
+@media (prefers-reduced-motion:reduce){.cct-js .rec-sb .rec-bar i{transform:none;transition:none}.cct-progress{display:none}}
+
+/* =========================================================
+   Dec 2026: the "royal" type pass
+   Labels move from tiny code-style capitals to the serif, in normal case. Big numbers are set in Caslon.
+   The code font stays only where it means "evidence": the case file strip on articles.
+   To undo the whole look, delete from here to "end of the royal type pass".
+   ========================================================= */
+/* headings and kickers: no small caps */
+.rec-kicker,.cct-feed h2,.rec-sec,.rec-ledger dt,.rec-file dt,.rec-menu a,.cct-news-kicker,.rec-exhibits h2,.cct-casenote h2,
+.cct-updates h2,.cct-toolkit h2,.cct-buy h2,.rec-tally dt,.cct-rec-kicker,.rec-masthead dt,.cct-approved h4,.post-content th,
+.so-h,.rec-share-posts h3,.rec-share-rules h2,.rec-angle{font-variant:normal;letter-spacing:.005em;text-transform:none}
+.rec-kicker{font:italic 400 16px/1.4 var(--serif);color:var(--brass)}
+.rec-menu a{font:400 17px/1.6 var(--serif);color:var(--ink-2)}
+.rec-menu a.active{color:var(--ink)}
+@media (max-width:600px){.rec-menu ul{gap:0 13px}.rec-menu a{font-size:15.5px;line-height:2.1}#theme-toggle{width:28px;height:28px}}
+.cct-feed h2{font:400 22px/1.2 var(--display);color:var(--ink);margin:0 0 12px}
+.rec-sec{font:400 25px/1.2 var(--display)}
+.rec-ledger dt,.rec-file dt,.rec-tally dt,.rec-masthead dt{font:italic 400 15px/1.4 var(--serif)}
+.rec-exhibits h2,.cct-updates h2{font:400 23px/1.25 var(--display)}
+.cct-casenote h2,.cct-toolkit h2,.cct-buy h2{font:italic 600 16px/1.4 var(--serif)}
+.cct-news-kicker,.cct-rec-kicker{font:italic 400 15px/1.4 var(--serif)!important}
+.cct-approved h4,.rec-share-posts h3,.rec-share-rules h2,.rec-angle{font-style:italic}
+.post-content th{font:italic 600 15px var(--serif)}
+.so-h{font:400 23px/1.3 var(--display)}
+
+/* the small grey lines: quiet italic serif instead of code type */
+.rec-mono,.rec-meta,.rec-change,.rec-byline,.cct-disc-top,.rec-due,.cct-feed-tag,.cct-item-sub,.cct-feed-foot,.cct-feed-credit,
+.rec-count small,.rec-due-t small,.cct-pc-from,.rec-ledger-box dt,.breadcrumbs,.post-meta,.footer,.cct-buy-note,.cct-src-meta,
+.cct-updates time,.cct-upd-vc,.cct-rec-note,.cct-tk-disc,.cct-news-msg,.cct-news-foot,.cct-follow-note,.cct-follow-msg,.cct-gsrc span,
+.cct-social-kicker,.cct-social-list a,.rec-exhibits h2 span,.rec-sec-h span,.rec-trackers-n,.paginav .title,.post-tags a,.pagination a,
+.so-meta,.so-jump,.so-sub,.so-state,.so-card dt,.so-more,.so-late summary,.so-h span,.cct-approved li span,.rec-of,.rec-reply-to,
+.rec-share-img figcaption,.rec-ex-id,.so-clock small,.so-clock i,.cct-score{font-family:var(--serif);letter-spacing:0;text-transform:none}
+.rec-mono,.rec-meta,.rec-change,.rec-byline,.cct-disc-top,.rec-due,.cct-feed-tag,.cct-item-sub,.cct-pc-from,.cct-src-meta,
+.cct-updates time,.rec-count small,.rec-due-t small,.rec-ledger-box dt,.so-meta,.so-state,.so-card dt{font-style:italic;font-size:14.5px}
+.cct-feed-foot,.post-meta,.breadcrumbs,.cct-social-list a,.post-tags a,.pagination a,.so-jump{font-size:15px}
+.cct-feed-credit,.cct-buy-note,.cct-rec-note,.cct-tk-disc,.cct-follow-note{font-size:13.5px;font-style:italic}
+.footer{font-size:15px}
+.cct-feed-tag{font-size:14px}
+.rec-meta b,.rec-byline b{font-style:normal}
+.rec-ex-id{font-style:italic;font-size:14px}
+.cct-social-kicker{font:italic 15px var(--serif)}
+.cct-score{font-size:14.5px}
+
+/* big numbers: Caslon, like an engraved ledger */
+.rec-tally dd,.rec-ledger-box dd,.rec-count,.so-clock b{font-family:var(--display);font-weight:400;font-variant-numeric:lining-nums tabular-nums}
+.rec-tally dd{font-size:52px;line-height:1}
+.rec-ledger-box dd{font-size:36px}
+.rec-count{font-size:36px}
+.so-clock b{font-size:32px}
+
+/* small verdict and update labels */
+.rec-vk{font:italic 600 14px/1.4 var(--serif);letter-spacing:0;text-transform:none}
+.cct-upd,.so-chip{font-family:var(--serif);font-style:italic;letter-spacing:.01em;text-transform:none;font-size:13px}
+
+/* seals and stamps: engraved capitals in the serif instead of typewriter capitals */
+.rec-seal{font:700 9.5px/1.25 var(--serif);letter-spacing:.06em}
+.rec-seal span{white-space:nowrap}
+.rec-seal--sm{font-size:7.5px;letter-spacing:.05em}
+@media (max-width:620px){.rec-art-title .rec-seal{font-size:8px}}
+.cct-stamp{font-family:var(--serif);letter-spacing:.12em}
+/* end of the royal type pass */
+
+/* ---------- Seals you can click: they lift a little on hover (mouse only) ---------- */
+a.rec-seal{text-decoration:none;cursor:pointer;transition:translate .28s cubic-bezier(.2,.8,.3,1),rotate .28s cubic-bezier(.2,.8,.3,1),scale .28s cubic-bezier(.2,.8,.3,1),filter .28s ease}
+@media (hover:hover){
+  a.rec-seal:hover{translate:0 -3px;rotate:-6deg;scale:1.07;filter:drop-shadow(0 7px 10px rgb(0 0 0 / .22))}
+}
+a.rec-seal:focus-visible{outline-offset:4px;border-radius:50%}
+a.rec-seal:active{scale:.97}
+@media (prefers-reduced-motion:reduce){a.rec-seal:hover{translate:none;rotate:none;scale:none}}
+
+/* ---------- The scoreboard: the whole record, then each company ---------- */
+.rec-sb-what{font:italic 15px/1.45 var(--serif);color:var(--ink-2);margin:-6px 0 14px}
+.rec-sb-tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-decoration:none;color:var(--muted)}
+.rec-sb-tally span{display:flex;flex-direction:column;font:italic 14px/1.3 var(--serif)}
+.rec-sb-tally b{font:400 46px/1 var(--display);font-style:normal;font-variant-numeric:lining-nums;margin-bottom:2px}
+.rec-sb-tally .o b{color:var(--ok)}.rec-sb-tally .w b{color:var(--warn)}.rec-sb-tally .b b{color:var(--bad)}
+.rec-sb-tally:hover span{color:var(--ink-2)}
+.rec-sb .rec-bar{height:7px;margin:12px 0 18px}
+.rec-sb-by{font:italic 14.5px var(--serif);color:var(--muted);margin:0;padding-top:10px;border-top:1px solid var(--rule)}
+.cct-feed ul.rec-sb-co{gap:0}
+.rec-sb-co details{border-bottom:1px solid var(--rule)}
+.rec-sb-co summary{display:flex;align-items:center;gap:10px;padding:9px 0;cursor:pointer;list-style:none;font-size:16px;color:var(--ink)}
+.rec-sb-co summary::-webkit-details-marker{display:none}
+.rec-sb-co summary::after{content:"+";flex:none;width:14px;text-align:center;font:400 20px/1 var(--display);color:var(--brass);transition:rotate .2s ease}
+.rec-sb-co details[open] summary::after{rotate:45deg}
+.rec-sb-co summary:hover .rec-sb-n{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.rec-sb-n{flex:1;min-width:0}
+.rec-sb-dots{display:flex;gap:4px}
+.rec-sb-dots i{width:10px;height:10px;border-radius:50%}
+.rec-sb-dots .ok{background:var(--ok)}.rec-sb-dots .warn{background:var(--warn)}.rec-sb-dots .bad{background:var(--bad)}
+.rec-sb-co details ul{display:grid;gap:10px;padding:2px 0 12px 0;margin:0;list-style:none}
+
+/* ---------- The case continues (end of articles) ---------- */
+.rec-trail{margin:34px 0 14px;border-top:2px solid var(--ink);padding-top:12px}
+.rec-trail h2{font:400 26px/1.2 var(--display);color:var(--ink);margin:0 0 4px}
+.rec-trail ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 22px}
+.rec-trail li{margin:0;border-top:1px solid var(--rule)}
+.rec-trail a{display:flex;flex-direction:column;gap:6px;height:100%;padding:12px 0 14px;text-decoration:none;color:var(--ink)}
+.rec-trail-k{font:italic 15px/1.35 var(--serif);color:var(--brass)}
+.rec-trail-t{font:400 19px/1.28 var(--display);flex:1;text-wrap:balance}
+.rec-trail a:hover .rec-trail-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.rec-trail-s{align-self:flex-start;font:700 10px/1.6 var(--serif);letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:3px;padding:0 6px}
+.rec-trail-s--ok{color:var(--ok)}.rec-trail-s--warn{color:var(--warn)}.rec-trail-s--bad{color:var(--bad)}.rec-trail-s--report{color:var(--brass)}
+.rec-trail-s--open{color:var(--open);border-style:dashed}
+@media (max-width:700px){.rec-trail ol{grid-template-columns:1fr}.rec-trail-t{font-size:20px}}
