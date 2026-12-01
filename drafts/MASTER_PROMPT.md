@@ -179,9 +179,11 @@ Numbers stay as figures exactly as the source gives them ("31.48 per cent", "$16
 Headline: sentence case, under 100 characters, a complete statement written out in full (no abbreviations),
 starting with the names people search for (company, product, person), key fact in the first 60 characters. A dry, understated wit is allowed in the headline only when the
 facts set it up by themselves; never for serious stories. Every number or date in the headline must be in a source.
-Choose one type:
+Keep the type the editor chose. Change it only when its rule fails (rule 14 for closed, rule 15 for open), and say
+which condition failed. The types:
 - closed = a specific earlier promise or claim AND a later stated outcome, in sources at least 2 days apart.
-- open = a dated future promise with no outcome yet; the promised date (with its year) must be in the article.
+- open = a dated future promise with no outcome yet (all of rule 15; a period like "Q1 2027" or "by the end of
+  2027" counts as a date); the promised date (with its year) must be in the article.
 - report = news with no dated promise.
 Structure (300 to 650 words; a report may be 250 to 550):
 Opening paragraph (no heading).
@@ -276,9 +278,21 @@ D. WORDS THE ROBOT REFUSES (anywhere, even inside a quotation; if a quotation co
 E. THE TYPE MUST BE PROVABLE
 14. closed: the promise and the outcome come from pages published at least 2 days apart (by their own dates).
     Otherwise use report.
-15. open: the company or an official body states a future date; the due date is still ahead, within 3 years; its
-    year appears in the article; the table heading is exactly "## Promised vs. Status Now"; no source states the
-    outcome yet.
+15. open (the site's checker uses exactly these conditions; an open case is valid when ALL hold):
+    a. The company or an official body made the promise with a date: in its own statement, OR as one of the listed
+       newsrooms reports it, attributed to the company ("Tesla said it will ...", reported by Electrek). Never a
+       rumour, leak, analyst, forecast or unnamed source.
+    b. The date can be a period. "December 2026", "Q1 2027", "early 2027", "by the end of 2027" are all fine: the
+       due date is the LAST day of that period (December 2026 = 2026-12-31, Q1 2027 = 2027-03-31, early 2027 =
+       2027-06-30, 2027 = 2027-12-31).
+    c. That due date is after today and after the newest source, and no more than 3 years from today.
+    d. No source states the outcome yet (shipped, launched, measured, cancelled, missed).
+    e. The year of the due date appears in the article, and the table heading is exactly "## Promised vs. Status Now".
+    f. There is no verdict line.
+    NEVER change the editor's type on your own. If a, c or d fails, keep his text, write in your verdict "TYPE MUST
+    CHANGE: open -> report (or closed), because condition <letter> fails: <the source text that shows it>", and make
+    the change only in that case. If only b, e or f is missing (no due line, no table heading, a stray verdict line),
+    FIX it and keep the type "open".
 16. The headline states only what the sources state, under 100 characters, no question or exclamation mark.
 
 F. PAGE-DATA LINES (you write them, so nobody else adds unchecked facts)
