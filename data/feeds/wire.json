@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-01T12:11:49Z",
-   "outlet": "CoinDesk",
-   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation"
+   "date": "2026-12-01T15:15:59Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "Action RPG Second Stone announced for PS5",
+   "url": "https://blog.playstation.com/2026/12/01/action-rpg-second-stone-announced-for-ps5/"
   },
   {
-   "date": "2026-12-01T12:01:12Z",
-   "outlet": "9to5Mac",
-   "title": "Ikea’s Kulturell is a funky Bluetooth speaker with lighting to fit Billy and Kallax cubes",
-   "url": "https://9to5mac.com/2026/12/01/ikeas-kulturell-is-a-funky-bluetooth-speaker-with-lighting-to-fit-billy-and-kallax-cubes/"
+   "date": "2026-12-01T15:14:44Z",
+   "outlet": "Ars Technica",
+   "title": "Is accountability coming for Trump administration's war on science?",
+   "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/"
   },
   {
-   "date": "2026-12-01T12:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Nvidia announces expanded National Security and Export Controls Compliance programs",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-announced-expanded-national-security-and-export-controls-compliance-programs-company-hiring-three-new-compliance-roles-reporting-to-ceo"
+   "date": "2026-12-01T15:10:22Z",
+   "outlet": "TechCrunch",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
   },
   {
-   "date": "2026-12-01T12:00:00Z",
+   "date": "2026-12-01T15:09:40Z",
+   "outlet": "Electrek",
+   "title": "Ford scraps the Explorer EV as it ends nearly 100 years of car production in Germany",
+   "url": "https://electrek.co/2026/12/01/ford-scraps-explorer-ev-ends-nearly-100-years-car-production-germany/"
+  },
+  {
+   "date": "2026-12-01T15:07:39Z",
    "outlet": "The Verge",
-   "title": "This car really sucks",
-   "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce"
+   "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
+   "url": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture"
   },
   {
-   "date": "2026-12-01T11:48:41Z",
-   "outlet": "The Verge",
-   "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-   "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"
-  },
-  {
-   "date": "2026-12-01T11:45:00Z",
-   "outlet": "The Register",
-   "title": "Microsoft's advent calendar opens with a Windows Mixed Reality funeral",
-   "url": "https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595"
-  },
-  {
-   "date": "2026-12-01T11:43:15Z",
+   "date": "2026-12-01T15:06:18Z",
    "outlet": "CoinDesk",
-   "title": "Bitcoin bounces above $61,000 after worst month since 2022 as ETF outflows hit ninth day",
-   "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"
+   "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+   "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
   },
   {
-   "date": "2026-12-01T11:34:32Z",
-   "outlet": "Engadget",
-   "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
-   "url": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"
+   "date": "2026-12-01T15:00:37Z",
+   "outlet": "Meta",
+   "title": "New Ways to Find, Start, and Join Communities on Threads",
+   "url": "https://about.fb.com/news/2026/12/new-ways-to-find-start-and-join-communities-on-threads/"
+  },
+  {
+   "date": "2026-12-01T15:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+   "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-01T12:17:50Z"
+ "updated": "2026-12-01T15:17:50Z"
 }
