@@ -688,5 +688,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/microsoft-makes-execution-containers-generally-available-for-artificial-intelligence-agents-2e85",
   "done": true
+ },
+ "content/posts/2026-12-01-nio-sets-2030-battery-swap-station-goal.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/nio-sets-2030-goal-of-more-than-10000-battery-swap-stations-after-missing-its-last-target-2amp",
+  "done": true
  }
 }
