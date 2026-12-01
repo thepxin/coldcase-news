@@ -765,8 +765,15 @@
   "telegram": "119",
   "youtube": "https://youtu.be/lSea-nHbL-8"
  },
+ "2026-12-01-nvidia-halts-server-shipments-southeast-asia": {
+  "at": "2026-12-01T08:54:40Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3lupzv5go2i",
+  "facebook": "1489437024244341_122113656495546323",
+  "instagram": "17996841447113974",
+  "telegram": "120"
+ },
  "_last_post": {
-  "facebook": "2026-12-01T03:00:43Z",
-  "instagram": "2026-12-01T03:01:25Z"
+  "facebook": "2026-12-01T08:54:30Z",
+  "instagram": "2026-12-01T08:54:40Z"
  }
 }
