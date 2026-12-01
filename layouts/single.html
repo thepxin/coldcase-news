@@ -27,7 +27,11 @@
         <p class="rec-kicker">{{ with $field }}<span>{{ . }}</span> · {{ end }}{{ (partial "seal_kind.html" .).label }}{{ with partial "upd_label.html" $s }} {{ . }}{{ end }}</p>
         <h1 class="post-title">{{ .Title }}</h1>
       </div>
-      {{ partial "seal.html" (dict "page" . "small" false) }}
+      {{- /* the seal links to every case of its kind: verdicts to Verdicts, open cases to Developing (news reports: no link) */}}
+      {{- $sk := partial "seal_kind.html" . }}
+      {{- $go := "" }}{{ $goText := "" }}
+      {{- if in (slice "ok" "warn" "bad") $sk.k }}{{ $go = "verdicts/" | relURL }}{{ $goText = "see every verdict" }}{{ else if eq $sk.k "open" }}{{ $go = "developing/" | relURL }}{{ $goText = "see every open case" }}{{ end }}
+      {{ partial "seal.html" (dict "page" . "small" false "href" $go "go" $goText) }}
     </div>
     {{- with .Description }}<p class="rec-dek">{{ . }}</p>{{ end }}
     {{- if $s.open }}
@@ -94,6 +98,7 @@
   {{- partial "where_to_buy.html" . }}
   {{- partial "sources_box.html" . }}
   {{- partial "case_note.html" . }}
+  {{- partial "case_trail.html" . }}
   {{- if not (in .Content "cct-rec-card") }}{{ partial "affiliate/card.html" . }}{{ end }}
   {{- partial "affiliate/toolkit.html" . }}
   {{- partial "google_source.html" . }}
