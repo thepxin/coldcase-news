@@ -693,5 +693,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/nio-sets-2030-goal-of-more-than-10000-battery-swap-stations-after-missing-its-last-target-2amp",
   "done": true
+ },
+ "content/posts/2026-12-01-nvidia-halts-server-shipments-southeast-asia.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/nvidia-reportedly-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-4648",
+  "done": true
  }
 }
