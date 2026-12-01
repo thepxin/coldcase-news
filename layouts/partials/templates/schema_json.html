@@ -42,7 +42,7 @@
     "inLanguage" "en"
     "isAccessibleForFree" true
     "keywords" $kw }}
-{{- with (partial "editor.html" .).name }}{{ $art = merge $art (dict "editor" (dict "@type" "Person" "name" . "jobTitle" "Editor" "url" (print $about "#editor") "worksFor" (dict "@id" (print $home "#org")))) }}{{ end }}
+{{- with (partial "editor.html" .).name }}{{ $art = merge $art (dict "editor" (dict "@type" "Person" "name" . "jobTitle" ((partial "editor.html" .).title | default "Editor") "url" (print $about "#editor") "worksFor" (dict "@id" (print $home "#org")))) }}{{ end }}
 {{- with $imgs }}{{ $art = merge $art (dict "image" .) }}{{ end }}
 {{- with partial "field.html" . }}{{ $art = merge $art (dict "articleSection" .) }}{{ end }}
 {{- with $cites }}{{ $art = merge $art (dict "citation" .) }}{{ end }}
