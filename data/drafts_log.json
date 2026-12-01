@@ -125,6 +125,13 @@
   "published": "2026-12-01T08:49:55Z",
   "status": "published"
  },
+ "published/2026-12-01-Dept_justice.md": {
+  "article": "content/posts/2026-12-01-florida-data-recovery-cofounder-charged-wire-fraud.md",
+  "first_seen": "2026-11-26T02:41:58Z",
+  "hash": "a5dc6ec961a757ed",
+  "published": "2026-12-01T14:48:30Z",
+  "status": "published"
+ },
  "published/2026-12-01-NIO_2030.md": {
   "article": "content/posts/2026-12-01-nio-sets-2030-battery-swap-station-goal.md",
   "first_seen": "2026-11-26T02:41:58Z",
@@ -134,18 +141,6 @@
  },
  "ready/Cygnus_XL.md": {
   "first_seen": "2026-11-30T14:41:49Z"
- },
- "ready/Dept_justice.md": {
-  "checked": "2026-11-29T02:53:50Z",
-  "first_seen": "2026-11-26T02:41:58Z",
-  "hash": "0bc807b575ace550",
-  "reasons": [
-   "The site could not fix these lines: the site could not read this source, so it cannot be used: https://www.justice.gov/usao-ri/pr/florida-data-recovery-company-co-founder-charged-defrauding-ransomware-victims. Re-cite every sentence, bullet or table row that uses it to another of the SOURCES that states the same thing, or delete it."
-  ],
-  "rules": 6,
-  "status": "held",
-  "waits": 2,
-  "waits_hash": "a5dc6ec961a757ed"
  },
  "ready/Huawei_convicted.md": {
   "first_seen": "2026-11-27T14:41:49Z",
@@ -157,5 +152,23 @@
  },
  "ready/NASA_lunar.md": {
   "first_seen": "2026-11-28T02:41:48Z"
+ },
+ "ready/Wherethewindsmeet_expansion.md": {
+  "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/cloudflare_anthropic.md": {
+  "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/massrobotics.md": {
+  "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/nvidia_expansion.md": {
+  "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/nvidia_israel.md": {
+  "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/pwc_aws.md": {
+  "first_seen": "2026-12-01T14:41:51Z"
  }
 }
