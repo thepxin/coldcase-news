@@ -1,0 +1,27 @@
+# ColdCaseTech's social accounts, in the order they are shown. One list for the whole site:
+# the line under every article, the footer, the About page and the newsletter box all read it.
+# "active: false" keeps an account listed here but hidden on the site (X is parked for now).
+- name: Instagram
+  icon: instagram
+  url: https://www.instagram.com/coldcasetech/
+  active: true
+- name: YouTube
+  icon: youtube
+  url: https://www.youtube.com/@ColdCaseTech
+  active: true
+- name: Facebook
+  icon: facebook
+  url: https://www.facebook.com/coldcasetech/
+  active: true
+- name: Bluesky
+  icon: bluesky
+  url: https://bsky.app/profile/coldcasetech.com
+  active: true
+- name: Telegram
+  icon: telegram
+  url: https://t.me/coldcasetechh
+  active: true
+- name: X
+  icon: x
+  url: https://x.com/coldcasetech
+  active: false
