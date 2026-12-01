@@ -7,6 +7,8 @@
 {{- $key := .Params.toolkit | default "general" -}}
 {{- with .File }}{{ with index hugo.Data.affiliates.overrides .ContentBaseName }}{{ $key = . }}{{ end }}{{ end -}}
 {{- if eq $key "general" -}}{{- with index (.Params.tags | default slice) 1 -}}{{- with index hugo.Data.affiliates.fields (lower .) -}}{{- $key = . -}}{{- end -}}{{- end -}}{{- end -}}
+{{- /* never on breach, lawsuit, regulator, safety or clinical stories (ground rule 2) */ -}}
+{{- if partial "affiliate/risky.html" . }}{{ $key = "" }}{{ end -}}
 {{- with $key -}}{{- with index hugo.Data.affiliates.categories . -}}
   {{- $pool := slice .card | append .toolkit -}}
   {{- $free := slice -}}
