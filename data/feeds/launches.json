@@ -10,18 +10,18 @@
    "status": "Go"
   },
   {
-   "mission": "NROL-132",
-   "net": "2026-12-03T20:16:00Z",
-   "pad": "Vandenberg SFB, CA, USA",
+   "mission": "CHORUS",
+   "net": "2026-12-04T12:55:00Z",
+   "pad": "Cape Canaveral SFS, FL, USA",
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
   },
   {
-   "mission": "CHORUS",
-   "net": "2026-12-04T12:55:00Z",
-   "pad": "Cape Canaveral SFS, FL, USA",
+   "mission": "NROL-132",
+   "net": "2026-12-04T20:02:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-01T03:17:47Z"
+ "updated": "2026-12-02T00:17:49Z"
 }
