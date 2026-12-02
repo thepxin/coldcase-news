@@ -761,8 +761,11 @@
   "at": "2026-12-01T14:52:50Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3miqe6cd42h",
   "facebook": "1489437024244341_122113761315546323",
+  "facebook_reel": "1147963654309925",
   "instagram": "18107543249637939",
-  "telegram": "121"
+  "instagram_reel": "18046083098639694",
+  "telegram": "121",
+  "youtube_reel": "https://youtu.be/q82cOjYjxks"
  },
  "2026-12-01-nio-sets-2030-battery-swap-station-goal": {
   "at": "2026-12-01T03:01:27Z",
@@ -782,5 +785,13 @@
  "_last_post": {
   "facebook": "2026-12-01T14:52:37Z",
   "instagram": "2026-12-01T14:52:50Z"
+ },
+ "_reels": {
+  "2026-12-02": {
+   "facebook": "1147963654309925",
+   "instagram": "18046083098639694",
+   "pick": "2026-12-01-florida-data-recovery-cofounder-charged-wire-fraud",
+   "youtube": "https://youtu.be/q82cOjYjxks"
+  }
  }
 }
