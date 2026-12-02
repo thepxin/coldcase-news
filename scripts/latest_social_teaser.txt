@@ -1,32 +1,28 @@
 ================================================================
-Microsoft Sentinel opt-in to Defender arrives November 17, not the promised November 15
+Cloudflare states post-quantum cryptography is still safe after Anthropic lattice papers
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (235/280):
-Microsoft Sentinel opt-in to Integrated Security Operations Center in Defender starts November 17, not the promised November 15.
+X (183/280):
+Cloudflare says post-quantum cryptography is still safe. It calls Anthropic's lattice research purely theoretical.
 
-Verdict: Partially Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-02-cloudflare-says-post-quantum-cryptography-still-safe/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-02-microsoft-sentinel-defender-opt-in-delayed/
-
-#Microsoft #MicrosoftSentinel
+#Cloudflare #Anthropic
 
 INSTAGRAM (post this caption with the image from the share kit):
-Microsoft Sentinel opt-in to Integrated Security Operations Center in Defender starts November 17, not the promised November 15.
+Cloudflare says post-quantum cryptography is still safe. It calls Anthropic's lattice research purely theoretical.
 
-Microsoft opened Integrated Security Operations Center to eligible Microsoft Sentinel customers from November 17, 2026, after promising November 15.
-
-Verdict: Partially Delivered.
+Cloudflare states that Anthropic's lattice papers are purely theoretical and do not indicate a fundamental flaw in ML-KEM or ML-DSA.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #microsoft #microsoftsentinel #defender #bigtech #technews #tech
+#coldcasetech #cloudflare #anthropic #quantumcomputing #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: in September, Microsoft said existing Microsoft Sentinel customers could move to Integrated Security Operations Center starting November 15, 2026.
-2. The clock: Microsoft's November update gives November 17, 2026 as the start of opt-in, moving the date from November 15.
-3. Microsoft says opting in is optional and customers can keep using Microsoft Sentinel as they do today. Will your team opt in?
+1. Receipt: Cloudflare published its post-quantum cryptography statement on December 1, 2026, after Anthropic's November 30 papers.
+2. Clock: Cloudflare says 73 per cent of human traffic to Cloudflare is post-quantum encrypted as of the date of the post.
+3. Cloudflare says today's quantum computers have of the order of thousands of quantum bits. What would change that assessment?

@@ -160,6 +160,13 @@
   "published": "2026-12-02T11:46:36Z",
   "status": "published"
  },
+ "published/2026-12-02-cloudflare_anthropic.md": {
+  "article": "content/posts/2026-12-02-cloudflare-says-post-quantum-cryptography-still-safe.md",
+  "first_seen": "2026-12-01T14:41:51Z",
+  "hash": "b248f1c5bb3f8923",
+  "published": "2026-12-02T14:43:52Z",
+  "status": "published"
+ },
  "ready/BridgeRNA.md": {
   "first_seen": "2026-12-02T11:41:54Z"
  },
@@ -180,10 +187,14 @@
   "first_seen": "2026-12-02T11:41:54Z"
  },
  "ready/Wherethewindsmeet_expansion.md": {
-  "first_seen": "2026-12-01T14:41:51Z"
- },
- "ready/cloudflare_anthropic.md": {
-  "first_seen": "2026-12-01T14:41:51Z"
+  "checked": "2026-12-02T14:41:08Z",
+  "first_seen": "2026-12-01T14:41:51Z",
+  "hash": "700a627644e66440",
+  "reasons": [
+   "Too much would change (8 lines reworded): figure not found in any source: 5."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/glamsterdam.md": {
   "first_seen": "2026-12-02T11:41:54Z"
