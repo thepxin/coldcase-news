@@ -3,8 +3,8 @@ Facebook Reels: static/reels/<article>.mp4 (served at coldcasetech.com/reels/...
 
 The story is told in big on-screen cards, the way most people watch (sound off): the headline as the hook, the
 article's 2-3 fact-checked Reel lines (front matter social.reel) as evidence, then the verdict stamp, then the sign-off.
-Sound: an original score composed here from scratch (no one else's recording, so no copyright claim is possible).
-No AI voice. When the editor records his own voice for an article (drafts/voice/<article>.m4a, .mp3 or .wav), it is
+Sound: an original score composed here from scratch (no one else's recording, so no copyright claim is possible):
+calm, warm and slow, so the first second invites people to stay (see score()). No AI voice. When the editor records his own voice for an article (drafts/voice/<article>.m4a, .mp3 or .wav), it is
 used over a quieter score. A Reel is a bonus: if anything fails, the article is unaffected.
 
 Usage: python scripts/reel.py [--recent] content/posts/<article>.md [more.md ...]
@@ -132,65 +132,147 @@ def _add(out, sig, at, gain=1.0, sr=SR):
     out[s:e] += gain * sig[:e - s]
 
 
-def score(total, cuts, stamp_at=None, end_at=None, sr=SR, seed=7):
-    """The ColdCaseTech theme, composed here: a low drone, a heartbeat bass, a ticking clock, a whoosh on each new
-    card, a rising tension before the verdict, the stamp's hit, and a three-note signature on the sign-off."""
+# The score's version, written into each video. A video made with an older score is made again (if it has not been
+# posted yet), so the next Reels never go out with the old music.
+SCORE_VERSION = "coldcase-score-2"
+
+# Four progressions in the same mellow style (major-seventh colours, slow, nothing minor or tense). Each article gets
+# one, chosen from its name, so the daily Reels share one sound but are not the same loop every day.
+# Notes are in Hz, low to high: the bass root, then the chord.
+_PROGRESSIONS = [
+    # F major: Fmaj7, Em7, Dm7, Cmaj7 (a gentle walk down)
+    [(87.31, (174.61, 220.00, 261.63, 329.63)), (82.41, (164.81, 196.00, 246.94, 293.66)),
+     (73.42, (146.83, 174.61, 220.00, 261.63)), (65.41, (130.81, 164.81, 196.00, 246.94))],
+    # D major: Dmaj7, Bm7, Gmaj7, A6
+    [(73.42, (146.83, 185.00, 220.00, 277.18)), (61.74, (123.47, 146.83, 185.00, 220.00)),
+     (98.00, (146.83, 196.00, 246.94, 293.66)), (55.00, (138.59, 164.81, 220.00, 277.18))],
+    # C major: Cmaj7, Am7, Fmaj7, G6
+    [(65.41, (130.81, 164.81, 196.00, 246.94)), (55.00, (130.81, 164.81, 196.00, 220.00)),
+     (87.31, (174.61, 220.00, 261.63, 329.63)), (98.00, (146.83, 196.00, 246.94, 329.63))],
+    # E-flat major: Ebmaj7, Cm7, Abmaj7, Bb6
+    [(77.78, (155.56, 196.00, 233.08, 293.66)), (65.41, (155.56, 196.00, 233.08, 261.63)),
+     (103.83, (155.56, 207.65, 261.63, 311.13)), (58.27, (146.83, 174.61, 233.08, 293.66))],
+]
+
+
+def _keys(f, dur, sr=SR, bright=1.0):
+    """A soft electric-piano note: round sine body, a little warmth on the attack, a slow gentle tremolo."""
+    t = np.arange(int(sr * dur)) / sr
+    body = np.sin(2 * np.pi * f * t) + 0.18 * bright * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 3.0)
+    body += 0.05 * bright * np.sin(2 * np.pi * 3 * f * t) * np.exp(-t * 6.0)
+    body += 0.025 * bright * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 9.0)   # a little air on the touch
+    env = np.minimum(t / 0.018, 1.0) * np.exp(-t * (0.9 + f / 900))
+    return body * env * (1 - 0.07 * (1 - np.cos(2 * np.pi * 4.2 * t)) / 2)
+
+
+def _pad(freqs, dur, detune, sr=SR):
+    """A warm, slow-breathing pad: each note as two slightly detuned sines, soft in and soft out."""
+    t = np.arange(int(sr * dur)) / sr
+    sig = sum(np.sin(2 * np.pi * (f + detune) * t) + 0.5 * np.sin(2 * np.pi * (f * 2 - detune) * t) for f in freqs)
+    return _lowpass(sig / len(freqs), 1800, sr) * _env(len(t), 1.1, 1.0, sr)
+
+
+def score(total, cuts, stamp_at=None, end_at=None, sr=SR, seed=7, variant=0):
+    """The ColdCaseTech score: calm, warm and slow (72 beats a minute, close to a resting heartbeat), so the first
+    second sounds like a pleasant room, not an alarm. A warm chord starts at once (no fade-in, no silence), a soft
+    bass, a sparse piano melody, a quiet bed of air. Each new card gets one soft piano note in the same key (no
+    whoosh). The verdict lands on a warm resolving chord with a gentle low knock, and the sign-off is the same three
+    bell notes every time, so viewers learn our sound. Returns a stereo (n, 2) array."""
     rng = np.random.default_rng(seed)
-    n = int(sr * (total + 0.5))
-    out = np.zeros(n)
-    beat = 60 / 96
-    t = np.arange(n) / sr
-    # 1. drone: A1 and A2, slow swell, darkened
-    drone = 0.55 * np.sin(2 * np.pi * 55 * t) + 0.3 * np.sin(2 * np.pi * 110 * t + 0.4) + 0.12 * np.sin(2 * np.pi * 165.4 * t)
-    drone *= 0.65 + 0.35 * np.sin(2 * np.pi * 0.11 * t - 1.2)
-    out += 0.42 * drone * np.clip(t / 1.5, 0, 1)
-    # 2. minor chords on a soft pad (Am, F, C, G), four beats each
-    chords = [[220, 261.63, 329.63], [174.61, 220, 261.63], [196, 261.63, 329.63], [196, 246.94, 293.66]]
+    prog = _PROGRESSIONS[variant % len(_PROGRESSIONS)]
+    n = int(sr * (total + 1.5))
+    L, R = np.zeros(n), np.zeros(n)
+
+    def put(sig, at, gain, pan=0.0):   # pan -1 (left) .. +1 (right), equal-power
+        a = (pan + 1) * np.pi / 4
+        _add(L, sig, at, gain * np.cos(a), sr)
+        _add(R, sig, at, gain * np.sin(a), sr)
+
+    beat = 60 / 72
     bar = 4 * beat
-    for i in range(int(total / bar) + 1):
-        pad = sum(_tone(f, bar + 0.6, (1.0, 0.2)) for f in chords[i % 4]) / 3
-        _add(out, pad * _env(len(pad), 0.5, 0.6), i * bar, 0.16)
-    # 3. heartbeat bass and 4. clock tick, from the first card on
-    thump = _tone(55, 0.35, (1.0, 0.25)) * np.exp(-np.arange(int(sr * 0.35)) / sr * 11)
-    tick = np.sin(2 * np.pi * 2900 * np.arange(int(sr * 0.012)) / sr) * np.exp(-np.arange(int(sr * 0.012)) / sr * 380)
-    quiet = stamp_at if stamp_at is not None else (end_at or total)
-    b = 0.0
-    while b < quiet - 0.4:
-        _add(out, thump, b, 0.9)
-        _add(out, thump, b + 0.19, 0.5)
-        b += beat * 2
-    b = 0.0
-    while b < quiet - 0.2:
-        _add(out, tick, b, 0.22 if int(round(b / beat)) % 2 == 0 else 0.13)
-        b += beat
-    # 5. whoosh into each new card
-    for c in cuts:
-        w = _lowpass(rng.standard_normal(int(sr * 0.55)), 2600) * _env(int(sr * 0.55), 0.42, 0.13)
-        _add(out, w, max(0.0, c - 0.42), 0.5)
-    # 6. tension rise, a beat of silence, then the stamp's hit
+    tonic = prog[0][1]
+    for i in range(int(total / bar) + 2):
+        root, chord = prog[i % 4]
+        at = i * bar
+        if stamp_at is not None and at >= stamp_at - 0.05:
+            root, chord = prog[0]   # after the verdict the music rests on home
+        # pad, slightly wider on each side
+        put(_pad(chord, bar + 1.2, 0.18, sr), at, 0.07, -0.5)
+        put(_pad(chord, bar + 1.2, -0.21, sr), at, 0.07, 0.5)
+        # piano chord on beat 1, rolled a little like a human hand, then a softer touch on beat 3
+        # (an octave up, where phone speakers and earbuds carry warmth; the bass below is felt more than heard)
+        for k, f in enumerate(chord):
+            put(_keys(f * 2, bar + 0.8, sr), at + k * 0.022, 0.10, -0.4 + 0.27 * k)
+            put(_keys(f * 2, bar * 0.5 + 0.6, sr, bright=0.6), at + 2 * beat + k * 0.018, 0.05, -0.4 + 0.27 * k)
+        # soft bass
+        bt = np.arange(int(sr * (bar + 0.4))) / sr
+        bass = (np.sin(2 * np.pi * root * bt) + 0.25 * np.sin(2 * np.pi * root * 2 * bt)) * _env(len(bt), 0.06, 0.5, sr)
+        put(bass, at, 0.075)
+    # a sparse melody: one note every two beats from the home chord's notes an octave up, never at a cut
+    tones = [f * 2 for f in tonic] + [tonic[1] * 4]
+    m, step = 0, 2 * beat
+    t_mel = bar * 0.5
+    while t_mel < (stamp_at if stamp_at is not None else (end_at or total)) - 0.6:
+        if all(abs(t_mel - c) > 0.35 for c in cuts):
+            put(_keys(tones[(m * 3 + int(rng.integers(0, 2))) % len(tones)], 1.6, sr, bright=0.8), t_mel, 0.08, 0.35 * (-1) ** m)
+        m += 1
+        t_mel += step
+    # each new card: one soft high note from the chord (the page turning, in tune), instead of a whoosh
+    for j, c in enumerate(cuts):
+        put(_keys(tonic[(j + 2) % len(tonic)] * 4, 1.4, sr, bright=0.5), max(0.0, c - 0.02), 0.06, 0.3 * (-1) ** j)
+    # air: a very quiet, dark noise bed (the warmth of a room; it hides the sound of a phone speaker's silence)
+    air = _lowpass(np.cumsum(rng.standard_normal(n)) * 0.02, 900, sr)
+    air -= np.convolve(air, np.ones(4800) / 4800, mode="same")
+    air = air / max(1e-9, np.max(np.abs(air)))
+    L += 0.012 * air
+    R += 0.012 * np.roll(air, 2400)
+    # the verdict: a gentle low knock (a seal pressed into wax) under the home chord, played full
     if stamp_at is not None:
-        rise_len = 1.6
-        rt = np.arange(int(sr * rise_len)) / sr
-        riser = (np.sin(2 * np.pi * (220 + 260 * (rt / rise_len) ** 2) * rt) * 0.4
-                 + _lowpass(rng.standard_normal(len(rt)), 5000) * 0.5) * (rt / rise_len) ** 2
-        _add(out, riser, stamp_at - rise_len - 0.3, 0.55)
-        s0, s1 = int((stamp_at - 0.3) * sr), int(stamp_at * sr)   # a breath of near-silence before the stamp
-        out[s0:s1] *= np.concatenate([np.linspace(1, 0.02, max(1, (s1 - s0) // 3)), np.full(max(0, (s1 - s0) - max(1, (s1 - s0) // 3)), 0.02)])
-        ht = np.arange(int(sr * 1.4)) / sr
-        hit = (np.sin(2 * np.pi * (48 + 60 * np.exp(-ht * 14)) * ht) * np.exp(-ht * 3.8) * 1.8
-               + _lowpass(rng.standard_normal(len(ht)), 3500) * np.exp(-ht * 18) * 0.7)
-        _add(out, hit, stamp_at, 1.7)
-    # 7. the signature: three bell notes (A5, E5, C5) on the sign-off
+        kt = np.arange(int(sr * 0.9)) / sr
+        knock = np.sin(2 * np.pi * (62 + 30 * np.exp(-kt * 20)) * kt) * np.exp(-kt * 7.5)
+        put(knock, stamp_at, 0.30)
+        for k, f in enumerate(tonic):
+            put(_keys(f * 2, 3.2, sr, bright=0.9), stamp_at + 0.03 + k * 0.035, 0.10, -0.4 + 0.27 * k)
+    # the signature on the sign-off: the same three bell notes every time (5th, 3rd, root of the home chord)
     if end_at is not None:
-        for k, f in enumerate((880.0, 659.25, 523.25)):
-            bt = np.arange(int(sr * 1.8)) / sr
-            bell = (np.sin(2 * np.pi * f * bt) + 0.4 * np.sin(2 * np.pi * 2.01 * f * bt) + 0.2 * np.sin(2 * np.pi * 3.97 * f * bt)) * np.exp(-bt * 2.6)
-            _add(out, bell, end_at + 0.35 + k * 0.3, 0.32)
-    out = out[:int(sr * total)]
-    fade = int(sr * 1.0)
-    out[-fade:] *= np.linspace(1, 0, fade)
-    out[:int(sr * 0.05)] *= np.linspace(0, 1, int(sr * 0.05))
+        home = tonic[0] * 4
+        for k, f in enumerate((home * 1.5, home * 1.26, home)):
+            bt = np.arange(int(sr * 2.2)) / sr
+            bell = (np.sin(2 * np.pi * f * bt) + 0.25 * np.sin(2 * np.pi * 2.0 * f * bt) * np.exp(-bt * 4)) * np.exp(-bt * 1.9)
+            put(bell * np.minimum(bt / 0.004, 1), end_at + 0.4 + k * 0.42, 0.09, (-0.3, 0.0, 0.3)[k])
+    out = np.stack([L, R], axis=1)[:int(sr * total)]
+    out = np.stack([_lowpass(out[:, 0], 9000, sr), _lowpass(out[:, 1], 9000, sr)], axis=1)   # no hiss, no fizz
+    fade = int(sr * 1.4)
+    out[-fade:] *= np.linspace(1, 0, fade)[:, None]
+    out[:int(sr * 0.02)] *= np.linspace(0, 1, int(sr * 0.02))[:, None]
     return (0.89 * out / max(1e-9, np.max(np.abs(out)))).astype(np.float32), sr
+
+
+def _variant(slug):
+    """The progression for this article, fixed by its name (the same article always sounds the same)."""
+    return sum(ord(c) for c in slug) % len(_PROGRESSIONS)
+
+
+def score_version(path):
+    """The score version written into a video ("" for videos made before versions existed)."""
+    try:
+        with open(path, "rb") as f:
+            m = re.search(rb"coldcase-score-\d+", f.read())
+    except OSError:
+        return ""
+    return m.group(0).decode() if m else ""
+
+
+def posted_as_reel(slug):
+    """True when this article's Reel is already on a platform (then its video is never remade)."""
+    try:
+        with open(os.path.join(ROOT, "data", "promoted.json"), encoding="utf-8") as f:
+            log = json.load(f)
+    except (OSError, ValueError):
+        return False
+    entry = log.get(slug) or {}
+    days = log.get("_reels") or {}
+    return any(k.endswith("_reel") for k in entry) or any(isinstance(d, dict) and d.get("pick") == slug for d in days.values())
 
 
 def editor_voice(slug, tmp):
@@ -354,8 +436,10 @@ def make(path, fonts, tmp, today=None):
     slug = os.path.splitext(os.path.basename(path))[0]
     out = os.path.join(OUT_DIR, slug + ".mp4")
     if os.path.exists(out):
-        print(f"  reel: {slug} already has a video")
-        return out
+        if score_version(out) == SCORE_VERSION or posted_as_reel(slug):
+            print(f"  reel: {slug} already has a video")
+            return out
+        print(f"  reel: {slug} has a video with the old music and is not posted yet: making it again")
     p = plan(read_article(path), today)
     if not p:
         print(f"  reel: {slug} has no Reel script; Instagram gets the picture instead")
@@ -378,7 +462,7 @@ def make(path, fonts, tmp, today=None):
     cuts = [a for kind, _, a, _ in p["scenes"] if kind in ("line", "end")]
     stamp_at = next((a for kind, _, a, _ in p["scenes"] if kind == "stamp"), None)
     end_at = next(a for kind, _, a, _ in p["scenes"] if kind == "end")
-    m, msr = score(total, cuts, stamp_at, end_at)
+    m, msr = score(total, cuts, stamp_at, end_at, variant=_variant(slug))
     sf.write(mpath, m, msr)
     frame = renderer(fonts, p)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
@@ -392,14 +476,16 @@ def make(path, fonts, tmp, today=None):
     if ff.wait() != 0:
         raise RuntimeError("ffmpeg could not encode the frames")
     os.makedirs(OUT_DIR, exist_ok=True)
+    # Loudness: -16 LUFS, a touch under the platforms' usual -14, so the Reel arrives gently, never as a jolt
     if voice:   # the editor's voice in front, the score underneath
-        mix = ["-i", voice, "-i", mpath, "-filter_complex", "[2:a]volume=0.16[m];[1:a][m]amix=inputs=2:duration=longest:"
-               "normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
+        mix = ["-i", voice, "-i", mpath, "-filter_complex", "[1:a]aformat=channel_layouts=stereo[v];[2:a]volume=0.16[m];"
+               "[v][m]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-16:TP=-2:LRA=11[a]"]
     else:
-        mix = ["-i", mpath, "-filter_complex", "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]"]
+        mix = ["-i", mpath, "-filter_complex", "[1:a]loudnorm=I=-16:TP=-2:LRA=11[a]"]
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video] + mix + [
                         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2",
-                        "-shortest", "-movflags", "+faststart", out], capture_output=True, text=True)
+                        "-shortest", "-metadata", f"comment={SCORE_VERSION}", "-movflags", "+faststart", out],
+                       capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError("ffmpeg could not add the sound: " + r.stderr[-300:])
     print(f"  reel: made {os.path.relpath(out, ROOT)} ({total:.1f} s, {os.path.getsize(out) // 1024} KB, "
@@ -426,7 +512,8 @@ def missing_recent(days=2, today=None):
         if not m or datetime.strptime(m.group(1), "%Y-%m-%d").date() < today - timedelta(days=days):
             continue
         slug = os.path.splitext(os.path.basename(f))[0]
-        if os.path.exists(os.path.join(OUT_DIR, slug + ".mp4")):
+        video = os.path.join(OUT_DIR, slug + ".mp4")
+        if os.path.exists(video) and (score_version(video) == SCORE_VERSION or posted_as_reel(slug)):
             continue
         try:
             if plan(read_article(f), today):
