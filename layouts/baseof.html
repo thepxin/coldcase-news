@@ -26,7 +26,9 @@
     {{- /* ColdCaseTech: live side columns on the homepage and case pages (hidden when no feed data exists). */}}
     {{- $rails := or .IsHome (eq .Section "posts") }}
     {{- $left := "" }}{{ $right := "" }}
-    {{- if $rails }}{{ $left = partialCached "feeds/rails.html" "left" "left" }}{{ $right = partialCached "feeds/rails.html" "right" "right" }}{{ end }}
+    {{- /* on a risky article (breach, lawsuit, regulator, crime, safety, clinical) the right column has no shopping boxes */}}
+    {{- $rside := cond (and .IsPage (partial "affiliate/risky.html" .)) "right-safe" "right" }}
+    {{- if $rails }}{{ $left = partialCached "feeds/rails.html" "left" "left" }}{{ $right = partialCached "feeds/rails.html" $rside $rside }}{{ end }}
     {{- if or (trim $left " \n") (trim $right " \n") }}
     <div class="cct-layout">
     <main class="main">
