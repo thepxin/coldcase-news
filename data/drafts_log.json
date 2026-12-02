@@ -146,20 +146,36 @@
   "published": "2026-12-02T08:48:50Z",
   "status": "published"
  },
+ "published/2026-12-02-NASA_lunar.md": {
+  "article": "content/posts/2026-12-02-space-agency-seeks-lunar-reactor-partners.md",
+  "first_seen": "2026-11-28T02:41:48Z",
+  "hash": "1492975f88a20ffb",
+  "published": "2026-12-02T11:46:36Z",
+  "status": "published"
+ },
+ "ready/BridgeRNA.md": {
+  "first_seen": "2026-12-02T11:41:54Z"
+ },
  "ready/Cygnus_XL.md": {
   "first_seen": "2026-11-30T14:41:49Z"
  },
  "ready/Microsoft_Sentinel.md": {
   "first_seen": "2026-11-30T14:41:49Z"
  },
- "ready/NASA_lunar.md": {
-  "first_seen": "2026-11-28T02:41:48Z"
+ "ready/Morgan_Stanley.md": {
+  "first_seen": "2026-12-02T11:41:54Z"
+ },
+ "ready/OpenAI_Aws.md": {
+  "first_seen": "2026-12-02T11:41:54Z"
  },
  "ready/Wherethewindsmeet_expansion.md": {
   "first_seen": "2026-12-01T14:41:51Z"
  },
  "ready/cloudflare_anthropic.md": {
   "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/glamsterdam.md": {
+  "first_seen": "2026-12-02T11:41:54Z"
  },
  "ready/massrobotics.md": {
   "first_seen": "2026-12-01T14:41:51Z"
@@ -169,6 +185,9 @@
  },
  "ready/nvidia_israel.md": {
   "first_seen": "2026-12-01T14:41:51Z"
+ },
+ "ready/nvidia_kyber.md": {
+  "first_seen": "2026-12-02T11:41:54Z"
  },
  "ready/pwc_aws.md": {
   "first_seen": "2026-12-01T14:41:51Z"
