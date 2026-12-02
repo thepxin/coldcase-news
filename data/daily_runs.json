@@ -2,13 +2,15 @@
  "date": "2026-12-02",
  "jobs": {
   "updates": "done",
-  "tech": "cut",
-  "backlog": "cut"
+  "tech": "published",
+  "backlog": "done"
  },
  "ai_day": "2026-12-02",
- "ai_calls": 8,
- "gemini_day": "2026-12-01",
- "gemini_calls": 6,
- "tech_published": 0,
- "tech_fields": []
+ "ai_calls": 11,
+ "gemini_day": "2026-12-02",
+ "gemini_calls": 0,
+ "tech_published": 1,
+ "tech_fields": [
+  "telecom"
+ ]
 }

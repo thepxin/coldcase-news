@@ -139,13 +139,15 @@
   "published": "2026-12-01T02:55:25Z",
   "status": "published"
  },
+ "published/2026-12-02-Huawei_convicted.md": {
+  "article": "content/posts/2026-12-02-huawei-convicted-iran-sanctions-fraud-trade-secrets.md",
+  "first_seen": "2026-11-27T14:41:49Z",
+  "hash": "ec3a4a741b04e326",
+  "published": "2026-12-02T08:48:50Z",
+  "status": "published"
+ },
  "ready/Cygnus_XL.md": {
   "first_seen": "2026-11-30T14:41:49Z"
- },
- "ready/Huawei_convicted.md": {
-  "first_seen": "2026-11-27T14:41:49Z",
-  "waits": 2,
-  "waits_hash": "ec3a4a741b04e326"
  },
  "ready/Microsoft_Sentinel.md": {
   "first_seen": "2026-11-30T14:41:49Z"
