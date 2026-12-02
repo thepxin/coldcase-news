@@ -1,17 +1,13 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "jobs": {
   "updates": "done",
-  "tech": "published",
-  "backlog": "done"
+  "tech": "cut"
  },
- "ai_day": "2026-12-01",
- "ai_calls": 14,
+ "ai_day": "2026-12-02",
+ "ai_calls": 4,
  "gemini_day": "2026-12-01",
- "gemini_calls": 0,
- "tech_published": 3,
- "tech_fields": [
-  "energy",
-  "policy and privacy"
- ]
+ "gemini_calls": 3,
+ "tech_published": 0,
+ "tech_fields": []
 }

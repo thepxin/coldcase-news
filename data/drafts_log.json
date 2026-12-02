@@ -144,7 +144,7 @@
  },
  "ready/Huawei_convicted.md": {
   "first_seen": "2026-11-27T14:41:49Z",
-  "waits": 1,
+  "waits": 2,
   "waits_hash": "ec3a4a741b04e326"
  },
  "ready/Microsoft_Sentinel.md": {
