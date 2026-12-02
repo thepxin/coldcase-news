@@ -1,8 +1,9 @@
 {{- /* True when an article is the kind of story that must never sit next to an affiliate or "Price" button
        (ground rule 2): breaches, lawsuits, courts, regulators, export rules, recalls, safety and clinical/medical stories,
-       and anything filed under Policy and Privacy. Used by Price check, Gear, Where to buy, Partner pick and Toolkit.
+       criminal cases (fraud, charged, convicted, indicted, arrested), and anything filed under Policy and Privacy.
+       Used by Price check, Gear, Where to buy, Partner pick, Toolkit, and the side column of article pages (baseof.html).
        To add a word, put it inside the brackets below, separated by | . */ -}}
-{{- $words := `(?i)\b(breach\w*|hack\w*|leak\w*|ransomware|sues|sued|suing|lawsuits?|settle\w*|courts?|judge|fine[sd]|penalt\w*|fda|ftc|fcc|sec|doj|nhtsa|antitrust|regulat\w*|probes?|investigat\w*|banned|sanction\w*|export\w*|tariffs?|halts?|recalls?|safety|injur\w*|deaths?|died|explod\w*|explosions?|crash\w*|layoffs?|outages?|food and drug|clinical|approval|patients?|medical)\b` -}}
+{{- $words := `(?i)\b(breach\w*|hack\w*|leak\w*|ransomware|sues|sued|suing|lawsuits?|settle\w*|courts?|judge|fine[sd]|penalt\w*|fda|ftc|fcc|sec|doj|nhtsa|antitrust|regulat\w*|probes?|investigat\w*|banned|sanction\w*|export\w*|tariffs?|halts?|recalls?|safety|injur\w*|deaths?|died|explod\w*|explosions?|crash\w*|layoffs?|outages?|food and drug|clinical|approval|patients?|medical|fraud\w*|charged|convict\w*|indict\w*|arrest\w*|guilty|sentenc\w*|prosecut\w*|scam\w*|criminal)\b` -}}
 {{- $tags := .Params.tags | default slice -}}
 {{- $cat := .Params.toolkit | default "" -}}
 {{- return (or (gt (len (findRE $words (print .Title " " .Description))) 0) (in $tags "Policy and Privacy") (eq $cat "breach")) -}}
