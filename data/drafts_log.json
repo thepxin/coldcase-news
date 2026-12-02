@@ -167,6 +167,13 @@
   "published": "2026-12-02T14:43:52Z",
   "status": "published"
  },
+ "published/2026-12-02-massrobotics.md": {
+  "article": "content/posts/2026-12-02-massrobotics-physical-ai-fellowship-third-cohort.md",
+  "first_seen": "2026-12-01T14:41:51Z",
+  "hash": "fc219c8321fae29d",
+  "published": "2026-12-02T14:55:51Z",
+  "status": "published"
+ },
  "ready/BridgeRNA.md": {
   "first_seen": "2026-12-02T11:41:54Z"
  },
@@ -198,9 +205,6 @@
  },
  "ready/glamsterdam.md": {
   "first_seen": "2026-12-02T11:41:54Z"
- },
- "ready/massrobotics.md": {
-  "first_seen": "2026-12-01T14:41:51Z"
  },
  "ready/nvidia_expansion.md": {
   "first_seen": "2026-12-01T14:41:51Z"

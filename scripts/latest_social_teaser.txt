@@ -1,28 +1,32 @@
 ================================================================
-Cloudflare states post-quantum cryptography is still safe after Anthropic lattice papers
+MassRobotics sets third Physical AI Fellowship cohort for April 5 to June 8, 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (183/280):
-Cloudflare says post-quantum cryptography is still safe. It calls Anthropic's lattice research purely theoretical.
+X (277/280):
+Applications for the third Physical AI Fellowship cohort opened November 30, 2026. The virtual program is set to run from April 5 to June 8, 2027.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-02-cloudflare-says-post-quantum-cryptography-still-safe/
+Open case: due April 5 to June 8, 2027. We check every day.
 
-#Cloudflare #Anthropic
+Every line sourced: https://coldcasetech.com/posts/2026-12-02-massrobotics-physical-ai-fellowship-third-cohort/
+
+#MassRobotics #Robotics
 
 INSTAGRAM (post this caption with the image from the share kit):
-Cloudflare says post-quantum cryptography is still safe. It calls Anthropic's lattice research purely theoretical.
+Applications for the third Physical AI Fellowship cohort opened November 30, 2026. The virtual program is set to run from April 5 to June 8, 2027.
 
-Cloudflare states that Anthropic's lattice papers are purely theoretical and do not indicate a fundamental flaw in ML-KEM or ML-DSA.
+MassRobotics, with Amazon Web Services and NVIDIA Inception, opened applications for its Physical AI Fellowship, running April 5 to June 8, 2027.
+
+Open case: due April 5 to June 8, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #cloudflare #anthropic #quantumcomputing #technews #tech
+#coldcasetech #massrobotics #robotics #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: Cloudflare published its post-quantum cryptography statement on December 1, 2026, after Anthropic's November 30 papers.
-2. Clock: Cloudflare says 73 per cent of human traffic to Cloudflare is post-quantum encrypted as of the date of the post.
-3. Cloudflare says today's quantum computers have of the order of thousands of quantum bits. What would change that assessment?
+1. MassRobotics, Amazon Web Services and NVIDIA Inception opened applications for the third Physical AI Fellowship cohort on November 30, 2026.
+2. The virtual program is scheduled to run from April 5 to June 8, 2027, and applications stay open through January 29, 2027.
+3. Fellows are eligible for up to $200,000 in Amazon Web Services credits. Which startups will be selected for the cohort?
