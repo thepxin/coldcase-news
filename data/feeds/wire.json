@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-02T17:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
-   "url": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland"
-  },
-  {
-   "date": "2026-12-02T15:05:40Z",
-   "outlet": "9to5Mac",
-   "title": "iOS 27.3 adds four new ways to customize your iPhone",
-   "url": "https://9to5mac.com/2026/12/02/ios-27-3-adds-four-new-ways-to-customize-your-iphone/"
-  },
-  {
-   "date": "2026-12-02T14:59:13Z",
-   "outlet": "Electrek",
-   "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
-   "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"
-  },
-  {
-   "date": "2026-12-02T14:55:45Z",
-   "outlet": "9to5Mac",
-   "title": "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability",
-   "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
-  },
-  {
-   "date": "2026-12-02T14:50:26Z",
-   "outlet": "TechCrunch",
-   "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
-   "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
-  },
-  {
-   "date": "2026-12-02T14:45:08Z",
-   "outlet": "Wired",
-   "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
-   "url": "https://www.wired.com/story/frances-last-orcas-are-still-waiting-to-be-rescued/"
-  },
-  {
-   "date": "2026-12-02T14:43:46Z",
-   "outlet": "Tom's Hardware",
-   "title": "Vibe-coded AI project brings native Corsair iCUE Link RGB support to Fan Control",
-   "url": "https://www.tomshardware.com/pc-components/case-fans/vibe-coded-ai-project-brings-native-corsair-icue-link-rgb-support-to-fan-control-no-background-apps-required-unifies-corsair-cooling-and-rgb-management"
-  },
-  {
-   "date": "2026-12-02T14:40:00Z",
+   "date": "2026-12-02T18:15:14Z",
    "outlet": "9to5Google",
-   "title": "Spotify Wrapped 2026 rolls out with your ‘Audio Twin,’ more – here’s how to access it [Gallery]",
-   "url": "https://9to5google.com/2026/12/02/spotify-wrapped-2026/"
+   "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+   "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+  },
+  {
+   "date": "2026-12-02T18:00:51Z",
+   "outlet": "Meta",
+   "title": "Build Your Facebook Dating Profile With Instagram",
+   "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"
+  },
+  {
+   "date": "2026-12-02T18:00:05Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "How one ghost sketch became Waltz and Jam, coming to PS5 on December 3",
+   "url": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/"
+  },
+  {
+   "date": "2026-12-02T18:00:00Z",
+   "outlet": "The Verge",
+   "title": "Want to do your own peptide research? There’s a data problem",
+   "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap"
+  },
+  {
+   "date": "2026-12-02T18:00:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Indie Selects for December 2026: Unwrap Six Fresh Adventures (and More!)",
+   "url": "https://news.xbox.com/en-us/2026/12/02/indie-selects-december/"
+  },
+  {
+   "date": "2026-12-02T17:55:37Z",
+   "outlet": "NASA",
+   "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+   "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
+  },
+  {
+   "date": "2026-12-02T17:55:00Z",
+   "outlet": "9to5Google",
+   "title": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet",
+   "url": "https://9to5google.com/2026/12/02/android-tap-to-share-list/"
+  },
+  {
+   "date": "2026-12-02T17:52:13Z",
+   "outlet": "Wired",
+   "title": "They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway",
+   "url": "https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-02T15:17:50Z"
+ "updated": "2026-12-02T18:17:55Z"
 }
