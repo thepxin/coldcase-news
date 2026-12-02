@@ -1,13 +1,16 @@
 {{- /* Side columns ("The Record"). Left, the Ledger: our own numbers, scoreboard, due dates, latest verdicts, fields, email.
-       Right, Market & Wire: price check, the wire, markets, gear. Panels without data hide themselves; the always-on
+       Right, Market & Wire: price check, the wire, markets, gear ("right-safe": no shopping boxes, for risky stories). Panels without data hide themselves; the always-on
        panels (ledger, fields, email, wire, markets) keep both columns full. Pass "left" or "right". */ -}}
 {{- $side := . -}}
 {{- $html := "" -}}
 {{- if eq $side "left" -}}
   {{- $html = print (partial "rail/ledger.html" .) (partial "rail/scoreboard.html" .) (partial "rail/due_soon.html" .) (partial "rail/latest_verdicts.html" .) (partial "rail/fields.html" .) (partial "rail/email.html" .) -}}
+{{- else if eq $side "right-safe" -}}
+  {{- /* risky stories (affiliate/risky.html): the same right column without Price check and Gear (ground rule 2) */ -}}
+  {{- $html = print (partial "rail/wire.html" .) (partial "rail/crypto.html" .) -}}
 {{- else -}}
   {{- $html = print (partial "rail/price_check.html" "all") (partial "rail/wire.html" .) (partial "rail/crypto.html" .) (partial "rail/gear_today.html" .) -}}
 {{- end -}}
 {{- if trim $html " \n" -}}
-<aside class="cct-rail cct-rail--{{ $side }}" aria-label="{{ if eq $side "left" }}The ledger: our numbers, verdicts and fields{{ else }}Price check, wire and markets{{ end }}"><div class="cct-rail-in">{{ $html | safeHTML }}</div></aside>
+<aside class="cct-rail cct-rail--{{ cond (eq $side "left") "left" "right" }}" aria-label="{{ if eq $side "left" }}The ledger: our numbers, verdicts and fields{{ else }}Price check, wire and markets{{ end }}"><div class="cct-rail-in">{{ $html | safeHTML }}</div></aside>
 {{- end -}}
