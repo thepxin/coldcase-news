@@ -146,6 +146,13 @@
   "published": "2026-12-02T08:48:50Z",
   "status": "published"
  },
+ "published/2026-12-02-Microsoft_Sentinel.md": {
+  "article": "content/posts/2026-12-02-microsoft-sentinel-defender-opt-in-delayed.md",
+  "first_seen": "2026-11-30T14:41:49Z",
+  "hash": "1372aed2ca26f34d",
+  "published": "2026-12-02T12:44:44Z",
+  "status": "published"
+ },
  "published/2026-12-02-NASA_lunar.md": {
   "article": "content/posts/2026-12-02-space-agency-seeks-lunar-reactor-partners.md",
   "first_seen": "2026-11-28T02:41:48Z",
@@ -157,10 +164,14 @@
   "first_seen": "2026-12-02T11:41:54Z"
  },
  "ready/Cygnus_XL.md": {
-  "first_seen": "2026-11-30T14:41:49Z"
- },
- "ready/Microsoft_Sentinel.md": {
-  "first_seen": "2026-11-30T14:41:49Z"
+  "checked": "2026-12-02T12:39:52Z",
+  "first_seen": "2026-11-30T14:41:49Z",
+  "hash": "7f0a67f2b843752d",
+  "reasons": [
+   "Open case due date 2026-12-01 is not in the future."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/Morgan_Stanley.md": {
   "first_seen": "2026-12-02T11:41:54Z"

@@ -1,28 +1,32 @@
 ================================================================
-National Aeronautics and Space Administration targets 2030 nuclear reactor for the Moon
+Microsoft Sentinel opt-in to Defender arrives November 17, not the promised November 15
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (187/280):
-The space agency is seeking partners for a 20 kilowatt lunar reactor, with a launch-ready system targeted by 2030.
+X (235/280):
+Microsoft Sentinel opt-in to Integrated Security Operations Center in Defender starts November 17, not the promised November 15.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-02-space-agency-seeks-lunar-reactor-partners/
+Verdict: Partially Delivered.
 
-#Moon #NationalAeronautics
+Every line sourced: https://coldcasetech.com/posts/2026-12-02-microsoft-sentinel-defender-opt-in-delayed/
+
+#Microsoft #MicrosoftSentinel
 
 INSTAGRAM (post this caption with the image from the share kit):
-The space agency is seeking partners for a 20 kilowatt lunar reactor, with a launch-ready system targeted by 2030.
+Microsoft Sentinel opt-in to Integrated Security Operations Center in Defender starts November 17, not the promised November 15.
 
-The National Aeronautics and Space Administration seeks partners to develop and test Lunar Reactor-1, a fission power system for the Moon.
+Microsoft opened Integrated Security Operations Center to eligible Microsoft Sentinel customers from November 17, 2026, after promising November 15.
+
+Verdict: Partially Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #moon #nationalaeronautics #space #technews #tech
+#coldcasetech #microsoft #microsoftsentinel #defender #bigtech #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: the National Aeronautics and Space Administration announced on November 23, 2026 that it is seeking industry partners for Lunar Reactor-1, a small fission power system for the Moon.
-2. The clock: proposals are due by December 21, and the agency aims to have a launch-ready system by 2030.
-3. The reactor would generate 20 kilowatts of electricity. Will the launch-ready system arrive by 2030?
+1. Receipt: in September, Microsoft said existing Microsoft Sentinel customers could move to Integrated Security Operations Center starting November 15, 2026.
+2. The clock: Microsoft's November update gives November 17, 2026 as the start of opt-in, moving the date from November 15.
+3. Microsoft says opting in is optional and customers can keep using Microsoft Sentinel as they do today. Will your team opt in?
