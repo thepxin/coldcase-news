@@ -783,8 +783,12 @@
   "telegram": "120"
  },
  "2026-12-02-cloudflare-says-post-quantum-cryptography-still-safe": {
-  "at": "2026-12-02T14:53:26Z",
+  "at": "2026-12-02T22:02:45Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3ozawpv4k2v",
+  "facebook": "3026376871046499",
+  "facebook_reel": "3026376871046499",
+  "instagram": "18423330421081732",
+  "instagram_reel": "18423330421081732",
   "telegram": "125",
   "youtube_reel": "https://youtu.be/XrDUQc0vHdI"
  },
@@ -823,8 +827,8 @@
   "youtube_reel": "https://youtu.be/xZbjfxZ8_vE"
  },
  "_last_post": {
-  "facebook": "2026-12-02T18:14:53Z",
-  "instagram": "2026-12-02T18:14:38Z"
+  "facebook": "2026-12-02T22:02:45Z",
+  "instagram": "2026-12-02T22:02:27Z"
  },
  "_reel_count": {
   "2026-12-02": 5
