@@ -2,6 +2,7 @@ name: Promote on Bluesky, Telegram, Facebook, Instagram and YouTube
 
 # Shares each new article on Bluesky (post + link card), in the Telegram channel (photo + "Read the full story"
 # button), on the Facebook Page (link post) and on Instagram (4:5 image + caption), using only fact-checked text. Runs right after the daily article run, and every 4 hours as a backup.
+# Every article with a video also goes out as a Reel (Instagram, Facebook) and a Short (YouTube), spaced out run by run.
 # Each platform stays off until its secrets exist. Nothing is posted twice (data/promoted.json).
 on:
   workflow_run:
@@ -28,7 +29,7 @@ concurrency:
 jobs:
   promote:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45   # a run can wait for the site, then upload up to 3 videos
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5

@@ -79,13 +79,15 @@ jobs:
       - name: Make a Reel for each new article
         # "The Verdict" (scripts/reel.py): a 15-25 second vertical video per new article: the headline, its
         # fact-checked Reel lines and the verdict stamp, over an original score made from scratch (no AI voice).
-        # The posting job sends ONE of them a day. A bonus only: if this fails, the article still publishes.
+        # The posting job sends every one of them out, spaced through the day. A bonus only: if this fails, the article
+        # still publishes.
         continue-on-error: true
         timeout-minutes: 15
         run: |
           FILES=$(python -c "import json;v=json.load(open('run_result.json')).get('tech',[]);print(' '.join(v if isinstance(v,list) else [v]))" 2>/dev/null || true)
-          # also any article of the last 2 days whose video is missing (e.g. an earlier Reel step failed)
-          MISSING=$(python -c "import glob,os,re,datetime as d;t=d.date.today();print(' '.join(f for f in glob.glob('content/posts/*.md') if re.match(r'\d{4}-\d{2}-\d{2}',os.path.basename(f)) and (t-d.date.fromisoformat(os.path.basename(f)[:10])).days<=2 and not os.path.exists('static/reels/'+os.path.basename(f)[:-3]+'.mp4')))" 2>/dev/null || true)
+          # also any article of the last 2 days whose video is missing (e.g. an earlier Reel step failed) or still has the
+          # old music (reel.py remakes it unless it is already posted)
+          MISSING=$(python -c "import glob,os,re,datetime as d;t=d.date.today();v=lambda f:'static/reels/'+os.path.basename(f)[:-3]+'.mp4';print(' '.join(f for f in glob.glob('content/posts/*.md') if re.match(r'\d{4}-\d{2}-\d{2}',os.path.basename(f)) and (t-d.date.fromisoformat(os.path.basename(f)[:10])).days<=2 and (not os.path.exists(v(f)) or b'coldcase-score-2' not in open(v(f),'rb').read())))" 2>/dev/null || true)
           if [ -z "$FILES$MISSING" ]; then echo "No new articles and no missing videos, so no Reels."; exit 0; fi
           command -v ffmpeg >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q ffmpeg; }
           pip install -q soundfile fonttools brotli pillow numpy
