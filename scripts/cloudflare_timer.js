@@ -11,7 +11,7 @@ const REPO = "thepxin/coldcase-news";
 
 // Times are UTC (India is UTC + 5:30). Keep them the same as the cron lines in the workflow files.
 const JOBS = [
-  { name: "daily article (08:11, 14:11 and 20:11 IST)", hours: [2, 8, 14], minute: 41,
+  { name: "daily article (08:11, 11:11, 14:11, 17:11 and 20:11 IST)", hours: [2, 5, 8, 11, 14], minute: 41,
     workflow: "daily_news.yml", inputs: { desk: "auto", run_kind: "slot" } },
   { name: "catch-up run (23:17 IST)", hours: [17], minute: 47,
     workflow: "daily_news.yml", inputs: { desk: "auto", run_kind: "catchup" } },

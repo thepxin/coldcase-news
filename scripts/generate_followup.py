@@ -1937,14 +1937,15 @@ def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None,
 
 TRENDING_NOW = {}   # {word: weight} from trends.Hot, set when a desk run starts
 MAX_DUE_CHECKS = int(os.environ.get("MAX_DUE_CHECKS", "6"))   # past-due cases given the deeper check per run
-ARTICLES_PER_DAY = int(os.environ.get("ARTICLES_PER_DAY", "3"))
+ARTICLES_PER_DAY = int(os.environ.get("ARTICLES_PER_DAY", "5"))   # up to 5 of the editor's articles a day (only if drafts wait)
 # New AI-written articles (the tech desk and case updates) are paused since the 1 Dec 2026 search review: Google
 # was holding back the whole site. Only the editor's articles are published. AI_ARTICLES=on turns them back on.
 AI_ARTICLES_PAUSED = os.environ.get("AI_ARTICLES", "off").strip().lower() != "on"
-# One article per slot, spread over the day (UTC; the workflow's cron times must match):
-#   02:41 UTC = 08:11 IST (morning), 08:41 UTC = 14:11 IST (afternoon), 14:41 UTC = 20:11 IST (night).
-# The 17:47 UTC (23:17 IST) catch-up run publishes whatever an earlier slot could not.
-SLOTS_UTC = [(2, 41), (8, 41), (14, 41)]
+# One article per slot, spread over the day (UTC; the workflow's cron times and scripts/cloudflare_timer.js must match):
+#   02:41 UTC = 08:11 IST, 05:41 UTC = 11:11 IST, 08:41 UTC = 14:11 IST, 11:41 UTC = 17:11 IST, 14:41 UTC = 20:11 IST.
+# The 17:47 UTC (23:17 IST) catch-up run publishes whatever an earlier slot could not. A slot with no waiting draft
+# publishes nothing (new AI-written articles are paused), so 5 is a ceiling, not a quota.
+SLOTS_UTC = [(2, 41), (5, 41), (8, 41), (11, 41), (14, 41)]
 PER_ARTICLE_CALLS = 8   # Claude requests one article may use (write, check, re-check, retries)
 
 
