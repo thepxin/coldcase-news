@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-03T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+   "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look"
+  },
+  {
+   "date": "2026-12-03T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art TVs",
+   "url": "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs"
+  },
+  {
+   "date": "2026-12-03T01:44:59Z",
+   "outlet": "TechCrunch",
+   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+   "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+  },
+  {
+   "date": "2026-12-03T00:54:35Z",
+   "outlet": "Ars Technica",
+   "title": "Here's what we know about China's recent test of a space weapon",
+   "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
+  },
+  {
    "date": "2026-12-03T00:00:00Z",
    "outlet": "Wired",
    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -23,32 +47,8 @@
    "outlet": "9to5Mac",
    "title": "Proton Mail expands encrypted email content search to iOS",
    "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/"
-  },
-  {
-   "date": "2026-12-02T23:15:23Z",
-   "outlet": "9to5Google",
-   "title": "Google explains how its gradient redesign is focused on ‘energy’",
-   "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/"
-  },
-  {
-   "date": "2026-12-02T23:04:30Z",
-   "outlet": "The Verge",
-   "title": "The iPhone Duo might have more hinge issues",
-   "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
-  },
-  {
-   "date": "2026-12-02T22:44:41Z",
-   "outlet": "TechCrunch",
-   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"
-  },
-  {
-   "date": "2026-12-02T22:38:45Z",
-   "outlet": "Electrek",
-   "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
-   "url": "https://electrek.co/2026/12/02/hyundais-next-santa-fe-2027-600-mile-range-erev/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-03T00:17:48Z"
+ "updated": "2026-12-03T02:04:46Z"
 }
