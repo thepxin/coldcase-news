@@ -181,6 +181,13 @@
   "published": "2026-12-03T02:45:11Z",
   "status": "published"
  },
+ "published/2026-12-03-nvidia_israel.md": {
+  "article": "content/posts/2026-12-03-nvidia-israel-ai-factories-buildout-partners.md",
+  "first_seen": "2026-12-01T14:41:51Z",
+  "hash": "74e899f7f2137250",
+  "published": "2026-12-03T05:45:39Z",
+  "status": "published"
+ },
  "ready/BridgeRNA.md": {
   "first_seen": "2026-12-02T11:41:54Z"
  },
@@ -212,9 +219,6 @@
  },
  "ready/glamsterdam.md": {
   "first_seen": "2026-12-02T11:41:54Z"
- },
- "ready/nvidia_israel.md": {
-  "first_seen": "2026-12-01T14:41:51Z"
  },
  "ready/nvidia_kyber.md": {
   "first_seen": "2026-12-02T11:41:54Z"

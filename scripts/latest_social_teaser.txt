@@ -1,26 +1,26 @@
 ================================================================
-NVIDIA expands its national security and export control compliance programs
+NVIDIA and partners to deploy more than 200,000 graphics processors in Israel through 2030
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (218/280):
-NVIDIA expands its national security and export control compliance programs, requiring Fleet Intelligence for Neocloud providers outside the United States.
+X (196/280):
+NVIDIA and partners will deploy more than 200,000 graphics processors across artificial intelligence factories in Israel through 2030.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-03-nvidia-expands-national-security-export-compliance-prog/
+Every line sourced: https://coldcasetech.com/posts/2026-12-03-nvidia-israel-ai-factories-buildout-partners/
 
-#NVIDIA #Privacy
+#NVIDIA #Israel
 
 INSTAGRAM (post this caption with the image from the share kit):
-NVIDIA expands its national security and export control compliance programs, requiring Fleet Intelligence for Neocloud providers outside the United States.
+NVIDIA and partners will deploy more than 200,000 graphics processors across artificial intelligence factories in Israel through 2030.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nvidia #privacy #technews #tech
+#coldcasetech #nvidia #israel #ai #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. NVIDIA announced on November 30, 2026, an expansion of its national security and export control compliance programs.
-2. The company stated that it is implementing the new remote access rules of the United States Department of Commerce worldwide.
-3. Fleet Intelligence covers over 100,000 data center graphics processors in the field, and the company says that number is growing. Will the figure keep rising?
+1. Receipt: NVIDIA announced on November 30, 2026 an artificial intelligence infrastructure buildout in Israel with Crusoe, Highrise AI, Nebius and SDS AI.
+2. Timeline: the factories come online in phases through 2030, and SDS AI expects its total of 100,000 graphics processors online by 2029.
+3. Nebius has more than 200 megawatts of contracted capacity in Israel. Which fields will the new capacity reach first?
