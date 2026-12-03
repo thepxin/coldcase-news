@@ -837,12 +837,22 @@
   "telegram": "127",
   "youtube_reel": "https://youtu.be/k1_XW7-amj8"
  },
+ "2026-12-03-nvidia-israel-ai-factories-buildout-partners": {
+  "at": "2026-12-03T05:49:57Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3qlcgcco52k",
+  "facebook": "1193739453227775",
+  "facebook_reel": "1193739453227775",
+  "instagram": "17900195595418091",
+  "instagram_reel": "17900195595418091",
+  "telegram": "128",
+  "youtube_reel": "https://youtu.be/UuhMKrG6AYY"
+ },
  "_last_post": {
-  "facebook": "2026-12-03T01:06:31Z",
-  "instagram": "2026-12-03T01:06:16Z"
+  "facebook": "2026-12-03T05:49:56Z",
+  "instagram": "2026-12-03T05:49:42Z"
  },
  "_reel_count": {
-  "2026-12-03": 2
+  "2026-12-03": 3
  },
  "_reels": {
   "2026-12-02": {
