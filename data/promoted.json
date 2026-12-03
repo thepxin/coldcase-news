@@ -776,11 +776,12 @@
   "youtube": "https://youtu.be/lSea-nHbL-8"
  },
  "2026-12-01-nvidia-halts-server-shipments-southeast-asia": {
-  "at": "2026-12-01T08:54:40Z",
+  "at": "2026-12-03T01:06:33Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3lupzv5go2i",
   "facebook": "1489437024244341_122113656495546323",
   "instagram": "17996841447113974",
-  "telegram": "120"
+  "telegram": "120",
+  "youtube_reel": "https://youtu.be/ka-cb19leCA"
  },
  "2026-12-02-cloudflare-says-post-quantum-cryptography-still-safe": {
   "at": "2026-12-02T22:02:45Z",
@@ -821,17 +822,21 @@
   "youtube_reel": "https://youtu.be/pdzpg_6HDV4"
  },
  "2026-12-02-space-agency-seeks-lunar-reactor-partners": {
-  "at": "2026-12-02T11:52:01Z",
+  "at": "2026-12-03T01:06:31Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3op4mzffe2r",
+  "facebook": "1465947225044274",
+  "facebook_reel": "1465947225044274",
+  "instagram": "17914954467657479",
+  "instagram_reel": "17914954467657479",
   "telegram": "123",
   "youtube_reel": "https://youtu.be/xZbjfxZ8_vE"
  },
  "_last_post": {
-  "facebook": "2026-12-02T22:02:45Z",
-  "instagram": "2026-12-02T22:02:27Z"
+  "facebook": "2026-12-03T01:06:31Z",
+  "instagram": "2026-12-03T01:06:16Z"
  },
  "_reel_count": {
-  "2026-12-02": 5
+  "2026-12-03": 1
  },
  "_reels": {
   "2026-12-02": {
