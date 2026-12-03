@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "16 x Rassvet-3",
-   "net": "2026-12-02T21:00:00Z",
-   "pad": "Plesetsk Cosmodrome, Russia",
-   "precision": "Day",
-   "provider": "Roscosmos",
-   "rocket": "Soyuz 2.1b",
-   "status": "TBD"
-  },
-  {
    "mission": "CHORUS",
    "net": "2026-12-04T12:55:00Z",
    "pad": "Cape Canaveral SFS, FL, USA",
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "TBC"
+  },
+  {
+   "mission": "USSF-xxx (\"TH-4\")",
+   "net": "2026-12-13T00:20:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "TBC"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-02T21:17:52Z"
+ "updated": "2026-12-03T00:17:48Z"
 }
