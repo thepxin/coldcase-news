@@ -13,6 +13,12 @@
    "url": "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs"
   },
   {
+   "date": "2026-12-03T02:27:25Z",
+   "outlet": "The Verge",
+   "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+   "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+  },
+  {
    "date": "2026-12-03T01:44:59Z",
    "outlet": "TechCrunch",
    "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
@@ -25,6 +31,12 @@
    "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/"
   },
   {
+   "date": "2026-12-03T00:35:26Z",
+   "outlet": "The Register",
+   "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
+  },
+  {
    "date": "2026-12-03T00:00:00Z",
    "outlet": "Wired",
    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -35,20 +47,8 @@
    "outlet": "Engadget",
    "title": "California is suing Kalshi for, you guessed it, running 'an illegal sports gambling platform'",
    "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/"
-  },
-  {
-   "date": "2026-12-02T23:27:44Z",
-   "outlet": "The Verge",
-   "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-   "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction"
-  },
-  {
-   "date": "2026-12-02T23:24:14Z",
-   "outlet": "9to5Mac",
-   "title": "Proton Mail expands encrypted email content search to iOS",
-   "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-03T02:04:46Z"
+ "updated": "2026-12-03T03:17:54Z"
 }
