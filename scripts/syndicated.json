@@ -748,5 +748,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/nvidia-and-partners-to-deploy-more-than-200000-graphics-processors-in-israel-through-2030-lli",
   "done": true
+ },
+ "content/posts/2026-12-03-openai-funds-aws-credits-for-customers.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/openai-funds-up-to-25-million-in-amazon-web-services-credits-expiring-march-31-2027-5eg2",
+  "done": true
  }
 }
