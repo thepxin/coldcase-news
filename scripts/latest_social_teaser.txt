@@ -1,26 +1,21 @@
 ================================================================
-NVIDIA and partners to deploy more than 200,000 graphics processors in Israel through 2030
+BridgeRNA model now publicly available from the National Aeronautics and Space Administration
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (196/280):
-NVIDIA and partners will deploy more than 200,000 graphics processors across artificial intelligence factories in Israel through 2030.
+X (229/280):
+BridgeRNA, an open-source model trained on biological data by the National Aeronautics and Space Administration, is publicly available on Hugging Face.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-03-nvidia-israel-ai-factories-buildout-partners/
+Every line sourced: https://coldcasetech.com/posts/2026-12-03-bridgerna-open-source-model-publicly-available/
 
-#NVIDIA #Israel
+#BridgeRNA #NationalAeronautics
 
 INSTAGRAM (post this caption with the image from the share kit):
-NVIDIA and partners will deploy more than 200,000 graphics processors across artificial intelligence factories in Israel through 2030.
+BridgeRNA, an open-source model trained on biological data by the National Aeronautics and Space Administration, is publicly available on Hugging Face.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nvidia #israel #ai #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: NVIDIA announced on November 30, 2026 an artificial intelligence infrastructure buildout in Israel with Crusoe, Highrise AI, Nebius and SDS AI.
-2. Timeline: the factories come online in phases through 2030, and SDS AI expects its total of 100,000 graphics processors online by 2029.
-3. Nebius has more than 200 megawatts of contracted capacity in Israel. Which fields will the new capacity reach first?
+#coldcasetech #bridgerna #nationalaeronautics #spaceadministration #ai #technews #tech
