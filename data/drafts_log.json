@@ -181,6 +181,13 @@
   "published": "2026-12-03T08:46:44Z",
   "status": "published"
  },
+ "published/2026-12-03-Morgan_Stanley.md": {
+  "article": "content/posts/2026-12-03-morgan-stanley-swap-dealers-settle-reporting-charges.md",
+  "first_seen": "2026-12-02T11:41:54Z",
+  "hash": "d6cf63266293328d",
+  "published": "2026-12-03T11:45:42Z",
+  "status": "published"
+ },
  "published/2026-12-03-nvidia_expansion.md": {
   "article": "content/posts/2026-12-03-nvidia-expands-national-security-export-compliance-prog.md",
   "first_seen": "2026-12-01T14:41:51Z",
@@ -204,9 +211,6 @@
   ],
   "rules": 7,
   "status": "held"
- },
- "ready/Morgan_Stanley.md": {
-  "first_seen": "2026-12-02T11:41:54Z"
  },
  "ready/OpenAI_Aws.md": {
   "first_seen": "2026-12-02T11:41:54Z"
