@@ -842,8 +842,12 @@
   "youtube_reel": "https://youtu.be/esP_xt_rW3k"
  },
  "2026-12-03-morgan-stanley-swap-dealers-settle-reporting-charges": {
-  "at": "2026-12-03T11:48:58Z",
+  "at": "2026-12-03T13:53:10Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3r7g35frj2x",
+  "facebook": "1684244079780777",
+  "facebook_reel": "1684244079780777",
+  "instagram": "17918416413551219",
+  "instagram_reel": "17918416413551219",
   "telegram": "130",
   "youtube_reel": "https://youtu.be/UjDrPmiNycc"
  },
@@ -864,8 +868,8 @@
   "youtube_reel": "https://youtu.be/UuhMKrG6AYY"
  },
  "_last_post": {
-  "facebook": "2026-12-03T10:37:52Z",
-  "instagram": "2026-12-03T08:50:32Z"
+  "facebook": "2026-12-03T13:53:10Z",
+  "instagram": "2026-12-03T13:52:58Z"
  },
  "_reel_count": {
   "2026-12-03": 5
