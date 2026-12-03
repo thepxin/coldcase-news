@@ -20,12 +20,12 @@
   },
   {
    "mission": "OneWeb 21",
-   "net": "2026-12-06T15:44:00Z",
+   "net": "2026-12-06T15:54:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
-   "status": "TBC"
+   "status": "Go"
   },
   {
    "mission": "SatNet LEO Group",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-03T18:17:57Z"
+ "updated": "2026-12-03T21:17:49Z"
 }
