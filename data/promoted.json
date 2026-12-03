@@ -831,6 +831,14 @@
   "telegram": "123",
   "youtube_reel": "https://youtu.be/xZbjfxZ8_vE"
  },
+ "2026-12-03-bridgerna-open-source-model-publicly-available": {
+  "at": "2026-12-03T08:50:34Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3qvfuzijf2a",
+  "instagram": "17980084721942728",
+  "instagram_reel": "17980084721942728",
+  "telegram": "129",
+  "youtube_reel": "https://youtu.be/esP_xt_rW3k"
+ },
  "2026-12-03-nvidia-expands-national-security-export-compliance-prog": {
   "at": "2026-12-03T02:48:29Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3qb7lt5fy2i",
@@ -849,10 +857,10 @@
  },
  "_last_post": {
   "facebook": "2026-12-03T05:49:56Z",
-  "instagram": "2026-12-03T05:49:42Z"
+  "instagram": "2026-12-03T08:50:32Z"
  },
  "_reel_count": {
-  "2026-12-03": 3
+  "2026-12-03": 4
  },
  "_reels": {
   "2026-12-02": {
