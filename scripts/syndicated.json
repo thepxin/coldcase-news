@@ -733,5 +733,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/nvidia-expands-its-national-security-and-export-control-compliance-programs-448h",
   "done": true
+ },
+ "content/posts/2026-12-03-nvidia-israel-ai-factories-buildout-partners.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/nvidia-and-partners-to-deploy-more-than-200000-graphics-processors-in-israel-through-2030-lli",
+  "done": true
  }
 }
