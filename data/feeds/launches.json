@@ -38,12 +38,12 @@
   },
   {
    "mission": "NROL-53",
-   "net": "2026-12-10T13:50:00Z",
+   "net": "2026-12-10T14:01:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
-   "status": "TBC"
+   "status": "Go"
   },
   {
    "mission": "USSF-xxx (\"TH-4\")",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-03T00:17:48Z"
+ "updated": "2026-12-03T18:17:57Z"
 }

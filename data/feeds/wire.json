@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-03T15:17:42Z",
-   "outlet": "TechCrunch",
-   "title": "Dew’s new web browser is an Arc alternative featuring AI agents",
-   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+   "date": "2026-12-03T18:00:00Z",
+   "outlet": "NASA",
+   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
   },
   {
-   "date": "2026-12-03T15:16:24Z",
+   "date": "2026-12-03T18:00:00Z",
+   "outlet": "Google",
+   "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  },
+  {
+   "date": "2026-12-03T18:00:00Z",
    "outlet": "The Verge",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
   },
   {
-   "date": "2026-12-03T15:07:41Z",
-   "outlet": "9to5Mac",
-   "title": "Apple announces The Morning Show season 5 release date",
-   "url": "https://9to5mac.com/2026/12/03/apple-announces-the-morning-show-season-5-release-date/"
+   "date": "2026-12-03T17:53:29Z",
+   "outlet": "Engadget",
+   "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+   "url": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/"
   },
   {
-   "date": "2026-12-03T15:06:57Z",
-   "outlet": "Tom's Hardware",
-   "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
-   "url": "https://www.tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead"
+   "date": "2026-12-03T17:51:27Z",
+   "outlet": "Electrek",
+   "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+   "url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup/"
   },
   {
-   "date": "2026-12-03T15:00:49Z",
-   "outlet": "9to5Mac",
-   "title": "M7 chip release date: Here’s the rumored timing and first products",
-   "url": "https://9to5mac.com/2026/12/03/m7-chip-release-date-heres-the-rumored-timing-and-first-products/"
+   "date": "2026-12-03T17:45:00Z",
+   "outlet": "9to5Google",
+   "title": "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike",
+   "url": "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/"
   },
   {
-   "date": "2026-12-03T15:00:25Z",
-   "outlet": "Tom's Hardware",
-   "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
-   "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software"
+   "date": "2026-12-03T17:43:50Z",
+   "outlet": "NVIDIA",
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
   },
   {
-   "date": "2026-12-03T15:00:02Z",
-   "outlet": "Ars Technica",
-   "title": "Ford issues massive recall after exhaust leaks kill two",
-   "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/"
-  },
-  {
-   "date": "2026-12-03T15:00:00Z",
-   "outlet": "The Verge",
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+   "date": "2026-12-03T17:43:34Z",
+   "outlet": "Wired",
+   "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
+   "url": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-03T15:17:51Z"
+ "updated": "2026-12-03T18:17:56Z"
 }
