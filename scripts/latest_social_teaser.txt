@@ -1,21 +1,21 @@
 ================================================================
-NVIDIA announces Kyber Galaxy, codesigned with SpaceX for orbital data centers
+Amazon, Apple, Google and Microsoft issue joint statement on post-quantum cryptography
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (190/280):
-NVIDIA announced Kyber Galaxy, orbital data center infrastructure codesigned with SpaceX and powered by Vera Rubin NVL72 systems.
+X (209/280):
+Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle back United States guidance on moving to post-quantum cryptography.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-04-nvidia-kyber-galaxy-space-computing/
+Every line sourced: https://coldcasetech.com/posts/2026-12-04-joint-statement-post-quantum-cryptography-migration/
 
-#NVIDIA #Kyber
+#Amazon #Apple
 
 INSTAGRAM (post this caption with the image from the share kit):
-NVIDIA announced Kyber Galaxy, orbital data center infrastructure codesigned with SpaceX and powered by Vera Rubin NVL72 systems.
+Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle back United States guidance on moving to post-quantum cryptography.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nvidia #kyber #galaxy #spacex #space #technews #tech
+#coldcasetech #amazon #apple #google #microsoft #quantumcomputing #technews #tech
