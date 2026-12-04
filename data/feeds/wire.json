@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-04T00:14:12Z",
+   "date": "2026-12-04T02:33:01Z",
+   "outlet": "The Register",
+   "title": "Chinese open-weight models now about six months behind the leaders",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471"
+  },
+  {
+   "date": "2026-12-04T02:00:22Z",
+   "outlet": "9to5Mac",
+   "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
+   "url": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/"
+  },
+  {
+   "date": "2026-12-04T01:34:48Z",
+   "outlet": "9to5Mac",
+   "title": "WhatsApp will make it harder for strangers to contact you by username",
+   "url": "https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/"
+  },
+  {
+   "date": "2026-12-04T00:41:14Z",
+   "outlet": "Electrek",
+   "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+   "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/"
+  },
+  {
+   "date": "2026-12-04T00:38:56Z",
    "outlet": "TechCrunch",
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+  },
+  {
+   "date": "2026-12-04T00:35:52Z",
+   "outlet": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+  },
+  {
+   "date": "2026-12-04T00:15:44Z",
+   "outlet": "The Register",
+   "title": "Australian university and ad agency create a font AI can’t read",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475"
   },
   {
    "date": "2026-12-04T00:06:25Z",
    "outlet": "The Verge",
    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
    "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
-  },
-  {
-   "date": "2026-12-03T23:54:54Z",
-   "outlet": "Engadget",
-   "title": "Sony will now let you pre-order a refurbished PlayStation 5",
-   "url": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/"
-  },
-  {
-   "date": "2026-12-03T23:53:06Z",
-   "outlet": "NVIDIA",
-   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/"
-  },
-  {
-   "date": "2026-12-03T23:49:46Z",
-   "outlet": "TechCrunch",
-   "title": "Inference startup Baseten raises $3B at $30B valuation",
-   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
-  },
-  {
-   "date": "2026-12-03T23:41:53Z",
-   "outlet": "NVIDIA",
-   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-   "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
-  },
-  {
-   "date": "2026-12-03T23:29:10Z",
-   "outlet": "Electrek",
-   "title": "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
-   "url": "https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/"
-  },
-  {
-   "date": "2026-12-03T23:15:00Z",
-   "outlet": "The Verge",
-   "title": "Silicon Valley, is this your king?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
   }
  ],
  "status": "ok",
- "updated": "2026-12-04T00:17:54Z"
+ "updated": "2026-12-04T03:17:49Z"
 }
