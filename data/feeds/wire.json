@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-04T09:00:00Z",
-   "outlet": "The Register",
-   "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
-   "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386"
-  },
-  {
-   "date": "2026-12-04T08:50:43Z",
-   "outlet": "TechCrunch",
-   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-   "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
-  },
-  {
-   "date": "2026-12-04T08:45:00Z",
-   "outlet": "The Register",
-   "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
-   "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
-  },
-  {
-   "date": "2026-12-04T06:48:07Z",
+   "date": "2026-12-04T12:17:26Z",
    "outlet": "CoinDesk",
-   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold"
+   "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data"
   },
   {
-   "date": "2026-12-04T06:05:43Z",
-   "outlet": "CoinDesk",
-   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
-   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
+   "date": "2026-12-04T12:16:54Z",
+   "outlet": "9to5Mac",
+   "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
+   "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/"
   },
   {
-   "date": "2026-12-04T06:00:00Z",
+   "date": "2026-12-04T12:10:12Z",
+   "outlet": "Tom's Hardware",
+   "title": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more"
+  },
+  {
+   "date": "2026-12-04T12:00:10Z",
+   "outlet": "Ars Technica",
+   "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+   "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
+  },
+  {
+   "date": "2026-12-04T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always win",
+   "url": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call"
+  },
+  {
+   "date": "2026-12-04T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "Reframing reality",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+  },
+  {
+   "date": "2026-12-04T12:00:00Z",
    "outlet": "Wired",
-   "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
-   "url": "https://www.wired.com/story/verizon-promo-code/"
+   "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+   "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/"
   },
   {
-   "date": "2026-12-04T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
-  },
-  {
-   "date": "2026-12-04T05:01:00Z",
-   "outlet": "NASA",
-   "title": "Major Storm Soaks Southern California",
-   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+   "date": "2026-12-04T11:55:07Z",
+   "outlet": "CoinDesk",
+   "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
   }
  ],
  "status": "ok",
- "updated": "2026-12-04T09:18:12Z"
+ "updated": "2026-12-04T12:17:50Z"
 }
