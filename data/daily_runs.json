@@ -2,7 +2,9 @@
  "date": "2026-12-04",
  "jobs": {
   "updates": "done",
-  "tech": "published"
+  "tech": "published",
+  "duewatch": "done",
+  "backlog": "done"
  },
  "ai_day": "2026-12-04",
  "ai_calls": 6,
