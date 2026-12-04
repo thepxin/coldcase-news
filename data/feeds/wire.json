@@ -1,16 +1,34 @@
 {
  "items": [
   {
-   "date": "2026-12-04T06:05:43Z",
-   "outlet": "CoinDesk",
-   "title": "Could someone steal your bitcoin without your keys? The math behind the NSA warning",
-   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
+   "date": "2026-12-04T09:00:00Z",
+   "outlet": "The Register",
+   "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386"
   },
   {
-   "date": "2026-12-04T06:05:24Z",
+   "date": "2026-12-04T08:50:43Z",
+   "outlet": "TechCrunch",
+   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+   "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/"
+  },
+  {
+   "date": "2026-12-04T08:45:00Z",
    "outlet": "The Register",
-   "title": "Network operator RETN sues US government, alleging ban relies on <span class=\"font-weight-bold m-font-weight-bold\">REDACTED</span> and big m",
-   "url": "https://www.theregister.com/networks/2026/12/04/network-operator-retn-sues-us-government-alleging-ban-relies-on-redacted-and-big-mistakes/5314532"
+   "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+   "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
+  },
+  {
+   "date": "2026-12-04T06:48:07Z",
+   "outlet": "CoinDesk",
+   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold"
+  },
+  {
+   "date": "2026-12-04T06:05:43Z",
+   "outlet": "CoinDesk",
+   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning"
   },
   {
    "date": "2026-12-04T06:00:00Z",
@@ -29,26 +47,8 @@
    "outlet": "NASA",
    "title": "Major Storm Soaks Southern California",
    "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
-  },
-  {
-   "date": "2026-12-04T04:53:55Z",
-   "outlet": "CoinDesk",
-   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning"
-  },
-  {
-   "date": "2026-12-04T04:15:00Z",
-   "outlet": "9to5Google",
-   "title": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
-   "url": "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/"
-  },
-  {
-   "date": "2026-12-04T03:50:35Z",
-   "outlet": "The Register",
-   "title": "Nutanix goes low with its own not-a-cloud server virtualization offering",
-   "url": "https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521"
   }
  ],
  "status": "ok",
- "updated": "2026-12-04T06:17:55Z"
+ "updated": "2026-12-04T09:18:12Z"
 }
