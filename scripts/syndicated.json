@@ -758,5 +758,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/northrop-grummans-cygnus-xl-is-installed-at-the-space-station-on-december-1-7a2",
   "done": true
+ },
+ "content/posts/2026-12-04-nvidia-kyber-galaxy-space-computing.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/nvidia-announces-kyber-galaxy-codesigned-with-spacex-for-orbital-data-centers-4a4",
+  "done": true
  }
 }
