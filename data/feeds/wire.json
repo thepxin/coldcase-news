@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-04T21:12:07Z",
+   "date": "2026-12-04T22:22:13Z",
+   "outlet": "TechCrunch",
+   "title": "Yo is back to remind us of a time when the internet was fun",
+   "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+  },
+  {
+   "date": "2026-12-04T22:14:15Z",
    "outlet": "Ars Technica",
-   "title": "10 times Nvidia’s Jensen Huang looked dumb during Senate hearing",
-   "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+   "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+   "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
   },
   {
-   "date": "2026-12-04T21:10:39Z",
-   "outlet": "9to5Mac",
-   "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
-   "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/"
-  },
-  {
-   "date": "2026-12-04T21:02:42Z",
+   "date": "2026-12-04T22:07:35Z",
    "outlet": "TechCrunch",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
   },
   {
-   "date": "2026-12-04T21:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future"
-  },
-  {
-   "date": "2026-12-04T20:51:06Z",
-   "outlet": "TechCrunch",
-   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
-  },
-  {
-   "date": "2026-12-04T20:49:17Z",
-   "outlet": "Electrek",
-   "title": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
-   "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/"
-  },
-  {
-   "date": "2026-12-04T20:47:51Z",
+   "date": "2026-12-04T21:50:32Z",
    "outlet": "9to5Mac",
-   "title": "Grok Bot adding Apple Health integration in latest update",
-   "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/"
+   "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
+   "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/"
   },
   {
-   "date": "2026-12-04T20:44:46Z",
-   "outlet": "Tom's Hardware",
-   "title": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-   "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review"
+   "date": "2026-12-04T21:50:23Z",
+   "outlet": "The Register",
+   "title": "Attackers batter open source medical record system a day after bugs disclosed",
+   "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+  },
+  {
+   "date": "2026-12-04T21:50:00Z",
+   "outlet": "9to5Google",
+   "title": "How to install the Android 18 Beta on Google Pixel",
+   "url": "https://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel/"
+  },
+  {
+   "date": "2026-12-04T21:42:36Z",
+   "outlet": "The Verge",
+   "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+   "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
+  },
+  {
+   "date": "2026-12-04T21:40:00Z",
+   "outlet": "9to5Google",
+   "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
+   "url": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-04T21:17:49Z"
+ "updated": "2026-12-04T22:28:29Z"
 }
