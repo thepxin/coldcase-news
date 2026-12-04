@@ -216,6 +216,13 @@
   "published": "2026-12-04T02:55:12Z",
   "status": "published"
  },
+ "published/2026-12-04-nvidia_kyber.md": {
+  "article": "content/posts/2026-12-04-nvidia-kyber-galaxy-space-computing.md",
+  "first_seen": "2026-12-02T11:41:54Z",
+  "hash": "b469641a673bfdcf",
+  "published": "2026-12-04T05:57:14Z",
+  "status": "published"
+ },
  "ready/Apple_cryptography.md": {
   "first_seen": "2026-12-04T02:41:57Z"
  },
@@ -229,10 +236,14 @@
   "first_seen": "2026-12-04T02:41:57Z"
  },
  "ready/glamsterdam.md": {
-  "first_seen": "2026-12-02T11:41:54Z"
- },
- "ready/nvidia_kyber.md": {
-  "first_seen": "2026-12-02T11:41:54Z"
+  "checked": "2026-12-04T05:49:48Z",
+  "first_seen": "2026-12-02T11:41:54Z",
+  "hash": "91575f732d6cb6be",
+  "reasons": [
+   "Too much would change (5 lines reworded): \"Protocol Cluster\": the source names only the Ethereum Foundation, not a Protocol Cluster.."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/openai_dots.md": {
   "first_seen": "2026-12-04T02:41:57Z"
