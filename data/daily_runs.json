@@ -7,11 +7,12 @@
   "backlog": "done"
  },
  "ai_day": "2026-12-04",
- "ai_calls": 21,
+ "ai_calls": 23,
  "gemini_day": "2026-12-04",
  "gemini_calls": 0,
- "tech_published": 4,
+ "tech_published": 5,
  "tech_fields": [
+  "gaming",
   "quantum",
   "space"
  ]

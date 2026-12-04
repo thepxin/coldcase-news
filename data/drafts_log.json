@@ -230,12 +230,25 @@
   "published": "2026-12-04T11:48:56Z",
   "status": "published"
  },
+ "published/2026-12-04-State_decay.md": {
+  "article": "content/posts/2026-12-04-state-of-decay-3-early-access-launch.md",
+  "first_seen": "2026-12-04T02:41:57Z",
+  "hash": "e57a9dc4b6df98b4",
+  "published": "2026-12-04T14:45:21Z",
+  "status": "published"
+ },
  "published/2026-12-04-nvidia_kyber.md": {
   "article": "content/posts/2026-12-04-nvidia-kyber-galaxy-space-computing.md",
   "first_seen": "2026-12-02T11:41:54Z",
   "hash": "b469641a673bfdcf",
   "published": "2026-12-04T05:57:14Z",
   "status": "published"
+ },
+ "ready/Cloudflare.md": {
+  "first_seen": "2026-12-04T14:41:56Z"
+ },
+ "ready/DOJ_super.md": {
+  "first_seen": "2026-12-04T14:41:56Z"
  },
  "ready/Ford.md": {
   "checked": "2026-12-04T11:42:08Z",
@@ -247,8 +260,11 @@
   "rules": 7,
   "status": "held"
  },
- "ready/State_decay.md": {
-  "first_seen": "2026-12-04T02:41:57Z"
+ "ready/Lori.md": {
+  "first_seen": "2026-12-04T14:41:56Z"
+ },
+ "ready/europa.md": {
+  "first_seen": "2026-12-04T14:41:56Z"
  },
  "ready/glamsterdam.md": {
   "checked": "2026-12-04T05:49:48Z",
@@ -262,5 +278,8 @@
  },
  "ready/openai_dots.md": {
   "first_seen": "2026-12-04T02:41:57Z"
+ },
+ "ready/samsung.md": {
+  "first_seen": "2026-12-04T14:41:56Z"
  }
 }
