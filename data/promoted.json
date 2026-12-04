@@ -902,8 +902,10 @@
   "youtube_reel": "https://youtu.be/sDRiqwKBj58"
  },
  "2026-12-04-joint-statement-post-quantum-cryptography-migration": {
-  "at": "2026-12-04T08:53:16Z",
+  "at": "2026-12-04T22:13:43Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3tg2tddap2q",
+  "facebook": "1194122239719642",
+  "facebook_reel": "1194122239719642",
   "telegram": "134",
   "youtube_reel": "https://youtu.be/BYo9w34LnSQ"
  },
@@ -923,7 +925,7 @@
   "telegram": "136"
  },
  "_last_post": {
-  "facebook": "2026-12-04T17:24:28Z",
+  "facebook": "2026-12-04T22:13:43Z",
   "instagram": "2026-12-04T17:24:11Z"
  },
  "_reel_count": {
