@@ -1,25 +1,30 @@
 ================================================================
-OpenAI funds up to $25 million in Amazon Web Services credits, expiring March 31, 2027
+Northrop Grumman's Cygnus XL is installed at the space station on December 1
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (257/280):
-OpenAI is funding up to $25 million in Amazon Web Services credits for Daybreak models on Amazon Bedrock, with credits expiring March 31, 2027.
+X (226/280):
+Northrop Grumman's Cygnus XL was scheduled for capture at about 2:35 in the morning on December 1. It was captured at 2:54 in the morning.
 
-Open case: due March 31, 2027. We check every day.
+Verdict: Delivered.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-03-openai-funds-aws-credits-for-customers/
+Every line sourced: https://coldcasetech.com/posts/2026-12-04-cygnus-xl-installed-on-space-station/
 
-#OpenAI #Amazon
+#XL #NorthropGrumman
 
 INSTAGRAM (post this caption with the image from the share kit):
-OpenAI is funding up to $25 million in Amazon Web Services credits for Daybreak models on Amazon Bedrock, with credits expiring March 31, 2027.
+Northrop Grumman's Cygnus XL was scheduled for capture at about 2:35 in the morning on December 1. It was captured at 2:54 in the morning.
 
-Open case: due March 31, 2027. We check every day.
+Verdict: Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #openai #amazon #amazonweb #ai #technews #tech
+#coldcasetech #xl #northropgrumman #space #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. The National Aeronautics and Space Administration reported that Cygnus XL was captured at 2:54 in the morning on December 1 and installed at 5:37 in the morning.
+2. The capture was scheduled for about 2:35 in the morning and took place at 2:54 in the morning, as the agency reported on December 1.
+3. The spacecraft is scheduled to remain at the orbiting laboratory until May 2027. Will the unloading of its cargo proceed on the planned timeline?

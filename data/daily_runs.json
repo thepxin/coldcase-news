@@ -1,18 +1,15 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "jobs": {
   "updates": "done",
-  "duewatch": "done",
-  "tech": "published",
-  "backlog": "done"
+  "tech": "published"
  },
- "ai_day": "2026-12-03",
- "ai_calls": 12,
+ "ai_day": "2026-12-04",
+ "ai_calls": 6,
  "gemini_day": "2026-12-03",
  "gemini_calls": 0,
- "tech_published": 5,
+ "tech_published": 1,
  "tech_fields": [
-  "ai",
-  "policy and privacy"
+  "space"
  ]
 }

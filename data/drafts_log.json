@@ -209,25 +209,24 @@
   "published": "2026-12-03T05:45:39Z",
   "status": "published"
  },
- "ready/Cygnus_XL.md": {
-  "checked": "2026-12-02T12:39:52Z",
+ "published/2026-12-04-Cygnus_XL.md": {
+  "article": "content/posts/2026-12-04-cygnus-xl-installed-on-space-station.md",
   "first_seen": "2026-11-30T14:41:49Z",
-  "hash": "7f0a67f2b843752d",
-  "reasons": [
-   "Open case due date 2026-12-01 is not in the future."
-  ],
-  "rules": 7,
-  "status": "held"
+  "hash": "ccf3691fa77328f0",
+  "published": "2026-12-04T02:55:12Z",
+  "status": "published"
  },
- "ready/Wherethewindsmeet_expansion.md": {
-  "checked": "2026-12-02T14:41:08Z",
-  "first_seen": "2026-12-01T14:41:51Z",
-  "hash": "700a627644e66440",
-  "reasons": [
-   "Too much would change (8 lines reworded): figure not found in any source: 5."
-  ],
-  "rules": 7,
-  "status": "held"
+ "ready/Apple_cryptography.md": {
+  "first_seen": "2026-12-04T02:41:57Z"
+ },
+ "ready/Ford.md": {
+  "first_seen": "2026-12-04T02:41:57Z"
+ },
+ "ready/Gaia_data.md": {
+  "first_seen": "2026-12-04T02:41:57Z"
+ },
+ "ready/State_decay.md": {
+  "first_seen": "2026-12-04T02:41:57Z"
  },
  "ready/glamsterdam.md": {
   "first_seen": "2026-12-02T11:41:54Z"
@@ -235,14 +234,7 @@
  "ready/nvidia_kyber.md": {
   "first_seen": "2026-12-02T11:41:54Z"
  },
- "ready/pwc_aws.md": {
-  "checked": "2026-12-03T08:41:59Z",
-  "first_seen": "2026-12-01T14:41:51Z",
-  "hash": "0b4666d4c49012c0",
-  "reasons": [
-   "No approved source or newsroom could be read (price tables alone do not count)."
-  ],
-  "rules": 7,
-  "status": "held"
+ "ready/openai_dots.md": {
+  "first_seen": "2026-12-04T02:41:57Z"
  }
 }
