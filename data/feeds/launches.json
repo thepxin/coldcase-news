@@ -2,9 +2,9 @@
  "items": [
   {
    "mission": "NROL-132",
-   "net": "2026-12-04T20:17:56Z",
+   "net": "2026-12-05T19:48:00Z",
    "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Second",
+   "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-04T14:43:52Z"
+ "updated": "2026-12-04T18:17:57Z"
 }
