@@ -223,6 +223,13 @@
   "published": "2026-12-04T02:55:12Z",
   "status": "published"
  },
+ "published/2026-12-04-Gaia_data.md": {
+  "article": "content/posts/2026-12-04-gaia-data-release-four-star-survey.md",
+  "first_seen": "2026-12-04T02:41:57Z",
+  "hash": "53d324c54e8dc711",
+  "published": "2026-12-04T11:48:56Z",
+  "status": "published"
+ },
  "published/2026-12-04-nvidia_kyber.md": {
   "article": "content/posts/2026-12-04-nvidia-kyber-galaxy-space-computing.md",
   "first_seen": "2026-12-02T11:41:54Z",
@@ -231,10 +238,14 @@
   "status": "published"
  },
  "ready/Ford.md": {
-  "first_seen": "2026-12-04T02:41:57Z"
- },
- "ready/Gaia_data.md": {
-  "first_seen": "2026-12-04T02:41:57Z"
+  "checked": "2026-12-04T11:42:08Z",
+  "first_seen": "2026-12-04T02:41:57Z",
+  "hash": "38c886a532c0ca2c",
+  "reasons": [
+   "No approved source or newsroom could be read (price tables alone do not count)."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/State_decay.md": {
   "first_seen": "2026-12-04T02:41:57Z"
