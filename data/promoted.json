@@ -891,6 +891,16 @@
   "telegram": "132",
   "youtube_reel": "https://youtu.be/WkYFyeRt8B4"
  },
+ "2026-12-04-gaia-data-release-four-star-survey": {
+  "at": "2026-12-04T11:54:10Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3tq3nz3i52o",
+  "facebook": "2227432694794012",
+  "facebook_reel": "2227432694794012",
+  "instagram": "18117935264520576",
+  "instagram_reel": "18117935264520576",
+  "telegram": "135",
+  "youtube_reel": "https://youtu.be/sDRiqwKBj58"
+ },
  "2026-12-04-joint-statement-post-quantum-cryptography-migration": {
   "at": "2026-12-04T08:53:16Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3tg2tddap2q",
@@ -904,11 +914,11 @@
   "youtube_reel": "https://youtu.be/rykwbwihyG0"
  },
  "_last_post": {
-  "facebook": "2026-12-04T06:02:01Z",
-  "instagram": "2026-12-04T06:01:47Z"
+  "facebook": "2026-12-04T11:54:08Z",
+  "instagram": "2026-12-04T11:53:54Z"
  },
  "_reel_count": {
-  "2026-12-04": 4
+  "2026-12-04": 5
  },
  "_reels": {
   "2026-12-02": {
