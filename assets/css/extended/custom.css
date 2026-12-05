@@ -664,3 +664,71 @@ a.rec-seal:active{scale:.97}
 .rec-trail-s--ok{color:var(--ok)}.rec-trail-s--warn{color:var(--warn)}.rec-trail-s--bad{color:var(--bad)}.rec-trail-s--report{color:var(--brass)}
 .rec-trail-s--open{color:var(--open);border-style:dashed}
 @media (max-width:700px){.rec-trail ol{grid-template-columns:1fr}.rec-trail-t{font-size:20px}}
+/* ---------- Reader tools: Listen, voice, Aa, continue where you stopped (Dec 2026) ---------- */
+.cct-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cct-tools{margin:2px 0 14px}
+.cct-tools[hidden],.cct-tools [hidden]{display:none!important}
+.cct-tools-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.cct-listen,.cct-aa{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:15px;color:var(--ink);background:transparent;
+  border:1px solid var(--brass);border-radius:999px;padding:5px 14px 5px 10px;cursor:pointer;line-height:1.2}
+.cct-aa{padding:5px 12px;border-color:var(--rule);font-family:var(--display, inherit);letter-spacing:.02em}
+.cct-listen svg{width:15px;height:15px;color:var(--brass)}
+.cct-listen:hover,.cct-aa:hover,.cct-aa[aria-expanded="true"]{background:var(--brass-soft)}
+.cct-listen:focus-visible,.cct-aa:focus-visible,.cct-player :focus-visible,.cct-aa-panel button:focus-visible,.cct-resume button:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.cct-listen-min{color:var(--muted)}
+.cct-listen-note{font-size:13px;font-style:italic;color:var(--muted)}
+@keyframes cct-cue{0%,100%{box-shadow:0 0 0 0 var(--brass-soft)}50%{box-shadow:0 0 0 7px var(--brass-soft)}}
+.cct-listen--cue{animation:cct-cue 1.4s ease-in-out 3}
+.cct-aa-panel{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:10px;padding:10px 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+.cct-aa-k{font-size:13px;font-style:italic;color:var(--muted)}
+.cct-seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;overflow:hidden}
+.cct-seg button{font:inherit;font-size:14px;background:transparent;color:var(--ink);border:0;padding:5px 12px;cursor:pointer;min-height:34px}
+.cct-seg button+button{border-left:1px solid var(--rule)}
+.cct-seg button[aria-pressed="true"]{background:var(--brass);color:var(--brass-ink)}
+.cct-seg [data-size="m"]{font-size:13px}.cct-seg [data-size="l"]{font-size:16px}.cct-seg [data-size="xl"]{font-size:19px}
+.cct-resume{display:flex;align-items:center;gap:6px;margin:10px 0 0;font-size:15px}
+.cct-resume-go{font:inherit;color:var(--link);background:transparent;border:0;padding:0;cursor:pointer;text-align:left}
+.cct-resume-go:hover{text-decoration:underline}
+.cct-resume-x{font:inherit;font-size:18px;line-height:1;color:var(--muted);background:transparent;border:0;cursor:pointer;padding:2px 6px}
+/* the reader's text size and spacing (set on <html> before the page paints) */
+:root[data-cct-size="l"] .rec-art .post-content,:root[data-cct-size="l"] .rec-art .rec-dek,:root[data-cct-size="l"] .rec-art .rec-ledger dd{zoom:1.12}
+:root[data-cct-size="xl"] .rec-art .post-content,:root[data-cct-size="xl"] .rec-art .rec-dek,:root[data-cct-size="xl"] .rec-art .rec-ledger dd{zoom:1.25}
+:root[data-cct-space="r"] .rec-art .post-content p,:root[data-cct-space="r"] .rec-art .post-content li,:root[data-cct-space="r"] .rec-art .rec-ledger dd{line-height:2}
+/* the player */
+.cct-player{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:150;display:flex;flex-direction:column;gap:8px;
+  width:min(560px,calc(100% - 24px));padding:10px 12px;background:var(--surface);color:var(--ink);
+  border:1px solid var(--rule);border-top:2px solid var(--brass);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.14)}
+.cct-player[hidden],.cct-player [hidden]{display:none}
+.cct-pl-main{display:flex;align-items:center;gap:12px}
+.cct-player button{font:inherit;background:transparent;color:var(--ink);border:1px solid var(--rule);border-radius:999px;cursor:pointer;
+  min-width:40px;height:40px;display:inline-grid;place-items:center;padding:0 10px}
+.cct-player button:hover{border-color:var(--brass)}
+.cct-player .cct-pl-play{background:var(--brass);color:var(--brass-ink);border-color:var(--brass)}
+.cct-player .cct-pl-play svg{width:18px;height:18px}
+.cct-pl-what{flex:1;min-width:0;line-height:1.25}
+.cct-pl-what b{font-weight:600}
+.cct-pl-pos{color:var(--muted)}
+.cct-pl-what small{display:block;font-size:12.5px;font-style:italic;color:var(--muted)}
+.cct-pl-close{font-size:20px}
+.cct-pl-sub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding-top:8px;border-top:1px solid var(--rule);font-size:14px}
+.cct-pl-sub label{display:flex;align-items:center;gap:8px;color:var(--muted);font-style:italic;min-width:0;flex:1}
+.cct-pl-voice{font:inherit;font-style:normal;font-size:14px;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:8px;padding:5px 8px;max-width:100%;min-width:0;flex:1}
+.cct-pl-sub a{color:var(--link);white-space:nowrap}
+.cct-pl-next{margin:0;padding-top:8px;border-top:1px solid var(--rule);font-size:15px}
+.cct-pl-next a{color:var(--ink);text-decoration:none}
+.cct-pl-next a b{font-weight:600;color:var(--brass)}
+.cct-pl-next a:hover b{text-decoration:underline}
+.cct-reading{scroll-margin:90px}
+.post-content .cct-reading,.rec-dek.cct-reading{box-shadow:-10px 0 0 -7px var(--brass)}
+::highlight(cct-reading){background-color:var(--brass-soft);color:inherit}
+/* while the player is open, lift the "back to top" arrow above it */
+body:has(.cct-player:not([hidden])) .top-link{bottom:calc(var(--cct-player-h, 80px) + 30px)}
+@media print{.cct-tools,.cct-player{display:none!important}}
+/* "What happened / Key detail": the source link at the end of the then/now line reads as a citation, not part of the sentence */
+.rec-ledger dd a:last-child{color:var(--muted);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.rec-ledger dd a:last-child::before{content:"("}
+.rec-ledger dd a:last-child::after{content:")"}
+.rec-ledger dd a:last-child:hover{color:var(--link)}
+/* the /listen/ guide */
+.cct-guide ol{padding-left:1.3em}
+.cct-guide h3{margin-top:1.6em}
