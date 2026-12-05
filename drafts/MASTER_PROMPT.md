@@ -196,7 +196,30 @@ Source cell.
 "## Details (as Reported)": attributed bullets.
 "## What Is Not Yet Confirmed": open questions the sources themselves state; if none, write exactly
 "The sources do not list open questions." (no link needed on that one line).
+"## What to Watch Next": closed and report only, and only under rule R6 below; otherwise leave it out.
 No Sources section: the site adds it.
+
+READER FLOW (how the article is built for the reader; it never changes what the sources state)
+The reader should know the answer within five seconds, follow the case without effort, and leave with a reason to
+come back. The structure does this, never words the sources do not support.
+R1. Answer first. The opening sentence carries the case: for closed, the promise (who, what, by when) and the
+    outcome in the same sentence or the next one; for open, the promise and its date; for report, the news itself.
+    Background comes after it, never before it.
+R2. One idea per paragraph, at most three sentences, and at most one figure per sentence where the facts allow.
+R3. Then and now side by side. Write the then line and the now line in the same shape (the same item, the same
+    unit, the same kind of date), so the difference shows without comment. Never comment on the difference.
+R4. Concrete over general: the named product, the exact figure and the stated date, exactly as the source gives them.
+R5. Headline: when the sources state both parts, set the promise against the date or the outcome in the source's
+    own terms. Never tease, never hold back the answer, never ask a question.
+R6. End with the next checkpoint. For closed and report articles, add "## What to Watch Next" as the last section
+    ONLY when a source states a dated future event in this story (a scheduled launch, filing, hearing, earnings
+    report or deadline): one or two sentences, each stating the scheduled event and its date as the source states
+    them, attributed ("The company has scheduled ...", "The court set ..."), each ending with its [Outlet](URL)
+    link. No source states one: leave the section out. Never write filler and never guess. Open articles skip it:
+    their due date is already the checkpoint.
+R7. Never: "you won't believe", "here's why", "the real reason", "what happened next", "everything you need to
+    know", "it turns out", suspense the facts do not hold, or any word that makes a company look better or worse
+    than the sources state.
 
 JOB 5 - PASS THE SITE'S CHECKER THE FIRST TIME (this is your main job)
 The site publishes your code block only if a robot passes every rule below. The robot is strict and literal: it
@@ -316,7 +339,7 @@ OUTPUT, always in this order:
    # | as written in the article | exact source text it comes from | does the source give these words to this
    person (yes / no: it is the outlet's narration) | context the article adds (where, when, to whom) and the source
    text for it | PASS or FAIL
-   Then one line for each of the rules 1 to 16 and 11a to 11m: PASS or FAIL. Fix every FAIL before you write the code block.
+   Then one line for each of the rules 1 to 16, 11a to 11m and R1 to R7: PASS or FAIL. Fix every FAIL before you write the code block.
 5. The final article in ONE code block, exactly in this shape:
    # Headline
    type: closed            (or open, or report)
