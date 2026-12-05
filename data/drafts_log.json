@@ -244,6 +244,13 @@
   "published": "2026-12-04T05:57:14Z",
   "status": "published"
  },
+ "published/2026-12-05-openai_dots.md": {
+  "article": "content/posts/2026-12-05-openai-dots-chatgpt-enterprise-trial.md",
+  "first_seen": "2026-12-04T02:41:57Z",
+  "hash": "4b5689dd4dec5d8b",
+  "published": "2026-12-05T02:43:49Z",
+  "status": "published"
+ },
  "ready/Cloudflare.md": {
   "first_seen": "2026-12-04T14:41:56Z"
  },
@@ -260,8 +267,14 @@
   "rules": 7,
   "status": "held"
  },
+ "ready/Kenya_fraud.md": {
+  "first_seen": "2026-12-05T02:41:46Z"
+ },
  "ready/Lori.md": {
   "first_seen": "2026-12-04T14:41:56Z"
+ },
+ "ready/bepi.md": {
+  "first_seen": "2026-12-05T02:41:46Z"
  },
  "ready/europa.md": {
   "first_seen": "2026-12-04T14:41:56Z"
@@ -276,10 +289,16 @@
   "rules": 7,
   "status": "held"
  },
- "ready/openai_dots.md": {
-  "first_seen": "2026-12-04T02:41:57Z"
+ "ready/meta.md": {
+  "first_seen": "2026-12-05T02:41:46Z"
  },
  "ready/samsung.md": {
   "first_seen": "2026-12-04T14:41:56Z"
+ },
+ "ready/stateofdecay.md": {
+  "first_seen": "2026-12-05T02:41:46Z"
+ },
+ "ready/whatsapp.md": {
+  "first_seen": "2026-12-05T02:41:46Z"
  }
 }
