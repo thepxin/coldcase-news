@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-04T22:22:13Z",
+   "date": "2026-12-05T00:14:47Z",
    "outlet": "TechCrunch",
-   "title": "Yo is back to remind us of a time when the internet was fun",
-   "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
   },
   {
-   "date": "2026-12-04T22:14:15Z",
-   "outlet": "Ars Technica",
-   "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-   "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/"
+   "date": "2026-12-04T23:59:34Z",
+   "outlet": "CoinDesk",
+   "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+   "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
   },
   {
-   "date": "2026-12-04T22:07:35Z",
-   "outlet": "TechCrunch",
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+   "date": "2026-12-04T23:51:40Z",
+   "outlet": "CoinDesk",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+   "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan"
   },
   {
-   "date": "2026-12-04T21:50:32Z",
-   "outlet": "9to5Mac",
-   "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
-   "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/"
+   "date": "2026-12-04T23:38:51Z",
+   "outlet": "Engadget",
+   "title": "YouTube is cutting off AI music from subscription revenue",
+   "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
   },
   {
-   "date": "2026-12-04T21:50:23Z",
-   "outlet": "The Register",
-   "title": "Attackers batter open source medical record system a day after bugs disclosed",
-   "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+   "date": "2026-12-04T23:34:18Z",
+   "outlet": "Electrek",
+   "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+   "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/"
   },
   {
-   "date": "2026-12-04T21:50:00Z",
-   "outlet": "9to5Google",
-   "title": "How to install the Android 18 Beta on Google Pixel",
-   "url": "https://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel/"
-  },
-  {
-   "date": "2026-12-04T21:42:36Z",
+   "date": "2026-12-04T23:32:35Z",
    "outlet": "The Verge",
-   "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-   "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
   },
   {
-   "date": "2026-12-04T21:40:00Z",
-   "outlet": "9to5Google",
-   "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
-   "url": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/"
+   "date": "2026-12-04T23:00:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
+   "url": "https://news.xbox.com/en-us/2026/12/04/survival-machine-arrives-on-xbox/"
+  },
+  {
+   "date": "2026-12-04T22:57:28Z",
+   "outlet": "The Verge",
+   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+   "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
   }
  ],
  "status": "ok",
- "updated": "2026-12-04T22:28:29Z"
+ "updated": "2026-12-05T00:17:57Z"
 }
