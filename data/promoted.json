@@ -912,8 +912,12 @@
   "youtube_reel": "https://youtu.be/BYo9w34LnSQ"
  },
  "2026-12-04-nvidia-kyber-galaxy-space-computing": {
-  "at": "2026-12-04T06:02:03Z",
+  "at": "2026-12-05T23:30:58Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3t4gwksv624",
+  "facebook": "2657264894784812",
+  "facebook_reel": "2657264894784812",
+  "instagram": "18119267033021598",
+  "instagram_reel": "18119267033021598",
   "telegram": "133",
   "youtube_reel": "https://youtu.be/rykwbwihyG0"
  },
@@ -977,8 +981,8 @@
   "youtube_reel": "https://youtu.be/jDtgKW93W_4"
  },
  "_last_post": {
-  "facebook": "2026-12-05T19:31:41Z",
-  "instagram": "2026-12-05T19:31:29Z"
+  "facebook": "2026-12-05T23:30:58Z",
+  "instagram": "2026-12-05T23:30:46Z"
  },
  "_reel_count": {
   "2026-12-05": 5
