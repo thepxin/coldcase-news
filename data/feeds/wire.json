@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-05T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
+  },
+  {
    "date": "2026-12-05T02:11:09Z",
    "outlet": "CoinDesk",
    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
@@ -41,14 +47,8 @@
    "outlet": "NASA",
    "title": "Sols 5091-5096: The Little Camera That Could",
    "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
-  },
-  {
-   "date": "2026-12-05T00:14:47Z",
-   "outlet": "TechCrunch",
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-05T03:17:46Z"
+ "updated": "2026-12-05T06:17:48Z"
 }
