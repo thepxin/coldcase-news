@@ -50,6 +50,10 @@ REELS_DIR = "static/reels"   # made by scripts/reel.py in the daily run; served 
 META_MAX_PER_RUN = int(os.environ.get("META_MAX_PER_RUN", "1"))        # posts per platform per run
 META_MIN_GAP_HOURS = float(os.environ.get("META_MIN_GAP_HOURS", "3"))  # hours between posts on each platform
 META_CHANNELS = ("facebook", "instagram")
+IG_REEL_RETRY_PAUSE = int(os.environ.get("IG_REEL_RETRY_PAUSE", "60"))  # seconds before sending a video Instagram rejected once
+ALARM_AFTER = int(os.environ.get("PROMOTE_ALARM_AFTER", "3"))  # mark the run as failed only after this many failed runs in a row
+# Problems only Xin can fix (a key, a login, a permission): these mark the run as failed straight away.
+NEEDS_YOU = ("page key", "permission is missing", "confirm your account", "login", "app password", "secret")
 LOG = "data/promoted.json"
 POSTS = "content/posts"
 MAX_AGE_HOURS = int(os.environ.get("PROMOTE_MAX_AGE_HOURS", "48"))
@@ -258,6 +262,28 @@ def meta_error(r):
     return msg
 
 
+def needs_you(err):
+    """True when the problem can't fix itself (an expired key, a missing permission, a failed login)."""
+    low = (err or "").lower()
+    return any(w in low for w in NEEDS_YOU)
+
+
+def note_failure(entry, key, err):
+    """Count failed runs in a row for one post (kept under "fails", so nothing mistakes it for a post).
+    Returns True when the run should be marked as failed: the problem needs Xin, or it has failed ALARM_AFTER runs
+    in a row. A one-off hiccup that the next run retries stays a note in the log, not a red run and an email."""
+    fails = entry.setdefault("fails", {})
+    fails[key] = int(fails.get(key, 0) or 0) + 1
+    return needs_you(err) or fails[key] >= ALARM_AFTER
+
+
+def note_success(entry, key):
+    fails = entry.get("fails") or {}
+    fails.pop(key, None)
+    if not fails:
+        entry.pop("fails", None)
+
+
 def facebook_text(p, link_line="Every line links to its source."):
     tags = social.tag_line(p["names"], p["field_tag"], 3)
     return "\n\n".join(x for x in [p["hook"], p["status"], link_line, tags] if x)
@@ -368,6 +394,20 @@ def instagram_reel(p, item, slug, ig, token):
         return "", "Reel step 1 (send video): " + meta_error(r), True
     container = r.json()["id"]
     problem = ig_wait(container, token, REEL_WAIT_SECONDS, "video")
+    if problem.endswith("status ERROR"):
+        # Instagram's own check sometimes fails once on a video it accepts the next time (Facebook took the same
+        # file). Send it once more as a fresh upload. Nothing was published, so this can't post twice.
+        print(f"  instagram: Instagram's video check said ERROR; sending the video once more in {IG_REEL_RETRY_PAUSE} s.")
+        time.sleep(IG_REEL_RETRY_PAUSE)
+        r = requests.post(f"{META}/{ig}/media", timeout=90, data={
+            "media_type": "REELS", "video_url": url, "caption": reel_caption(p),
+            "share_to_feed": "true", "access_token": token})
+        if not r.ok:
+            return "", "Reel step 1, second try (send video): " + meta_error(r), True
+        container = r.json()["id"]
+        problem = ig_wait(container, token, REEL_WAIT_SECONDS, "video")
+        if problem:
+            problem += " (twice)"
     if problem:
         return "", "Reel step 2: " + problem, True
     ref, err = ig_publish(ig, container, token)
@@ -534,6 +574,7 @@ def reels_for_articles(log, articles, on, yt_token, tries, last, mode="post"):
             ref, err = "", f"network problem: {str(e)[:160]}"
         entry = log.setdefault(slug, {})
         if ref:
+            note_success(entry, ch + "_reel")
             entry[ch + "_reel"] = ref
             if ch in tries:
                 entry.setdefault(ch, ref)   # the Reel is this article's post on Instagram / Facebook
@@ -545,10 +586,14 @@ def reels_for_articles(log, articles, on, yt_token, tries, last, mode="post"):
             entry["at"] = iso(now())
             print(f"  {ch}: REEL POSTED {slug}")
         else:
-            failed += 1
+            alarm = note_failure(entry, ch + "_reel", err)
+            failed += 1 if alarm else 0
             if ch in tries:
                 tries[ch] += 1   # don't follow a failed upload with another post in the same run
-            print(f"  {ch}: Reel NOT posted {slug} ({err}). It will be tried again next run.")
+            n = entry["fails"][ch + "_reel"]
+            print(f"  {ch}: Reel NOT posted {slug} ({err}). It will be tried again next run"
+                  + (f" (failed {n} runs in a row: please look)." if alarm and not needs_you(err) else
+                     " (this one needs you)." if alarm else f" (try {n}; not an alarm yet)."))
         save_log(log)
     return failed
 
@@ -637,17 +682,25 @@ def main():
             except requests.RequestException as e:
                 ref, err = "", f"network problem: {str(e)[:160]}"
             if ref:
+                note_success(entry, ch)
                 entry[ch] = ref
                 if ch in tries:
                     last[ch] = iso(now())
                 print(f"  {ch}: POSTED {a['slug']}")
             else:
-                failed += 1
-                print(f"  {ch}: NOT posted {a['slug']} ({err}). It will be tried again next run.")
+                alarm = note_failure(entry, ch, err)
+                failed += 1 if alarm else 0
+                n = entry["fails"][ch]
+                print(f"  {ch}: NOT posted {a['slug']} ({err}). It will be tried again next run"
+                      + (f" (failed {n} runs in a row: please look)." if alarm and not needs_you(err) else
+                         " (this one needs you)." if alarm else f" (try {n}; not an alarm yet)."))
         if entry:
             entry["at"] = iso(now())
         save_log(log)
     failed += reels_for_articles(log, articles, on, yt_token, tries, last)
+    save_log(log)
+    if failed:
+        print(f"{failed} problem(s) need a look (see the lines above). This run is marked as failed so GitHub tells you.")
     return 1 if failed else 0
 
 
