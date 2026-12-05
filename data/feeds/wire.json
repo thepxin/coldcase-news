@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "date": "2026-12-05T12:00:40Z",
+   "outlet": "Ars Technica",
+   "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+   "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+  },
+  {
+   "date": "2026-12-05T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge"
+  },
+  {
+   "date": "2026-12-05T12:00:00Z",
+   "outlet": "Wired",
+   "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+   "url": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
+  },
+  {
+   "date": "2026-12-05T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Micron exits mobile NAND after dropping its Crucial retail business",
+   "url": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6"
+  },
+  {
+   "date": "2026-12-05T11:30:00Z",
+   "outlet": "Wired",
+   "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+   "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/"
+  },
+  {
+   "date": "2026-12-05T09:24:00Z",
+   "outlet": "The Register",
+   "title": "MPs probe the price of Britain's AI infrastructure ambitions",
+   "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"
+  },
+  {
    "date": "2026-12-05T09:00:00Z",
    "outlet": "CoinDesk",
    "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
@@ -11,44 +47,8 @@
    "outlet": "NASA",
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
    "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/"
-  },
-  {
-   "date": "2026-12-05T02:11:09Z",
-   "outlet": "CoinDesk",
-   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-  },
-  {
-   "date": "2026-12-05T01:29:08Z",
-   "outlet": "TechCrunch",
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-  },
-  {
-   "date": "2026-12-05T01:29:02Z",
-   "outlet": "9to5Mac",
-   "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
-   "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/"
-  },
-  {
-   "date": "2026-12-05T01:26:27Z",
-   "outlet": "9to5Mac",
-   "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
-   "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/"
-  },
-  {
-   "date": "2026-12-05T01:00:00Z",
-   "outlet": "9to5Google",
-   "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
-   "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
-  },
-  {
-   "date": "2026-12-05T00:20:06Z",
-   "outlet": "NASA",
-   "title": "Sols 5091-5096: The Little Camera That Could",
-   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-05T09:17:50Z"
+ "updated": "2026-12-05T12:17:48Z"
 }
