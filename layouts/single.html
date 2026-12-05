@@ -40,6 +40,27 @@
     {{- end }}
     {{- with $s.change }}<p class="rec-change">{{ partial "verdict_change.html" . }}</p>{{ end }}
     <p class="rec-byline">{{ with .Params.byline }}{{ if eq $.Params.edited "editor" }}Written and edited by <a href="{{ "about/#editor" | relURL }}">{{ . }}</a> with AI assistance{{ else }}Written by <a href="{{ "about/#editor" | relURL }}">{{ . }}</a> · edited with AI assistance{{ end }}{{ else }}By the ColdCaseTech desk{{ with (partial "editor.html" $).name }} · Editor: <a href="{{ "about/#editor" | relURL }}">{{ . }}</a>{{ end }}{{ end }} · {{ .ReadingTime }} min read · <a href="{{ "about/" | relURL }}">How we verify</a>{{ with .Params.corrections }}{{ with index (last 1 .) 0 }} · <span class="cct-corrected">Corrected <time datetime="{{ .date }}">{{ .date }}</time></span>{{ end }}{{ end }}</p>
+    {{- /* Reader tools: Listen (the reader's own device reads the article aloud: no AI, no audio files, nothing sent
+         anywhere) and Aa (text size and spacing). Hidden until the script runs; Listen shows only when the device
+         has a voice installed. Listening time at about 160 words a minute. */}}
+    <div class="cct-tools" hidden>
+      <div class="cct-tools-row">
+        <button type="button" id="cct-listen" class="cct-listen" hidden aria-controls="cct-player">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          Listen to this article <span class="cct-listen-min">· {{ math.Max 1 (math.Ceil (div (float .WordCount) 160)) }} min</span></button>
+        <button type="button" id="cct-aa" class="cct-aa" aria-expanded="false" aria-controls="cct-aa-panel" title="Text size and spacing"><span aria-hidden="true">Aa</span><span class="cct-sr">Text size and spacing</span></button>
+        <span class="cct-listen-note" hidden>read aloud by your device's own voice</span>
+      </div>
+      <div id="cct-aa-panel" class="cct-aa-panel" hidden>
+        <span class="cct-aa-k" id="cct-aa-size">Text size</span>
+        <span class="cct-seg" role="group" aria-labelledby="cct-aa-size">
+          <button type="button" data-size="m" aria-label="Standard">A</button><button type="button" data-size="l" aria-label="Large">A</button><button type="button" data-size="xl" aria-label="Larger">A</button></span>
+        <span class="cct-aa-k" id="cct-aa-space">Line spacing</span>
+        <span class="cct-seg" role="group" aria-labelledby="cct-aa-space">
+          <button type="button" data-space="n">Normal</button><button type="button" data-space="r">Relaxed</button></span>
+      </div>
+      <p class="cct-resume" hidden></p>
+    </div>
     {{- partial "affiliate/disclosure_top.html" . }}
     {{- if and .Params.then .Params.now }}
     {{- $l := partial "tv_labels.html" . }}
