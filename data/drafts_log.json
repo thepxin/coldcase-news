@@ -258,6 +258,13 @@
   "published": "2026-12-05T08:46:13Z",
   "status": "published"
  },
+ "published/2026-12-05-Lori.md": {
+  "article": "content/posts/2026-12-05-lori-glaze-retirement-human-spaceflight.md",
+  "first_seen": "2026-12-04T14:41:56Z",
+  "hash": "a050191336cbf307",
+  "published": "2026-12-05T11:45:10Z",
+  "status": "published"
+ },
  "published/2026-12-05-openai_dots.md": {
   "article": "content/posts/2026-12-05-openai-dots-chatgpt-enterprise-trial.md",
   "first_seen": "2026-12-04T02:41:57Z",
@@ -277,9 +284,6 @@
  },
  "ready/Kenya_fraud.md": {
   "first_seen": "2026-12-05T02:41:46Z"
- },
- "ready/Lori.md": {
-  "first_seen": "2026-12-04T14:41:56Z"
  },
  "ready/bepi.md": {
   "first_seen": "2026-12-05T02:41:46Z"
