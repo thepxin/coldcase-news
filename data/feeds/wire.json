@@ -1,16 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-05T17:45:00Z",
+   "date": "2026-12-05T18:15:00Z",
    "outlet": "Engadget",
-   "title": "5 useful apps you can use on your new Mac mini",
-   "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/"
+   "title": "What is the 80-20 charging rule for your phone battery?",
+   "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/"
   },
   {
-   "date": "2026-12-05T17:31:58Z",
+   "date": "2026-12-05T18:00:48Z",
+   "outlet": "9to5Mac",
+   "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
+   "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/"
+  },
+  {
+   "date": "2026-12-05T18:00:00Z",
    "outlet": "Engadget",
-   "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
-   "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/"
+   "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+   "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/"
+  },
+  {
+   "date": "2026-12-05T17:56:00Z",
+   "outlet": "CoinDesk",
+   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
   },
   {
    "date": "2026-12-05T17:00:00Z",
@@ -35,20 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
    "url": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review"
-  },
-  {
-   "date": "2026-12-05T16:10:48Z",
-   "outlet": "CoinDesk",
-   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-  },
-  {
-   "date": "2026-12-05T16:00:00Z",
-   "outlet": "The Verge",
-   "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-   "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview"
   }
  ],
  "status": "ok",
- "updated": "2026-12-05T17:55:59Z"
+ "updated": "2026-12-05T18:17:49Z"
 }
