@@ -927,6 +927,16 @@
   "telegram": "136",
   "youtube_reel": "https://youtu.be/SZiQclsRRmo"
  },
+ "2026-12-05-cloudflare-accelerates-post-quantum-plan": {
+  "at": "2026-12-05T05:51:44Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3vmcyttyv2p",
+  "facebook": "1631412461553896",
+  "facebook_reel": "1631412461553896",
+  "instagram": "18143863666538391",
+  "instagram_reel": "18143863666538391",
+  "telegram": "138",
+  "youtube_reel": "https://youtu.be/Qo-siu7TIQY"
+ },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
   "at": "2026-12-05T02:47:45Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3vc2nkej42f",
@@ -938,11 +948,11 @@
   "youtube_reel": "https://youtu.be/jDtgKW93W_4"
  },
  "_last_post": {
-  "facebook": "2026-12-05T02:47:44Z",
-  "instagram": "2026-12-05T02:47:34Z"
+  "facebook": "2026-12-05T05:51:42Z",
+  "instagram": "2026-12-05T05:51:31Z"
  },
  "_reel_count": {
-  "2026-12-05": 2
+  "2026-12-05": 3
  },
  "_reels": {
   "2026-12-02": {
