@@ -251,15 +251,19 @@
   "published": "2026-12-05T05:47:18Z",
   "status": "published"
  },
+ "published/2026-12-05-DOJ_super.md": {
+  "article": "content/posts/2026-12-05-justice-department-super-intelligence-compliance-guidan.md",
+  "first_seen": "2026-12-04T14:41:56Z",
+  "hash": "54194be8f6d349d1",
+  "published": "2026-12-05T08:46:13Z",
+  "status": "published"
+ },
  "published/2026-12-05-openai_dots.md": {
   "article": "content/posts/2026-12-05-openai-dots-chatgpt-enterprise-trial.md",
   "first_seen": "2026-12-04T02:41:57Z",
   "hash": "4b5689dd4dec5d8b",
   "published": "2026-12-05T02:43:49Z",
   "status": "published"
- },
- "ready/DOJ_super.md": {
-  "first_seen": "2026-12-04T14:41:56Z"
  },
  "ready/Ford.md": {
   "checked": "2026-12-04T11:42:08Z",

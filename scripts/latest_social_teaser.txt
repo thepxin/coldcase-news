@@ -1,21 +1,21 @@
 ================================================================
-Cloudflare now plans to be fully post-quantum in 2027 rather than 2029
+Department of Justice issues Super Intelligence compliance guidance for companies
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (228/280):
-Cloudflare plans to move every system that depends on classical cryptography to post-quantum cryptography in 2027, two years sooner than it had planned.
+X (222/280):
+The Department of Justice issued guidance on how prosecutors will evaluate compliance programs at companies that develop, deploy or use Super Intelligence.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-05-cloudflare-accelerates-post-quantum-plan/
+Every line sourced: https://coldcasetech.com/posts/2026-12-05-justice-department-super-intelligence-compliance-guidan/
 
-#Cloudflare #QuantumComputing
+#Department #Justice
 
 INSTAGRAM (post this caption with the image from the share kit):
-Cloudflare plans to move every system that depends on classical cryptography to post-quantum cryptography in 2027, two years sooner than it had planned.
+The Department of Justice issued guidance on how prosecutors will evaluate compliance programs at companies that develop, deploy or use Super Intelligence.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #cloudflare #quantumcomputing #technews #tech
+#coldcasetech #department #justice #superintelligence #privacy #technews #tech
