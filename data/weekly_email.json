@@ -106,8 +106,37 @@
   "case|2026-11-27-jensen-huang-reinstated-nvidia-staff-meeting|2026-11-27",
   "case|2026-11-27-nvidia-national-security-oversight-committee-huang|2026-11-27",
   "case|2026-11-27-tesla-cybertruck-tighter-turning-2027-only|2026-11-27",
+  "case|2026-11-28-gg-technologies-sues-apple-india-namedrop|2026-11-28",
   "case|2026-11-28-openai-begins-merging-chat-and-work-in-chatgpt|2026-11-28",
   "case|2026-11-28-spacex-conditional-approval-orbital-data-center-satelli|2026-11-28",
+  "case|2026-11-29-amazon-renewable-energy-investment-india|2026-11-29",
+  "case|2026-11-29-neuralink-fda-approval-link-pivotal-study|2026-11-29",
+  "case|2026-11-29-todoist-data-breach-six-percent-users|2026-11-29",
+  "case|2026-11-30-aws-lambda-30-minute-timeout-graphics-processor-instanc|2026-11-30",
+  "case|2026-11-30-cloudflare-nginx2root-five-flaws-proxy-protection|2026-11-30",
+  "case|2026-11-30-microsoft-execution-containers-generally-available|2026-11-30",
+  "case|2026-12-01-florida-data-recovery-cofounder-charged-wire-fraud|2026-12-01",
+  "case|2026-12-01-nio-sets-2030-battery-swap-station-goal|2026-12-01",
+  "case|2026-12-01-nvidia-halts-server-shipments-southeast-asia|2026-12-01",
+  "case|2026-12-02-cloudflare-says-post-quantum-cryptography-still-safe|2026-12-02",
+  "case|2026-12-02-huawei-convicted-iran-sanctions-fraud-trade-secrets|2026-12-02",
+  "case|2026-12-02-massrobotics-physical-ai-fellowship-third-cohort|2026-12-02",
+  "case|2026-12-02-microsoft-sentinel-defender-opt-in-delayed|2026-12-02",
+  "case|2026-12-02-space-agency-seeks-lunar-reactor-partners|2026-12-02",
+  "case|2026-12-03-bridgerna-open-source-model-publicly-available|2026-12-03",
+  "case|2026-12-03-morgan-stanley-swap-dealers-settle-reporting-charges|2026-12-03",
+  "case|2026-12-03-nvidia-expands-national-security-export-compliance-prog|2026-12-03",
+  "case|2026-12-03-nvidia-israel-ai-factories-buildout-partners|2026-12-03",
+  "case|2026-12-03-openai-funds-aws-credits-for-customers|2026-12-03",
+  "case|2026-12-04-cygnus-xl-installed-on-space-station|2026-12-04",
+  "case|2026-12-04-gaia-data-release-four-star-survey|2026-12-04",
+  "case|2026-12-04-joint-statement-post-quantum-cryptography-migration|2026-12-04",
+  "case|2026-12-04-nvidia-kyber-galaxy-space-computing|2026-12-04",
+  "case|2026-12-04-state-of-decay-3-early-access-launch|2026-12-04",
+  "case|2026-12-05-cloudflare-accelerates-post-quantum-plan|2026-12-05",
+  "case|2026-12-05-justice-department-super-intelligence-compliance-guidan|2026-12-05",
+  "case|2026-12-05-lori-glaze-retirement-human-spaceflight|2026-12-05",
+  "case|2026-12-05-openai-dots-chatgpt-enterprise-trial|2026-12-05",
   "update|2026-10-27-apple-oled-ipad-mini-m6-imac-macbook-pro|2026-10-31",
   "update|2026-10-27-gta-6-release-date-november-19-2026|2026-11-24",
   "update|2026-10-30-apple-macbook-pro-proled-xdr-november-6|2026-11-21",
@@ -120,7 +149,8 @@
   "update|2026-11-16-grand-theft-auto-vi-ps5-preload-november-19|2026-11-25",
   "update|2026-11-17-apple-homeview-on-sale-299-siri-ai|2026-11-20",
   "update|2026-11-22-anthropic-claude-riemann-hypothesis-proof-claim|2026-11-26",
-  "update|2026-11-25-nvidia-reinstates-jensen-huang-chief-executive|2026-11-27"
+  "update|2026-11-25-nvidia-reinstates-jensen-huang-chief-executive|2026-11-27",
+  "update|2026-11-25-nvidia-reinstates-jensen-huang-chief-executive|2026-12-01"
  ],
  "emails": [
   {
@@ -164,6 +194,13 @@
    "subject": "ColdCase Weekly: 1 verdict in, 21 new cases",
    "broadcast_id": 27336839,
    "items": 27
+  },
+  {
+   "date": "2026-12-05",
+   "mode": "draft",
+   "subject": "ColdCase Weekly: 29 new cases",
+   "broadcast_id": 27477233,
+   "items": 30
   }
  ]
 }
