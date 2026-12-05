@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-05T09:00:00Z",
+   "outlet": "CoinDesk",
+   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto"
+  },
+  {
    "date": "2026-12-05T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -11,12 +17,6 @@
    "outlet": "CoinDesk",
    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-  },
-  {
-   "date": "2026-12-05T01:33:03Z",
-   "outlet": "CoinDesk",
-   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-   "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
   },
   {
    "date": "2026-12-05T01:29:08Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-05T06:17:48Z"
+ "updated": "2026-12-05T09:17:50Z"
 }
