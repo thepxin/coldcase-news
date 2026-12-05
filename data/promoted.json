@@ -937,6 +937,11 @@
   "telegram": "138",
   "youtube_reel": "https://youtu.be/Qo-siu7TIQY"
  },
+ "2026-12-05-europa-clipper-swings-past-earth-gravity-assist": {
+  "at": "2026-12-05T15:20:40Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3wm6j3is52x",
+  "telegram": "141"
+ },
  "2026-12-05-justice-department-super-intelligence-compliance-guidan": {
   "at": "2026-12-05T11:13:19Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3vwcxdq472r",
@@ -948,8 +953,12 @@
   "youtube_reel": "https://youtu.be/qIH1DVoGoN8"
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "at": "2026-12-05T11:48:38Z",
+  "at": "2026-12-05T15:21:29Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3wad3bu3o2j",
+  "facebook": "2226478067942586",
+  "facebook_reel": "2226478067942586",
+  "instagram": "18109128269637846",
+  "instagram_reel": "18109128269637846",
   "telegram": "140",
   "youtube_reel": "https://youtu.be/O4H8sn5wmMY"
  },
@@ -964,8 +973,8 @@
   "youtube_reel": "https://youtu.be/jDtgKW93W_4"
  },
  "_last_post": {
-  "facebook": "2026-12-05T11:13:19Z",
-  "instagram": "2026-12-05T11:13:03Z"
+  "facebook": "2026-12-05T15:21:29Z",
+  "instagram": "2026-12-05T15:21:21Z"
  },
  "_reel_count": {
   "2026-12-05": 5
