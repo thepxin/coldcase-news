@@ -13,3 +13,5 @@
 {{- if and .IsPage (eq .Section "posts") }}
 <meta name="author" content="ColdCaseTech">
 {{- end }}
+{{- /* Reader tools: the text size and spacing a reader chose on this device (stored only in their browser) */}}
+<script>try{var t=JSON.parse(localStorage.getItem('cct-text')||'{}');if(t.s)document.documentElement.dataset.cctSize=t.s;if(t.p)document.documentElement.dataset.cctSpace=t.p}catch(e){}</script>

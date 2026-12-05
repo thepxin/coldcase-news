@@ -97,3 +97,245 @@ if(!('IntersectionObserver' in window)){sb.forEach(function(e){e.classList.add('
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('cct-in');io.unobserve(e.target)}})},{threshold:.3});
 sb.forEach(function(e){io.observe(e)});})();
 </script>
+<script>
+/* Reader tools on articles: Listen (the reader's own device reads the article aloud, with a voice installed on
+   that device; no AI, no audio files, the text never leaves the device), the voice and speed choice, "continue
+   where you stopped", "next case" at the end, and Aa (text size and spacing). Choices are kept only in this
+   browser (localStorage). A few anonymous counts (GoatCounter events) show which tools are used. */
+(function(){
+  var art = document.querySelector('.rec-art'), body = art && art.querySelector('.post-content');
+  var tools = document.querySelector('.cct-tools');
+  if (!art || !body || !tools) return;
+  tools.hidden = false;
+  var root = document.documentElement;
+  var store = {
+    get: function(k, d){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set: function(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+    del: function(k){ try { localStorage.removeItem(k); } catch (e) {} }
+  };
+  var counted = {};
+  function count(path, title, once){
+    if (once && counted[path]) return; counted[path] = 1;
+    if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: path, title: title, event: true }); } catch (e) {} }
+  }
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Aa: text size and line spacing ---------- */
+  var aa = document.getElementById('cct-aa'), panel = document.getElementById('cct-aa-panel');
+  var text = store.get('cct-text', {});
+  function showText(){
+    root.dataset.cctSize = text.s || 'm'; root.dataset.cctSpace = text.p || 'n';
+    panel.querySelectorAll('[data-size]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.size === (text.s || 'm'))); });
+    panel.querySelectorAll('[data-space]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.space === (text.p || 'n'))); });
+  }
+  showText();
+  aa.addEventListener('click', function(){ panel.hidden = !panel.hidden; aa.setAttribute('aria-expanded', String(!panel.hidden)); });
+  panel.addEventListener('click', function(e){
+    var b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.size) text.s = b.dataset.size; if (b.dataset.space) text.p = b.dataset.space;
+    store.set('cct-text', text); showText(); count('reader-text-size', 'Text size or spacing changed', true);
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !panel.hidden) { panel.hidden = true; aa.setAttribute('aria-expanded', 'false'); aa.focus(); } });
+  document.addEventListener('click', function(e){ if (!panel.hidden && !panel.contains(e.target) && !aa.contains(e.target)) { panel.hidden = true; aa.setAttribute('aria-expanded', 'false'); } });
+
+  /* ---------- where the reader stopped (this article, this device, 14 days) ---------- */
+  var POS = 'cct-pos:' + location.pathname, DAY = 864e5;
+  var resume = tools.querySelector('.cct-resume');
+  function headingBefore(el){
+    var hs = body.querySelectorAll('h2'), found = null;
+    for (var i = 0; i < hs.length; i++) if (hs[i].compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING || hs[i] === el) found = hs[i];
+    return found;
+  }
+  function label(h){ return h ? h.textContent.replace(/#\s*$/, '').trim() : ''; }
+
+  /* ---------- Listen ---------- */
+  var ss = window.speechSynthesis, btn = document.getElementById('cct-listen'), note = tools.querySelector('.cct-listen-note');
+  var canSpeak = !!(ss && window.SpeechSynthesisUtterance);
+  var NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox)\b/i;
+  var REGION = { GB: 'UK', US: 'US', IN: 'India', AU: 'Australia', IE: 'Ireland', ZA: 'South Africa', NZ: 'New Zealand', CA: 'Canada', SG: 'Singapore' };
+  var LANGS = ['en-GB', 'en-IN', 'en-US', 'en-AU', 'en-IE'];
+  var prefs = store.get('cct-listen', {}), voices = [], voice = null, rate = prefs.r || 1;
+  function quality(v){ return (/premium/i.test(v.name) ? 3 : /enhanced|natural|neural/i.test(v.name) ? 2 : 0) + (v['default'] ? 0.5 : 0); }
+  function nameOf(v){
+    var lang = (v.lang || '').replace('_', '-'), reg = REGION[lang.split('-')[1]] || lang;
+    var n = v.name.replace(/^Microsoft\s+/i, '').replace(/^Google\s+/i, '').replace(/\s*[-(]\s*English.*$/i, '').replace(/\s*\((enhanced|premium)\)/ig, '').trim();
+    return n + ' (' + reg + ')';
+  }
+  function loadVoices(){
+    if (!canSpeak) return;
+    voices = ss.getVoices().filter(function(v){ return v.localService && /^en([-_]|$)/i.test(v.lang) && !NOVELTY.test(v.name); });
+    voices.sort(function(a, b){
+      var la = LANGS.indexOf(a.lang.replace('_', '-')), lb = LANGS.indexOf(b.lang.replace('_', '-'));
+      return quality(b) - quality(a) || (la < 0 ? 9 : la) - (lb < 0 ? 9 : lb) || a.name.localeCompare(b.name);
+    });
+    voice = voices.filter(function(v){ return v.name === prefs.v; })[0] || voices[0] || null;
+    btn.hidden = note.hidden = !voice;
+    if (voiceSel) fillVoices();
+  }
+
+  var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function speakable(t){
+    return t.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, function(m, y, mo, d){ return MONTHS[+mo - 1] ? MONTHS[+mo - 1] + ' ' + (+d) + ', ' + y : m; })
+            .replace(/\s+/g, ' ').trim();
+  }
+  function sentences(el){
+    var nodes = [], txt = '', w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: function(n){
+      return n.parentNode.closest('.anchor, sup, .footnote-ref') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
+    for (var n; (n = w.nextNode()); ) { nodes.push([n, txt.length]); txt += n.data; }
+    function at(i){ for (var k = nodes.length - 1; k >= 0; k--) if (nodes[k][1] <= i) return [nodes[k][0], Math.min(i - nodes[k][1], nodes[k][0].data.length)]; return [el, 0]; }
+    var out = [], re = /[^.!?]+(?:[.!?]+["”’)]*|$)/g, m;
+    while ((m = re.exec(txt))) {
+      var s = m[0], lead = s.length - s.replace(/^\s+/, '').length, tr = s.trim();
+      if (!/[A-Za-z0-9]/.test(tr)) continue;
+      var a = at(m.index + lead), b = at(m.index + lead + tr.length), r = document.createRange();
+      try { r.setStart(a[0], a[1]); r.setEnd(b[0], b[1]); } catch (e) { r = null; }
+      out.push({ el: el, range: r, say: speakable(tr) });
+    }
+    return out;
+  }
+  function plan(){
+    var list = [], h = art.querySelector('h1'), dek = art.querySelector('.rec-dek');
+    if (h) list.push({ el: h, range: null, say: speakable(h.textContent) + '.' });
+    if (dek) list = list.concat(sentences(dek));
+    var seal = art.querySelector('.rec-art-title .rec-seal');
+    if (seal && /delivered/i.test(seal.textContent)) list.push({ el: seal, range: null, say: 'Verdict: ' + speakable(seal.textContent).toLowerCase() + '.' });
+    var blocks = body.querySelectorAll(':scope > p, :scope > h2, :scope > h3, :scope > ul > li, :scope > ol > li, :scope > blockquote > p');
+    for (var i = 0; i < blocks.length; i++) {
+      var el = blocks[i], next = el.nextElementSibling;
+      if (/^H[23]$/.test(el.tagName)) {
+        if (next && next.tagName === 'TABLE') continue;   // tables are not read, so neither is their heading
+        list.push({ el: el, range: null, say: speakable(label(el)) + '.' });
+      } else list = list.concat(sentences(el));
+    }
+    return list.filter(function(x){ return x.say; });
+  }
+
+  var items = [], idx = 0, gen = 0, playing = false, done = false, bar, playBtn, posEl, stateEl, speedBtn, voiceSel, nextBox;
+  var hl = window.CSS && CSS.highlights && window.Highlight;
+  function mark(i){
+    document.querySelectorAll('.cct-reading').forEach(function(e){ e.classList.remove('cct-reading'); });
+    var it = items[i];
+    if (!it) { if (hl) CSS.highlights['delete']('cct-reading'); return; }
+    it.el.classList.add('cct-reading');
+    if (hl && it.range) CSS.highlights.set('cct-reading', new Highlight(it.range)); else if (hl) CSS.highlights['delete']('cct-reading');
+    var r = it.el.getBoundingClientRect(), ph = bar ? bar.offsetHeight + 30 : 90;
+    if (r.top < 70 || r.bottom > innerHeight - ph) it.el.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+    posEl.textContent = (i + 1) + ' of ' + items.length;
+    if (i > 0) store.set(POS, { m: 'l', i: i, t: Date.now() });
+  }
+  function setPlaying(on){
+    playing = on; if (on) done = false;
+    stateEl.textContent = on ? 'Listening' : done ? 'Finished' : 'Paused';
+    playBtn.setAttribute('aria-label', on ? 'Pause' : 'Play');
+    playBtn.innerHTML = on ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor"/></svg>'
+                           : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>';
+  }
+  function playFrom(i){
+    var g = ++gen; ss.cancel(); idx = Math.max(0, Math.min(i, items.length - 1)); setPlaying(true); nextBox.hidden = true;
+    for (var j = idx; j < items.length; j++) (function(j){
+      var u = new SpeechSynthesisUtterance(items[j].say);
+      u.voice = voice; u.lang = voice.lang; u.rate = rate;
+      u.onstart = function(){ if (g === gen) { idx = j; mark(j); } };
+      if (j === items.length - 1) u.onend = function(){ if (g === gen) finish(); };
+      ss.speak(u);
+    })(j);
+  }
+  function pause(){ gen++; ss.cancel(); setPlaying(false); }
+  function finish(){
+    gen++; ss.cancel(); done = true; setPlaying(false); mark(-1); idx = 0; posEl.textContent = '';
+    store.del(POS); count('listen-finish', 'Listen: finished the article');
+    var nx = document.querySelector('.rec-trail a');
+    if (nx) { var a = nextBox.querySelector('a'); a.href = nx.getAttribute('href') + '#listen';
+              a.querySelector('b').textContent = (nx.querySelector('.rec-trail-t') || nx).textContent.trim(); nextBox.hidden = false; }
+    sizeBar();
+  }
+  function close(){ gen++; ss.cancel(); setPlaying(false); mark(-1); if (bar) bar.hidden = true; btn.setAttribute('aria-expanded', 'false'); sizeBar(); }
+  function sizeBar(){ root.style.setProperty('--cct-player-h', (bar && !bar.hidden ? bar.offsetHeight : 0) + 'px'); }
+  function fillVoices(){
+    voiceSel.innerHTML = '';
+    voices.forEach(function(v, i){ var o = document.createElement('option'); o.value = i; o.textContent = nameOf(v) + (quality(v) >= 2 ? ' ★' : ''); if (v === voice) o.selected = true; voiceSel.appendChild(o); });
+  }
+  function build(){
+    bar = document.createElement('div');
+    bar.id = 'cct-player'; bar.className = 'cct-player'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Listening to this article');
+    bar.innerHTML =
+      '<div class="cct-pl-main"><button type="button" class="cct-pl-play"></button>' +
+      '<span class="cct-pl-what"><b class="cct-pl-state">Listening</b> <span class="cct-pl-pos"></span><small>your device\'s own voice</small></span>' +
+      '<button type="button" class="cct-pl-speed" aria-label="Reading speed"></button>' +
+      '<button type="button" class="cct-pl-close" aria-label="Stop listening">×</button></div>' +
+      '<div class="cct-pl-sub"><label>Voice <select class="cct-pl-voice"></select></label>' +
+      '<a href="/listen/">Get better voices</a></div>' +
+      '<p class="cct-pl-next" hidden><a href="#">Next case: <b></b> ›</a></p>';
+    document.body.appendChild(bar);
+    playBtn = bar.querySelector('.cct-pl-play'); posEl = bar.querySelector('.cct-pl-pos'); stateEl = bar.querySelector('.cct-pl-state');
+    speedBtn = bar.querySelector('.cct-pl-speed'); voiceSel = bar.querySelector('.cct-pl-voice'); nextBox = bar.querySelector('.cct-pl-next');
+    speedBtn.textContent = (rate === 1 ? '1' : rate) + '×';
+    fillVoices();
+    playBtn.addEventListener('click', function(){ playing ? pause() : playFrom(done ? 0 : idx); });
+    speedBtn.addEventListener('click', function(){
+      rate = rate === 1 ? 1.25 : rate === 1.25 ? 1.5 : 1; speedBtn.textContent = (rate === 1 ? '1' : rate) + '×';
+      prefs.r = rate; store.set('cct-listen', prefs); if (playing) playFrom(idx);
+    });
+    voiceSel.addEventListener('change', function(){
+      voice = voices[+voiceSel.value] || voice; prefs.v = voice.name; store.set('cct-listen', prefs);
+      count('listen-voice-change', 'Listen: voice changed', true); if (playing) playFrom(idx);
+    });
+    nextBox.querySelector('a').addEventListener('click', function(){ count('listen-next-case', 'Listen: next case opened'); });
+    bar.querySelector('.cct-pl-close').addEventListener('click', close);
+  }
+  function start(from){
+    if (!voice) return;
+    if (!bar) build();
+    items = plan(); bar.hidden = false; btn.setAttribute('aria-expanded', 'true'); resume.hidden = true;
+    playFrom(from || 0); sizeBar(); count('listen-start', 'Listen: started');
+  }
+  if (canSpeak) {
+    loadVoices();
+    if ('onvoiceschanged' in ss) ss.addEventListener('voiceschanged', loadVoices);
+    btn.addEventListener('click', function(){ start(0); });
+    addEventListener('pagehide', function(){ gen++; ss.cancel(); });
+  }
+
+  /* arriving from "Next case": point at the Listen button (browsers need one tap before a page may speak) */
+  if (location.hash === '#listen') {
+    setTimeout(function(){
+      tools.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+      if (!btn.hidden) { btn.classList.add('cct-listen--cue'); btn.focus({ preventScroll: true }); }
+    }, 300);
+  } else {
+    /* offer to continue where the reader stopped last time */
+    var pos = store.get(POS, null);
+    if (pos && Date.now() - (pos.t || 0) < 14 * DAY) {
+      var sect = '', go = null;
+      if (pos.m === 'l' && canSpeak && pos.i > 2) {
+        var its = plan(); if (pos.i < its.length) { sect = label(headingBefore(its[pos.i].el)); go = function(){ start(pos.i); }; }
+      } else if (pos.m === 'r' && window.scrollY < 200) {
+        var h = pos.h && document.getElementById(pos.h);
+        if (h) { sect = label(h); go = function(){ h.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' }); resume.hidden = true; }; }
+      }
+      if (go) {
+        resume.innerHTML = '<button type="button" class="cct-resume-go"></button><button type="button" class="cct-resume-x" aria-label="Dismiss">×</button>';
+        var gob = resume.querySelector('.cct-resume-go');
+        gob.textContent = (pos.m === 'l' ? 'Continue listening' : 'Continue reading') + (sect ? ' from ‘' + sect + '’' : ' where you stopped') + ' ›';
+        gob.addEventListener('click', function(){ count('continue-where-stopped', 'Continue where you stopped'); go(); });
+        resume.querySelector('.cct-resume-x').addEventListener('click', function(){ resume.hidden = true; store.del(POS); });
+        resume.hidden = false;
+      }
+    }
+  }
+  /* remember how far the reader read (not while listening: the player scrolls by itself) */
+  var tick = false;
+  addEventListener('scroll', function(){
+    if (tick || playing) return; tick = true;
+    requestAnimationFrame(function(){
+      tick = false;
+      var r = body.getBoundingClientRect(), done = (innerHeight - r.top) / r.height;
+      if (done > 0.95) { var p = store.get(POS, null); if (p && p.m === 'r') store.del(POS); return; }
+      if (done < 0.2) return;
+      var hs = body.querySelectorAll('h2[id]'), last = null;
+      for (var i = 0; i < hs.length; i++) if (hs[i].getBoundingClientRect().top < 120) last = hs[i];
+      if (last) store.set(POS, { m: 'r', h: last.id, t: Date.now() });
+    });
+  }, { passive: true });
+})();
+</script>
