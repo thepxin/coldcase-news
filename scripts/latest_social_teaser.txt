@@ -1,32 +1,21 @@
 ================================================================
-OpenAI brings dots to ChatGPT Plus, with an Enterprise trial running to January 13, 2027
+Cloudflare now plans to be fully post-quantum in 2027 rather than 2029
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (237/280):
-OpenAI's Enterprise trial of dots runs through January 13, 2027. Billing begins on January 14, according to the company.
+X (228/280):
+Cloudflare plans to move every system that depends on classical cryptography to post-quantum cryptography in 2027, two years sooner than it had planned.
 
-Open case: due January 13, 2027. We check every day.
+Every line sourced: https://coldcasetech.com/posts/2026-12-05-cloudflare-accelerates-post-quantum-plan/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-05-openai-dots-chatgpt-enterprise-trial/
-
-#OpenAI #ChatGPT
+#Cloudflare #QuantumComputing
 
 INSTAGRAM (post this caption with the image from the share kit):
-OpenAI's Enterprise trial of dots runs through January 13, 2027. Billing begins on January 14, according to the company.
-
-OpenAI is bringing dots to ChatGPT Plus worldwide and is offering Enterprise teams a trial at no additional charge through January 13, 2027.
-
-Open case: due January 13, 2027. We check every day.
+Cloudflare plans to move every system that depends on classical cryptography to post-quantum cryptography in 2027, two years sooner than it had planned.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #openai #chatgpt #chatgptplus #enterprise #ai #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. OpenAI announced on December 2, 2026, that dots are coming to ChatGPT Plus worldwide.
-2. Enterprise teams can try dots at no additional charge through January 13, 2027, before billing begins on January 14.
-3. Dots are enabled by default on ChatGPT Enterprise. Will the company confirm billing started on January 14?
+#coldcasetech #cloudflare #quantumcomputing #technews #tech
