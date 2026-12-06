@@ -286,6 +286,13 @@
   "published": "2026-12-06T02:46:55Z",
   "status": "published"
  },
+ "published/2026-12-06-bepi.md": {
+  "article": "content/posts/2026-12-06-bepicolombo-two-orbiters-separation-plan.md",
+  "first_seen": "2026-12-05T02:41:46Z",
+  "hash": "7ffa174d757b5c0f",
+  "published": "2026-12-06T05:46:53Z",
+  "status": "published"
+ },
  "ready/Ford.md": {
   "checked": "2026-12-04T11:42:08Z",
   "first_seen": "2026-12-04T02:41:57Z",
@@ -295,9 +302,6 @@
   ],
   "rules": 7,
   "status": "held"
- },
- "ready/bepi.md": {
-  "first_seen": "2026-12-05T02:41:46Z"
  },
  "ready/glamsterdam.md": {
   "checked": "2026-12-04T05:49:48Z",
