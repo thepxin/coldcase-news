@@ -1,16 +1,22 @@
 {
  "items": [
   {
-   "date": "2026-12-06T00:15:00Z",
-   "outlet": "Engadget",
-   "title": "10 fun tiny gadgets you've probably never heard of",
-   "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/"
+   "date": "2026-12-06T01:32:16Z",
+   "outlet": "9to5Google",
+   "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+   "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
   },
   {
-   "date": "2026-12-06T00:00:00Z",
+   "date": "2026-12-06T01:30:00Z",
    "outlet": "Engadget",
-   "title": "What is a solar inverter and how does it work?",
-   "url": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/"
+   "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+   "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/"
+  },
+  {
+   "date": "2026-12-06T01:00:00Z",
+   "outlet": "Engadget",
+   "title": "How long do solar batteries usually last?",
+   "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/"
   },
   {
    "date": "2026-12-05T22:46:47Z",
@@ -41,14 +47,8 @@
    "outlet": "The Verge",
    "title": "Yo, one of the most pointless apps ever, is back",
    "url": "https://www.theverge.com/tech/1050940/yo-social-app-back"
-  },
-  {
-   "date": "2026-12-05T20:30:00Z",
-   "outlet": "9to5Mac",
-   "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
-   "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-06T00:17:48Z"
+ "updated": "2026-12-06T03:17:47Z"
 }
