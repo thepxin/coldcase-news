@@ -6,7 +6,7 @@ summary: The Ethereum Foundation scheduled the Glamsterdam upgrade for the Hoodi
 due: December 15, 2026, at 19:12:24 Coordinated Universal Time
 due date: 2026-12-15
 
-The Ethereum Foundation Protocol Cluster announced on December 1, 2026, that the Glamsterdam network upgrade is scheduled to activate on the Hoodi testnet at epoch 143,616, slot 4,595,712, on December 15, 2026, at 19:12:24 Coordinated Universal Time ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)). At the same epoch, the gas limit of Hoodi will be raised to 200 million ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
+The Ethereum Foundation announced on December 1, 2026, that the Glamsterdam network upgrade is scheduled to activate on the Hoodi testnet at epoch 143,616, slot 4,595,712, on December 15, 2026, at 19:12:24 Coordinated Universal Time ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)). At the same epoch, the gas limit of Hoodi will be raised to 200 million ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
 
 The upgrade had previously been postponed pending investigation of the interactions of Ethereum Improvement Proposal 8037 with mainnet smart contracts, according to the announcement ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)). After consultation, core developers decided to proceed with the upgrade without any protocol changes ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
 
@@ -14,7 +14,7 @@ According to the Foundation, Glamsterdam combines the Amsterdam execution layer 
 
 The upgrade also adjusts gas accounting, with Ethereum Improvement Proposal 8037 increasing and separately metering the cost of creating state, while Ethereum Improvement Proposal 8038 updates state-access costs ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)). Contracts that rely on fixed gas stipends, hardcoded gas limits or assumptions about remaining gas may need changes, the Foundation states ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
 
-Node operators must update both their execution and consensus layer clients before activation ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)). For mainnet users, the Foundation states that no action is required on mainnet as a result of the Hoodi announcement ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
+Node operators must update both their execution and consensus layer clients before activation ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)). The Foundation states that no action is required on mainnet as a result of the Hoodi announcement ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
 
 ## Promised vs. Status Now
 
@@ -28,7 +28,7 @@ Node operators must update both their execution and consensus layer clients befo
 ## Timeline
 
 - **2026-10-06**: Glamsterdam activated on Sepolia at epoch 353,024 ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
-- **2026-12-01**: The Ethereum Foundation announced the rescheduled Hoodi activation ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
+- **2026-12-01**: The Ethereum Foundation announced the Hoodi activation schedule for Glamsterdam ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
 - **2026-12-15**: Glamsterdam is scheduled to activate on Hoodi at 19:12:24 Coordinated Universal Time ([Ethereum Foundation](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule)).
 
 ## Details (as Reported)
