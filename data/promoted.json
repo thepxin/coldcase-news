@@ -1005,14 +1005,18 @@
   "telegram": "144"
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "at": "2026-12-06T11:48:17Z",
+  "at": "2026-12-06T13:57:05Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3yqrlylyo2a",
+  "facebook": "1250776397607457",
+  "facebook_reel": "1250776397607457",
+  "instagram": "18111094904353247",
+  "instagram_reel": "18111094904353247",
   "telegram": "145",
   "youtube_reel": "https://youtu.be/8mrr_92F__4"
  },
  "_last_post": {
-  "facebook": "2026-12-06T08:50:21Z",
-  "instagram": "2026-12-06T08:50:35Z"
+  "facebook": "2026-12-06T13:57:05Z",
+  "instagram": "2026-12-06T13:56:51Z"
  },
  "_reel_count": {
   "2026-12-06": 4
