@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-06T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
+  },
+  {
+   "date": "2026-12-06T12:00:00Z",
+   "outlet": "Wired",
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+  },
+  {
+   "date": "2026-12-06T11:45:00Z",
+   "outlet": "The Register",
+   "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+   "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377"
+  },
+  {
+   "date": "2026-12-06T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
+   "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen"
+  },
+  {
+   "date": "2026-12-06T11:30:00Z",
+   "outlet": "Wired",
+   "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+   "url": "https://www.wired.com/gallery/the-best-space-heaters/"
+  },
+  {
    "date": "2026-12-06T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
@@ -17,38 +47,8 @@
    "outlet": "Engadget",
    "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
    "url": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/"
-  },
-  {
-   "date": "2026-12-06T01:00:00Z",
-   "outlet": "Engadget",
-   "title": "How long do solar batteries usually last?",
-   "url": "https://www.engadget.com/2332945/how-long-solar-batteries-last/"
-  },
-  {
-   "date": "2026-12-05T22:46:47Z",
-   "outlet": "The Verge",
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
-  },
-  {
-   "date": "2026-12-05T22:16:15Z",
-   "outlet": "Electrek",
-   "title": "Xpeng puts a bullish price on its consumer humanoid robots",
-   "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"
-  },
-  {
-   "date": "2026-12-05T21:02:41Z",
-   "outlet": "Electrek",
-   "title": "Forbidden fruit: Buick hybrid minivan gets 738 hp, 250 mile electric-only range",
-   "url": "https://electrek.co/2026/12/05/forbidden-fruit-buick-hybrid-minivan-gets-738-hp-250-mile-electric-only-range/"
-  },
-  {
-   "date": "2026-12-05T21:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Best Buy accused of taking 4TB Samsung SSD during laptop warranty repair",
-   "url": "https://www.tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware"
   }
  ],
  "status": "ok",
- "updated": "2026-12-06T06:17:55Z"
+ "updated": "2026-12-06T12:17:49Z"
 }
