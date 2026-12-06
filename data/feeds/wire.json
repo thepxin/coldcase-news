@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-06T18:15:00Z",
-   "outlet": "Engadget",
-   "title": "Why plugging in your laptop always gives the best gaming performance",
-   "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/"
+   "date": "2026-12-06T21:03:40Z",
+   "outlet": "TechCrunch",
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
   },
   {
-   "date": "2026-12-06T18:00:00Z",
+   "date": "2026-12-06T20:29:22Z",
+   "outlet": "TechCrunch",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+  },
+  {
+   "date": "2026-12-06T20:15:00Z",
    "outlet": "Engadget",
-   "title": "The reasons why you shouldn't set your video doorbell to record longer",
-   "url": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/"
+   "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
+   "url": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/"
+  },
+  {
+   "date": "2026-12-06T20:00:00Z",
+   "outlet": "Engadget",
+   "title": "Don't throw away your old security cameras – use them to deter burglars instead",
+   "url": "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/"
+  },
+  {
+   "date": "2026-12-06T19:30:00Z",
+   "outlet": "CoinDesk",
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
+  },
+  {
+   "date": "2026-12-06T19:11:59Z",
+   "outlet": "The Verge",
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  },
+  {
+   "date": "2026-12-06T18:25:27Z",
+   "outlet": "The Verge",
+   "title": "The uncredited father of the CD has died",
+   "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
   },
   {
    "date": "2026-12-06T17:29:12Z",
    "outlet": "Ars Technica",
    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
    "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
-  },
-  {
-   "date": "2026-12-06T17:05:00Z",
-   "outlet": "TechCrunch",
-   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
-  },
-  {
-   "date": "2026-12-06T16:32:36Z",
-   "outlet": "TechCrunch",
-   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-  },
-  {
-   "date": "2026-12-06T16:31:23Z",
-   "outlet": "CoinDesk",
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-  },
-  {
-   "date": "2026-12-06T16:21:15Z",
-   "outlet": "The Verge",
-   "title": "YouTube is demonetizing AI music",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-  },
-  {
-   "date": "2026-12-06T16:06:54Z",
-   "outlet": "Tom's Hardware",
-   "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
-   "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage"
   }
  ],
  "status": "ok",
- "updated": "2026-12-06T18:17:49Z"
+ "updated": "2026-12-06T21:17:52Z"
 }
