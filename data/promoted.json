@@ -1019,14 +1019,18 @@
   "youtube_reel": "https://youtu.be/8mrr_92F__4"
  },
  "2026-12-06-whatsapp-third-party-group-chats-europe": {
-  "at": "2026-12-06T14:47:04Z",
+  "at": "2026-12-06T22:03:31Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n3z2rd4ikb2p",
+  "facebook": "1707226688083372",
+  "facebook_reel": "1707226688083372",
+  "instagram": "18124324313050151",
+  "instagram_reel": "18124324313050151",
   "telegram": "146",
   "youtube_reel": "https://youtu.be/kGkHusDhIHI"
  },
  "_last_post": {
-  "facebook": "2026-12-06T17:28:07Z",
-  "instagram": "2026-12-06T17:27:54Z"
+  "facebook": "2026-12-06T22:03:31Z",
+  "instagram": "2026-12-06T22:03:18Z"
  },
  "_reel_count": {
   "2026-12-06": 5
