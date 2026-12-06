@@ -1,16 +1,16 @@
 {
  "items": [
   {
-   "date": "2026-12-05T23:45:00Z",
+   "date": "2026-12-06T00:15:00Z",
    "outlet": "Engadget",
-   "title": "How to resize and annotate an image on Mac Preview",
-   "url": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/"
+   "title": "10 fun tiny gadgets you've probably never heard of",
+   "url": "https://www.engadget.com/2330826/tiny-gadgets-you-never-heard-of/"
   },
   {
-   "date": "2026-12-05T23:30:00Z",
+   "date": "2026-12-06T00:00:00Z",
    "outlet": "Engadget",
-   "title": "Clear cache vs. clear storage on Android: What's the difference?",
-   "url": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/"
+   "title": "What is a solar inverter and how does it work?",
+   "url": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/"
   },
   {
    "date": "2026-12-05T22:46:47Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-05T23:59:39Z"
+ "updated": "2026-12-06T00:17:48Z"
 }
