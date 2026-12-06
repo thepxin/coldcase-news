@@ -1,0 +1,39 @@
+# Marvel's Wolverine December update adds The Death of Wolverine, a new Permadeath Mode
+type: report
+then: On December 4, 2026, Insomniac Games stated that Marvel's Wolverine is available now on PlayStation 5 ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+now: On December 4, 2026, Insomniac Games announced that the December update for Marvel's Wolverine was out that day, adding a new Permadeath Mode called The Death of Wolverine ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+summary: Insomniac Games' December update for Marvel's Wolverine on PlayStation 5 adds a Permadeath Mode, four Nightmare Trials and the Bone Claw Animated suit.
+
+The December update for Marvel's Wolverine arrived on PlayStation 5 on December 4, 2026, and it brings a new Permadeath Mode called The Death of Wolverine, in which death resets the player's story progress ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+The mode was added as a new Challenge Level, according to Aaron Jason Espinoza, senior community manager at Insomniac Games ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). He described its terms in these words: "Once you fail, back to the beginning you go" ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+The update also adds the Bone Claw Animated suit, inspired by the second season of X-Men '97 ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). Players unlock its pieces by completing the newest Nightmare Trials ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+The studio included four new Nightmare Trials, named We Only Got Forever, Rogue's Gallery, With Friends Like These and Rage Room ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). Rogue's Gallery sets the player against three of the game's deadliest bosses, while With Friends Like These lets the player fight alongside Jean Grey, Mystique and Sabretooth ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+The update further adds the Techniques Get Behind, Whirling Ender, Extended Combo and Helix Conversion ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). A new animation now makes it clear when a player has executed a Perfect Dodge, according to the studio ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). New toggles include Cinematic Combat Camera, Traversal Highlight, Story Suits and Dynamic Suit Damage ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+## Key Facts
+
+| Item | Detail | Source |
+|---|---|---|
+| Platform | PlayStation 5 | [PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/) |
+| Permadeath Mode | The Death of Wolverine | [PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/) |
+| New suit | Bone Claw Animated | [PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/) |
+| New trials | Four Nightmare Trials | [PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/) |
+| New Techniques | Get Behind, Whirling Ender, Extended Combo, Helix Conversion | [PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/) |
+
+## Timeline
+
+- **2026-12-04**: Insomniac Games announced that the December update for Marvel's Wolverine was out that day ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+## Details (as Reported)
+
+- In The Death of Wolverine, death resets the player's story progress, according to Insomniac Games ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+- The Bone Claw Animated suit was inspired by the second season of X-Men '97, according to the studio ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+- Players unlock pieces of the suit by completing the newest Nightmare Trials, the studio states ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)).
+
+## What Is Not Yet Confirmed
+
+The sources do not list open questions.
