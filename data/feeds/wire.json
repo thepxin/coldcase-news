@@ -1,16 +1,16 @@
 {
  "items": [
   {
-   "date": "2026-12-06T17:45:00Z",
+   "date": "2026-12-06T18:15:00Z",
    "outlet": "Engadget",
-   "title": "How to schedule a text on your iPhone using the send later feature",
-   "url": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/"
+   "title": "Why plugging in your laptop always gives the best gaming performance",
+   "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/"
   },
   {
-   "date": "2026-12-06T17:30:00Z",
+   "date": "2026-12-06T18:00:00Z",
    "outlet": "Engadget",
-   "title": "Which Windows laptop is most similar to the MacBook Pro?",
-   "url": "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/"
+   "title": "The reasons why you shouldn't set your video doorbell to record longer",
+   "url": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/"
   },
   {
    "date": "2026-12-06T17:29:12Z",
@@ -33,7 +33,7 @@
   {
    "date": "2026-12-06T16:31:23Z",
    "outlet": "CoinDesk",
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
   },
   {
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-06T17:50:07Z"
+ "updated": "2026-12-06T18:17:49Z"
 }
