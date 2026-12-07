@@ -1,6 +1,6 @@
 {
- "cases/winds.md": {
-  "first_seen": "2026-12-07T11:41:50Z"
+ "cases/xbox_releases.md": {
+  "first_seen": "2026-12-07T14:41:54Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -345,6 +345,14 @@
   "first_seen": "2026-12-04T14:41:56Z",
   "hash": "feedf5c1df14dc4c",
   "published": "2026-12-07T05:47:22Z",
+  "status": "published"
+ },
+ "published/2026-12-07-winds.md": {
+  "article": "content/posts/2026-12-07-where-winds-meet-jiangnan-expansion-launch.md",
+  "first_seen": "2026-12-07T11:41:50Z",
+  "hash": "f4322f76b8d2951c",
+  "kind": "open",
+  "published": "2026-12-07T14:50:05Z",
   "status": "published"
  },
  "ready/Ford.md": {
