@@ -1,16 +1,34 @@
 {
  "items": [
   {
-   "date": "2026-12-07T00:00:00Z",
+   "date": "2026-12-07T01:30:00Z",
    "outlet": "Engadget",
-   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-   "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/"
+   "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+   "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/"
   },
   {
-   "date": "2026-12-06T23:45:00Z",
+   "date": "2026-12-07T01:05:21Z",
+   "outlet": "The Verge",
+   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+  },
+  {
+   "date": "2026-12-07T01:00:00Z",
    "outlet": "Engadget",
-   "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
-   "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/"
+   "title": "What is screen discoloration and can it be fixed?",
+   "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
+  },
+  {
+   "date": "2026-12-07T00:45:24Z",
+   "outlet": "Electrek",
+   "title": "New GM patent extends winter range by using brakes to heat the cabin",
+   "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/"
+  },
+  {
+   "date": "2026-12-07T00:32:33Z",
+   "outlet": "The Register",
+   "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+   "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871"
   },
   {
    "date": "2026-12-06T23:02:56Z",
@@ -29,26 +47,8 @@
    "outlet": "TechCrunch",
    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-  },
-  {
-   "date": "2026-12-06T19:30:00Z",
-   "outlet": "CoinDesk",
-   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
-  },
-  {
-   "date": "2026-12-06T19:11:59Z",
-   "outlet": "The Verge",
-   "title": "Apple could build an App Store for AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-  },
-  {
-   "date": "2026-12-06T18:25:27Z",
-   "outlet": "The Verge",
-   "title": "The uncredited father of the CD has died",
-   "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T00:10:10Z"
+ "updated": "2026-12-07T03:17:50Z"
 }
