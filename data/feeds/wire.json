@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-07T07:34:00Z",
+   "outlet": "The Register",
+   "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
+   "url": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550"
+  },
+  {
+   "date": "2026-12-07T05:50:29Z",
+   "outlet": "The Register",
+   "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+   "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896"
+  },
+  {
    "date": "2026-12-07T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 7 – Deep Andromeda",
@@ -11,12 +23,6 @@
    "outlet": "NASA",
    "title": "A Greener Anatahan",
    "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
-  },
-  {
-   "date": "2026-12-07T04:40:39Z",
-   "outlet": "The Register",
-   "title": "Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’",
-   "url": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887"
   },
   {
    "date": "2026-12-07T03:33:51Z",
@@ -41,14 +47,8 @@
    "outlet": "Engadget",
    "title": "What is screen discoloration and can it be fixed?",
    "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
-  },
-  {
-   "date": "2026-12-07T00:45:24Z",
-   "outlet": "Electrek",
-   "title": "New GM patent extends winter range by using brakes to heat the cabin",
-   "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T06:17:48Z"
+ "updated": "2026-12-07T07:58:33Z"
 }
