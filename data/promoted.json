@@ -1028,6 +1028,16 @@
   "telegram": "146",
   "youtube_reel": "https://youtu.be/kGkHusDhIHI"
  },
+ "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
+  "at": "2026-12-07T08:56:59Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n42xmljkyp2i",
+  "facebook": "2024722064870843",
+  "facebook_reel": "2024722064870843",
+  "instagram": "18200593996401404",
+  "instagram_reel": "18200593996401404",
+  "telegram": "149",
+  "youtube_reel": "https://youtu.be/69q3h_bhbiQ"
+ },
  "2026-12-07-glamsterdam-hoodi-testnet-activation-schedule": {
   "at": "2026-12-07T02:50:43Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n42d5srn632f",
@@ -1049,11 +1059,11 @@
   "youtube_reel": "https://youtu.be/o5JH5A59_Yw"
  },
  "_last_post": {
-  "facebook": "2026-12-07T05:51:54Z",
-  "instagram": "2026-12-07T05:51:41Z"
+  "facebook": "2026-12-07T08:56:58Z",
+  "instagram": "2026-12-07T08:56:45Z"
  },
  "_reel_count": {
-  "2026-12-07": 2
+  "2026-12-07": 3
  },
  "_reels": {
   "2026-12-02": {
