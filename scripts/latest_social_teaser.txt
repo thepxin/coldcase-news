@@ -1,21 +1,32 @@
 ================================================================
-WhatsApp starts rolling out third-party group chats in Europe under the Digital Markets Act
+Ethereum's Glamsterdam upgrade set for the Hoodi testnet on December 15, 2026
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (182/280):
-Meta begins rolling out WhatsApp group chats with supported third-party messaging apps for users in Europe.
+X (279/280):
+Glamsterdam is scheduled for the Hoodi testnet on December 15, 2026. Node operators must update both client layers first.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-06-whatsapp-third-party-group-chats-europe/
+Open case: due December 15, 2026, at 19:12:24 Coordinated Universal Time. We check every day.
 
-#WhatsApp #DigitalMarketsAct
+Every line sourced: https://coldcasetech.com/posts/2026-12-07-glamsterdam-hoodi-testnet-activation-schedule/
+
+#Ethereum #Hoodi
 
 INSTAGRAM (post this caption with the image from the share kit):
-Meta begins rolling out WhatsApp group chats with supported third-party messaging apps for users in Europe.
+Glamsterdam is scheduled for the Hoodi testnet on December 15, 2026. Node operators must update both client layers first.
+
+The Ethereum Foundation scheduled the Glamsterdam upgrade for the Hoodi testnet on December 15, 2026; the mainnet date is not yet decided.
+
+Open case: due December 15, 2026, at 19:12:24 Coordinated Universal Time. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #whatsapp #digitalmarketsact #bigtech #technews #tech
+#coldcasetech #ethereum #hoodi #crypto #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. The Ethereum Foundation scheduled Glamsterdam to activate on the Hoodi testnet at epoch 143,616, slot 4,595,712. The clock is set for December 15, 2026, at 19:12:24 Coordinated Universal Time.
+2. Glamsterdam was activated on Sepolia on October 6, 2026. The Hoodi activation is still listed as scheduled, so the result is open until that date arrives.
+3. The mainnet activation date has not yet been decided by client teams. Will the mainnet date be announced before the Hoodi activation?

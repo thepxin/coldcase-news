@@ -1,20 +1,15 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "jobs": {
   "updates": "done",
-  "tech": "published",
-  "duewatch": "done",
-  "backlog": "done"
+  "tech": "published"
  },
- "ai_day": "2026-12-06",
- "ai_calls": 12,
+ "ai_day": "2026-12-07",
+ "ai_calls": 3,
  "gemini_day": "2026-12-06",
  "gemini_calls": 0,
- "tech_published": 5,
+ "tech_published": 1,
  "tech_fields": [
-  "gaming",
-  "platforms",
-  "policy and privacy",
-  "space"
+  "crypto"
  ]
 }
