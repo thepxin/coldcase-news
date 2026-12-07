@@ -29,6 +29,6 @@
 {{- else }}
 <p class="rec-empty">No case is past its due date right now. When a promised date passes and no source has stated the outcome, the case appears here until one does.</p>
 {{- end }}
-<p class="rec-more"><a href="{{ "developing/" | relURL }}">Every open case</a> · <a href="{{ "verdicts/" | relURL }}">All verdicts</a> · <a href="{{ "about/" | relURL }}">How we verify</a></p>
+<p class="rec-more"><a href="{{ "developing/" | relURL }}">Every open case</a> · <a href="{{ "verdicts/" | relURL }}">All verdicts</a> · <a href="{{ "about/#how-we-verify" | relURL }}">How we verify</a></p>
 {{ partial "newsletter.html" (dict "place" "overdue") }}
 {{- end }}

@@ -758,3 +758,7 @@ body:has(.cct-player:not([hidden])) .top-link{bottom:calc(var(--cct-player-h, 80
 .rec-link-a:hover,.rec-link-a:focus-visible{text-decoration:underline}
 .rec-saved{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
 .rec-saved a{color:inherit}
+/* 7 Dec 2026: Overdue in the menu (amber, like its label); the label itself is a link to the Overdue Report */
+.rec-menu a[data-id="overdue"]{color:var(--warn)}
+a.cct-over{text-decoration:none}
+a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--paper)}

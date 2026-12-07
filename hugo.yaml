@@ -55,7 +55,7 @@ params:
     Title: "ColdCaseTech"
     Content: "What they promised. What actually happened."
   footer:
-    text: "An independent record of technology's promises · [Our standards](/about/) · [Contact](/contact/) · [Privacy & Terms](/privacy/) · [RSS](/index.xml)"
+    text: "An independent record of technology's promises · [Archive](/posts/) · [How we verify](/about/#how-we-verify) · [Contact](/contact/) · [Privacy & Terms](/privacy/) · [RSS](/index.xml)"
 
 menu:
   main:
@@ -63,13 +63,18 @@ menu:
       name: Latest
       url: /
       weight: 5
-    - identifier: verdicts
-      name: Verdicts
-      url: /verdicts/
-      weight: 10
+    # The menu tells the story of a case (7 Dec 2026): open (Developing), past due (Overdue), decided (Verdicts).
     - identifier: developing
       name: Developing
       url: /developing/
+      weight: 10
+    - identifier: overdue
+      name: Overdue
+      url: /overdue/
+      weight: 12
+    - identifier: verdicts
+      name: Verdicts
+      url: /verdicts/
       weight: 15
     - identifier: trackers
       name: Trackers
@@ -79,11 +84,7 @@ menu:
       name: Stakeout
       url: /stakeout/
       weight: 18
-    - identifier: tech
-      name: All articles
-      url: /tags/tech/
-      weight: 20
     - identifier: about
-      name: How we verify
+      name: About
       url: /about/
       weight: 30
