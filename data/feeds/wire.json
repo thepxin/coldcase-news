@@ -1,28 +1,34 @@
 {
  "items": [
   {
+   "date": "2026-12-07T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+   "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/"
+  },
+  {
+   "date": "2026-12-06T23:45:00Z",
+   "outlet": "Engadget",
+   "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
+   "url": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/"
+  },
+  {
+   "date": "2026-12-06T23:02:56Z",
+   "outlet": "Electrek",
+   "title": "E-quipment highlight: Einride reveals Level 4 autonomous snow tank",
+   "url": "https://electrek.co/2026/12/06/e-quipment-highlight-einride-reveals-level-4-autonomous-snow-tank/"
+  },
+  {
+   "date": "2026-12-06T21:42:49Z",
+   "outlet": "TechCrunch",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
    "date": "2026-12-06T21:03:40Z",
    "outlet": "TechCrunch",
    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
-  },
-  {
-   "date": "2026-12-06T20:29:22Z",
-   "outlet": "TechCrunch",
-   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-  },
-  {
-   "date": "2026-12-06T20:15:00Z",
-   "outlet": "Engadget",
-   "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
-   "url": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning/"
-  },
-  {
-   "date": "2026-12-06T20:00:00Z",
-   "outlet": "Engadget",
-   "title": "Don't throw away your old security cameras – use them to deter burglars instead",
-   "url": "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars/"
   },
   {
    "date": "2026-12-06T19:30:00Z",
@@ -41,14 +47,8 @@
    "outlet": "The Verge",
    "title": "The uncredited father of the CD has died",
    "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
-  },
-  {
-   "date": "2026-12-06T17:29:12Z",
-   "outlet": "Ars Technica",
-   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-   "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-06T21:17:52Z"
+ "updated": "2026-12-07T00:10:10Z"
 }
