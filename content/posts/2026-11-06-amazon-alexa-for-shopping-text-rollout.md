@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Amazon Alexa for Shopping now works by text. The invitation arrives by text too."
 date: "2026-11-06T18:55:45Z"
 description: "Amazon began rolling out text-message shopping with Alexa for Shopping on November 6, 2026, to a small group of U.S. customers by invitation."

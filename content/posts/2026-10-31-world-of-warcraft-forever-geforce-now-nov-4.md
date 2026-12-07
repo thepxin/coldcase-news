@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "World of Warcraft: Forever arrives on GeForce NOW on Nov. 4 at 3 p.m. PT"
 date: "2026-10-31T20:43:04Z"
 description: "NVIDIA announced that Blizzard's World of Warcraft: Forever reaches GeForce NOW on Nov. 4 at 3 p.m. PT, with a launch-week access reward for members."

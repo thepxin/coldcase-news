@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Delta emulator 2.0 launches with Liquid Glass design and iPhone Duo support"
 date: "2026-10-23T20:05:52Z"
 description: "9to5Mac reports Delta 2.0 launched with a Liquid Glass interface, iPhone Duo controller skins, Sega Genesis ROM compatibility and new audio settings."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Tesla Roadster was due in 2020. Tesla now says production starts in 2028."
 date: "2026-10-28T19:58:12Z"
 description: "Tesla's second-generation Roadster, planned for delivery in 2020, flew for seconds in an October 2026 demo, and Tesla now says production begins in 2028."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "NVIDIA adds StormScope EU to Earth-2 for 10-minute European cloud forecasts"
 date: "2026-10-25T17:48:24Z"
 description: "NVIDIA announced StormScope EU, a regional Earth-2 model that uses EUMETSAT satellite data to predict cloud conditions across Europe every 10 minutes."

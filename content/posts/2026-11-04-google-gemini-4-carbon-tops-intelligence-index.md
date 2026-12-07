@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Google Gemini 4 Carbon tops one index at 59. Another puts Claude Opus 5.5 first."
 date: "2026-11-04T16:34:12Z"
 description: "Google announced Gemini 4 Carbon on October 28 and reported a score of 59 on the Artificial Analysis Intelligence Index v5.0, with access limited to cyber defenders first."

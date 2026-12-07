@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "OpenAI Codex gets Qodo plugin that reviews code before a pull request opens"
 date: "2026-11-02T22:53:38Z"
 description: "OpenAI detailed Qodo's Codex marketplace plugin, which gives Codex codebase rules and independent code review inside the same coding session."

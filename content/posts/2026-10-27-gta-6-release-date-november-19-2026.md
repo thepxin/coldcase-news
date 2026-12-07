@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Rockstar's GTA 6 is due November 19, 2026. Previous due dates: fall 2025 and May 26, 2026."
 date: "2026-10-27T15:28:49Z"
 description: "Rockstar's Grand Theft Auto VI (GTA 6) is set for November 19, 2026 on PS5 and Xbox Series X|S, after earlier dates of fall 2025 and May 26, 2026."

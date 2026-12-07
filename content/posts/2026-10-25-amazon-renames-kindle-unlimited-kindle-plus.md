@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Amazon renames Kindle Unlimited as Kindle+ at $11.99 a month"
 date: "2026-10-25T17:51:18Z"
 description: "Amazon renamed Kindle Unlimited as Kindle+ on October 22, 2026, keeping the $11.99 monthly price and adding more audiobooks."

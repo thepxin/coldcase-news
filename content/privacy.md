@@ -6,6 +6,7 @@ layout: "single"
 ShowToc: true
 TocOpen: true
 disableShare: true   # no share bar on this page
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: a legal page nobody searches for)
 ---
 
 *Last Updated: November 2026*

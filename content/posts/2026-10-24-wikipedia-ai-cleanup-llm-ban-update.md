@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Wikipedia bars LLM-written articles since March 2026 as AI cleanup continues"
 date: "2026-10-24T17:35:49Z"
 description: "Wikipedia has prohibited LLM-generated article content since March 2026; a founding cleanup editor says Pangram flagged 15 or 16 percent of new pages in early 2026."

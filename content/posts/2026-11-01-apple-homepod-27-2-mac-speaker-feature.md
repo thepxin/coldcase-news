@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Apple HomePod 27.2 promised a Mac speaker mode. The Verge could not turn it on."
 date: "2026-11-01T15:28:21Z"
 description: "Apple's HomePod 27.2 adds Mac speaker support, Sound Glow and Lock Controls, but The Verge reported the Mac feature did not work in its test."

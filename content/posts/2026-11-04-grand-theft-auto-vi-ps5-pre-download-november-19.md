@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Grand Theft Auto VI launches November 19 on PS5. Sony asks for 212GB of free space first."
 date: "2026-11-04T09:53:41Z"
 description: "PlayStation announced that Grand Theft Auto VI launches November 19 on PS5, with pre-download for pre-orders from November 10 and 212GB of storage needed."

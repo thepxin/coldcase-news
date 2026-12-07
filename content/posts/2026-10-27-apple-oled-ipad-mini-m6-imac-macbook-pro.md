@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Apple OLED iPad mini starts at $699, M6 iMac and MacBook Pro follow"
 date: "2026-10-27T14:56:12Z"
 description: "Apple unveiled an OLED iPad mini from $699, plus an M6 iMac and 14-inch MacBook Pro, ahead of its Pro and Tell event."

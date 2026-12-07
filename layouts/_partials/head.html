@@ -5,8 +5,9 @@
 {{- /* A promise tracker with fewer than 2 articles is thin: kept out of Google until it fills. */}}
 {{- $thin := false }}
 {{- with .Params.company }}{{ if lt (len (partialCached "tracker_items.html" . .).items) 2 }}{{ $thin = true }}{{ end }}{{ end }}
-{{- if and (eq .Params.noindex true) (hugo.IsProduction | or (eq site.Params.env "production")) }}
-{{- /* An article kept for readers but left out of Google (front matter "noindex: true"); its links still count. */}}
+{{- if and (or (eq .Params.noindex true) (in (slice "taxonomy" "term") .Kind)) (hugo.IsProduction | or (eq site.Params.env "production")) }}
+{{- /* An article kept for readers but left out of Google (front matter "noindex: true"); its links still count.
+       Topic (tag) pages too since 7 Dec 2026: lists that repeat the homepage, which Google declined to index. */}}
 <meta name="robots" content="noindex, follow">
 {{- else if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) | and (not $thin) }}
 <meta name="robots" content="index, follow">

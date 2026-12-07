@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Apple Siri AI adds five languages, with four more due by end of 2026"
 date: "2026-10-28T09:01:50Z"
 description: "Apple expanded Siri AI to French, Japanese, Korean, Portuguese and Spanish in iOS 27.2 and listed four more languages due by the end of 2026."

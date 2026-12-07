@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Apple MacBook Pro with PROLED XDR display due November 6 from $2,899"
 date: "2026-10-30T09:05:08Z"
 description: "Apple unveiled the MacBook Pro with PROLED XDR Display and Touch on October 28, with pre-orders open and availability set to begin November 6."

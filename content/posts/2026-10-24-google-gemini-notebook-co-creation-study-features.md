@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Google adds co-creation review flow and three study tools to Gemini Notebook"
 date: "2026-10-24T17:36:27Z"
 description: "Google announced a Review toggle for slides and video overviews and three study features in Gemini Notebook in October 2026."

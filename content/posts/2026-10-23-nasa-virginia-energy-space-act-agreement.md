@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "NASA Langley and Virginia Energy sign Space Act Agreement on energy planning data"
 date: "2026-10-23T20:04:20Z"
 description: "NASA Langley and the Virginia Department of Energy announced a Space Act Agreement to supply solar, meteorological and future weather risk datasets for energy planning."

@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Nintendo Switch cartridge supplier Macronix to phase out ROM production"
 date: "2026-11-04T21:00:35Z"
 description: "Macronix, described as Nintendo's main Switch cartridge supplier, is phasing out ROM production to focus on NOR flash for data centers, Engadget and The Verge report."

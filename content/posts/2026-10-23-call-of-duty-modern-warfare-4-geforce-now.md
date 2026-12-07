@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Call of Duty: Modern Warfare 4 launches on GeForce NOW with RTX 5080-class tier"
 date: "2026-10-23T20:06:48Z"
 description: "Call of Duty: Modern Warfare 4 launches on GeForce NOW, with RTX 5080-class performance for Ultimate members and membership purchases on Fire TV Stick."

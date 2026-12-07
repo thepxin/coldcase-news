@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "Amazon Alexa for Shopping tools detailed ahead of Black Friday on November 27"
 date: "2026-11-03T00:06:41Z"
 description: "Amazon detailed how its Alexa for Shopping assistant tracks prices, sets deal alerts and offers auto-buy ahead of Black Friday on November 27, 2026."

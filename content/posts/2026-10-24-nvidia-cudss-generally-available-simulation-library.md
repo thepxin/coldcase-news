@@ -1,4 +1,5 @@
 ---
+noindex: true   # kept for readers, left out of Google (7 Dec 2026: Google crawled it and did not index it)
 title: "NVIDIA releases cuDSS GPU solver library, citing up to 10x sparse solve speedups"
 date: "2026-10-24T17:38:19Z"
 description: "NVIDIA announced general availability of cuDSS, a CUDA-X library that moves sparse solving in engineering simulations onto GPUs."
