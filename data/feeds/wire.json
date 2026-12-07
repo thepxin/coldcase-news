@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-07T15:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits"
-  },
-  {
-   "date": "2026-12-07T15:00:00Z",
+   "date": "2026-12-07T18:13:49Z",
    "outlet": "9to5Google",
-   "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale",
-   "url": "https://9to5google.com/2026/12/07/google-store-pixel-11-holiday/"
+   "title": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
+   "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/"
   },
   {
-   "date": "2026-12-07T14:45:00Z",
+   "date": "2026-12-07T18:10:20Z",
+   "outlet": "9to5Google",
+   "title": "Google rolling out big Fitbit Edge December 2026 update",
+   "url": "https://9to5google.com/2026/12/07/fitbit-edge-december-update/"
+  },
+  {
+   "date": "2026-12-07T18:00:04Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "PlayStation Store: November 2026’s top downloads",
+   "url": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
+  },
+  {
+   "date": "2026-12-07T18:00:00Z",
+   "outlet": "Google",
+   "title": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
+   "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/"
+  },
+  {
+   "date": "2026-12-07T18:00:00Z",
+   "outlet": "Google",
+   "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
+  },
+  {
+   "date": "2026-12-07T17:58:00Z",
+   "outlet": "US SEC",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+  },
+  {
+   "date": "2026-12-07T17:57:56Z",
+   "outlet": "The Verge",
+   "title": "Xbox now lets you sign in with a Google or Apple account",
+   "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in"
+  },
+  {
+   "date": "2026-12-07T17:55:41Z",
    "outlet": "Engadget",
-   "title": "Is it safe to use a cheap charger on your iPhones?",
-   "url": "https://www.engadget.com/2335151/is-it-safe-use-cheap-chargers-iphones/"
-  },
-  {
-   "date": "2026-12-07T14:45:00Z",
-   "outlet": "The Register",
-   "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-   "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
-  },
-  {
-   "date": "2026-12-07T14:43:58Z",
-   "outlet": "9to5Mac",
-   "title": "Apple might add this iPhone Duo feature to more devices, leak says",
-   "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/"
-  },
-  {
-   "date": "2026-12-07T14:37:31Z",
-   "outlet": "Ars Technica",
-   "title": "A love letter to arcades: How I helped make Arcade Dreams",
-   "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
-  },
-  {
-   "date": "2026-12-07T14:35:25Z",
-   "outlet": "TechCrunch",
-   "title": "The New York Times is acquiring Letterboxd for $330M",
-   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
-  },
-  {
-   "date": "2026-12-07T14:28:41Z",
-   "outlet": "9to5Mac",
-   "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
-   "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
+   "title": "The Light Phone III now has a third-party library of apps and tools",
+   "url": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T15:17:56Z"
+ "updated": "2026-12-07T18:17:52Z"
 }
