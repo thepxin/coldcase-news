@@ -95,6 +95,11 @@ jobs:
           pip install -q soundfile fonttools brotli pillow numpy
           python scripts/reel.py --recent $FILES
 
+      - name: Save copies of official pages for open cases (Internet Archive)
+        # A new open case, and every open case on its due date: the official page it cites is saved on
+        # web.archive.org and linked on the case as "Saved copy". It can never stop the run.
+        run: python scripts/snapshots.py || true
+
       - name: Publish today's cases and case updates
         id: push
         run: |
@@ -102,7 +107,8 @@ jobs:
           git config user.email "bot@coldcasetech.com"
           read_result() { python -c "import json;v=json.load(open('run_result.json')).get('$1','');print(' '.join(v) if isinstance(v,list) else v)" 2>/dev/null || true; }
           FILES=""
-          for F in $(read_result tech) $(read_result update); do
+          # case_files: case pages the run changed (a verdict closed the case, an update or reopening was recorded)
+          for F in $(read_result tech) $(read_result update) $(read_result case_files); do
             git add "$F"; FILES="$FILES $F"
           done
           if [ -f scripts/latest_social_teaser.txt ]; then git add scripts/latest_social_teaser.txt; fi
