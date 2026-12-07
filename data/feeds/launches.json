@@ -28,13 +28,22 @@
    "status": "Go"
   },
   {
-   "mission": "USSF-xxx (\"TH-4\")",
+   "mission": "BlackSky Gen-3 6",
+   "net": "2026-12-11T06:00:00Z",
+   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "precision": "Hour",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
+   "status": "TBC"
+  },
+  {
+   "mission": "USSF-321",
    "net": "2026-12-13T00:20:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
-   "status": "TBC"
+   "status": "Go"
   },
   {
    "mission": "SatNet LEO Group",
@@ -44,19 +53,10 @@
    "provider": "CASC (China)",
    "rocket": "Long March 12",
    "status": "Go"
-  },
-  {
-   "mission": "USSF-xxx (\"R-8\")",
-   "net": "2026-12-16T02:35:00Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "TBC"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-07T18:17:53Z"
+ "updated": "2026-12-07T21:17:53Z"
 }

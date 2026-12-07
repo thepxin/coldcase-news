@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-07T18:13:49Z",
-   "outlet": "9to5Google",
-   "title": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
-   "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/"
-  },
-  {
-   "date": "2026-12-07T18:10:20Z",
-   "outlet": "9to5Google",
-   "title": "Google rolling out big Fitbit Edge December 2026 update",
-   "url": "https://9to5google.com/2026/12/07/fitbit-edge-december-update/"
-  },
-  {
-   "date": "2026-12-07T18:00:04Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "PlayStation Store: November 2026’s top downloads",
-   "url": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
-  },
-  {
-   "date": "2026-12-07T18:00:00Z",
-   "outlet": "Google",
-   "title": "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
-   "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/"
-  },
-  {
-   "date": "2026-12-07T18:00:00Z",
-   "outlet": "Google",
-   "title": "Pomelli can now turn your photos and video clips into short promo videos.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"
-  },
-  {
-   "date": "2026-12-07T17:58:00Z",
-   "outlet": "US SEC",
-   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
-  },
-  {
-   "date": "2026-12-07T17:57:56Z",
+   "date": "2026-12-07T21:06:34Z",
    "outlet": "The Verge",
-   "title": "Xbox now lets you sign in with a Google or Apple account",
-   "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in"
+   "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
+   "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update"
   },
   {
-   "date": "2026-12-07T17:55:41Z",
+   "date": "2026-12-07T21:01:37Z",
+   "outlet": "9to5Mac",
+   "title": "Raycast can now automate tasks across websites and your Mac",
+   "url": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/"
+  },
+  {
+   "date": "2026-12-07T21:00:00Z",
    "outlet": "Engadget",
-   "title": "The Light Phone III now has a third-party library of apps and tools",
-   "url": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/"
+   "title": "How to change the lock screen shortcuts on your Samsung Galaxy phone",
+   "url": "https://www.engadget.com/2335282/how-to-change-samsung-galaxy-lock-screen-shortcuts/"
+  },
+  {
+   "date": "2026-12-07T21:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise"
+  },
+  {
+   "date": "2026-12-07T20:37:09Z",
+   "outlet": "NASA",
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+  },
+  {
+   "date": "2026-12-07T20:36:30Z",
+   "outlet": "NASA",
+   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+  },
+  {
+   "date": "2026-12-07T20:36:00Z",
+   "outlet": "The Register",
+   "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120"
+  },
+  {
+   "date": "2026-12-07T20:34:45Z",
+   "outlet": "Electrek",
+   "title": "House votes this week on 15-year ban on Chinese cars, even US-built ones",
+   "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T18:17:52Z"
+ "updated": "2026-12-07T21:17:52Z"
 }
