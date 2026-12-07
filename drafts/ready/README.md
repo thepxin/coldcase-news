@@ -1,4 +1,4 @@
-# Approved articles
+# Approved articles: news reports
 
 Put articles here that you have already checked with the chat desk (`drafts/MASTER_PROMPT.md`) and approved.
 They are published **word for word**, before any plain draft, one per publishing slot.
@@ -24,6 +24,9 @@ The article body...
 
 The `verdict`, `then`, `now` and `summary` lines are optional (older files without them still work; the site then
 writes them itself), but with them nothing on the page comes from anyone except you and the chat.
+
+**Case work goes in `drafts/cases/` instead** (verdicts, updates, open cases, reopenings): see the README there.
+This folder is for news reports. A draft in the wrong folder still publishes, in the right order.
 
 **Sourcing rule:** at least one official source (the company's own page, an SEC filing, a regulator) or articles
 from two different newsrooms. Two TechCrunch articles count as one newsroom.

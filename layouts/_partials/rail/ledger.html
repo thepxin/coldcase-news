@@ -2,7 +2,7 @@
 {{- $posts := where site.RegularPages "Section" "posts" -}}
 {{- $src := 0 }}{{ range $posts }}{{ $src = add $src (partial "source_count.html" .) }}{{ end -}}
 {{- $open := len (where $posts "Params.status" "open") -}}
-{{- $closed := len (where $posts "Params.status" "closed") -}}
+{{- $closed := len (where (where $posts "Params.status" "closed") "Params.closed_by" "eq" nil) -}}   {{- /* an original closed by its verdict article is counted once, as the verdict */ -}}
 <section class="cct-feed rec-ledger-box" aria-labelledby="rail-ledger">
   <h2 id="rail-ledger">On the record</h2>
   <dl>

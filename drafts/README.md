@@ -2,13 +2,14 @@
 
 **Two ways to publish your own articles:**
 - **Chat desk (recommended):** check and polish your draft in a Claude chat with `MASTER_PROMPT.md`, approve it,
-  then put it in `drafts/ready/` (see the README there). Published word for word, byline "Written and edited by
+  then put it in `drafts/cases/` (verdicts, updates, open cases, reopenings) or `drafts/ready/` (news reports);
+  see the README in each. Published word for word, byline "Written and edited by
   Rishit K. with AI assistance". About half the AI cost.
 - **Plain draft (below):** put your draft here and the pipeline polishes it for you, byline "Written by Rishit K. ·
-  edited with AI assistance". Approved articles in `drafts/ready/` always go first.
+  edited with AI assistance". Approved articles in `drafts/cases/` and `drafts/ready/` always go first.
 
 Put the articles you write here, one file per article. Each daily run publishes your oldest waiting draft first,
-one per publishing slot (8:11 am, 2:11 pm, 8:11 pm IST, plus the 11:17 pm catch-up). When no draft is waiting, the AI
+one per publishing slot (five a day: 8:11, 11:11, 14:11, 17:11 and 20:11 IST, plus the 23:17 catch-up). When no draft is waiting, the AI
 finds a story as before.
 
 ## How to add a draft (phone or computer)

@@ -2,7 +2,7 @@
        two desk choices, and a short optional guide. Every number shown is real build-time data. */ -}}
 {{- $posts := where site.RegularPages "Section" "posts" -}}
 {{- $reports := where $posts "Params.status" "report" -}}
-{{- $verdicts := where $posts "Params.status" "closed" -}}
+{{- $verdicts := where (where $posts "Params.status" "closed") "Params.closed_by" "eq" nil -}}   {{- /* each verdict once (closed_by: see verdicts.html) */ -}}
 <section class="cct-home" aria-labelledby="cct-home-title">
   <p class="cct-boot" aria-hidden="true"><span class="cct-prompt">$</span> open --cases --promised-vs-delivered</p>
   <h1 id="cct-home-title">What they promised. What actually happened.</h1>

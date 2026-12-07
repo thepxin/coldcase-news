@@ -7,6 +7,8 @@
   {{- $d = printf "ColdCaseTech's %s coverage: news reports, open cases and verdicts on tech promises, every line checked against trusted sources." .Title -}}
 {{- else if eq .Kind "taxonomy" -}}
   {{- $d = "Browse ColdCaseTech by field: AI, chips, devices, software, space, EVs, energy and more, every article checked line by line." -}}
+{{- else if and .Params.company (eq .Section "tracker") -}}
+  {{- $d = printf "%s Every case cites its sources." (partial "tracker_line.html" (partialCached "tracker_items.html" .Params.company .Params.company)) -}}
 {{- else if .Description -}}
   {{- $d = .Description -}}
 {{- else if .IsSection -}}

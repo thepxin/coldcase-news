@@ -31,7 +31,7 @@
   {{- $picks = $picks | append (dict "label" (printf "Coming due %s" $when) "p" . "open" true) }}{{ $used = $used | append .RelPermalink -}}
 {{- end -}}
 {{- /* 3. the newest verdict */ -}}
-{{- range first 1 (where (where $posts "Params.status" "closed") "RelPermalink" "not in" $used).ByDate.Reverse -}}
+{{- range first 1 (where (where (where $posts "Params.status" "closed") "Params.closed_by" "eq" nil) "RelPermalink" "not in" $used).ByDate.Reverse -}}
   {{- $picks = $picks | append (dict "label" "Latest verdict" "p" .) -}}
 {{- end -}}
 {{- with $picks }}

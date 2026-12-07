@@ -36,3 +36,4 @@
 /tags/follow-up          /tags/    301
 /tags/investigation/*    /tags/    301
 /tags/investigation      /tags/    301
+/cases.json   /cases/index.json   301

@@ -7,7 +7,7 @@
 {{- $field := partial "field.html" $p -}}
 <article class="rec-entry{{ if $lead }} rec-lead{{ end }}">
   <div class="rec-entry-h">
-    <p class="rec-kicker">{{ with $field }}<span>{{ . }}</span> · {{ end }}{{ if $isCase }}{{ $sk.label }}{{ else }}Page{{ end }}{{ with partial "upd_label.html" $s }} {{ . }}{{ end }}</p>
+    <p class="rec-kicker">{{ with $field }}<span>{{ . }}</span> · {{ end }}{{ if $isCase }}{{ $sk.label }}{{ else }}Page{{ end }}{{ with partial "overdue_label.html" $s }} {{ . }}{{ end }}{{ with partial "upd_label.html" $s }} {{ . }}{{ end }}</p>
     {{- if $lead }}
     <h2><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
     {{- else }}
@@ -22,7 +22,7 @@
   <dl class="rec-ledger">
     <div><dt>{{ index $l 0 }}</dt><dd>{{ $p.Params.then | markdownify | plainify }}</dd></div>
     {{- if $s.open }}
-    <div><dt>Outcome</dt><dd>{{ if $s.pastdue }}Was due {{ $p.Params.due }}. No verdict until a source confirms what happened.{{ else }}Due {{ $p.Params.due }}. We check every day and will close the case.{{ end }}</dd></div>
+    <div><dt>Outcome</dt><dd>{{ if $s.pastdue }}Was due {{ $p.Params.due }}. No source has stated the outcome yet; no verdict until one does.{{ else }}Due {{ $p.Params.due }}. We check every day and will close the case.{{ end }}</dd></div>
     {{- else }}
     <div><dt>{{ index $l 1 }}</dt><dd>{{ $p.Params.now | markdownify | plainify }}</dd></div>
     {{- end }}

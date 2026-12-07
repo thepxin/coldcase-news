@@ -1,0 +1,43 @@
+{{- /* /cases/index.json: the case list the writer desk reads at the start of each batch (7 Dec 2026).
+       open   = every open case, overdue first (oldest due date first), then due in the next 7 days, then not due yet.
+       closed = every verdict (one per case), newest first, to avoid repeats and to find cases to reopen.
+       Worked out when the site builds; "generated" says when. A case is overdue the day after its due date. */ -}}
+{{- $now := now.UTC -}}
+{{- $today := $now.Format "2006-01-02" -}}
+{{- $ids := partialCached "case_ids.html" "all" "all" -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $over := slice }}{{ $week := slice }}{{ $later := slice -}}
+{{- range sort (where $posts "Params.status" "open") "Params.due_by" "asc" -}}
+  {{- $due := .Params.due_by | default "" -}}
+  {{- $checked := .Params.checked | default (.Date.UTC.Format "2006-01-02") -}}
+  {{- $item := dict "case" (index $ids .RelPermalink) "title" .Title "url" .Permalink "due" (.Params.due | default "")
+        "due_by" $due "opened" (.Date.UTC.Format "2006-01-02") "last_checked" $checked
+        "updates" (len (.Params.updates | default slice)) -}}
+  {{- if and $due (lt $due $today) -}}
+    {{- $d := int (math.Floor (div ($now.Sub (time.AsTime (printf "%sT23:59:59Z" $due))).Hours 24)) -}}
+    {{- $over = $over | append (merge $item (dict "status" "overdue" "days_overdue" (add $d 1) "label" "Overdue, no outcome stated")) -}}
+  {{- else if $due -}}
+    {{- $left := int (math.Floor (div ((time.AsTime (printf "%sT00:00:00Z" $due)).Sub ($now.Truncate (time.ParseDuration "24h"))).Hours 24)) -}}
+    {{- if le $left 7 -}}
+      {{- $week = $week | append (merge $item (dict "status" "due_this_week" "days_left" $left)) -}}
+    {{- else -}}
+      {{- $later = $later | append (merge $item (dict "status" "not_due" "days_left" $left)) -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $later = $later | append (merge $item (dict "status" "not_due" "days_left" nil)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $closed := slice -}}
+{{- range (where (where $posts "Params.status" "closed") "Params.closed_by" "eq" nil).ByDate.Reverse -}}
+  {{- $closed = $closed | append (dict "case" (index $ids .RelPermalink) "title" .Title "url" .Permalink
+        "verdict" (.Params.verdict | default "") "date" (.Date.UTC.Format "2006-01-02")
+        "reopened_by" (.Params.reopened_by | default "")) -}}
+{{- end -}}
+{{- $n := add (add (len $over) (len $week)) (len $later) -}}
+{{- dict
+  "generated" ($now.Format "2006-01-02T15:04:05Z")
+  "header" (printf "Open cases: %d open, %d overdue, %d due this week." $n (len $over) (len $week))
+  "counts" (dict "open" $n "overdue" (len $over) "due_this_week" (len $week) "not_due" (len $later) "verdicts" (len $closed))
+  "open" ($over | append $week | append $later)
+  "closed" $closed
+  | jsonify (dict "indent" "  ") -}}

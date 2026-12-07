@@ -1,4 +1,5 @@
-{{- $cases := where (where site.RegularPages "Section" "posts") "Params.status" "closed" -}}
+{{- /* closed_by: an original promise whose verdict is its own article (7 Dec 2026). Only the verdict article is listed and counted, so a case is never counted twice. */ -}}
+{{- $cases := where (where (where site.RegularPages "Section" "posts") "Params.status" "closed") "Params.closed_by" "eq" nil -}}
 {{- with first 3 $cases.ByDate.Reverse }}
 <section class="cct-feed" aria-labelledby="rail-verdicts">
   <h2 id="rail-verdicts">Latest verdicts</h2>

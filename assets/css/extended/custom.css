@@ -732,3 +732,29 @@ body:has(.cct-player:not([hidden])) .top-link{bottom:calc(var(--cct-player-h, 80
 /* the /listen/ guide */
 .cct-guide ol{padding-left:1.3em}
 .cct-guide h3{margin-top:1.6em}
+
+/* ---- Case system, 7 Dec 2026: Overdue label, Overdue Report, links between a case and its verdict, trackers ---- */
+/* Overdue: amber outline, not a verdict colour. A label that the date passed with no outcome stated yet. */
+.cct-over{display:inline-block;font:700 10.5px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--warn);border:1px solid currentColor;border-radius:3px;padding:0 5px;white-space:nowrap;vertical-align:2px}
+.rec-kicker .cct-over{margin-left:6px;font-style:normal}
+.rec-over-link{margin:10px 0 0;font:13px/1.5 var(--mono)}
+.rec-over-link a{color:var(--ink);text-decoration:none}.rec-over-link a:hover{text-decoration:underline}
+.rec-over-link .cct-over{margin-right:6px}
+.rec-tally--over dd{color:var(--warn)}
+.rec-tally dd small{font-size:14px;font-weight:400;color:var(--muted)}
+.rec-tally--5{grid-template-columns:repeat(5,1fr)}
+@media (max-width:640px){.rec-tally--5{grid-template-columns:repeat(6,1fr)}.rec-tally--5>div{grid-column:span 2;border-top:1px solid var(--rule)}
+  .rec-tally--5>div:nth-child(-n+2){grid-column:span 3;border-top:0}.rec-tally--5>div:nth-child(3){border-left:0;padding-left:0}
+  .rec-tally--5 dt{font-size:12px}.rec-tally--5>div:nth-child(n+3) dd{font-size:24px}}
+.rec-record{margin:12px 0 0;font:15px/1.55 var(--serif);color:var(--ink)}
+/* the links between a case and its verdict: one box, the verdict colour on the left edge */
+.rec-link{margin:14px 0 12px;padding:12px 14px;border:1px solid var(--rule);border-left:4px solid var(--brass);border-radius:3px;background:var(--surface)}
+.rec-link--ok{border-left-color:var(--ok)}.rec-link--warn{border-left-color:var(--warn)}.rec-link--bad{border-left-color:var(--bad)}.rec-link--open{border-left-color:var(--open);border-left-style:dashed}
+.rec-link-k{margin:0;font:700 11px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.rec-link-v{margin:2px 0 6px;font:13px/1.5 var(--mono);color:var(--muted)}
+.rec-link-v b{font-size:15px}
+.rec-link--ok .rec-link-v b{color:var(--ok)}.rec-link--warn .rec-link-v b{color:var(--warn)}.rec-link--bad .rec-link-v b{color:var(--bad)}
+.rec-link-a{display:block;font:600 16px/1.4 var(--serif);color:var(--ink);text-decoration:none}
+.rec-link-a:hover,.rec-link-a:focus-visible{text-decoration:underline}
+.rec-saved{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+.rec-saved a{color:inherit}

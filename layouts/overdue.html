@@ -1,0 +1,34 @@
+{{- define "main" }}
+{{- /* The Overdue Report (7 Dec 2026): open cases whose due date has passed and no source states the outcome yet,
+       longest wait first. Worked out when the site builds. Overdue is a label, not a verdict. */}}
+{{- $items := slice }}{{ $longest := 0 }}
+{{- range where (where site.RegularPages "Section" "posts") "Params.status" "open" }}
+  {{- $s := partial "case_state.html" . }}
+  {{- if $s.pastdue }}
+    {{- $items = $items | append (dict "p" . "over" $s.over) }}
+    {{- if gt $s.over $longest }}{{ $longest = $s.over }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $open := len (where (where site.RegularPages "Section" "posts") "Params.status" "open") }}
+<header class="page-header rec-page-h">
+  <p class="rec-kicker">The Overdue Report</p>
+  <h1>Past their due date</h1>
+  <div class="post-description">Promises whose due date has passed with no source stating what happened yet. Overdue is not a verdict: a case gets one only when a source states the outcome. Longest wait first.</div>
+</header>
+<dl class="rec-tally">
+  <div class="rec-tally--over"><dt>Overdue</dt><dd>{{ len $items }}</dd></div>
+  <div><dt>Longest wait</dt><dd>{{ $longest }}<small> day{{ if ne $longest 1 }}s{{ end }}</small></dd></div>
+  <div><dt>Open cases</dt><dd>{{ $open }}</dd></div>
+</dl>
+{{- with $items }}
+<div class="rec-entries">
+{{- range sort . "over" "desc" }}
+{{ partial "rec_entry.html" (dict "p" .p "lead" false) }}
+{{- end }}
+</div>
+{{- else }}
+<p class="rec-empty">No case is past its due date right now. When a promised date passes and no source has stated the outcome, the case appears here until one does.</p>
+{{- end }}
+<p class="rec-more"><a href="{{ "developing/" | relURL }}">Every open case</a> · <a href="{{ "verdicts/" | relURL }}">All verdicts</a> · <a href="{{ "about/" | relURL }}">How we verify</a></p>
+{{ partial "newsletter.html" (dict "place" "overdue") }}
+{{- end }}

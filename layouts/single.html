@@ -15,7 +15,8 @@
       {{- with partial "case_id.html" . }}<div><dt>Case</dt><dd>{{ . }}</dd></div>{{ end }}
       <div><dt>Filed</dt><dd><time datetime="{{ .Date.UTC.Format "2006-01-02" }}">{{ .Date.UTC.Format "2 Jan 2006" }}</time></dd></div>
       {{- with $field }}<div><dt>Field</dt><dd><a href="{{ printf "tags/%s/" (lower (urlize .)) | relURL }}">{{ . }}</a></dd></div>{{ end }}
-      <div><dt>Exhibits</dt><dd>{{ if gt $n 0 }}{{ $n }} source{{ if ne $n 1 }}s{{ end }}{{ if gt $a 0 }}, {{ if eq $a $n }}{{ if eq $n 1 }}official{{ else }}all official{{ end }}{{ else }}{{ $a }} official{{ end }}{{ end }}{{ else }}—{{ end }}</dd></div>
+      <div><dt>Exhibits</dt><dd>{{ if gt $n 0 }}{{ $n }} source{{ if ne $n 1 }}s{{ end }}{{ if gt $a 0 }}, {{ if eq $a $n }}{{ if eq $n 1 }}official{{ else }}all official{{ end }}{{ else }}{{ $a }} official{{ end }}{{ end }}{{ else }}—{{ end }}
+        {{- with .Params.snapshots }}<span class="rec-saved">Saved copy: {{ range $i, $x := . }}{{ if $i }} · {{ end }}<a href="{{ $x.url }}" target="_blank" rel="noopener" title="A copy of the official page this case cites, saved on the Internet Archive on {{ $x.date }}">{{ (time.AsTime $x.date).Format "2 Jan" }}</a>{{ end }}</span>{{ end }}</dd></div>
       {{- if $s.open }}
       <div><dt>Due</dt><dd>{{ .Params.due }}</dd></div>
       {{- else }}
@@ -24,7 +25,7 @@
     </dl>
     <div class="rec-art-title">
       <div>
-        <p class="rec-kicker">{{ with $field }}<span>{{ . }}</span> · {{ end }}{{ (partial "seal_kind.html" .).label }}{{ with partial "upd_label.html" $s }} {{ . }}{{ end }}</p>
+        <p class="rec-kicker">{{ with $field }}<span>{{ . }}</span> · {{ end }}{{ (partial "seal_kind.html" .).label }}{{ with partial "overdue_label.html" $s }} {{ . }}{{ end }}{{ with partial "upd_label.html" $s }} {{ . }}{{ end }}</p>
         <h1 class="post-title">{{ .Title }}</h1>
       </div>
       {{- /* the seal links to every case of its kind: verdicts to Verdicts, open cases to Developing (news reports: no link) */}}
@@ -34,8 +35,9 @@
       {{ partial "seal.html" (dict "page" . "small" false "href" $go "go" $goText) }}
     </div>
     {{- with .Description }}<p class="rec-dek">{{ . }}</p>{{ end }}
+    {{- partial "case_links.html" . }}
     {{- if $s.open }}
-    <p class="rec-due">{{ if $s.pastdue }}Was due <b>{{ .Params.due }}</b>. No verdict until a source confirms what happened{{ else }}Due <b>{{ .Params.due }}</b>. We check every day and will close this case{{ end }}{{ with $s.checked }} · last checked <time datetime="{{ . }}">{{ (time.AsTime .).Format "2 Jan" }}</time>{{ end }}.</p>
+    <p class="rec-due">{{ if $s.pastdue }}Was due <b>{{ .Params.due }}</b>, {{ $s.over }} day{{ if ne $s.over 1 }}s{{ end }} ago. No source has stated the outcome yet, so there is no verdict until one does (<a href="{{ "overdue/" | relURL }}">every overdue case</a>){{ else }}Due <b>{{ .Params.due }}</b>. We check every day and will close this case{{ end }}{{ with $s.checked }} · last checked <time datetime="{{ . }}">{{ (time.AsTime .).Format "2 Jan" }}</time>{{ end }}.</p>
     {{- partial "follow_case.html" . }}
     {{- end }}
     {{- with $s.change }}<p class="rec-change">{{ partial "verdict_change.html" . }}</p>{{ end }}

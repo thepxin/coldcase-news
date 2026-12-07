@@ -5,6 +5,10 @@
   <p class="rec-kicker">Watch list</p>
   <h1>Developing</h1>
   <div class="post-description">{{ .Description }}</div>
+  {{- $over := 0 }}{{ range where (where site.RegularPages "Section" "posts") "Params.status" "open" }}{{ if (partial "case_state.html" .).pastdue }}{{ $over = add $over 1 }}{{ end }}{{ end }}
+  {{- if $over }}
+  <p class="rec-over-link"><a href="{{ "overdue/" | relURL }}"><span class="cct-over">Overdue</span> {{ $over }} case{{ if ne $over 1 }}s are{{ else }} is{{ end }} past the due date with no outcome stated. See the Overdue Report <span aria-hidden="true">→</span></a></p>
+  {{- end }}
 </header>
 
 {{- $items := slice }}

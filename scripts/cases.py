@@ -150,3 +150,148 @@ def record_checks(results, path=CHECKS_FILE):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(data.items())), f, ensure_ascii=False, indent=1)
         f.write("\n")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Case numbers and case chains (7 Dec 2026)
+#
+# Case numbers (CC-0001 ...) were frozen on 7 Dec 2026: data/case_ids.json keeps the number every article had then
+# (by page name), and every newer article carries its own `case_id:` line. A verdict, update or reopening on one of
+# our own cases belongs to the same case and shares its number: the original promise, its verdict article and any
+# reopened case form one chain. The "head" of a chain is its newest article: that is the one a new verdict, update
+# or reopening applies to.
+# ---------------------------------------------------------------------------------------------------------------
+CASE_IDS = "data/case_ids.json"
+CASE_NO = re.compile(r"^\s*(?:cc[\s-]*)?(\d{1,5})\s*$", re.I)
+
+
+def _frozen():
+    try:
+        return json.load(open(CASE_IDS, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def case_number(case, frozen=None):
+    """The case's number ("CC-0057"): its own case_id line, else the frozen list."""
+    frozen = _frozen() if frozen is None else frozen
+    return str(case.get("case_id") or frozen.get(case.get("_slug", ""), "") or "")
+
+
+def _num(cc):
+    m = CASE_NO.match(str(cc or ""))
+    return int(m.group(1)) if m else 0
+
+
+def freeze_loose(posts=None, path=CASE_IDS):
+    """Articles published without a number (by the old robot, or added by hand) are numbered by the site after the
+    highest number, oldest first (layouts/_partials/case_ids.html). Write exactly those numbers into the frozen list,
+    so a new case can never take a number a page already shows. Returns the numbers added ({} when none)."""
+    posts = all_posts() if posts is None else posts
+    frozen = _frozen()
+    nums = [_num(v) for v in frozen.values()] + [_num(c.get("case_id")) for c in posts]
+    top = max(nums + [0])
+    added = {}
+    for c in sorted([c for c in posts if not case_number(c, frozen)], key=lambda c: (_date_of(c), str(c.get("date")))):
+        top += 1
+        added[c["_slug"]] = f"CC-{top:04d}"
+    if added:
+        frozen.update(added)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(frozen, f, indent=1)
+            f.write("\n")
+    return added
+
+
+def next_case_id(all_cases=None):
+    """The next free number for a brand-new case: one more than the highest number ever given."""
+    frozen = _frozen()
+    nums = [_num(v) for v in frozen.values()]
+    for c in all_cases if all_cases is not None else all_posts():
+        nums.append(_num(c.get("case_id")))
+    return f"CC-{max(nums + [0]) + 1:04d}"
+
+
+def all_posts(posts_dir=POSTS):
+    """Every article (also the few without sources), for case numbers and chains."""
+    out = []
+    for p in sorted(glob.glob(os.path.join(posts_dir, "*.md"))):
+        try:
+            c = read_case(p)
+        except Exception:
+            c = None
+        if c and not c.get("draft"):
+            out.append(c)
+    return out
+
+
+def _date_of(case):
+    d = _day(case.get("date"))
+    return d or datetime.min.replace(tzinfo=timezone.utc)
+
+
+def resolve(ref, posts=None):
+    """The case a `case:` line points at. ref is a case number ("CC-0057", "cc 57", "57"), a page address
+    ("/posts/2026-10-30-some-case/", "https://coldcasetech.com/posts/...") or a page name. Returns
+    (head, chain, problem): head = the chain's newest article (the one a verdict, update or reopening applies to),
+    chain = every article of the case, oldest first, and problem = "" or why the line cannot be used."""
+    posts = all_posts() if posts is None else posts
+    frozen = _frozen()
+    ref = str(ref or "").strip()
+    if not ref:
+        return None, [], "the case: line is empty"
+    if CASE_NO.match(ref):
+        cc = f"CC-{_num(ref):04d}"
+    else:
+        slug = re.sub(r"^https?://[^/]+", "", ref).strip().strip("/")
+        slug = slug.split("/")[-1] if slug else ""
+        slug = re.sub(r"\.md$", "", slug)
+        found = [c for c in posts if c.get("_slug") == slug]
+        if not found:
+            return None, [], f"no article at '{ref}' (use the case number, e.g. CC-0057, or the article's address)"
+        cc = case_number(found[0], frozen)
+        if not cc:
+            return found[0], [found[0]], ""
+    chain = sorted([c for c in posts if case_number(c, frozen) == cc], key=_date_of)
+    if not chain:
+        return None, [], f"there is no case {cc}"
+    return chain[-1], chain, ""
+
+
+def set_fields(path, values: dict):
+    """Set top-section lines (e.g. closed_by, reopened_by, due, due_by) on an article without touching its body."""
+    text = open(path, encoding="utf-8").read()
+    m = FM.match(text)
+    fm_text, body = m.group(1), m.group(2)
+    for k, v in values.items():
+        fm_text = _set_scalar(fm_text, k, v)
+    new_text = f"---\n{fm_text}\n---\n{body}"
+    yaml.safe_load(fm_text)                                  # still readable
+    assert FM.match(new_text).group(2) == body, "original body changed"
+    return new_text
+
+
+def add_snapshot(path, date: str, url: str):
+    """Add one saved copy ({date, url}) to an article's `snapshots:` list, keeping the body. Returns the new text."""
+    text = open(path, encoding="utf-8").read()
+    m = FM.match(text)
+    fm_text, body = m.group(1), m.group(2)
+    block = [f"  - date: {_q(date)}", f"    url: {_q(url)}"]
+    lines = fm_text.split("\n")
+    if "snapshots:" in lines:
+        i = lines.index("snapshots:") + 1
+        while i < len(lines) and (lines[i].startswith(" ") or lines[i].startswith("-")):
+            i += 1
+        lines[i:i] = block
+        fm_text = "\n".join(lines)
+    else:
+        insert = "\n".join(["snapshots:"] + block)
+        if re.search(r"^cover:", fm_text, re.M):
+            fm_text = re.sub(r"^cover:", lambda _: insert + "\ncover:", fm_text, count=1, flags=re.M)
+        else:
+            fm_text = fm_text.rstrip("\n") + "\n" + insert
+    new_text = f"---\n{fm_text}\n---\n{body}"
+    check = yaml.safe_load(fm_text)
+    assert check["snapshots"][-1]["url"] == url, "snapshot did not round-trip"
+    assert FM.match(new_text).group(2) == body, "original body changed"
+    return new_text

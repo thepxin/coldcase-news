@@ -23,7 +23,9 @@ from datetime import datetime, timezone
 
 DRAFTS_DIR = "drafts"
 PUBLISHED_DIR = os.path.join(DRAFTS_DIR, "published")
-READY_DIR = os.path.join(DRAFTS_DIR, "ready")   # articles the editor already approved (from the chat desk)
+READY_DIR = os.path.join(DRAFTS_DIR, "ready")   # articles the editor already approved (from the chat desk): reports
+CASES_DIR = os.path.join(DRAFTS_DIR, "cases")   # approved case work: verdicts, updates, open cases, reopenings
+REPORTS_PER_DAY_WHILE_CASES_WAIT = 1            # case work first: one report a day while case drafts wait
 LOG_PATH = os.path.join("data", "drafts_log.json")
 # Raise this when the site's own checks are fixed: every held draft is then tried once more without being edited.
 RULES = 7
@@ -79,7 +81,36 @@ def key(path: str) -> str:
 
 
 def is_ready(path: str) -> bool:
-    return key(path).startswith("ready/")
+    """An approved article (drafts/ready/ or drafts/cases/): published word for word after the checks."""
+    return key(path).startswith(("ready/", "cases/"))
+
+
+def priority(path: str) -> int:
+    """Publishing order (7 Dec 2026). The type line and the case: line decide it, not the folder, so a draft in the
+    wrong folder still goes in the right order: 0 verdict on our case, 1 reopening, 2 new open case,
+    3 verdict on a promise we never covered, 4 news report, 5 a plain draft the site rewrites."""
+    if not is_ready(path):
+        return 5
+    try:
+        r = parse_ready(open(path, encoding="utf-8").read())
+    except (OSError, UnicodeDecodeError):
+        return 5
+    ours = bool((r.get("fields") or {}).get("case_ref"))
+    kind = r["type"]
+    if kind == "closed":
+        return 0 if ours else 3
+    if kind == "open":
+        return 1 if ours else 2
+    if kind == "report":
+        return 4
+    return 3 if key(path).startswith("cases/") else 4   # no type line: the site decides; cases/ first
+
+
+def reports_today(log: dict, now=None) -> int:
+    """Reports published from approved drafts today (UTC)."""
+    day = (now or _now()).strftime("%Y-%m-%d")
+    return sum(1 for e in log.values() if isinstance(e, dict) and e.get("status") == "published"
+               and str(e.get("published", "")).startswith(day) and e.get("kind") == "report")
 
 
 def note_path(path: str) -> str:
@@ -138,13 +169,15 @@ def unmangle(text: str) -> str:
 # Page-data lines the chat desk writes under the type line. When present they are used exactly as written (and checked
 # like the article); when absent the site writes them. "verdict" is closed only; "due" and "due date" are open only.
 FIELD_KEYS = {"verdict": "verdict_score", "then": "original_claim", "now": "current_reality",
-              "summary": "summary_description", "due": "due_text", "due date": "due_date"}
-FIELD_LINE = re.compile(r"^(verdict|then|now|summary|due date|due_date|due)\s*:\s*(\S.*)$", re.I)
+              "summary": "summary_description", "due": "due_text", "due date": "due_date",
+              "case": "case_ref"}   # case: CC-0057 (or the case's address) = a verdict, update or reopening on our case
+FIELD_LINE = re.compile(r"^(verdict|then|now|summary|due date|due_date|due|case)\s*:\s*(\S.*)$", re.I)
 VERDICTS = {"delivered": "Delivered", "partially delivered": "Partially Delivered", "not delivered": "Not Delivered"}
 
 
 def parse_ready(text: str) -> dict:
-    """An approved article from the chat desk: first line "# Headline", then "type: closed|open|report" (optional),
+    """An approved article from the chat desk: first line "# Headline", then "type: closed|open|report|update"
+    (optional; "update" = a dated update to one of our open cases, with a "case:" line),
     then the body with inline [Outlet](URL) citations. Code-fence lines (```) and any "## Sources" section are
     ignored, so the chat's code block can be pasted as it is. Text that went through Google Docs is repaired."""
     text = unmangle(text)
@@ -156,7 +189,7 @@ def parse_ready(text: str) -> dict:
     fields = {}
     while lines:   # the type line and the optional page-data lines, in any order, before the article itself
         line = lines[0].strip()
-        m = re.match(r"^type\s*:\s*(closed|open|report)\b", line, re.I)
+        m = re.match(r"^type\s*:\s*(closed|open|report|update)\b", line, re.I)
         f = FIELD_LINE.match(line)
         if not line:
             lines.pop(0)
@@ -354,7 +387,7 @@ def hold(path: str, log: dict, text: str, reasons: list[str], notes=(), now=None
     print(f"[drafts] HELD {name}: " + " | ".join(reasons[:4]))
 
 
-def published(path: str, log: dict, text: str, article_file: str, now=None) -> str:
+def published(path: str, log: dict, text: str, article_file: str, now=None, kind: str = "") -> str:
     """Move the draft to drafts/published/ (with the date), remove its note and record the article."""
     now = now or _now()
     name = os.path.basename(path)
@@ -372,7 +405,7 @@ def published(path: str, log: dict, text: str, article_file: str, now=None) -> s
     entry = log.pop(k, {})
     log[key(target)] = {"status": "published", "hash": digest(text), "article": article_file,
                                      "first_seen": entry.get("first_seen", ""),
-                                     "published": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+                                     "published": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "kind": kind}
     print(f"[drafts] PUBLISHED {name} as {article_file}; the draft is now {target}")
     return target
 

@@ -1,0 +1,32 @@
+{{- /* The links between the pages of one case (7 Dec 2026). A verdict is its own article: the original case links to
+       it and it links back. A reopened case links to the old verdict and back. Pass the page. */ -}}
+{{- $p := . -}}
+{{- $cc := partial "case_id.html" $p -}}
+{{- $rows := slice -}}
+{{- with $p.Params.closed_by }}{{ with site.GetPage (strings.TrimSuffix "/" .) }}{{ $rows = $rows | append (dict "kind" "verdict" "p" .) }}{{ end }}{{ end -}}
+{{- with $p.Params.case_of }}{{ with site.GetPage (strings.TrimSuffix "/" .) }}{{ $rows = $rows | append (dict "kind" "origin" "p" .) }}{{ end }}{{ end -}}
+{{- with $p.Params.reopened_by }}{{ with site.GetPage (strings.TrimSuffix "/" .) }}{{ $rows = $rows | append (dict "kind" "reopened" "p" .) }}{{ end }}{{ end -}}
+{{- with $p.Params.reopens }}{{ with site.GetPage (strings.TrimSuffix "/" .) }}{{ $rows = $rows | append (dict "kind" "earlier" "p" .) }}{{ end }}{{ end -}}
+{{- range $rows -}}
+{{- $o := .p }}{{ $sk := partial "seal_kind.html" $o -}}
+{{- $day := $o.Date.UTC.Format "2 Jan 2006" -}}
+<aside class="rec-link rec-link--{{ $sk.k }}" aria-label="{{ if eq .kind "verdict" }}The verdict{{ else if eq .kind "origin" }}The original case{{ else if eq .kind "reopened" }}The reopened case{{ else }}The earlier verdict{{ end }}">
+  {{- if eq .kind "verdict" }}
+  <p class="rec-link-k">The verdict is in{{ with $cc }} · Case {{ . }}{{ end }}</p>
+  <p class="rec-link-v"><b>{{ $o.Params.verdict }}</b> · <time datetime="{{ $o.Date.UTC.Format "2006-01-02" }}">{{ $day }}</time></p>
+  <a class="rec-link-a" href="{{ $o.RelPermalink }}">{{ $o.Title }} <span aria-hidden="true">→</span></a>
+  {{- else if eq .kind "origin" }}
+  <p class="rec-link-k">This verdict closes{{ with $cc }} case {{ . }}{{ else }} a case{{ end }}</p>
+  <p class="rec-link-v">Opened <time datetime="{{ $o.Date.UTC.Format "2006-01-02" }}">{{ $day }}</time>{{ with $o.Params.due }} · was due {{ . }}{{ end }}</p>
+  <a class="rec-link-a" href="{{ $o.RelPermalink }}">The original promise: {{ $o.Title }} <span aria-hidden="true">→</span></a>
+  {{- else if eq .kind "reopened" }}
+  <p class="rec-link-k">This case was reopened{{ with $cc }} · Case {{ . }}{{ end }}</p>
+  <p class="rec-link-v">On <time datetime="{{ $o.Date.UTC.Format "2006-01-02" }}">{{ $day }}</time> an official source reopened it. The verdict below stays on the record.</p>
+  <a class="rec-link-a" href="{{ $o.RelPermalink }}">Follow the reopened case: {{ $o.Title }} <span aria-hidden="true">→</span></a>
+  {{- else }}
+  <p class="rec-link-k">This reopens{{ with $cc }} case {{ . }}{{ else }} a closed case{{ end }}</p>
+  <p class="rec-link-v">Earlier verdict: <b>{{ $o.Params.verdict }}</b> · <time datetime="{{ $o.Date.UTC.Format "2006-01-02" }}">{{ $day }}</time></p>
+  <a class="rec-link-a" href="{{ $o.RelPermalink }}">The earlier verdict: {{ $o.Title }} <span aria-hidden="true">→</span></a>
+  {{- end }}
+</aside>
+{{- end -}}

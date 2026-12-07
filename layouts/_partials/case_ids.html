@@ -1,6 +1,24 @@
-{{- /* All case IDs at once (oldest post = CC-0001), worked out once per build. Use partialCached "case_ids.html" "all" "all". */ -}}
+{{- /* All case IDs at once, worked out once per build. Use partialCached "case_ids.html" "all" "all".
+       Frozen on 7 Dec 2026, so a number never moves: data/case_ids.json keeps the number every article had then
+       (by page name), and newer articles carry their own case_id line (the robot sets it when it publishes; a verdict,
+       update or reopening on one of our cases shares that case's number). An article with neither gets the next free
+       number, oldest first, after the highest number in use. */ -}}
+{{- $frozen := site.Data.case_ids | default dict -}}
 {{- $m := dict -}}
-{{- range $i, $p := (where site.RegularPages "Section" "posts").ByDate -}}
-  {{- $m = merge $m (dict $p.RelPermalink (printf "CC-%04d" (add $i 1))) -}}
+{{- $max := 0 -}}
+{{- $loose := slice -}}
+{{- range (where site.RegularPages "Section" "posts").ByDate -}}
+  {{- $id := .Params.case_id | default (index $frozen .File.ContentBaseName) | default "" -}}
+  {{- if $id -}}
+    {{- $m = merge $m (dict .RelPermalink $id) -}}
+    {{- $n := int (strings.TrimLeft "0" (strings.TrimPrefix "CC-" $id) | default "0") -}}
+    {{- if gt $n $max }}{{ $max = $n }}{{ end -}}
+  {{- else -}}
+    {{- $loose = $loose | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- range $loose -}}
+  {{- $max = add $max 1 -}}
+  {{- $m = merge $m (dict .RelPermalink (printf "CC-%04d" $max)) -}}
 {{- end -}}
 {{- return $m -}}

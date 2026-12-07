@@ -1,7 +1,7 @@
 {{- /* Facts about a case's history, for cards, the Developing page and the case page.
        Returns: open (bool), n (number of updates), last (date of newest update), recent (updated in the last 30 days),
        change (newest verdict change: from, to, date), closed (date an open case was closed), checked (last checked),
-       pastdue (open case whose due date has passed). */ -}}
+       pastdue (open case whose due date has passed), over (days since that due date). */ -}}
 {{- $ups := .Params.updates | default slice -}}
 {{- $last := "" -}}{{- $change := dict -}}{{- $closed := "" -}}
 {{- range $ups -}}
@@ -18,5 +18,9 @@
 {{- $checked := .Params.checked | default "" -}}
 {{- with .File }}{{ with index (hugo.Data.case_checks | default dict) .ContentBaseName }}{{ $checked = .checked }}{{ end }}{{ end -}}
 {{- $pastdue := false -}}
-{{- if $isOpen }}{{ with .Params.due_by }}{{ if (time.AsTime .).Before (now.AddDate 0 0 -1) }}{{ $pastdue = true }}{{ end }}{{ end }}{{ end -}}
-{{- return (dict "open" $isOpen "n" (len $ups) "last" $last "recent" $recent "change" $change "closed" $closed "checked" $checked "pastdue" $pastdue) -}}
+{{- $over := 0 -}}
+{{- if $isOpen }}{{ with .Params.due_by }}{{ if (time.AsTime .).Before (now.AddDate 0 0 -1) }}{{ $pastdue = true -}}
+  {{- /* whole days since the due date (the day after it = 1), the same count as /cases.json */ -}}
+  {{- $over = add (int (math.Floor (div (now.UTC.Sub (time.AsTime (printf "%sT23:59:59Z" .))).Hours 24))) 1 -}}
+{{- end }}{{ end }}{{ end -}}
+{{- return (dict "open" $isOpen "n" (len $ups) "last" $last "recent" $recent "change" $change "closed" $closed "checked" $checked "pastdue" $pastdue "over" $over) -}}

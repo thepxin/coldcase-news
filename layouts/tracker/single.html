@@ -3,18 +3,26 @@
        articles when the site builds. The company list and its words are in data/trackers.yaml. */}}
 {{- $t := partialCached "tracker_items.html" .Params.company .Params.company }}
 {{- $co := $t.company }}
+{{- $over := slice }}{{ $ahead := slice }}
+{{- range $t.open }}{{ if (partial "case_state.html" .).pastdue }}{{ $over = $over | append . }}{{ else }}{{ $ahead = $ahead | append . }}{{ end }}{{ end }}
 <header class="page-header rec-page-h">
   <p class="rec-kicker">Promise tracker{{ with $t.last }} · updated <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "2 Jan 2006" }}</time>{{ end }}</p>
   <h1>{{ $co.name }}: promised vs. delivered</h1>
   <div class="post-description">Every {{ $co.name }} promise and announcement ColdCaseTech has checked, on {{ $co.about }}. Each line in each article links to its source.</div>
 </header>
-<dl class="rec-tally rec-tally--4">
-  <div><dt>Open cases</dt><dd>{{ len $t.open }}</dd></div>
+<p class="rec-record">{{ partial "tracker_line.html" $t }}</p>
+<dl class="rec-tally rec-tally--5">
+  <div><dt>Open, not yet due</dt><dd>{{ len $ahead }}</dd></div>
+  <div class="rec-tally--over"><dt>Overdue</dt><dd>{{ len $over }}</dd></div>
   <div class="rec-tally--ok"><dt>Delivered</dt><dd>{{ $t.ok }}</dd></div>
   <div class="rec-tally--warn"><dt>Partly delivered</dt><dd>{{ $t.part }}</dd></div>
   <div class="rec-tally--bad"><dt>Not delivered</dt><dd>{{ $t.no }}</dd></div>
 </dl>
-{{- with $t.open }}
+{{- with $over }}
+<h2 class="rec-sec-h">Overdue <span>the due date passed, no source has stated the outcome yet</span></h2>
+<div class="rec-entries">{{ range . }}{{ partial "rec_entry.html" (dict "p" . "lead" false) }}{{ end }}</div>
+{{- end }}
+{{- with $ahead }}
 <h2 class="rec-sec-h">Open cases <span>due date ahead, checked every day</span></h2>
 <div class="rec-entries">{{ range . }}{{ partial "rec_entry.html" (dict "p" . "lead" false) }}{{ end }}</div>
 {{- end }}
@@ -28,6 +36,10 @@
 {{- end }}
 {{- if not $t.items }}
 <p class="rec-empty">No {{ $co.name }} cases yet. This page fills itself as soon as ColdCaseTech publishes one.</p>
+{{- end }}
+{{- with $t.items }}
+{{- $list := slice }}{{ range $i, $x := first 30 . }}{{ $list = $list | append (dict "@type" "ListItem" "position" (add $i 1) "url" $x.Permalink "name" $x.Title) }}{{ end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ItemList" "name" (printf "%s promise tracker" $co.name) "itemListElement" $list | jsonify | safeJS }}</script>
 {{- end }}
 <p class="rec-more"><a href="{{ "tracker/" | relURL }}">All promise trackers</a> · <a href="{{ "developing/" | relURL }}">Developing</a> · <a href="{{ "verdicts/" | relURL }}">All verdicts</a></p>
 {{ partial "newsletter.html" (dict "place" "tracker") }}

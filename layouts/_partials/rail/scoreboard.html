@@ -2,7 +2,8 @@
        Top: the three totals (links to Verdicts) and one bar of the whole record.
        Below: each company (the official source of the verdict), one dot per verdict; tap a company to open its verdicts.
        Per-company bars come back as "report cards" once companies have about 5 verdicts each. */ -}}
-{{- $cases := (where (where site.RegularPages "Section" "posts") "Params.status" "closed").ByDate.Reverse -}}
+{{- /* closed_by: an original promise whose verdict is its own article (7 Dec 2026). Only the verdict article is listed and counted, so a case is never counted twice. */ -}}
+{{- $cases := (where (where (where site.RegularPages "Section" "posts") "Params.status" "closed") "Params.closed_by" "eq" nil).ByDate.Reverse -}}
 {{- $s := newScratch -}}
 {{- $ok := 0 }}{{ $pt := 0 }}{{ $no := 0 -}}
 {{- range $cases -}}

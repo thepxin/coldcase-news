@@ -1,0 +1,6 @@
+{{- /* One plain sentence with a company's record, for its tracker page and its search description. Pass the
+       tracker_items dict. Only counts of our own published cases: no ranking, no conclusion. */ -}}
+{{- $t := . }}{{ $co := $t.company -}}
+{{- $over := 0 }}{{ range $t.open }}{{ if (partial "case_state.html" .).pastdue }}{{ $over = add $over 1 }}{{ end }}{{ end -}}
+{{- $v := add (add $t.ok $t.part) $t.no -}}
+{{- printf "ColdCaseTech has %d verdict%s on %s promises: %d delivered, %d partly delivered, %d not delivered. %d open case%s, %d overdue." $v (cond (eq $v 1) "" "s") $co.name $t.ok $t.part $t.no (len $t.open) (cond (eq (len $t.open) 1) "" "s") $over -}}

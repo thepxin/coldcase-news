@@ -1,0 +1,3 @@
+{{- /* "OVERDUE · 31 DAYS" chip for an open case whose due date has passed and no source states the outcome yet.
+       Pass the case_state dict. A label, not a verdict: the case closes only when a source states what happened. */ -}}
+{{- if .pastdue }}<span class="cct-over" title="The due date has passed and no source has stated the outcome yet">Overdue · {{ .over }} day{{ if ne .over 1 }}s{{ end }}</span>{{ end -}}

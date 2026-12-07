@@ -351,7 +351,8 @@ FIELDS BY TYPE
 - verdict_score: closed = exactly one of Delivered, Partially Delivered, Not Delivered:
     Delivered: the sources state it arrived or performed as promised.
     Partially Delivered: the sources state it arrived late, with less than promised, in fewer places, or measured below the claim.
-    Not Delivered: the sources state it was cancelled, missed the promised date without shipping, or does not do what was promised.
+    Not Delivered: a source states it was cancelled, that it missed the promised date, or that it does not do what was promised.
+      No news since the due date is not an outcome: never use Not Delivered because nothing was announced.
   open and report = "" (empty).
 - due_text and due_date: open only. due_text = the promised date in the source's own words (under 40 characters, e.g.
   "December 2026" or "Q1 2027"); due_date = the LAST day of that period as YYYY-MM-DD (December 2026 = 2026-12-31,
@@ -915,8 +916,11 @@ VERDICT_DEFINITIONS = {
     "security": "Verified = early reports held up; Partially True = some held up, others corrected, disputed or "
                 "unconfirmed; Escalated = later sources show a larger scope or impact than first reported.",
     "tech": "Delivered = sources state it arrived or performed as promised; Partially Delivered = sources state it "
-            "arrived late, with less than promised, in fewer places, or measured below the claim; Not Delivered = sources "
-            "state it was cancelled, missed the promised date without shipping, or does not do what was promised.",
+            "arrived late, with less than promised, in fewer places, or measured below the claim; Not Delivered = a source "
+            "states it was cancelled, that it missed the promised date, or that it does not do what was promised. No "
+            "news since the due date is NOT an outcome: silence never supports Not Delivered. A newsroom supports a "
+            "verdict only when it reports what it saw or tested, or what the company told it on the record; "
+            "anonymous sources (\"people familiar with the matter\") never support a verdict.",
 }
 
 
@@ -1148,13 +1152,65 @@ def _apply_fixes(article: FollowUpArticle, fixes: list) -> list[tuple[str, str]]
     return done
 
 
-def fact_check_editor(article: FollowUpArticle, sources: list[dict], site_lines: bool = False, dropped=()):
+# Who can say what (7 Dec 2026, tech desk): the promise comes from the company or an official body itself; Delivered
+# needs official evidence dated after the promise; Not / Partially Delivered may rest on a newsroom that reports on
+# the record (the checker's verdict rule says so). Checked before any AI request is spent.
+OUTSIDE_VERDICT_DAYS = 7          # a verdict on a promise we never covered: the outcome is from the last 7 days
+OUTSIDE_PROMISE_YEARS = 3         # ... and the promise is no more than 3 years old
+
+
+def _src_day(x):
+    return cases._day(x.get("date"))
+
+
+def source_rule_problem(status: str, verdict: str, sources: list[dict], own_case: dict | None = None,
+                        outside: bool = False, today: datetime | None = None) -> str:
+    """"" when the sources may carry this kind of article. own_case: the case a verdict closes (its promise is
+    already on the record). outside: the editor's verdict on a promise we never covered (freshness rules)."""
+    if DESK != "tech":
+        return ""
+    today = today or datetime.now(timezone.utc)
+    counted = [x for x in sources if x.get("kind") != drafts.MARKET_DATA]
+    official = [x for x in counted if x.get("tier") == "A"]
+    if status == "open" and not official:
+        return ("a new open case needs the promise from the company or an official body itself (its newsroom, "
+                "product page, keynote, filing or support page). A news report about a promise does not open a case")
+    if status != "closed":
+        return ""
+    dated = sorted(d for d in (_src_day(x) for x in counted) if d)
+    if own_case is not None:
+        since = cases._day(own_case.get("date"))
+    else:
+        if not official:
+            return ("the promise must come from the company or an official body itself; cite its own page for the "
+                    "promise (a news report about a promise is not enough)")
+        since = dated[0] + timedelta(days=2) if dated else None
+    if exact_verdict(verdict, "tech") == "Delivered":
+        newer = [x for x in official if since and _src_day(x) and _src_day(x) >= since]
+        if not newer:
+            return ("Delivered needs official evidence that it arrived (the product on sale, the release notes, the "
+                    "company's own statement) dated after the promise. A news report can add to it, not carry it")
+    if outside and dated:
+        if (today - dated[-1]).days > OUTSIDE_VERDICT_DAYS:
+            return (f"a verdict on a promise we never covered needs its outcome source from the last "
+                    f"{OUTSIDE_VERDICT_DAYS} days (the newest source is from {dated[-1]:%Y-%m-%d})")
+        if (today - dated[0]).days > OUTSIDE_PROMISE_YEARS * 366:
+            return f"the promise is more than {OUTSIDE_PROMISE_YEARS} years old (from {dated[0]:%Y-%m-%d})"
+    return ""
+
+
+def fact_check_editor(article: FollowUpArticle, sources: list[dict], site_lines: bool = False, dropped=(),
+                      update: bool = False, own_case: dict | None = None, outside: bool = False):
     """The editor's approved article. Instead of holding it for a slip, the lines the checker finds wrong are fixed
     with the smallest change (the source's own wording, or deleted), and the whole article is then checked again by
     a fresh, independent check. Held only when a fix cannot settle it. Returns (article, report, fixes) or
-    (None, reason, fixes): fixes are the (old, new) lines the site changed in the editor's text."""
+    (None, reason, fixes): fixes are the (old, new) lines the site changed in the editor's text.
+    update=True: a dated update to one of our open cases. It has no table and no verdict, so the checks for an
+    article's shape are skipped and it is checked like a report: every line must still match a source."""
     article.case_status = (article.case_status or "closed").strip().lower()
-    if article.case_status == "open":
+    if update:
+        article.case_status, article.verdict_score = "report", ""
+    elif article.case_status == "open":
         problem = open_case_problem(article)
         if problem:
             return None, problem, []
@@ -1172,6 +1228,10 @@ def fact_check_editor(article: FollowUpArticle, sources: list[dict], site_lines:
         article.verdict_score = label
         if not can_give_verdict(sources, load_config()["rules"][DESK]):
             return None, "a verdict needs sources at least 2 days apart (write it as a report instead)", []
+    if not update:
+        problem = source_rule_problem(article.case_status, article.verdict_score, sources, own_case, outside)
+        if problem:
+            return None, problem, []
     original_words = max(1, len(article.markdown_body.split()))
     fixes_done: list[tuple[str, str]] = []
     left = lambda: min(AI_BUDGET, DESK_CALL_LIMIT) - AI_CALLS
@@ -1296,6 +1356,9 @@ def fact_check(article: FollowUpArticle, sources: list[dict], strict: bool = Fal
             return None, "after dropping uncited sources the source rules fail: " + "; ".join(reasons)
     if article.case_status == "closed" and not can_give_verdict(sources, load_config()["rules"][DESK]):
         return None, "a verdict needs sources at least 2 days apart (write it as a report instead)"
+    problem = source_rule_problem(article.case_status, article.verdict_score, sources)
+    if problem:
+        return None, problem
     problems = _hard_checks(article, sources)
     if problems:
         return None, "hard checks failed on the draft: " + "; ".join(problems[:6])
@@ -1403,7 +1466,7 @@ def verified_products(article: FollowUpArticle, sources: list | None) -> list[st
 
 
 def save_hugo_post(article: FollowUpArticle, topic: str = "", sources: list | None = None, byline: str = "",
-                   edited: bool = False):
+                   edited: bool = False, case_id: str = "", case_links: dict | None = None):
     os.makedirs("content/posts", exist_ok=True)
     os.makedirs("scripts", exist_ok=True)
 
@@ -1463,6 +1526,13 @@ def save_hugo_post(article: FollowUpArticle, topic: str = "", sources: list | No
         f"    title: {json.dumps((x.get('title') or '')[:200], ensure_ascii=False)}\n"
         f"    url: {json.dumps(x.get('url', ''))}\n" for x in (sources or []))
 
+    # Case number (frozen since 7 Dec 2026): a new case gets the next free number; a verdict or reopening on one of
+    # our cases shares that case's number and records the article it answers (case_of / reopens).
+    if not case_id and cases.freeze_loose():     # numbers already shown on unnumbered pages stay theirs
+        CASE_FILES.append(cases.CASE_IDS)
+    fm_case = f"case_id: {json.dumps(case_id or cases.next_case_id())}\n" + "".join(
+        f"{k}: {json.dumps(v)}\n" for k, v in (case_links or {}).items() if v)
+
     # verdict/then/now live in the front matter; the page template renders the
     # case header, so the body no longer repeats them in a blockquote.
     markdown_content = f"""---
@@ -1471,7 +1541,7 @@ date: "{now.strftime('%Y-%m-%dT%H:%M:%SZ')}"
 description: {safe_desc}
 tags: {json.dumps(["Tech", area_label(topic)])}
 desk: "{DESK}"
-verdict: {fm_verdict}
+{fm_case}verdict: {fm_verdict}
 {fm_status}then: {fm_then}
 now: {fm_now}
 verified: "{today_str}"
@@ -2072,6 +2142,217 @@ def guess_area(text: str) -> str:
     return best
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# Verdicts, updates and reopenings on our own cases (7 Dec 2026). A draft with a "case:" line belongs to one of our
+# cases. type: closed = the verdict (a new article; the original case is closed with a dated update that links to
+# it, which also sends the "Email me the verdict" emails); type: update = a dated update added to the open case
+# itself (no new article, no publishing slot); type: open = the case is reopened (a new open article; the old
+# verdict stays on the record and links to it). The newest article of a case is the one these apply to.
+# ---------------------------------------------------------------------------------------------------------------
+CASE_FILES: list[str] = []          # case pages changed in this run (committed with the run's articles)
+UPDATES_PER_RUN = 2                 # editor updates checked per run (each needs a check, so they use AI requests)
+
+
+def _write(path: str, text: str) -> None:
+    """Write a page that was read and changed in full first (never open a file for writing before reading it)."""
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
+
+
+def _page_url(path_or_slug: str) -> str:
+    return "/posts/" + os.path.splitext(os.path.basename(path_or_slug))[0] + "/"
+
+
+def case_problem(kind: str, head: dict, cc: str) -> str:
+    """Why this kind of draft cannot be applied to this case ("" when it can)."""
+    status = (head.get("status") or "").lower()
+    if not kind:
+        return (f"the draft has a case: line ({cc}) but no type. Use type: closed for the verdict, type: update for "
+                "an update without a verdict, or type: open to reopen a closed case.")
+    if kind == "report":
+        return f"a news report cannot be part of a case ({cc}): remove the case: line, or use closed/update/open"
+    if status == "report":
+        return f"{cc} is a news report, not a case: it cannot take a verdict, update or reopening"
+    if status == "open" and kind == "open":
+        return (f"{cc} is still open, so it cannot be reopened. Use type: update (a new date or new facts) or "
+                "type: closed (the verdict).")
+    if status == "closed" and kind in ("closed", "update"):
+        return (f"{cc} already has a verdict ({head.get('verdict') or 'closed'}). To reopen it, use type: open with an "
+                "official source that contradicts the verdict.")
+    return ""
+
+
+def case_source_problem(kind: str, head: dict, sources: list[dict]) -> str:
+    """A verdict on our case needs a source from on or after the day the case was opened (one that can report what
+    happened; nothing announced is not an outcome). A reopening needs an official source from on or after the
+    verdict (the newsroom rule: only an official statement reopens a case). "" when the rule is met."""
+    since = cases._day(head.get("date"))
+    newer = [x for x in sources if since and cases._day(x.get("date")) and cases._day(x.get("date")) >= since]
+    day = str(head.get("date"))[:10]
+    if kind == "closed" and not newer:
+        return (f"No source dated on or after {day} (when the case was opened) could report the outcome. A verdict "
+                "needs a source that states what happened; until then the case stays 'Overdue, no outcome stated'.")
+    if kind == "open" and not [x for x in newer if x.get("tier") == "A"]:
+        return (f"A case is reopened only by an official source (the company, a filing or a regulator) dated on or "
+                f"after the verdict ({day}). None of the sources is both.")
+    return ""
+
+
+def _apply_case(head: dict, kind: str, checked: FollowUpArticle, new_file: str, sources: list[dict]) -> None:
+    """After a verdict or reopening was published as its own article: record it on the case's newest page."""
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    new_url = _page_url(new_file)
+    path = head["_path"]
+    if kind == "closed":
+        entry = {"date": today, "summary": f"Verdict: {checked.verdict_score}. {checked.headline}",
+                 "status_from": "open", "status_to": "closed", "verdict_from": "", "verdict_to": checked.verdict_score,
+                 "now_before": head.get("now") or "",
+                 "text": f"{checked.current_reality.strip()} The full verdict, with every source: "
+                         f"[{checked.headline}]({new_url}).",
+                 "sources": sources}
+        text = cases.append_update(path, entry, "closed", checked.verdict_score, checked.current_reality.strip())
+        _write(path, text)
+        _write(path, cases.set_fields(path, {"closed_by": new_url}))
+    else:   # reopened
+        entry = {"date": today, "summary": f"Case reopened: {checked.headline}",
+                 "status_from": "closed", "status_to": "closed", "verdict_from": head.get("verdict") or "",
+                 "verdict_to": head.get("verdict") or "", "now_before": head.get("now") or "",
+                 "text": f"A new official statement reopens this case. The verdict below stays on the record; the case "
+                         f"continues here: [{checked.headline}]({new_url}).",
+                 "sources": sources}
+        text = cases.append_update(path, entry, "closed", head.get("verdict") or "", head.get("now") or "")
+        _write(path, text)
+        _write(path, cases.set_fields(path, {"reopened_by": new_url}))
+    CASE_FILES.append(path)
+    print(f"[drafts] case {cases.case_number(head)}: {'closed with the verdict' if kind == 'closed' else 'reopened'}; "
+          f"{_page_url(path)} now links to {new_url}")
+
+
+def _due_problem(due_date: str, due_text: str, body: str) -> str:
+    """A new due date given in an update must be a real, future date within 3 years that the update states."""
+    try:
+        due = datetime.strptime(due_date.strip(), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return f"the new due date '{due_date}' is not a date (write it as YYYY-MM-DD)"
+    today = datetime.now(timezone.utc)
+    if due <= today:
+        return f"the new due date {due_date} is not in the future"
+    if (due - today).days > 3 * 366:
+        return f"the new due date {due_date} is more than 3 years away"
+    if str(due.year) not in (due_text or "") + " " + body:
+        return f"the new due date's year ({due.year}) is not stated in the update"
+    return ""
+
+
+def _run_case_update(path, text, log, cfg, used_urls):
+    """One dated update to one of our open cases (type: update + case: line). It is checked line by line like any
+    article and added to the case page itself: no new article and no publishing slot. Returns "done", "held",
+    "spent", "wait" or "stop"."""
+    r = drafts.parse_ready(text)
+    given = dict(r.get("fields") or {})
+    ref = given.pop("case_ref", "")
+    name = drafts.key(path)
+    print(f"\n[drafts] {name} (case update): \"{r['headline'][:90]}\" ({r['words']} words, {len(r['links'])} link(s))")
+    if not ref:
+        drafts.hold(path, log, text, ["type: update needs a case: line (the case number, e.g. CC-0057, or the case's "
+                                      "address)."])
+        return "held"
+    head, chain, problem = cases.resolve(ref)
+    cc = cases.case_number(head) if head else ref
+    problem = problem or case_problem("update", head, cc)
+    if problem:
+        drafts.hold(path, log, text, [problem])
+        return "held"
+    if not r["headline"] or r["words"] < 12 or not r["links"]:
+        drafts.hold(path, log, text, ["An update needs a first line (# what changed) and at least two sentences, each "
+                                      "ending with its [Outlet](URL) link."])
+        return "held"
+    if not given.get("current_reality"):
+        drafts.hold(path, log, text, ["An update needs a now: line: the case's status now, in one sentence that ends "
+                                      "with its [Outlet](URL) link."])
+        return "held"
+    if r["html"]:
+        drafts.hold(path, log, text, ["Citations must be inline links like [Engadget](https://...)."])
+        return "held"
+    due_date, due_text = given.get("due_date", ""), given.get("due_text", "")
+    if due_date:
+        problem = _due_problem(due_date, due_text or head.get("due") or "", r["body"] + " " + given["current_reality"])
+        if problem:
+            drafts.hold(path, log, text, [problem])
+            return "held"
+    sources, notes = drafts.gather(r["links"], cfg, fetch_html, extract, outlet_for, host_of, parse_date, iso,
+                                   strip_tracking, headline=r["headline"])
+    short = drafts.enough_sources(sources)
+    if short:
+        drafts.hold(path, log, text, [short], notes)
+        return "held"
+    if drafts.should_wait(log, path, text, notes):
+        print("[drafts] WAIT: a source page did not open; the update waits for the next run (no AI used).")
+        return "wait"
+    dropped = re.findall(r"Not used: (\S+)", "\n".join(n for n in notes if n.startswith("Not used")))
+    if min(AI_BUDGET, DESK_CALL_LIMIT) - AI_CALLS < 2:
+        print("[drafts] Not enough AI requests left for the update's check; it waits for the next run.")
+        return "stop"
+    ARTICLE_MODELS.clear()
+    now_line = given["current_reality"].strip()
+    article = FollowUpArticle(has_meaningful_update=True, headline=r["headline"], plain_headline="", slug="",
+                              summary_description=given.get("summary_description") or r["headline"],
+                              original_claim=now_line, current_reality=now_line, verdict_score="",
+                              markdown_body=r["body"], reddit_teaser="", social_hook="", x_replies=[], reel_lines=[],
+                              case_status="open", due_text=due_text or head.get("due") or "",
+                              due_date=due_date or head.get("due_by") or "", products=[])
+    checked, report, fixes = fact_check_editor(article, sources, site_lines=False, dropped=dropped, update=True)
+    if checked is None:
+        if AI_EXHAUSTED or AI_BUSY or DESK_OUT or report.startswith("the AI budget ran out"):
+            return "stop"
+        drafts.hold(path, log, text, hold_reasons(report), notes)
+        return "spent"
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    entry = {"date": today, "summary": checked.headline, "status_from": "open", "status_to": "open",
+             "verdict_from": "", "verdict_to": "", "now_before": head.get("now") or "",
+             "text": checked.markdown_body.strip(), "sources": sources}
+    case_path = head["_path"]
+    new_text = cases.append_update(case_path, entry, "open", "", checked.current_reality.strip())
+    _write(case_path, new_text)
+    if due_date:
+        _write(case_path, cases.set_fields(case_path, {"due": due_text or head.get("due") or "", "due_by": due_date}))
+    CASE_FILES.append(case_path)
+    target = drafts.published(path, log, text, case_path, kind="update")
+    if fixes:
+        drafts.write_changes(target, case_path, fixes)
+    used_urls.update(s["url"] for s in sources)
+    print(f"[drafts] case {cc}: update added to {_page_url(case_path)} ({report})"
+          + (f"; new due date {due_date}" if due_date else ""))
+    return "done"
+
+
+def run_editor_updates(used_urls: set, call_limit: int) -> int:
+    """The editor's case updates (type: update), before the articles. They never take a publishing slot."""
+    global DESK, DESK_OUT, DESK_CALL_LIMIT
+    log = drafts.load_log()
+    drafts.forget_missing(log)
+    waiting = [p for p in drafts.pending(log, drafts.CASES_DIR) + drafts.pending(log, drafts.READY_DIR)
+               if drafts.parse_ready(open(p, encoding="utf-8").read())["type"] == "update"]
+    if not waiting:
+        return 0
+    print(f"\n===== CASE UPDATES: {len(waiting)} waiting; up to {UPDATES_PER_RUN} checked in this run (no slot used) =====")
+    DESK, DESK_OUT = "tech", False
+    DESK_CALL_LIMIT = AI_CALLS + call_limit
+    cfg = load_config()
+    done = tried = 0
+    for path in waiting:
+        if tried >= UPDATES_PER_RUN or AI_EXHAUSTED or AI_BUSY or DESK_OUT:
+            break
+        result = _run_case_update(path, open(path, encoding="utf-8").read(), log, cfg, used_urls)
+        if result == "stop":
+            break
+        if result in ("done", "spent"):
+            tried += 1
+        done += result == "done"
+    drafts.save_log(log)
+    return done
+
+
 def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
     """One article the editor approved (drafts/ready/): published word for word after the page data is added
     (cheap model) and the independent claim-by-claim check passes. Returns the run_desk-style tuple when
@@ -2079,6 +2360,17 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
     r = drafts.parse_ready(text)
     name = drafts.key(path)
     print(f"\n[drafts] {name} (approved): \"{r['headline'][:90]}\" ({r['words']} words, {len(r['links'])} link(s))")
+    ref = (r.get("fields") or {}).pop("case_ref", "")
+    head = None
+    if ref:
+        head, chain, problem = cases.resolve(ref)
+        cc = cases.case_number(head) if head else ref
+        problem = problem or case_problem(r["type"], head, cc)
+        if problem:
+            drafts.hold(path, log, text, [problem])
+            return "held"
+        print(f"[drafts] belongs to case {cc} ({'verdict' if r['type'] == 'closed' else 'reopening'}): "
+              f"{_page_url(head['_path'])}")
     if not r["headline"] or r["words"] < drafts.MIN_WORDS:
         drafts.hold(path, log, text, [f"The article is too short ({r['words']} words) or has no headline. First line: "
                                       f"# Headline. Then the article from the chat's code block."])
@@ -2098,6 +2390,11 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
         drafts.hold(path, log, text, [short], notes)
         return "held"
     skipped = [n for n in notes if n.startswith("Not used")]
+    if head is not None:
+        problem = case_source_problem(r["type"], head, sources)
+        if problem:
+            drafts.hold(path, log, text, [problem], notes)
+            return "held"
     if drafts.should_wait(log, path, text, notes):
         waits = log.get(drafts.key(path), {}).get("waits", 1)
         print(f"[drafts] WAIT {name}: a source page did not open (usually a brief block or timeout), so the article "
@@ -2138,7 +2435,9 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
     article = FollowUpArticle(has_meaningful_update=True, headline=r["headline"], plain_headline="",
                               markdown_body=r["body"], **fields)
     checked, report, fixes = fact_check_editor(
-        article, sources, site_lines=not ({"original_claim", "current_reality"} & set(given)), dropped=dropped)
+        article, sources, site_lines=not ({"original_claim", "current_reality"} & set(given)), dropped=dropped,
+        own_case=head if (head is not None and r["type"] == "closed") else None,
+        outside=head is None and (r["type"] or meta.case_status) == "closed")
     if checked is None:
         if AI_EXHAUSTED or AI_BUSY or DESK_OUT or report.startswith("the AI budget ran out"):
             print("[drafts] Stopped during the check: the AI is busy or out of budget. The article stays waiting.")
@@ -2149,8 +2448,14 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
     topic = meta.area or guess_area(checked.headline + " " + checked.markdown_body)
     # "Written and edited by" only when the page is exactly what the editor approved; when the site fixed lines,
     # the page says "Written by ... edited with AI assistance" and the changes are listed for the editor.
-    filename = save_hugo_post(checked, topic, sources, byline=drafts.BYLINE, edited=not fixes)
-    target = drafts.published(path, log, text, filename)
+    links = {}
+    if head is not None:
+        links = {"case_of" if r["type"] == "closed" else "reopens": _page_url(head["_path"])}
+    filename = save_hugo_post(checked, topic, sources, byline=drafts.BYLINE, edited=not fixes,
+                              case_id=cases.case_number(head) if head is not None else "", case_links=links)
+    if head is not None:
+        _apply_case(head, r["type"], checked, filename, sources)
+    target = drafts.published(path, log, text, filename, kind=checked.case_status)
     if fixes:
         drafts.write_changes(target, filename, fixes)
     used_urls.update(s["url"] for s in sources)
@@ -2166,7 +2471,20 @@ def run_drafts(used_urls: set, call_limit: int, known, want: int = 1, fields_tod
     global DESK, DESK_OUT, DESK_CALL_LIMIT, WRITE_CALLS
     log = drafts.load_log()
     drafts.forget_missing(log)
-    waiting = drafts.pending(log, drafts.READY_DIR) + drafts.pending(log)   # approved articles first
+    waiting = drafts.pending(log, drafts.CASES_DIR) + drafts.pending(log, drafts.READY_DIR) + drafts.pending(log)
+    waiting = [p for p in waiting if not (drafts.is_ready(p) and
+               drafts.parse_ready(open(p, encoding="utf-8").read())["type"] == "update")]   # updates: run_editor_updates
+    # Case work first (verdicts, reopenings, open cases), then reports, then plain drafts; oldest first within each.
+    # While case drafts wait, at most one report a day (drafts.REPORTS_PER_DAY_WHILE_CASES_WAIT).
+    rank = {p: drafts.priority(p) for p in waiting}
+    waiting = sorted(waiting, key=lambda p: rank[p])
+    if any(rank[p] < 4 for p in waiting) and drafts.reports_today(log) >= drafts.REPORTS_PER_DAY_WHILE_CASES_WAIT:
+        later = [p for p in waiting if rank[p] == 4]
+        if later:
+            print(f"[drafts] {len(later)} report(s) wait: today's report slot is used and case drafts are waiting.")
+        waiting = [p for p in waiting if rank[p] != 4]
+    reports_left = (drafts.REPORTS_PER_DAY_WHILE_CASES_WAIT - drafts.reports_today(log)
+                    if any(rank[p] < 4 for p in waiting) else 99)
     published = []
     if not waiting:
         drafts.save_log(log)
@@ -2186,7 +2504,12 @@ def run_drafts(used_urls: set, call_limit: int, known, want: int = 1, fields_tod
         name = drafts.key(path)
         text = open(path, encoding="utf-8").read()
         if drafts.is_ready(path):
+            if rank[path] == 4 and reports_left <= 0:
+                print(f"[drafts] {name} waits: today's report slot is used and case drafts are waiting.")
+                continue
             result = _run_ready(path, text, log, cfg, fields_done, used_urls, known)
+            if rank[path] == 4 and result not in ("held", "wait", "stop", "spent"):
+                reports_left -= 1
             if result == "stop":
                 break
             if result not in ("held", "wait"):
@@ -2386,7 +2709,12 @@ if __name__ == "__main__":
     if want_tech == 0 and "tech" in plan:
         plan = [j for j in plan if j != "tech"]
     fields_today = set(run_log.get("tech_fields", []))
-    result = {"tech": [], "update": "", "update_desk": ""}
+    result = {"tech": [], "update": "", "update_desk": "", "case_files": []}
+    if not (AI_EXHAUSTED or AI_BUSY):
+        left_today = max(0, AI_BUDGET - AI_CALLS)
+        n = run_editor_updates(set(), min(4 * UPDATES_PER_RUN, left_today))
+        if n:
+            print(f"Case updates added in this run: {n} (no publishing slot used).")
     for job in plan:
         if AI_EXHAUSTED or AI_BUSY:
             print(f"'{job}' did not run: Claude is {'overloaded' if AI_BUSY else 'unavailable (credit or key)'}. "
@@ -2442,6 +2770,7 @@ if __name__ == "__main__":
     run_log["ai_calls"] = used_before + AI_CALLS
     run_log["gemini_calls"] = gemini_before + GEMINI_CALLS
     save_run_log(run_log)
+    result["case_files"] = sorted(set(CASE_FILES))
     with open("run_result.json", "w", encoding="utf-8") as f:
         json.dump(result, f)
     if BATCH_STATS["half"] or BATCH_STATS["normal"]:

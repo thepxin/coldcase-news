@@ -103,6 +103,8 @@ class Kit:
 
 def email_for(case):
     url = f"{BASE_URL}/posts/{case['_slug']}/"
+    if str(case.get("closed_by") or "").startswith("/posts/"):
+        url = BASE_URL + case["closed_by"]   # the verdict is its own article: link straight to it
     verdict = case.get("verdict") or "Closed"
     title = str(case.get("title", ""))
     subject = f"Verdict: {verdict}. {title}"

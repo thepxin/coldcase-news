@@ -9,7 +9,7 @@
 {{- with $co.match -}}
   {{- $re := printf `(?i)(^|[^a-z0-9])(%s)($|[^a-z0-9])` . -}}
   {{- range (where site.RegularPages "Section" "posts").ByDate.Reverse -}}
-    {{- if partial "is_case.html" . -}}
+    {{- if and (partial "is_case.html" .) (not .Params.closed_by) -}}   {{- /* an original closed by its verdict article: the verdict article stands for it */ -}}
       {{- /* headline only: it names the main company first; summaries also mention platforms ("on PS5 and Xbox") */ -}}
       {{- if findRE $re .Title 1 -}}
         {{- $items = $items | append . -}}
