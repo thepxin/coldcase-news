@@ -829,6 +829,11 @@
   "devto": "https://dev.to/coldcasetech/whatsapp-starts-rolling-out-third-party-group-chats-in-europe-under-the-digital-markets-act-24mk",
   "done": true
  },
+ "content/posts/2026-12-07-anthropic-openai-cryptography-weaknesses-migration.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/anthropic-and-openai-find-cryptography-weaknesses-and-plan-migration-in-the-first-half-of-2027-15l6",
+  "done": true
+ },
  "content/posts/2026-12-07-glamsterdam-hoodi-testnet-activation-schedule.md": {
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/ethereums-glamsterdam-upgrade-set-for-the-hoodi-testnet-on-december-15-2026-4mlo",
