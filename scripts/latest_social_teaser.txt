@@ -1,32 +1,26 @@
 ================================================================
-Ethereum's Glamsterdam upgrade set for the Hoodi testnet on December 15, 2026
+Samsung will open The First Look on January 4, 2027, to showcase new products
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (279/280):
-Glamsterdam is scheduled for the Hoodi testnet on December 15, 2026. Node operators must update both client layers first.
+X (186/280):
+Samsung will open The First Look on January 4, 2027, with a press conference in Las Vegas. The event is scheduled two days ahead of CES 2027.
 
-Open case: due December 15, 2026, at 19:12:24 Coordinated Universal Time. We check every day.
-
-Every line sourced: https://coldcasetech.com/posts/2026-12-07-glamsterdam-hoodi-testnet-activation-schedule/
-
-#Ethereum #Hoodi
+Every line sourced: https://coldcasetech.com/posts/2026-12-07-samsung-first-look-new-products-showcase/
 
 INSTAGRAM (post this caption with the image from the share kit):
-Glamsterdam is scheduled for the Hoodi testnet on December 15, 2026. Node operators must update both client layers first.
+Samsung will open The First Look on January 4, 2027, with a press conference in Las Vegas. The event is scheduled two days ahead of CES 2027.
 
-The Ethereum Foundation scheduled the Glamsterdam upgrade for the Hoodi testnet on December 15, 2026; the mainnet date is not yet decided.
-
-Open case: due December 15, 2026, at 19:12:24 Coordinated Universal Time. We check every day.
+Open case: due January 4, 2027, at 7 in the evening, Pacific Standard Time. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #ethereum #hoodi #crypto #technews #tech
+#coldcasetech #samsung #gadgets #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The Ethereum Foundation scheduled Glamsterdam to activate on the Hoodi testnet at epoch 143,616, slot 4,595,712. The clock is set for December 15, 2026, at 19:12:24 Coordinated Universal Time.
-2. Glamsterdam was activated on Sepolia on October 6, 2026. The Hoodi activation is still listed as scheduled, so the result is open until that date arrives.
-3. The mainnet activation date has not yet been decided by client teams. Will the mainnet date be announced before the Hoodi activation?
+1. Samsung Electronics announced that it will hold The First Look ahead of CES 2027 to unveil a new vision for its Device eXperience Division.
+2. The press conference is scheduled at Wynn and Encore Las Vegas on January 4, 2027, at 7 in the evening, Pacific Standard Time.
+3. TM Roh will deliver the keynote address at the event. Will the new products reflect the company's stated vision of becoming a true companion?

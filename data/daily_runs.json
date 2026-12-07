@@ -2,14 +2,16 @@
  "date": "2026-12-07",
  "jobs": {
   "updates": "done",
-  "tech": "published"
+  "tech": "published",
+  "backlog": "done"
  },
  "ai_day": "2026-12-07",
- "ai_calls": 3,
+ "ai_calls": 5,
  "gemini_day": "2026-12-06",
  "gemini_calls": 0,
- "tech_published": 1,
+ "tech_published": 2,
  "tech_fields": [
-  "crypto"
+  "crypto",
+  "devices"
  ]
 }
