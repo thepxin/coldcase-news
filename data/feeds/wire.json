@@ -1,16 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-07T09:00:02Z",
+   "outlet": "The Verge",
+   "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+   "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+  },
+  {
+   "date": "2026-12-07T09:00:00Z",
+   "outlet": "The Register",
+   "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
+   "url": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579"
+  },
+  {
    "date": "2026-12-07T07:34:00Z",
    "outlet": "The Register",
    "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
    "url": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550"
-  },
-  {
-   "date": "2026-12-07T05:50:29Z",
-   "outlet": "The Register",
-   "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
-   "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896"
   },
   {
    "date": "2026-12-07T05:05:00Z",
@@ -41,14 +47,8 @@
    "outlet": "The Verge",
    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
    "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
-  },
-  {
-   "date": "2026-12-07T01:00:00Z",
-   "outlet": "Engadget",
-   "title": "What is screen discoloration and can it be fixed?",
-   "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T07:58:33Z"
+ "updated": "2026-12-07T09:17:49Z"
 }
