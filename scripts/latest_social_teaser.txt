@@ -1,32 +1,30 @@
 ================================================================
-Anthropic and OpenAI find cryptography weaknesses and plan migration in the first half of 2027
+World of Warcraft: Forever launched November 4, the date NVIDIA set for GeForce NOW
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (270/280):
-Anthropic and OpenAI promised to bring forward migration of their own systems to the first half of 2027. The commitment is now open for checking.
+X (219/280):
+NVIDIA promised World of Warcraft: Forever on GeForce NOW for November 4. The game launched on that date and is streaming now.
 
-Open case: due the first half of 2027. We check every day.
+Verdict: Delivered.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-07-anthropic-openai-cryptography-weaknesses-migration/
+Every line sourced: https://coldcasetech.com/posts/2026-12-07-world-of-warcraft-forever-launches-on-geforce-now/
 
-#Anthropic #OpenAI
+#WorldOfWarcraft #Forever
 
 INSTAGRAM (post this caption with the image from the share kit):
-Anthropic and OpenAI promised to bring forward migration of their own systems to the first half of 2027. The commitment is now open for checking.
+NVIDIA promised World of Warcraft: Forever on GeForce NOW for November 4. The game launched on that date and is streaming now.
 
-Anthropic and OpenAI report weaknesses in some internet cryptography and plan to migrate their own systems in the first half of 2027.
-
-Open case: due the first half of 2027. We check every day.
+Verdict: Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #anthropic #openai #crypto #technews #tech
+#coldcasetech #worldofwarcraft #forever #nvidia #geforcenow #gaming #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Anthropic and OpenAI said on December 5, 2026 that they are bringing forward migration of their own systems to the first half of 2027.
-2. The companies say critical systems will finish migration earlier, and no source reports an outcome yet.
-3. The statement says the findings do not affect the post-quantum standards of the National Institute of Standards and Technology. Will the migration finish in the first half of 2027?
+1. NVIDIA announced on October 29, 2026 that World of Warcraft: Forever would arrive on GeForce NOW on Wednesday, November 4, at 3 in the afternoon, Pacific time.
+2. Verdict: Delivered. NVIDIA reported that the game launched on November 4 and is streaming on GeForce NOW.
+3. The launch-week access reward runs through Wednesday, November 11, at 11:59 at night, Pacific time. Did the launch arrive on the date NVIDIA set?
