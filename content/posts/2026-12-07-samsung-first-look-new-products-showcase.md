@@ -33,6 +33,9 @@ social:
   tags: ["Samsung"]
   replies: ["Samsung Electronics announced that it will hold The First Look ahead of CES 2027 to unveil a new vision for its Device eXperience Division.", "The press conference is scheduled at Wynn and Encore Las Vegas on January 4, 2027, at 7 in the evening, Pacific Standard Time.", "TM Roh will deliver the keynote address at the event. Will the new products reflect the company's stated vision of becoming a true companion?"]
   reel: ["Samsung announces The First Look event ahead of CES 2027", "Press conference scheduled for January 4, 2027 in Las Vegas", "Additional Samsung events and exhibitions will run through January 7, 2027."]
+snapshots:
+  - date: "2026-12-07"
+    url: "https://web.archive.org/web/20261207084649/https://news.samsung.com/ca/samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look"
 cover:
   image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80"
   alt: "Samsung will open The First Look on January 4, 2027, to showcase new products"

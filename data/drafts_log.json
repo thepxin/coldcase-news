@@ -314,6 +314,14 @@
   "published": "2026-12-06T14:44:20Z",
   "status": "published"
  },
+ "published/2026-12-07-anthropic.md": {
+  "article": "content/posts/2026-12-07-anthropic-openai-cryptography-weaknesses-migration.md",
+  "first_seen": "2026-12-07T02:42:03Z",
+  "hash": "50e328c5158ea378",
+  "kind": "open",
+  "published": "2026-12-07T08:45:13Z",
+  "status": "published"
+ },
  "published/2026-12-07-glamsterdam.md": {
   "article": "content/posts/2026-12-07-glamsterdam-hoodi-testnet-activation-schedule.md",
   "first_seen": "2026-12-02T11:41:54Z",
@@ -344,9 +352,6 @@
   "first_seen": "2026-12-07T02:42:03Z"
  },
  "ready/amazon_thank.md": {
-  "first_seen": "2026-12-07T02:42:03Z"
- },
- "ready/anthropic.md": {
   "first_seen": "2026-12-07T02:42:03Z"
  },
  "ready/binance.md": {

@@ -1,26 +1,32 @@
 ================================================================
-Samsung will open The First Look on January 4, 2027, to showcase new products
+Anthropic and OpenAI find cryptography weaknesses and plan migration in the first half of 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (186/280):
-Samsung will open The First Look on January 4, 2027, with a press conference in Las Vegas. The event is scheduled two days ahead of CES 2027.
+X (270/280):
+Anthropic and OpenAI promised to bring forward migration of their own systems to the first half of 2027. The commitment is now open for checking.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-07-samsung-first-look-new-products-showcase/
+Open case: due the first half of 2027. We check every day.
+
+Every line sourced: https://coldcasetech.com/posts/2026-12-07-anthropic-openai-cryptography-weaknesses-migration/
+
+#Anthropic #OpenAI
 
 INSTAGRAM (post this caption with the image from the share kit):
-Samsung will open The First Look on January 4, 2027, with a press conference in Las Vegas. The event is scheduled two days ahead of CES 2027.
+Anthropic and OpenAI promised to bring forward migration of their own systems to the first half of 2027. The commitment is now open for checking.
 
-Open case: due January 4, 2027, at 7 in the evening, Pacific Standard Time. We check every day.
+Anthropic and OpenAI report weaknesses in some internet cryptography and plan to migrate their own systems in the first half of 2027.
+
+Open case: due the first half of 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #samsung #gadgets #technews #tech
+#coldcasetech #anthropic #openai #crypto #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Samsung Electronics announced that it will hold The First Look ahead of CES 2027 to unveil a new vision for its Device eXperience Division.
-2. The press conference is scheduled at Wynn and Encore Las Vegas on January 4, 2027, at 7 in the evening, Pacific Standard Time.
-3. TM Roh will deliver the keynote address at the event. Will the new products reflect the company's stated vision of becoming a true companion?
+1. Anthropic and OpenAI said on December 5, 2026 that they are bringing forward migration of their own systems to the first half of 2027.
+2. The companies say critical systems will finish migration earlier, and no source reports an outcome yet.
+3. The statement says the findings do not affect the post-quantum standards of the National Institute of Standards and Technology. Will the migration finish in the first half of 2027?

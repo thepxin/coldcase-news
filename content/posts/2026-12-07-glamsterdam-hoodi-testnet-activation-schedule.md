@@ -32,6 +32,9 @@ social:
   tags: ["Ethereum", "Hoodi"]
   replies: ["The Ethereum Foundation scheduled Glamsterdam to activate on the Hoodi testnet at epoch 143,616, slot 4,595,712. The clock is set for December 15, 2026, at 19:12:24 Coordinated Universal Time.", "Glamsterdam was activated on Sepolia on October 6, 2026. The Hoodi activation is still listed as scheduled, so the result is open until that date arrives.", "The mainnet activation date has not yet been decided by client teams. Will the mainnet date be announced before the Hoodi activation?"]
   reel: ["Ethereum Foundation: Glamsterdam is scheduled for Hoodi on December 15, 2026.", "Status now: Hoodi activation scheduled, mainnet date not yet decided.", "Hoodi gas limit will be raised to 200 million at the same epoch."]
+snapshots:
+  - date: "2026-12-07"
+    url: "https://web.archive.org/web/20261207025747/https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule"
 cover:
   image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
   alt: "Ethereum's Glamsterdam upgrade set for the Hoodi testnet on December 15, 2026"
