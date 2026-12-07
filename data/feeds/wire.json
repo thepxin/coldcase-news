@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-07T12:03:08Z",
+   "date": "2026-12-07T15:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
+   "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits"
   },
   {
-   "date": "2026-12-07T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "The biggest game of the year is made up of the tiniest details",
-   "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee"
+   "date": "2026-12-07T15:00:00Z",
+   "outlet": "9to5Google",
+   "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale",
+   "url": "https://9to5google.com/2026/12/07/google-store-pixel-11-holiday/"
   },
   {
-   "date": "2026-12-07T12:00:00Z",
-   "outlet": "Wired",
-   "title": "How a Secret Longevity Project in Bhutan Fell Apart",
-   "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/"
+   "date": "2026-12-07T14:45:00Z",
+   "outlet": "Engadget",
+   "title": "Is it safe to use a cheap charger on your iPhones?",
+   "url": "https://www.engadget.com/2335151/is-it-safe-use-cheap-chargers-iphones/"
   },
   {
-   "date": "2026-12-07T11:45:00Z",
+   "date": "2026-12-07T14:45:00Z",
    "outlet": "The Register",
-   "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
-   "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"
+   "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+   "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
   },
   {
-   "date": "2026-12-07T11:30:00Z",
-   "outlet": "Wired",
-   "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-   "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
+   "date": "2026-12-07T14:43:58Z",
+   "outlet": "9to5Mac",
+   "title": "Apple might add this iPhone Duo feature to more devices, leak says",
+   "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/"
   },
   {
-   "date": "2026-12-07T11:21:08Z",
-   "outlet": "MIT Technology Review",
-   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+   "date": "2026-12-07T14:37:31Z",
+   "outlet": "Ars Technica",
+   "title": "A love letter to arcades: How I helped make Arcade Dreams",
+   "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/"
   },
   {
-   "date": "2026-12-07T11:00:00Z",
-   "outlet": "The Register",
-   "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655"
+   "date": "2026-12-07T14:35:25Z",
+   "outlet": "TechCrunch",
+   "title": "The New York Times is acquiring Letterboxd for $330M",
+   "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
   },
   {
-   "date": "2026-12-07T10:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
-   "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media"
+   "date": "2026-12-07T14:28:41Z",
+   "outlet": "9to5Mac",
+   "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
+   "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T12:17:51Z"
+ "updated": "2026-12-07T15:17:56Z"
 }

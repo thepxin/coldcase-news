@@ -19,15 +19,6 @@
    "status": "Go"
   },
   {
-   "mission": "SatNet LEO Group",
-   "net": "2026-12-10T07:00:00Z",
-   "pad": "Wenchang Space Launch Site, China",
-   "precision": "Hour",
-   "provider": "CASC (China)",
-   "rocket": "Long March 12",
-   "status": "TBC"
-  },
-  {
    "mission": "NROL-53",
    "net": "2026-12-10T14:01:00Z",
    "pad": "Vandenberg SFB, CA, USA",
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "TBC"
+  },
+  {
+   "mission": "SatNet LEO Group",
+   "net": "2026-12-14T07:25:00Z",
+   "pad": "Wenchang Space Launch Site, China",
+   "precision": "Hour",
+   "provider": "CASC (China)",
+   "rocket": "Long March 12",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-07T07:58:34Z"
+ "updated": "2026-12-07T15:17:57Z"
 }
