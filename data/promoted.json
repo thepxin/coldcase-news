@@ -1028,12 +1028,22 @@
   "telegram": "146",
   "youtube_reel": "https://youtu.be/kGkHusDhIHI"
  },
+ "2026-12-07-glamsterdam-hoodi-testnet-activation-schedule": {
+  "at": "2026-12-07T02:50:43Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n42d5srn632f",
+  "facebook": "1140650555625795",
+  "facebook_reel": "1140650555625795",
+  "instagram": "18105729998386727",
+  "instagram_reel": "18105729998386727",
+  "telegram": "147",
+  "youtube_reel": "https://youtu.be/FbXwZzWsIm8"
+ },
  "_last_post": {
-  "facebook": "2026-12-06T22:03:31Z",
-  "instagram": "2026-12-06T22:03:18Z"
+  "facebook": "2026-12-07T02:50:41Z",
+  "instagram": "2026-12-07T02:50:31Z"
  },
  "_reel_count": {
-  "2026-12-06": 5
+  "2026-12-07": 1
  },
  "_reels": {
   "2026-12-02": {
