@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-07T09:00:02Z",
+   "date": "2026-12-07T12:03:08Z",
+   "outlet": "Tom's Hardware",
+   "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
+  },
+  {
+   "date": "2026-12-07T12:00:00Z",
    "outlet": "The Verge",
-   "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-   "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+   "title": "The biggest game of the year is made up of the tiniest details",
+   "url": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee"
   },
   {
-   "date": "2026-12-07T09:00:00Z",
+   "date": "2026-12-07T12:00:00Z",
+   "outlet": "Wired",
+   "title": "How a Secret Longevity Project in Bhutan Fell Apart",
+   "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/"
+  },
+  {
+   "date": "2026-12-07T11:45:00Z",
    "outlet": "The Register",
-   "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
-   "url": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579"
+   "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+   "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"
   },
   {
-   "date": "2026-12-07T07:34:00Z",
+   "date": "2026-12-07T11:30:00Z",
+   "outlet": "Wired",
+   "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+   "url": "https://www.wired.com/story/most-detailed-3d-milky-way-map/"
+  },
+  {
+   "date": "2026-12-07T11:21:08Z",
+   "outlet": "MIT Technology Review",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+  },
+  {
+   "date": "2026-12-07T11:00:00Z",
    "outlet": "The Register",
-   "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
-   "url": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550"
+   "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655"
   },
   {
-   "date": "2026-12-07T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 7 – Deep Andromeda",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
-  },
-  {
-   "date": "2026-12-07T05:00:00Z",
-   "outlet": "NASA",
-   "title": "A Greener Anatahan",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
-  },
-  {
-   "date": "2026-12-07T03:33:51Z",
-   "outlet": "Meta",
-   "title": "One-year update on Meta’s compliance with Australia’s social media ban",
-   "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
-  },
-  {
-   "date": "2026-12-07T01:30:00Z",
-   "outlet": "Engadget",
-   "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
-   "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/"
-  },
-  {
-   "date": "2026-12-07T01:05:21Z",
-   "outlet": "The Verge",
-   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-   "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+   "date": "2026-12-07T10:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Japanese researchers use AI to discover new materials for 60TB+ hard drives in just 14 experiments",
+   "url": "https://www.tomshardware.com/pc-components/hdds/japanese-researchers-use-ai-to-discover-new-materials-for-60tb-hard-drives-in-just-14-experiments-machine-learning-sifts-480-combinations-for-over-3-tbit-in2-magnetic-media"
   }
  ],
  "status": "ok",
- "updated": "2026-12-07T09:17:49Z"
+ "updated": "2026-12-07T12:17:51Z"
 }
