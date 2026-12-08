@@ -1,32 +1,25 @@
 ================================================================
-Amazon Trainium4 is scheduled for the second half of 2027, the company states
+GitHub will require expiring user tokens for new apps starting January 5, 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (265/280):
-Amazon says its Trainium4 chip arrives in the second half of 2027. The company reports it is already exceeding its performance goals.
+X (259/280):
+GitHub will require expiring user access tokens for newly registered GitHub Apps and OAuth apps on GitHub.com and GHE.com from January 5, 2027.
 
-Open case: due the second half of 2027. We check every day.
+Open case: due January 5, 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-08-amazon-trainium4-launch-timeline/
+Every line sourced: https://coldcasetech.com/posts/2026-12-08-github-expiring-user-tokens-new-apps/
 
-#Amazon #AmazonTrainium4
+#GitHub #BigTech
 
 INSTAGRAM (post this caption with the image from the share kit):
-Amazon says its Trainium4 chip arrives in the second half of 2027. The company reports it is already exceeding its performance goals.
+GitHub will require expiring user access tokens for newly registered GitHub Apps and OAuth apps on GitHub.com and GHE.com from January 5, 2027.
 
-Amazon states that its Trainium4 chip will be available in the second half of 2027, and that Trainium3SR is available in limited preview.
-
-Open case: due the second half of 2027. We check every day.
+Open case: due January 5, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #amazon #amazontrainium4 #semiconductors #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: Amazon stated on December 1, 2026 that Trainium4 will be available in the second half of 2027.
-2. Clock: the promise stays open until the second half of 2027 arrives.
-3. Fact: Amazon says Trainium4 is already exceeding its performance goals ahead of a 2027 launch. Will it arrive on schedule?
+#coldcasetech #github #bigtech #technews #tech
