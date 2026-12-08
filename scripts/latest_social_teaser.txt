@@ -1,25 +1,21 @@
 ================================================================
-GitHub confirms pull_request_target block begins December 2, the date it announced on November 2
+Amazon's Thank My Driver offers $5 driver payments until 2 million thank-yous are sent
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (211/280):
-GitHub states that pull_request_target enforcement in GitHub Actions begins on December 2, the date it announced on November 2.
+X (218/280):
+Amazon's Thank My Driver promotion offers United States drivers $5 per thank-you until 2 million are sent, and daily $100 awards through December 31, 2026.
 
-Verdict: Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-08-amazon-thank-my-driver-two-million-thank-yous/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-08-github-actions-pull-request-target-default-block/
-
-#GitHub #BigTech
+#Amazon #BigTech
 
 INSTAGRAM (post this caption with the image from the share kit):
-GitHub states that pull_request_target enforcement in GitHub Actions begins on December 2, the date it announced on November 2.
-
-Verdict: Delivered.
+Amazon's Thank My Driver promotion offers United States drivers $5 per thank-you until 2 million are sent, and daily $100 awards through December 31, 2026.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #github #bigtech #technews #tech
+#coldcasetech #amazon #bigtech #technews #tech
