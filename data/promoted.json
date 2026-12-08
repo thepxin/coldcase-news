@@ -1078,6 +1078,16 @@
   "telegram": "150",
   "youtube_reel": "https://youtu.be/kqRG_Y2JV-k"
  },
+ "2026-12-08-amazon-trainium4-launch-timeline": {
+  "at": "2026-12-08T05:57:50Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n45633fbeo2a",
+  "facebook": "2314867639463475",
+  "facebook_reel": "2314867639463475",
+  "instagram": "18116337200164599",
+  "instagram_reel": "18116337200164599",
+  "telegram": "153",
+  "youtube_reel": "https://youtu.be/_vDbPQajbmQ"
+ },
  "2026-12-08-doom-dark-ages-slaughter-mode-arrives": {
   "at": "2026-12-08T02:54:29Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n44ttbwusc2x",
@@ -1089,11 +1099,11 @@
   "youtube_reel": "https://youtu.be/5s8ses4IMEs"
  },
  "_last_post": {
-  "facebook": "2026-12-08T02:54:28Z",
-  "instagram": "2026-12-08T02:54:14Z"
+  "facebook": "2026-12-08T05:57:48Z",
+  "instagram": "2026-12-08T05:57:34Z"
  },
  "_reel_count": {
-  "2026-12-08": 1
+  "2026-12-08": 2
  },
  "_reels": {
   "2026-12-02": {
