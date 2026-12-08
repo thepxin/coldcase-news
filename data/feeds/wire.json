@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-08T05:01:00Z",
+   "outlet": "Electrek",
+   "title": "US solar just hit 300 GW. It could double in five years.",
+   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+  },
+  {
+   "date": "2026-12-08T05:00:30Z",
+   "outlet": "Meta",
+   "title": "Introducing Scam Alert on WhatsApp",
+   "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
+  },
+  {
+   "date": "2026-12-08T04:00:00Z",
+   "outlet": "9to5Google",
+   "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
+   "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
+  },
+  {
    "date": "2026-12-08T02:25:21Z",
    "outlet": "Ars Technica",
    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
@@ -19,36 +37,18 @@
    "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
   },
   {
+   "date": "2026-12-08T01:44:54Z",
+   "outlet": "The Register",
+   "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+   "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+  },
+  {
    "date": "2026-12-08T01:41:02Z",
    "outlet": "9to5Mac",
    "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
    "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/"
-  },
-  {
-   "date": "2026-12-08T01:30:00Z",
-   "outlet": "Engadget",
-   "title": "One WhatsApp setting could be slowly filling up your phone",
-   "url": "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/"
-  },
-  {
-   "date": "2026-12-08T01:00:37Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more",
-   "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/"
-  },
-  {
-   "date": "2026-12-08T00:40:03Z",
-   "outlet": "The Verge",
-   "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-   "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
-  },
-  {
-   "date": "2026-12-08T00:30:00Z",
-   "outlet": "Engadget",
-   "title": "Your Wi-Fi router can withstand more extreme temperatures than you think",
-   "url": "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-08T03:17:53Z"
+ "updated": "2026-12-08T06:17:54Z"
 }
