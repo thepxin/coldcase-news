@@ -1079,8 +1079,12 @@
   "youtube_reel": "https://youtu.be/kqRG_Y2JV-k"
  },
  "2026-12-08-amazon-thank-my-driver-two-million-thank-yous": {
-  "at": "2026-12-08T15:00:30Z",
+  "at": "2026-12-08T20:51:00Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n464evuxlr2x",
+  "facebook": "1630521965049993",
+  "facebook_reel": "1630521965049993",
+  "instagram": "18345488101272553",
+  "instagram_reel": "18345488101272553",
   "telegram": "156",
   "youtube_reel": "https://youtu.be/pM-hH6m8SpM"
  },
@@ -1125,8 +1129,8 @@
   "youtube_reel": "https://youtu.be/wd7HfB-7JDg"
  },
  "_last_post": {
-  "facebook": "2026-12-08T15:00:28Z",
-  "instagram": "2026-12-08T15:00:15Z"
+  "facebook": "2026-12-08T20:51:00Z",
+  "instagram": "2026-12-08T20:50:46Z"
  },
  "_reel_count": {
   "2026-12-08": 5
