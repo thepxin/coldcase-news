@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-08T15:17:05Z",
-   "outlet": "9to5Mac",
-   "title": "Apple’s Sneaky Sasquatch is getting a new way to play",
-   "url": "https://9to5mac.com/2026/12/08/apples-sneaky-sasquatch-is-getting-a-new-way-to-play/"
-  },
-  {
-   "date": "2026-12-08T15:01:22Z",
-   "outlet": "TechCrunch",
-   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
-  },
-  {
-   "date": "2026-12-08T15:00:12Z",
-   "outlet": "Ars Technica",
-   "title": "Automakers say EV demand is weak. But are they making enough to find out?",
-   "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/"
-  },
-  {
-   "date": "2026-12-08T14:59:21Z",
-   "outlet": "Apple",
-   "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-   "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/"
-  },
-  {
-   "date": "2026-12-08T14:53:18Z",
-   "outlet": "9to5Mac",
-   "title": "iOS 27.3 makes Siri better in three ways, here’s what’s new",
-   "url": "https://9to5mac.com/2026/12/08/ios-27-3-makes-siri-better-in-three-ways-heres-whats-new/"
-  },
-  {
-   "date": "2026-12-08T14:48:00Z",
-   "outlet": "Electrek",
-   "title": "Ferrari CEO says Luce’s launch colors led to the design backlash",
-   "url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/"
-  },
-  {
-   "date": "2026-12-08T14:45:00Z",
+   "date": "2026-12-08T18:15:00Z",
    "outlet": "The Register",
-   "title": "Oak Ridge motor gives rare earth magnets the brush-off",
-   "url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276"
+   "title": "SQLite 3.55.0 ends the database's entirely human-written run",
+   "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367"
   },
   {
-   "date": "2026-12-08T14:30:39Z",
-   "outlet": "Ars Technica",
-   "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
-   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+   "date": "2026-12-08T18:14:38Z",
+   "outlet": "The Verge",
+   "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+   "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"
+  },
+  {
+   "date": "2026-12-08T18:05:00Z",
+   "outlet": "9to5Google",
+   "title": "Android Auto widgets won’t work for many drivers, requires Android 17 or higher",
+   "url": "https://9to5google.com/2026/12/08/android-auto-widgets-wont-work-for-many-drivers-requires-android-17-or-higher/"
+  },
+  {
+   "date": "2026-12-08T18:04:02Z",
+   "outlet": "TechCrunch",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+  },
+  {
+   "date": "2026-12-08T18:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  {
+   "date": "2026-12-08T18:00:00Z",
+   "outlet": "Engadget",
+   "title": "Here's what you can do when your Fitbit won't sync",
+   "url": "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/"
+  },
+  {
+   "date": "2026-12-08T18:00:00Z",
+   "outlet": "The Verge",
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+  },
+  {
+   "date": "2026-12-08T18:00:00Z",
+   "outlet": "9to5Mac",
+   "title": "Canva introduces Cora, its next-generation AI design agent",
+   "url": "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-08T15:17:52Z"
+ "updated": "2026-12-08T18:17:50Z"
 }
