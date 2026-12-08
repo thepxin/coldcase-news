@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-08T21:07:06Z",
+   "date": "2026-12-08T23:27:28Z",
+   "outlet": "Ars Technica",
+   "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+   "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/"
+  },
+  {
+   "date": "2026-12-08T23:09:00Z",
+   "outlet": "Ars Technica",
+   "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+   "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/"
+  },
+  {
+   "date": "2026-12-08T23:06:51Z",
+   "outlet": "TechCrunch",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+  },
+  {
+   "date": "2026-12-08T23:00:16Z",
+   "outlet": "Engadget",
+   "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
+   "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/"
+  },
+  {
+   "date": "2026-12-08T23:00:00Z",
+   "outlet": "Engadget",
+   "title": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
+   "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/"
+  },
+  {
+   "date": "2026-12-08T22:54:27Z",
+   "outlet": "TechCrunch",
+   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+  },
+  {
+   "date": "2026-12-08T22:37:20Z",
+   "outlet": "The Verge",
+   "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
+   "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
+  },
+  {
+   "date": "2026-12-08T22:20:22Z",
    "outlet": "Electrek",
-   "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
-   "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
-  },
-  {
-   "date": "2026-12-08T21:05:00Z",
-   "outlet": "AMD",
-   "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-   "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth"
-  },
-  {
-   "date": "2026-12-08T21:03:18Z",
-   "outlet": "Engadget",
-   "title": "Magic: The Gathering is getting a Star Wars collab in 2027",
-   "url": "https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/"
-  },
-  {
-   "date": "2026-12-08T21:01:48Z",
-   "outlet": "9to5Mac",
-   "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
-   "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/"
-  },
-  {
-   "date": "2026-12-08T21:00:31Z",
-   "outlet": "NASA",
-   "title": "NASA Selects First Vendors for Space Weather Constellation",
-   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
-  },
-  {
-   "date": "2026-12-08T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Your old desktop PC is more useful than you might think",
-   "url": "https://www.engadget.com/2331622/old-desktop-pc-usefulness-explained/"
-  },
-  {
-   "date": "2026-12-08T21:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues"
-  },
-  {
-   "date": "2026-12-08T21:00:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
-   "url": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/"
+   "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
+   "url": "https://electrek.co/2026/12/08/mitsubishis-new-ev-more-expensive-lease-than-tesla-model-y/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-08T21:17:52Z"
+ "updated": "2026-12-08T23:30:37Z"
 }
