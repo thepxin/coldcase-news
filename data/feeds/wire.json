@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-08T08:53:06Z",
+   "outlet": "Wired",
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+  },
+  {
+   "date": "2026-12-08T08:16:43Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+  },
+  {
+   "date": "2026-12-08T07:53:55Z",
+   "outlet": "The Register",
+   "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+   "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"
+  },
+  {
+   "date": "2026-12-08T06:14:56Z",
+   "outlet": "The Register",
+   "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+   "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
+  },
+  {
    "date": "2026-12-08T05:01:00Z",
    "outlet": "Electrek",
    "title": "US solar just hit 300 GW. It could double in five years.",
@@ -23,32 +47,8 @@
    "outlet": "Ars Technica",
    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
    "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
-  },
-  {
-   "date": "2026-12-08T02:16:30Z",
-   "outlet": "9to5Mac",
-   "title": "WhatsApp testing new analytics tools for channel admins",
-   "url": "https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/"
-  },
-  {
-   "date": "2026-12-08T02:00:33Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
-   "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
-  },
-  {
-   "date": "2026-12-08T01:44:54Z",
-   "outlet": "The Register",
-   "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
-   "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
-  },
-  {
-   "date": "2026-12-08T01:41:02Z",
-   "outlet": "9to5Mac",
-   "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
-   "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-08T06:17:54Z"
+ "updated": "2026-12-08T09:17:51Z"
 }
