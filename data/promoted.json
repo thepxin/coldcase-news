@@ -1078,6 +1078,12 @@
   "telegram": "150",
   "youtube_reel": "https://youtu.be/kqRG_Y2JV-k"
  },
+ "2026-12-08-amazon-thank-my-driver-two-million-thank-yous": {
+  "at": "2026-12-08T15:00:30Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n464evuxlr2x",
+  "telegram": "156",
+  "youtube_reel": "https://youtu.be/pM-hH6m8SpM"
+ },
  "2026-12-08-amazon-trainium4-launch-timeline": {
   "at": "2026-12-08T05:57:50Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n45633fbeo2a",
@@ -1109,17 +1115,21 @@
   "youtube_reel": "https://youtu.be/7zAuPSUvaYQ"
  },
  "2026-12-08-github-expiring-user-tokens-new-apps": {
-  "at": "2026-12-08T08:48:13Z",
+  "at": "2026-12-08T15:00:28Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n45hniaokf2p",
+  "facebook": "1424915836119018",
+  "facebook_reel": "1424915836119018",
+  "instagram": "17962250739282897",
+  "instagram_reel": "17962250739282897",
   "telegram": "154",
   "youtube_reel": "https://youtu.be/wd7HfB-7JDg"
  },
  "_last_post": {
-  "facebook": "2026-12-08T11:49:55Z",
-  "instagram": "2026-12-08T11:49:42Z"
+  "facebook": "2026-12-08T15:00:28Z",
+  "instagram": "2026-12-08T15:00:15Z"
  },
  "_reel_count": {
-  "2026-12-08": 4
+  "2026-12-08": 5
  },
  "_reels": {
   "2026-12-02": {
