@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "date": "2026-12-08T10:50:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
+   "url": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring"
+  },
+  {
+   "date": "2026-12-08T10:30:00Z",
+   "outlet": "Wired",
+   "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+   "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/"
+  },
+  {
+   "date": "2026-12-08T10:25:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
+   "url": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc"
+  },
+  {
+   "date": "2026-12-08T10:15:00Z",
+   "outlet": "The Register",
+   "title": "UK hopes energy storage projects will knock billions off bills",
+   "url": "https://www.theregister.com/on-prem/2026/12/08/uk-hopes-energy-storage-projects-will-knock-billions-off-bills/5315036"
+  },
+  {
+   "date": "2026-12-08T09:40:15Z",
+   "outlet": "MIT Technology Review",
+   "title": "Why nostalgia and retro tech went mainstream this year",
+   "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+  },
+  {
+   "date": "2026-12-08T09:04:00Z",
+   "outlet": "The Register",
+   "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
+   "url": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278"
+  },
+  {
    "date": "2026-12-08T08:53:06Z",
    "outlet": "Wired",
    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
@@ -11,44 +47,8 @@
    "outlet": "NASA",
    "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
-  },
-  {
-   "date": "2026-12-08T07:53:55Z",
-   "outlet": "The Register",
-   "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
-   "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"
-  },
-  {
-   "date": "2026-12-08T06:14:56Z",
-   "outlet": "The Register",
-   "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
-   "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
-  },
-  {
-   "date": "2026-12-08T05:01:00Z",
-   "outlet": "Electrek",
-   "title": "US solar just hit 300 GW. It could double in five years.",
-   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
-  },
-  {
-   "date": "2026-12-08T05:00:30Z",
-   "outlet": "Meta",
-   "title": "Introducing Scam Alert on WhatsApp",
-   "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
-  },
-  {
-   "date": "2026-12-08T04:00:00Z",
-   "outlet": "9to5Google",
-   "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
-   "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/"
-  },
-  {
-   "date": "2026-12-08T02:25:21Z",
-   "outlet": "Ars Technica",
-   "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
-   "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-08T09:17:51Z"
+ "updated": "2026-12-08T10:52:54Z"
 }
