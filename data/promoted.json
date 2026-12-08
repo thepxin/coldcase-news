@@ -1098,12 +1098,18 @@
   "telegram": "152",
   "youtube_reel": "https://youtu.be/5s8ses4IMEs"
  },
+ "2026-12-08-github-expiring-user-tokens-new-apps": {
+  "at": "2026-12-08T08:48:13Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n45hniaokf2p",
+  "telegram": "154",
+  "youtube_reel": "https://youtu.be/wd7HfB-7JDg"
+ },
  "_last_post": {
   "facebook": "2026-12-08T05:57:48Z",
   "instagram": "2026-12-08T05:57:34Z"
  },
  "_reel_count": {
-  "2026-12-08": 2
+  "2026-12-08": 3
  },
  "_reels": {
   "2026-12-02": {
