@@ -1,7 +1,4 @@
 {
- "cases/github.md": {
-  "first_seen": "2026-12-08T02:42:04Z"
- },
  "cases/xbox_releases.md": {
   "checked": "2026-12-08T05:47:59Z",
   "first_seen": "2026-12-07T14:41:54Z",
@@ -381,6 +378,14 @@
   "published": "2026-12-08T02:48:53Z",
   "status": "published"
  },
+ "published/2026-12-08-github.md": {
+  "article": "content/posts/2026-12-08-github-actions-pull-request-target-default-block.md",
+  "first_seen": "2026-12-08T02:42:04Z",
+  "hash": "ca6218808d320dbd",
+  "kind": "closed",
+  "published": "2026-12-08T11:45:28Z",
+  "status": "published"
+ },
  "published/2026-12-08-github_changes.md": {
   "article": "content/posts/2026-12-08-github-expiring-user-tokens-new-apps.md",
   "first_seen": "2026-12-07T02:42:03Z",
@@ -420,12 +425,26 @@
   "first_seen": "2026-12-07T02:42:03Z"
  },
  "ready/nhtsa.md": {
-  "first_seen": "2026-12-07T02:42:03Z"
+  "checked": "2026-12-08T11:41:59Z",
+  "first_seen": "2026-12-07T02:42:03Z",
+  "hash": "f651227b4e319dc3",
+  "reasons": [
+   "No approved source or newsroom could be read (price tables alone do not count)."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/sec_fraud.md": {
   "first_seen": "2026-12-07T02:42:03Z"
  },
  "ready/xbox.md": {
-  "first_seen": "2026-12-07T02:42:03Z"
+  "checked": "2026-12-08T11:43:04Z",
+  "first_seen": "2026-12-07T02:42:03Z",
+  "hash": "e76451119251aed9",
+  "reasons": [
+   "Open case due date 2026-12-08 is not in the future."
+  ],
+  "rules": 7,
+  "status": "held"
  }
 }

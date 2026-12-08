@@ -1,22 +1,22 @@
 ================================================================
-GitHub will require expiring user tokens for new apps starting January 5, 2027
+GitHub confirms pull_request_target block begins December 2, the date it announced on November 2
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (259/280):
-GitHub will require expiring user access tokens for newly registered GitHub Apps and OAuth apps on GitHub.com and GHE.com from January 5, 2027.
+X (211/280):
+GitHub states that pull_request_target enforcement in GitHub Actions begins on December 2, the date it announced on November 2.
 
-Open case: due January 5, 2027. We check every day.
+Verdict: Delivered.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-08-github-expiring-user-tokens-new-apps/
+Every line sourced: https://coldcasetech.com/posts/2026-12-08-github-actions-pull-request-target-default-block/
 
 #GitHub #BigTech
 
 INSTAGRAM (post this caption with the image from the share kit):
-GitHub will require expiring user access tokens for newly registered GitHub Apps and OAuth apps on GitHub.com and GHE.com from January 5, 2027.
+GitHub states that pull_request_target enforcement in GitHub Actions begins on December 2, the date it announced on November 2.
 
-Open case: due January 5, 2027. We check every day.
+Verdict: Delivered.
 
 Full story and every source: link in bio.
 
