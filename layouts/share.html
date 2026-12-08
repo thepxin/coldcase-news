@@ -5,7 +5,7 @@
 <header class="page-header rec-page-h">
   <p class="rec-kicker">Editor's desk · not listed</p>
   <h1>Share kit</h1>
-  <div class="post-description">Every new article, ready for X and Instagram. Bluesky and Telegram post automatically.</div>
+  <div class="post-description">Every new article, ready for X, Reddit and Instagram. Bluesky and Telegram post automatically.</div>
 </header>
 {{- $cut := now.AddDate 0 0 -14 }}
 {{- $items := slice }}
@@ -55,6 +55,16 @@
         <p><button class="rec-btn" type="button" data-copy="xr-{{ .File.ContentBaseName }}">Copy first reply</button></p>
       </section>
       {{- partial "x_replies.html" $p }}
+      {{- $rb := partial "reddit_post.html" $p }}
+      {{- if $rb }}
+      <section>
+        <h3>Reddit <span class="rec-of">the whole case in the post, no link to us: people find us through your profile</span></h3>
+        <textarea id="rt-{{ .File.ContentBaseName }}" readonly rows="2">{{ $p.Title }}</textarea>
+        <p><button class="rec-btn" type="button" data-copy="rt-{{ .File.ContentBaseName }}">Copy title</button></p>
+        <textarea id="rb-{{ .File.ContentBaseName }}" readonly rows="9">{{ $rb }}</textarea>
+        <p><button class="rec-btn" type="button" data-copy="rb-{{ .File.ContentBaseName }}">Copy post</button></p>
+      </section>
+      {{- end }}
       <section>
         <h3>Instagram caption <span class="rec-of">post it with the image · links don't work in captions</span></h3>
         <textarea id="ig-{{ .File.ContentBaseName }}" readonly rows="7">{{ $s.instagram }}</textarea>
@@ -71,6 +81,7 @@
   <ul>
     <li><b>Instagram:</b> on your phone, "Copy caption &amp; share image" copies the caption and opens the share menu: choose Instagram, then paste the caption.</li>
     <li><b>X:</b> post first (with the picture: on a phone, "Copy text &amp; share picture" does both), then reply to your own post with the link. Stay for 30 minutes and answer every reply: on X, a reply you answer counts far more than likes. Posting through the button is free; X's paid API is not.</li>
+    <li><b>Reddit:</b> pick one community the story fits (read its rules first), choose a text post, paste the title and the post. On reddit.com, switch the editor to "Markdown" before pasting so the links work. One community per story, never the same text in several. Your profile carries the link to ColdCaseTech; if someone asks where this comes from, reply with the link and say it's your site. Answer every comment.</li>
     <li><b>Replies under big accounts:</b> "Copy reply &amp; find their post" copies the reply and opens that account's latest posts about the story. Open the newest one, tap Reply, paste. If they haven't posted about it, skip them: a reply under an unrelated post looks like spam. Use each reply once, 3 to 5 replies a day in all, and answer anyone who replies to you.</li>
   </ul>
 </aside>
