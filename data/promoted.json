@@ -1098,6 +1098,16 @@
   "telegram": "152",
   "youtube_reel": "https://youtu.be/5s8ses4IMEs"
  },
+ "2026-12-08-github-actions-pull-request-target-default-block": {
+  "at": "2026-12-08T11:49:56Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n45rqrsvdm2x",
+  "facebook": "1622307333276191",
+  "facebook_reel": "1622307333276191",
+  "instagram": "18099194918444098",
+  "instagram_reel": "18099194918444098",
+  "telegram": "155",
+  "youtube_reel": "https://youtu.be/7zAuPSUvaYQ"
+ },
  "2026-12-08-github-expiring-user-tokens-new-apps": {
   "at": "2026-12-08T08:48:13Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n45hniaokf2p",
@@ -1105,11 +1115,11 @@
   "youtube_reel": "https://youtu.be/wd7HfB-7JDg"
  },
  "_last_post": {
-  "facebook": "2026-12-08T05:57:48Z",
-  "instagram": "2026-12-08T05:57:34Z"
+  "facebook": "2026-12-08T11:49:55Z",
+  "instagram": "2026-12-08T11:49:42Z"
  },
  "_reel_count": {
-  "2026-12-08": 3
+  "2026-12-08": 4
  },
  "_reels": {
   "2026-12-02": {
