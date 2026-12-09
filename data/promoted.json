@@ -1128,6 +1128,16 @@
   "telegram": "154",
   "youtube_reel": "https://youtu.be/wd7HfB-7JDg"
  },
+ "2026-12-09-europa-clipper-earth-flyby-check": {
+  "at": "2026-12-09T11:55:43Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ackgomhf2a",
+  "facebook": "933768829726655",
+  "facebook_reel": "933768829726655",
+  "instagram": "18123550046099204",
+  "instagram_reel": "18123550046099204",
+  "telegram": "160",
+  "youtube_reel": "https://youtu.be/jcUKbStQRmg"
+ },
  "2026-12-09-ford-escape-bronco-sport-carbon-monoxide-remedy": {
   "at": "2026-12-09T08:50:35Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n47y6wvc6s24",
@@ -1155,11 +1165,11 @@
   "youtube_reel": "https://youtu.be/3zkHYFcCGms"
  },
  "_last_post": {
-  "facebook": "2026-12-09T08:50:33Z",
-  "instagram": "2026-12-09T08:50:19Z"
+  "facebook": "2026-12-09T11:55:41Z",
+  "instagram": "2026-12-09T11:55:29Z"
  },
  "_reel_count": {
-  "2026-12-09": 3
+  "2026-12-09": 4
  },
  "_reels": {
   "2026-12-02": {
