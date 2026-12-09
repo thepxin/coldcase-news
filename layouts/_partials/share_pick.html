@@ -1,0 +1,32 @@
+{{- /* How strong an article is to share right now (9 Dec 2026). Pass the page. Returns {score, why, words}.
+       Only finished, fact-checked articles are ranked; nothing here changes an article.
+         case kind: verdict 3 · overdue open case 3 · open case 2 · news report 1
+         trending:  the article's names match what people search for and read now (data/hot.json, from Google
+                    Trends US + India and the Hacker News front page, refreshed every robot run): up to +4
+         big name:  a company or product people search for constantly: +1
+         official:  at least one official source: +1
+         fresh:     published in the last 2 days: +1 · older than 7 days: -1 */ -}}
+{{- $p := . -}}
+{{- $hot := hugo.Data.hot | default dict -}}
+{{- $words := $hot.words | default dict -}}
+{{- $famous := $hot.famous | default slice -}}
+{{- $s := partial "case_state.html" $p -}}
+{{- $st := $p.Params.status | default "report" -}}
+{{- $score := 1 }}{{ $why := slice -}}
+{{- if eq $st "closed" }}{{ $score = 3 }}{{ $why = $why | append (printf "Verdict: %s" ($p.Params.verdict | default "")) -}}
+{{- else if $s.pastdue }}{{ $score = 3 }}{{ $why = $why | append (printf "Overdue · %d days" $s.over) -}}
+{{- else if eq $st "open" }}{{ $score = 2 }}{{ $why = $why | append "Open case" -}}
+{{- else }}{{ $why = $why | append "News report" }}{{ end -}}
+{{- $text := lower (printf "%s %s" $p.Title (delimit ($p.Params.social.tags | default slice) " ")) -}}
+{{- $toks := uniq (findRE `[a-z][a-z0-9\-]{2,}` $text) -}}
+{{- $trend := 0 }}{{ $tw := slice -}}
+{{- range $t := $toks }}{{ with index $words $t }}{{ $trend = add $trend (int .) }}{{ $tw = $tw | append $t }}{{ end }}{{ end -}}
+{{- if gt $trend 4 }}{{ $trend = 4 }}{{ end -}}
+{{- if $trend }}{{ $score = add $score $trend }}{{ $why = $why | append (printf "Trending now: %s" (delimit (first 3 $tw) ", ")) }}{{ end -}}
+{{- $fam := slice }}{{ range $toks }}{{ if in $famous . }}{{ $fam = $fam | append . }}{{ end }}{{ end -}}
+{{- if $fam }}{{ $score = add $score 1 }}{{ $why = $why | append (printf "Big name: %s" (index $fam 0)) }}{{ end -}}
+{{- $official := false }}{{ range $p.Params.sources | default slice }}{{ if eq .tier "A" }}{{ $official = true }}{{ end }}{{ end -}}
+{{- if $official }}{{ $score = add $score 1 }}{{ $why = $why | append "Official source" }}{{ end -}}
+{{- $age := div (now.Sub $p.Date).Hours 24 -}}
+{{- if le $age 2 }}{{ $score = add $score 1 }}{{ $why = $why | append "Fresh" }}{{ else if gt $age 7 }}{{ $score = sub $score 1 }}{{ end -}}
+{{- return (dict "score" $score "why" $why "official" $official "case" (ne $st "report") "pastdue" $s.pastdue) -}}

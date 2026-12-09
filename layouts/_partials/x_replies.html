@@ -3,7 +3,7 @@
        daily run (social.replies); older articles get plain replies built from their checked hook, date and verdict.
        "Copy reply & find their post" copies the reply and opens X's search for that account's latest posts on the
        story, so the reply goes under a post that is really about it. */ -}}
-{{- $p := . }}{{ $s := .Params.social }}{{ $d := site.Data.x_accounts }}
+{{- $p := . }}{{ $s := .Params.social }}{{ $d := hugo.Data.x_accounts }}
 {{- $slug := .File.ContentBaseName }}
 {{- with $d }}
 {{- /* the replies */}}

@@ -1,88 +1,113 @@
 {{- define "main" }}
-{{- /* Share kit (private, not indexed): for each article from the last 14 days, the ready-to-post text for X
-       and Instagram (written and fact-checked by the daily run, cut to each platform's limits), the Instagram
-       image, and one-tap buttons. Nothing is posted automatically: every button opens the app with the text ready. */}}
+{{- /* Share kit (private, not indexed), 9 Dec 2026: only the strongest articles to push by hand right now, ranked by
+       layouts/_partials/share_pick.html (case kind, what is trending in data/hot.json, big names, official source,
+       freshness). Bluesky, Telegram, Instagram/Facebook Reels and YouTube Shorts post automatically (scripts/promote.py,
+       which reads /share/index.json, not this page). This page is for the manual pushes worth your time. No X, no Reddit. */}}
 <header class="page-header rec-page-h">
   <p class="rec-kicker">Editor's desk · not listed</p>
   <h1>Share kit</h1>
-  <div class="post-description">Every new article, ready for X, Reddit and Instagram. Bluesky and Telegram post automatically.</div>
+  <div class="post-description">The strongest articles to push right now: verdicts, overdue cases and what people are searching for. Bluesky, Telegram, Reels and Shorts already post by themselves.</div>
+  {{- with hugo.Data.hot }}{{ with .generated }}
+  <p class="rec-share-note">Trends checked {{ (time.AsTime .).UTC.Format "2 Jan, 15:04" }} UTC (Google Trends US and India, Hacker News).</p>
+  {{- else }}
+  <p class="rec-share-note">Trends are checked on each robot run; until the first one, picks use case type, big names and freshness.</p>
+  {{- end }}{{ end }}
 </header>
 {{- $cut := now.AddDate 0 0 -14 }}
-{{- $items := slice }}
-{{- range (where site.RegularPages "Section" "posts").ByDate.Reverse }}{{ if and .Params.social (.Date.After $cut) }}{{ $items = $items | append . }}{{ end }}{{ end }}
-{{- range $items }}
-{{- $p := . }}{{ $s := .Params.social }}
-{{- $url := .Permalink }}
-{{- $ig := partialCached "ig_card.html" . .RelPermalink }}{{ with $ig }}{{ $ig = .Process "jpg q90" }}{{ end }}
-<article class="rec-share" id="{{ .File.ContentBaseName }}">
-  <p class="rec-kicker">{{ .Date.UTC.Format "2 Jan 2006" }} · {{ (partial "seal_kind.html" .).label }}</p>
-  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+{{- $all := slice }}
+{{- range (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+  {{- $s := partial "case_state.html" . }}
+  {{- if or (.Date.After $cut) $s.pastdue }}
+    {{- $k := partial "share_pick.html" . }}
+    {{- $all = $all | append (dict "p" . "score" $k.score "why" $k.why "official" $k.official "case" $k.case "pastdue" $k.pastdue "date" .Date.Unix) }}
+  {{- end }}
+{{- end }}
+{{- $ranked := sort (sort $all "date" "desc") "score" "desc" }}
+{{- $picks := first 5 (where $ranked "score" "ge" 5) }}
+{{- $promoted := hugo.Data.promoted | default dict }}
+{{- range $picks }}
+{{- $p := .p }}{{ $s := $p.Params.social | default dict }}{{ $slug := $p.File.ContentBaseName }}
+{{- $ig := partialCached "ig_card.html" $p $p.RelPermalink }}{{ with $ig }}{{ $ig = .Process "jpg q90" }}{{ end }}
+<article class="rec-share" id="{{ $slug }}">
+  <p class="rec-kicker">{{ $p.Date.UTC.Format "2 Jan 2006" }} · {{ (partial "seal_kind.html" $p).label }}</p>
+  <h2><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+  <p class="rec-why"><span class="rec-why-k">Why this pick</span>{{ range .why }}<span>{{ . }}</span>{{ end }}</p>
   <div class="rec-share-grid">
     {{- with $ig }}
     <figure class="rec-share-img">
-      <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Instagram image: {{ $p.Title }}" loading="lazy">
+      <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Share image: {{ $p.Title }}" loading="lazy">
       <figcaption>
-        <a class="cct-btn-money" href="{{ .RelPermalink }}" download="coldcasetech-{{ $p.File.ContentBaseName }}.jpg">Download image</a>
-        <button class="rec-btn" type="button" data-share-img="{{ .RelPermalink }}" data-name="coldcasetech-{{ $p.File.ContentBaseName }}.jpg" data-copy-from="ig-{{ $p.File.ContentBaseName }}" hidden>Copy caption &amp; share image</button>
-        <span>1080 × 1350 · Instagram portrait</span>
-        {{- $reel := printf "reels/%s.mp4" $p.File.ContentBaseName }}
-        {{- if fileExists (printf "static/%s" $reel) }}
-        <a class="rec-btn" href="{{ $reel | relURL }}" download="coldcasetech-{{ $p.File.ContentBaseName }}.mp4">Download video</a>
-        <span>Instagram and YouTube Shorts get it automatically. Download it to post it anywhere else.</span>
-        {{- end }}
+        <a class="cct-btn-money" href="{{ .RelPermalink }}" download="coldcasetech-{{ $slug }}.jpg">Download image</a>
+        <span>1080 × 1350 · for an Instagram Story</span>
       </figcaption>
     </figure>
     {{- end }}
     <div class="rec-share-posts">
-      {{- /* X buries posts with links from small free accounts, so the post goes out without the link and the link
-             goes in your own first reply. Split here from the ready-made X text, so older articles work too. */}}
-      {{- $linkLine := `(?m)^[^\n]*https?://\S+[^\n]*$` }}
-      {{- $xpost := replaceRE $linkLine "Sources in the reply below." $s.x }}
-      {{- $xreply := index (findRE $linkLine $s.x 1) 0 | default (printf "Every line sourced: %s" $url) }}
+      {{- /* 1. Bluesky: our own post (made by the robot) */}}
+      {{- $bs := "" }}{{ with index $promoted $slug }}{{ with .bluesky }}{{ $bs = . }}{{ end }}{{ end }}
       <section>
-        <h3>X · 1. the post <span class="rec-of">no link in it: X shows link posts from small accounts to almost no one</span></h3>
-        <textarea id="x-{{ .File.ContentBaseName }}" readonly rows="6">{{ $xpost }}</textarea>
-        <p><button class="rec-btn" type="button" data-copy="x-{{ .File.ContentBaseName }}">Copy</button>
-          <a class="cct-btn-money" href="https://x.com/intent/post?text={{ $xpost }}" target="_blank" rel="noopener">Post on X</a>
-          {{- with index (partialCached "og_cards.html" $p $p.RelPermalink) "16x9" }}
-          <a class="rec-btn" href="{{ .RelPermalink }}" download="coldcasetech-x-{{ $p.File.ContentBaseName }}.png">Download picture for X</a>
-          <button class="rec-btn" type="button" data-share-img="{{ .RelPermalink }}" data-name="coldcasetech-x-{{ $p.File.ContentBaseName }}.png" data-copy-from="x-{{ $p.File.ContentBaseName }}" hidden>Copy text &amp; share picture</button>
-          {{- end }}</p>
+        <h3>1 · Bluesky: boost our post <span class="rec-of">already posted by the robot</span></h3>
+        {{- with $bs }}
+        {{- $m := findRESubmatch `^at://([^/]+)/app\.bsky\.feed\.post/([^/]+)$` . 1 }}
+        {{- with $m }}{{ $u := printf "https://bsky.app/profile/%s/post/%s" (index (index . 0) 1) (index (index . 0) 2) }}
+        <p><a class="cct-btn-money" href="{{ $u }}" target="_blank" rel="noopener">Open our Bluesky post</a></p>
+        <p class="rec-share-tip">Repost it in the US morning (18:30–21:30 India time), or quote it with one line of your own. Pin your best verdict of the week to the profile.</p>
+        {{- end }}
+        {{- else }}
+        <p class="rec-share-tip">Not posted yet: the robot posts it on its next run.</p>
+        {{- end }}
       </section>
+      {{- /* 2. Bluesky: reply where people are already talking about it */}}
+      {{- $reply := "" }}{{ with $s.replies }}{{ $reply = index . 0 }}{{ else }}{{ $reply = $s.hook | default "" }}{{ end }}
+      {{- $name := "" }}{{ with $s.tags }}{{ $name = replaceRE `([a-z])([A-Z])` "$1 $2" (index . 0) }}{{ else }}{{ $name = index (split $p.Title " ") 0 }}{{ end }}
+      {{- if $reply }}
       <section>
-        <h3>X · 2. your first reply <span class="rec-of">open your post, tap Reply, paste this, within a minute of posting</span></h3>
-        <textarea id="xr-{{ .File.ContentBaseName }}" readonly rows="2">{{ $xreply }}</textarea>
-        <p><button class="rec-btn" type="button" data-copy="xr-{{ .File.ContentBaseName }}">Copy first reply</button></p>
-      </section>
-      {{- partial "x_replies.html" $p }}
-      {{- $rb := partial "reddit_post.html" $p }}
-      {{- if $rb }}
-      <section>
-        <h3>Reddit <span class="rec-of">the whole case in the post, no link to us: people find us through your profile</span></h3>
-        <textarea id="rt-{{ .File.ContentBaseName }}" readonly rows="2">{{ $p.Title }}</textarea>
-        <p><button class="rec-btn" type="button" data-copy="rt-{{ .File.ContentBaseName }}">Copy title</button></p>
-        <textarea id="rb-{{ .File.ContentBaseName }}" readonly rows="9">{{ $rb }}</textarea>
-        <p><button class="rec-btn" type="button" data-copy="rb-{{ .File.ContentBaseName }}">Copy post</button></p>
+        <h3>2 · Bluesky: reply where people are talking <span class="rec-of">no link in the reply: people tap your name</span></h3>
+        <textarea id="bsr-{{ $slug }}" readonly rows="3">{{ $reply }}</textarea>
+        <p><button class="rec-btn" type="button" data-copy="bsr-{{ $slug }}">Copy reply</button>
+          <a class="rec-btn" href="https://bsky.app/search?{{ querify "q" $name }}" target="_blank" rel="noopener" data-copy-first="bsr-{{ $slug }}">Copy &amp; find posts about {{ $name }}</a></p>
+        <p class="rec-share-tip">Reply under one or two recent posts that are really about this story, from people with a following (reporters, analysts). Same words once only.</p>
       </section>
       {{- end }}
+      {{- /* 3. Hacker News: only a case with an official source (a verdict or an overdue case) */}}
+      {{- if and .case .official (or (eq $p.Params.status "closed") .pastdue) }}
       <section>
-        <h3>Instagram caption <span class="rec-of">post it with the image · links don't work in captions</span></h3>
-        <textarea id="ig-{{ .File.ContentBaseName }}" readonly rows="7">{{ $s.instagram }}</textarea>
-        <p><button class="rec-btn" type="button" data-copy="ig-{{ .File.ContentBaseName }}">Copy caption</button></p>
+        <h3>3 · Hacker News <span class="rec-of">your strongest case of the week only</span></h3>
+        <p><a class="rec-btn" href="https://news.ycombinator.com/submitlink?{{ querify "u" $p.Permalink "t" $p.Title }}" target="_blank" rel="noopener">Submit to Hacker News</a></p>
+        <p class="rec-share-tip">At most one a week. If someone asks, say it's your site. Answer comments for the first hour.</p>
       </section>
+      {{- end }}
+      {{- /* 4. Instagram Story (the Reel already posts to the feed by itself) */}}
+      {{- with $s.instagram }}
+      <section>
+        <h3>4 · Instagram Story <span class="rec-of">the Reel posts to your feed by itself</span></h3>
+        <textarea id="ig-{{ $slug }}" readonly rows="5">{{ . }}</textarea>
+        <p><button class="rec-btn" type="button" data-copy="ig-{{ $slug }}">Copy caption</button>
+          {{- with $ig }}<button class="rec-btn" type="button" data-share-img="{{ .RelPermalink }}" data-name="coldcasetech-{{ $slug }}.jpg" data-copy-from="ig-{{ $slug }}" hidden>Copy caption &amp; share image</button>{{ end }}</p>
+      </section>
+      {{- end }}
     </div>
   </div>
 </article>
 {{- else }}
-<p class="rec-empty">No new articles in the last 14 days with a share kit. Each daily run adds them here.</p>
+<p class="rec-empty">No strong pick right now. A pick needs a verdict, an overdue case, or a story people are searching for. The robot posts everything to Bluesky and Telegram anyway.</p>
+{{- end }}
+{{- $rest := after (len $picks) $ranked }}
+{{- with $rest }}
+<details class="rec-share-rest">
+  <summary>Other articles from the last 14 days ({{ len . }}), not picked</summary>
+  <ul>
+  {{- range . }}<li><a href="{{ .p.RelPermalink }}">{{ .p.Title }}</a> <span class="rec-of">{{ delimit .why " · " }}</span></li>{{ end }}
+  </ul>
+</details>
 {{- end }}
 <aside class="rec-share-rules">
-  <h2>Before you post</h2>
+  <h2>How picks are chosen</h2>
   <ul>
-    <li><b>Instagram:</b> on your phone, "Copy caption &amp; share image" copies the caption and opens the share menu: choose Instagram, then paste the caption.</li>
-    <li><b>X:</b> post first (with the picture: on a phone, "Copy text &amp; share picture" does both), then reply to your own post with the link. Stay for 30 minutes and answer every reply: on X, a reply you answer counts far more than likes. Posting through the button is free; X's paid API is not.</li>
-    <li><b>Reddit:</b> pick one community the story fits (read its rules first), choose a text post, paste the title and the post. On reddit.com, switch the editor to "Markdown" before pasting so the links work. One community per story, never the same text in several. Your profile carries the link to ColdCaseTech; if someone asks where this comes from, reply with the link and say it's your site. Answer every comment.</li>
-    <li><b>Replies under big accounts:</b> "Copy reply &amp; find their post" copies the reply and opens that account's latest posts about the story. Open the newest one, tap Reply, paste. If they haven't posted about it, skip them: a reply under an unrelated post looks like spam. Use each reply once, 3 to 5 replies a day in all, and answer anyone who replies to you.</li>
+    <li><b>Case first:</b> a verdict or an overdue case scores highest, an open case next, a news report least.</li>
+    <li><b>Trending:</b> extra points when the article's names match what people are searching for and reading right now (Google Trends US and India, the Hacker News front page), checked on every robot run. Trends only rank finished, fact-checked articles; they never change one.</li>
+    <li><b>Also:</b> a big name (Apple, NVIDIA, Xbox…), an official source, and freshness (the last 2 days) add a point; older than a week loses one.</li>
+    <li>Up to 5 picks at a time. Everything else is in the list above and still posts to Bluesky and Telegram by itself.</li>
   </ul>
 </aside>
 <script>
@@ -101,7 +126,6 @@
         return navigator.share({files:[f]});}).then(function(){done(s,'Caption copied');}).catch(function(){});
     }
   });
-  /* phones that can share files get the one-tap button */
   try{var probe=new File([new Blob(['x'],{type:'image/png'})],'x.png',{type:'image/png'});
     if(navigator.canShare&&navigator.canShare({files:[probe]}))document.querySelectorAll('[data-share-img]').forEach(function(b){b.hidden=false;});}catch(e){}
 })();

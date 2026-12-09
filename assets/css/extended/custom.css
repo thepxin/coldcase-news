@@ -762,3 +762,12 @@ body:has(.cct-player:not([hidden])) .top-link{bottom:calc(var(--cct-player-h, 80
 .rec-menu a[data-id="overdue"]{color:var(--warn)}
 a.cct-over{text-decoration:none}
 a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--paper)}
+/* Share kit picks, 9 Dec 2026 */
+.rec-share-note{margin:8px 0 0;font:12px/1.5 var(--mono);color:var(--muted)}
+.rec-why{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px;font:12px/1.4 var(--mono)}
+.rec-why .rec-why-k{color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:700;padding:2px 0;margin-right:2px}
+.rec-why span:not(.rec-why-k){border:1px solid var(--rule);border-radius:3px;padding:1px 6px;color:var(--ink)}
+.rec-share-tip{margin:6px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+.rec-share-rest{margin:28px 0;font-size:14px}
+.rec-share-rest summary{cursor:pointer;font-weight:600}
+.rec-share-rest li{margin:6px 0}

@@ -3,7 +3,7 @@
        (by page name), and newer articles carry their own case_id line (the robot sets it when it publishes; a verdict,
        update or reopening on one of our cases shares that case's number). An article with neither gets the next free
        number, oldest first, after the highest number in use. */ -}}
-{{- $frozen := site.Data.case_ids | default dict -}}
+{{- $frozen := hugo.Data.case_ids | default dict -}}
 {{- $m := dict -}}
 {{- $max := 0 -}}
 {{- $loose := slice -}}
