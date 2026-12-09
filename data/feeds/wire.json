@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-09T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "Your iPhone has a flashing notification light — here's how to enable it",
+   "url": "https://www.engadget.com/2335608/iphone-flashing-notification-light-how-to-enable/"
+  },
+  {
+   "date": "2026-12-08T23:54:44Z",
+   "outlet": "TechCrunch",
+   "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+  },
+  {
+   "date": "2026-12-08T23:39:04Z",
+   "outlet": "9to5Mac",
+   "title": "Apple’s experimental AI model lets users interact with video as it is generated",
+   "url": "https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated/"
+  },
+  {
+   "date": "2026-12-08T23:30:00Z",
+   "outlet": "Engadget",
+   "title": "Why your Roku device keeps losing its Wi-Fi connection",
+   "url": "https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/"
+  },
+  {
    "date": "2026-12-08T23:27:28Z",
    "outlet": "Ars Technica",
    "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
@@ -19,30 +43,6 @@
    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
   },
   {
-   "date": "2026-12-08T23:00:16Z",
-   "outlet": "Engadget",
-   "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
-   "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/"
-  },
-  {
-   "date": "2026-12-08T23:00:00Z",
-   "outlet": "Engadget",
-   "title": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
-   "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/"
-  },
-  {
-   "date": "2026-12-08T22:54:27Z",
-   "outlet": "TechCrunch",
-   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
-  },
-  {
-   "date": "2026-12-08T22:37:20Z",
-   "outlet": "The Verge",
-   "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
-   "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube"
-  },
-  {
    "date": "2026-12-08T22:20:22Z",
    "outlet": "Electrek",
    "title": "Mitsubishi’s new EV is even more expensive to lease than a Tesla Model Y",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-08T23:30:37Z"
+ "updated": "2026-12-09T00:17:52Z"
 }
