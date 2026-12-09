@@ -395,6 +395,14 @@
   "published": "2026-12-08T08:44:33Z",
   "status": "published"
  },
+ "published/2026-12-09-Ford.md": {
+  "article": "content/posts/2026-12-09-ford-escape-bronco-sport-carbon-monoxide-remedy.md",
+  "first_seen": "2026-12-04T02:41:57Z",
+  "hash": "3e642681d34eaf83",
+  "kind": "open",
+  "published": "2026-12-09T08:45:38Z",
+  "status": "published"
+ },
  "published/2026-12-09-wing.md": {
   "article": "content/posts/2026-12-09-wing-doordash-drone-delivery-2027.md",
   "first_seen": "2026-12-09T02:41:49Z",
@@ -410,18 +418,6 @@
   "kind": "open",
   "published": "2026-12-09T02:47:59Z",
   "status": "published"
- },
- "ready/Ford.md": {
-  "checked": "2026-12-04T11:42:08Z",
-  "first_seen": "2026-12-04T02:41:57Z",
-  "hash": "38c886a532c0ca2c",
-  "reasons": [
-   "No approved source or newsroom could be read (price tables alone do not count)."
-  ],
-  "rules": 7,
-  "status": "held",
-  "waits": 2,
-  "waits_hash": "08320d498ff8ea5a"
  },
  "ready/Quantinuum.md": {
   "checked": "2026-12-08T14:48:16Z",
