@@ -95,6 +95,9 @@ jobs:
           pip install -q soundfile fonttools brotli pillow numpy
           python scripts/reel.py --recent $FILES
 
+      - name: Note what is trending right now (ranks the share kit; never a source)
+        run: python scripts/hot_now.py || true
+
       - name: Save copies of official pages for open cases (Internet Archive)
         # A new open case, and every open case on its due date: the official page it cites is saved on
         # web.archive.org and linked on the case as "Saved copy". It can never stop the run.
@@ -116,6 +119,7 @@ jobs:
           if [ -d static/reels ]; then git add -A static/reels; fi
           # "last checked" dates for open cases, and today's job log (used by the catch-up run)
           if [ -f data/case_checks.json ]; then git add data/case_checks.json; fi
+          if [ -f data/hot.json ]; then git add data/hot.json; fi
           if [ -f data/daily_runs.json ]; then git add data/daily_runs.json; fi
           if [ -d drafts ]; then git add -A drafts; fi   # published drafts move to drafts/published; held ones get a .NOTE.md
           if [ -f data/drafts_log.json ]; then git add data/drafts_log.json; fi
