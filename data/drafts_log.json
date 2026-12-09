@@ -1,7 +1,4 @@
 {
- "cases/Europa.md": {
-  "first_seen": "2026-12-09T02:41:49Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -393,6 +390,14 @@
   "hash": "176991cacfc88236",
   "kind": "open",
   "published": "2026-12-08T08:44:33Z",
+  "status": "published"
+ },
+ "published/2026-12-09-Europa.md": {
+  "article": "content/posts/2026-12-09-europa-clipper-earth-flyby-check.md",
+  "first_seen": "2026-12-09T02:41:49Z",
+  "hash": "d818737d143a2f49",
+  "kind": "closed",
+  "published": "2026-12-09T11:51:41Z",
   "status": "published"
  },
  "published/2026-12-09-Ford.md": {
