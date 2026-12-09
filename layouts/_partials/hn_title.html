@@ -1,0 +1,12 @@
+{{- /* A Hacker News title (HN allows 80 characters), 9 Dec 2026. Only safe shortenings that keep the meaning and the
+       attribution, applied one at a time until it fits: CEO/CFO, AI, US, short month names, "%", "&", no brackets.
+       If it is still too long, the share kit shows a live counter so the editor shortens it by hand. Pass the title. */ -}}
+{{- $t := . -}}
+{{- $subs := slice
+    (slice `(?i)\bchief executive officer\b` "CEO") (slice `(?i)\bchief financial officer\b` "CFO")
+    (slice `(?i)\bartificial intelligence\b` "AI") (slice `\bUnited States\b` "US")
+    (slice `\bJanuary\b` "Jan.") (slice `\bFebruary\b` "Feb.") (slice `\bAugust\b` "Aug.") (slice `\bSeptember\b` "Sept.")
+    (slice `\bOctober\b` "Oct.") (slice `\bNovember\b` "Nov.") (slice `\bDecember\b` "Dec.")
+    (slice `(\d) percent\b` "$1%") (slice `\band\b` "&") (slice `\s+\([^)]*\)` "") -}}
+{{- range $subs }}{{ if gt (strings.RuneCount $t) 80 }}{{ $t = replaceRE (index . 0) (index . 1) $t }}{{ end }}{{ end -}}
+{{- return $t -}}

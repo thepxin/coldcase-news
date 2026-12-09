@@ -73,8 +73,16 @@
       {{- if and .case .official (or (eq $p.Params.status "closed") .pastdue) }}
       <section>
         <h3>3 · Hacker News <span class="rec-of">your strongest case of the week only</span></h3>
-        <p><a class="rec-btn" href="https://news.ycombinator.com/submitlink?{{ querify "u" $p.Permalink "t" $p.Title }}" target="_blank" rel="noopener">Submit to Hacker News</a></p>
-        <p class="rec-share-tip">At most one a week. If someone asks, say it's your site. Answer comments for the first hour.</p>
+        {{- $hn := partial "hn_title.html" $p.Title }}
+        <label class="rec-hn-l" for="hn-{{ $slug }}">Title (HN allows 80 characters; you can edit it here)</label>
+        <textarea class="rec-hn-title" id="hn-{{ $slug }}" rows="3" data-limit="80" aria-describedby="hnc-{{ $slug }}">{{ $hn }}</textarea>
+        <p class="rec-hn-count" id="hnc-{{ $slug }}" aria-live="polite"></p>
+        <label class="rec-hn-l" for="hnu-{{ $slug }}">Link</label>
+        <input class="rec-hn-title" type="text" id="hnu-{{ $slug }}" value="{{ $p.Permalink }}" readonly>
+        <p><button class="rec-btn" type="button" data-copy="hn-{{ $slug }}">Copy title</button>
+          <button class="rec-btn" type="button" data-copy="hnu-{{ $slug }}">Copy link</button>
+          <a class="rec-btn" href="https://news.ycombinator.com/submit" target="_blank" rel="noopener">Open Hacker News</a></p>
+        <p class="rec-share-tip">HN asks for the original title, without editorializing. If you shorten it, keep who said it ("…, Bethesda notes state"): a claim stays a claim. At most one a week; if someone asks, say it's your site.</p>
       </section>
       {{- end }}
       {{- /* 4. Instagram Story (the Reel already posts to the feed by itself) */}}
@@ -126,6 +134,12 @@
         return navigator.share({files:[f]});}).then(function(){done(s,'Caption copied');}).catch(function(){});
     }
   });
+  /* Hacker News title counter: HN allows 80 characters */
+  function count(i){var o=document.getElementById(i.getAttribute('aria-describedby'));if(!o)return;
+    var n=Array.from(i.value).length,l=+i.getAttribute('data-limit');
+    o.textContent=n<=l?(n+' / '+l+' characters: fits'):(n+' / '+l+' characters: cut '+(n-l)+' before submitting');
+    o.classList.toggle('rec-hn-over',n>l);}
+  document.querySelectorAll('.rec-hn-title[data-limit]').forEach(function(i){count(i);i.addEventListener('input',function(){count(i);});});
   try{var probe=new File([new Blob(['x'],{type:'image/png'})],'x.png',{type:'image/png'});
     if(navigator.canShare&&navigator.canShare({files:[probe]}))document.querySelectorAll('[data-share-img]').forEach(function(b){b.hidden=false;});}catch(e){}
 })();
