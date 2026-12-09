@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-09T15:15:52Z",
+   "date": "2026-12-09T18:15:00Z",
+   "outlet": "The Verge",
+   "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+   "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
+  },
+  {
+   "date": "2026-12-09T18:03:23Z",
    "outlet": "Electrek",
-   "title": "Hyundai gives the Santa Fe a sharp new look and high-tech interior [Images]",
-   "url": "https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/"
+   "title": "BYD’s new Tang SUV can launch a drone from its roof",
+   "url": "https://electrek.co/2026/12/09/byds-new-tang-suv-launch-drone-from-its-roof/"
   },
   {
-   "date": "2026-12-09T15:13:00Z",
-   "outlet": "Ars Technica",
-   "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-   "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
-  },
-  {
-   "date": "2026-12-09T15:00:52Z",
+   "date": "2026-12-09T18:00:00Z",
    "outlet": "The Verge",
-   "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-   "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue"
+   "title": "The Verge’s guide to affordable holiday gifts under $25",
+   "url": "https://www.theverge.com/gadgets/1023735/best-gifts-under-25-2026"
   },
   {
-   "date": "2026-12-09T15:00:00Z",
-   "outlet": "The Verge",
-   "title": "What we predict will happen in 2027",
-   "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast"
+   "date": "2026-12-09T18:00:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "EA SPORTS Week Returns to XBOX",
+   "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/"
   },
   {
-   "date": "2026-12-09T14:58:49Z",
+   "date": "2026-12-09T17:57:19Z",
    "outlet": "Ars Technica",
-   "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-   "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+   "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+   "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/"
   },
   {
-   "date": "2026-12-09T14:54:05Z",
-   "outlet": "MIT Technology Review",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+   "date": "2026-12-09T17:50:19Z",
+   "outlet": "TechCrunch",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
   },
   {
-   "date": "2026-12-09T14:47:09Z",
-   "outlet": "9to5Mac",
-   "title": "Spotify Audiobooks+ now gives unlimited listening time for 10,000 titles",
-   "url": "https://9to5mac.com/2026/12/09/spotify-audiobooks-now-gives-unlimited-listening-time-for-10000-titles/"
+   "date": "2026-12-09T17:47:47Z",
+   "outlet": "TechCrunch",
+   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
   },
   {
-   "date": "2026-12-09T14:35:55Z",
-   "outlet": "9to5Google",
-   "title": "Kodak SlideTag is a $35 Android & iPhone tracker with an E-Ink display to show your photos and more [Gallery]",
-   "url": "https://9to5google.com/2026/12/09/kodak-slidetag-android-iphone-e-ink-tracker/"
+   "date": "2026-12-09T17:33:54Z",
+   "outlet": "NASA",
+   "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+   "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-09T15:17:49Z"
+ "updated": "2026-12-09T18:17:49Z"
 }
