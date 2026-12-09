@@ -29,12 +29,12 @@
   },
   {
    "mission": "BlackSky Gen-3 6",
-   "net": "2026-12-11T06:00:00Z",
+   "net": "2026-12-11T13:15:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "precision": "Hour",
    "provider": "Rocket Lab",
    "rocket": "Electron",
-   "status": "TBC"
+   "status": "Go"
   },
   {
    "mission": "USSF-321",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-09T00:17:52Z"
+ "updated": "2026-12-09T21:17:53Z"
 }
