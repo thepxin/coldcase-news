@@ -2,9 +2,6 @@
  "cases/Europa.md": {
   "first_seen": "2026-12-09T02:41:49Z"
  },
- "cases/wing.md": {
-  "first_seen": "2026-12-09T02:41:49Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -396,6 +393,14 @@
   "hash": "176991cacfc88236",
   "kind": "open",
   "published": "2026-12-08T08:44:33Z",
+  "status": "published"
+ },
+ "published/2026-12-09-wing.md": {
+  "article": "content/posts/2026-12-09-wing-doordash-drone-delivery-2027.md",
+  "first_seen": "2026-12-09T02:41:49Z",
+  "hash": "9a9ee34400076889",
+  "kind": "open",
+  "published": "2026-12-09T05:45:12Z",
   "status": "published"
  },
  "published/2026-12-09-xbox_releases.md": {
