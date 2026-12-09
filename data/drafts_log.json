@@ -1,13 +1,9 @@
 {
- "cases/xbox_releases.md": {
-  "checked": "2026-12-08T05:47:59Z",
-  "first_seen": "2026-12-07T14:41:54Z",
-  "hash": "398c1b029f239ace",
-  "reasons": [
-   "Too much would change (6 lines reworded): the then/now lines are not supported. then: On December 4, 2026, XBOX Wire listed Path of Exile 2 (1.0) for December 11 and Attack on Titan 3 for December 10, in a list written by Will Fulton, XBOX Wire Editor ([XBOX Wire](https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/)). | now: Path of Exile 2 (1.0) and Attack on Titan 3 are listed as coming soon, and the post states that release dates are subject to change ([XBOX Wire](https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/)). | The edition was written by Will Fulton, XBOX Wire Editor (the source does not name an author) | Don't Fret is listed for December 8 with a Game Pass label (the source excerpt gives no title, date or label for this game) | Guns of Eschaton, Elements Destiny and Pizza Slice follow on December 8 (the source gives no dates for these games and does not name Elements Destiny or Pizza Slice)."
-  ],
-  "rules": 7,
-  "status": "held"
+ "cases/Europa.md": {
+  "first_seen": "2026-12-09T02:41:49Z"
+ },
+ "cases/wing.md": {
+  "first_seen": "2026-12-09T02:41:49Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -402,6 +398,14 @@
   "published": "2026-12-08T08:44:33Z",
   "status": "published"
  },
+ "published/2026-12-09-xbox_releases.md": {
+  "article": "content/posts/2026-12-09-path-of-exile-2-xbox-release-listing.md",
+  "first_seen": "2026-12-07T14:41:54Z",
+  "hash": "6ed039c5cb8bb515",
+  "kind": "open",
+  "published": "2026-12-09T02:47:59Z",
+  "status": "published"
+ },
  "ready/Ford.md": {
   "checked": "2026-12-04T11:42:08Z",
   "first_seen": "2026-12-04T02:41:57Z",
@@ -430,6 +434,9 @@
  "ready/marvel_wolverine.md": {
   "first_seen": "2026-12-07T02:42:03Z"
  },
+ "ready/meta.md": {
+  "first_seen": "2026-12-09T02:41:49Z"
+ },
  "ready/microsoft.md": {
   "first_seen": "2026-12-08T02:42:04Z"
  },
@@ -448,6 +455,9 @@
  },
  "ready/sec_fraud.md": {
   "first_seen": "2026-12-07T02:42:03Z"
+ },
+ "ready/tesla_space.md": {
+  "first_seen": "2026-12-09T02:41:49Z"
  },
  "ready/xbox.md": {
   "checked": "2026-12-08T11:43:04Z",
