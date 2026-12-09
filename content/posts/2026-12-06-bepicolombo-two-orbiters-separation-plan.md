@@ -32,6 +32,9 @@ social:
   tags: ["BepiColombo", "Mercury"]
   replies: ["The European Space Agency announced that the Mercury Planetary Orbiter and Mio will separate on the night of December 9.", "Mission control will announce a go or no-go decision at 21:17 Central European Time, and separation would follow two and a half hours later.", "Mio would be the first spin-stabilised spacecraft to orbit Mercury. Will telemetry data confirm the positions of both orbiters?"]
   reel: ["European Space Agency: BepiColombo's orbiters separate on the night of December 9", "Go or no-go decision due at 21:17 Central European Time", "Mio would be the first spin-stabilised spacecraft to orbit Mercury"]
+snapshots:
+  - date: "2026-12-09"
+    url: "https://web.archive.org/web/20261209005603/https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
   alt: "BepiColombo's two Mercury orbiters are scheduled to separate on the night of December 9"
