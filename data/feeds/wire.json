@@ -13,10 +13,28 @@
    "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
   },
   {
-   "date": "2026-12-09T02:03:37Z",
+   "date": "2026-12-09T05:05:00Z",
    "outlet": "NASA",
-   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-   "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
+   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+  },
+  {
+   "date": "2026-12-09T05:01:00Z",
+   "outlet": "NASA",
+   "title": "Hunting for Hidden Fires in the Amazon",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/"
+  },
+  {
+   "date": "2026-12-09T04:40:12Z",
+   "outlet": "The Register",
+   "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
+   "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465"
+  },
+  {
+   "date": "2026-12-09T01:55:55Z",
+   "outlet": "The Register",
+   "title": "AI may have become dangerously radioactive, Microsoft president warns",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457"
   },
   {
    "date": "2026-12-09T01:21:21Z",
@@ -29,26 +47,8 @@
    "outlet": "9to5Mac",
    "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U]",
    "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/"
-  },
-  {
-   "date": "2026-12-09T01:00:00Z",
-   "outlet": "Engadget",
-   "title": "Improve your iPad experience by doing these simple things",
-   "url": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/"
-  },
-  {
-   "date": "2026-12-09T00:34:13Z",
-   "outlet": "Electrek",
-   "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
-   "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/"
-  },
-  {
-   "date": "2026-12-09T00:30:00Z",
-   "outlet": "Engadget",
-   "title": "How to manage dual SIM cards on your Android phone",
-   "url": "https://www.engadget.com/2335611/how-to-manage-dual-sim-card-android/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-09T03:17:47Z"
+ "updated": "2026-12-09T06:17:45Z"
 }
