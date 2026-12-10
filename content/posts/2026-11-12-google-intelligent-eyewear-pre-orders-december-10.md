@@ -47,6 +47,9 @@ social:
   x: "Google's Intelligent Eyewear starts at $395 and is due in stores on December 10. Pre-orders are already open.\n\nOpen case: due December 10. We check every day.\n\nEvery line sourced: https://coldcasetech.com/posts/2026-11-12-google-intelligent-eyewear-pre-orders-december-10/\n\n#Google #IntelligentEyewear"
   instagram: "Google's Intelligent Eyewear starts at $395 and is due in stores on December 10. Pre-orders are already open.\n\nGoogle opened pre-orders for Intelligent Eyewear with Warby Parker and Gentle Monster from $395 and says the glasses reach stores and online on December 10.\n\nOpen case: due December 10. We check every day.\n\nFull story and every source: link in bio.\n\nColdCaseTech · An independent record of technology's promises\n\n#coldcasetech #google #intelligenteyewear #gadgets #technews #tech"
   tags: ["Google", "IntelligentEyewear"]
+snapshots:
+  - date: "2026-12-10"
+    url: "https://web.archive.org/web/20261210014434/https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections/"
 cover:
   image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80"
   alt: "Google Intelligent Eyewear opens pre-orders from $395, due in stores December 10"
