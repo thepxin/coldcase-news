@@ -54,8 +54,8 @@
   "result": "no new coverage in approved feeds"
  },
  "2026-11-12-google-intelligent-eyewear-pre-orders-december-10": {
-  "checked": "2026-12-01",
-  "result": "same coverage as the last check: nothing new in it"
+  "checked": "2026-12-10",
+  "result": "past-due check: coverage only from 9to5Google, and no official page about this case yet (5 official post(s), 4 official page(s) read)"
  },
  "2026-11-13-xbox-doom-dark-ages-slaughter-mode-november-16": {
   "checked": "2026-12-01",
@@ -96,6 +96,10 @@
  "2026-11-23-nintendo-switch-2-bundle-50-off-december-5": {
   "checked": "2026-12-01",
   "result": "no new coverage in approved feeds"
+ },
+ "2026-12-06-bepicolombo-two-orbiters-separation-plan": {
+  "checked": "2026-12-10",
+  "result": "new coverage found; waiting for the editor"
  },
  "_queue": [
   "2026-11-08-anthropic-claude-personal-finance-launch-read-only",
