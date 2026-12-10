@@ -1179,8 +1179,12 @@
   "youtube_reel": "https://youtu.be/3zkHYFcCGms"
  },
  "2026-12-10-freedom-holding-turlov-fraud-charges": {
-  "at": "2026-12-10T11:49:21Z",
+  "at": "2026-12-10T14:45:29Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4csp7vvjm2p",
+  "facebook": "1176254774957726",
+  "facebook_reel": "1176254774957726",
+  "instagram": "18442762228199266",
+  "instagram_reel": "18442762228199266",
   "telegram": "165",
   "youtube_reel": "https://youtu.be/Bwm0oDI0Rh4"
  },
@@ -1215,8 +1219,8 @@
   "youtube_reel": "https://youtu.be/4sNbUTPoxWE"
  },
  "_last_post": {
-  "facebook": "2026-12-10T08:54:44Z",
-  "instagram": "2026-12-10T08:54:34Z"
+  "facebook": "2026-12-10T14:45:29Z",
+  "instagram": "2026-12-10T14:45:16Z"
  },
  "_reel_count": {
   "2026-12-10": 4
