@@ -456,6 +456,14 @@
   "published": "2026-12-10T05:48:18Z",
   "status": "published"
  },
+ "published/2026-12-10-sec_fraud.md": {
+  "article": "content/posts/2026-12-10-freedom-holding-turlov-fraud-charges.md",
+  "first_seen": "2026-12-07T02:42:03Z",
+  "hash": "40a6cadfd9882228",
+  "kind": "report",
+  "published": "2026-12-10T11:45:57Z",
+  "status": "published"
+ },
  "ready/binance.md": {
   "checked": "2026-12-10T08:42:13Z",
   "first_seen": "2026-12-07T02:42:03Z",
@@ -497,9 +505,6 @@
  },
  "ready/sec_broker.md": {
   "first_seen": "2026-12-10T02:41:52Z"
- },
- "ready/sec_fraud.md": {
-  "first_seen": "2026-12-07T02:42:03Z"
  },
  "ready/tesla_space.md": {
   "first_seen": "2026-12-09T02:41:49Z"
