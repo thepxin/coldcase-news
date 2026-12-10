@@ -432,6 +432,14 @@
   "published": "2026-12-09T02:47:59Z",
   "status": "published"
  },
+ "published/2026-12-10-Jen-Hsun.md": {
+  "article": "content/posts/2026-12-10-nvidia-executive-compensation-changes-huang.md",
+  "first_seen": "2026-12-10T14:45:17Z",
+  "hash": "0d17ebe48764a6b6",
+  "kind": "report",
+  "published": "2026-12-10T14:47:41Z",
+  "status": "published"
+ },
  "published/2026-12-10-helldivers.md": {
   "article": "content/posts/2026-12-10-helldivers-2-dune-desert-legionnaires-warbond.md",
   "first_seen": "2026-12-10T02:41:52Z",
@@ -464,6 +472,12 @@
   "published": "2026-12-10T11:45:57Z",
   "status": "published"
  },
+ "ready/BepiColombo.md": {
+  "first_seen": "2026-12-10T14:45:17Z"
+ },
+ "ready/Cloudflare.md": {
+  "first_seen": "2026-12-10T14:45:17Z"
+ },
  "ready/binance.md": {
   "checked": "2026-12-10T08:42:13Z",
   "first_seen": "2026-12-07T02:42:03Z",
@@ -492,16 +506,6 @@
  },
  "ready/microsoft.md": {
   "first_seen": "2026-12-08T02:42:04Z"
- },
- "ready/nhtsa.md": {
-  "checked": "2026-12-08T11:41:59Z",
-  "first_seen": "2026-12-07T02:42:03Z",
-  "hash": "f651227b4e319dc3",
-  "reasons": [
-   "No approved source or newsroom could be read (price tables alone do not count)."
-  ],
-  "rules": 7,
-  "status": "held"
  },
  "ready/sec_broker.md": {
   "first_seen": "2026-12-10T02:41:52Z"
