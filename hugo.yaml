@@ -55,7 +55,7 @@ params:
     Title: "ColdCaseTech"
     Content: "What they promised. What actually happened."
   footer:
-    text: "An independent record of technology's promises · [Archive](/posts/) · [How we verify](/about/#how-we-verify) · [Contact](/contact/) · [Privacy & Terms](/privacy/) · [RSS](/index.xml)"
+    text: "An independent record of technology's promises · [Archive](/posts/) · [How we verify](/about/#how-we-verify) · [Corrections](/corrections/) · [Contact](/contact/) · [Privacy & Terms](/privacy/) · [RSS](/index.xml)"
 
 menu:
   main:

@@ -2,7 +2,8 @@
        10077030, which sends the confirmation email and the free guide); the page script then asks /api/follow to tag
        them for this case, so they get one email with the verdict when it closes (scripts/verdict_alerts.py). */ -}}
 <form class="cct-follow" data-slug="{{ .File.ContentBaseName }}" action="https://app.kit.com/forms/10077030/subscriptions" method="post">
-  <p class="cct-follow-q"><b>Want to know how this ends?</b> We'll email you the verdict the day this case closes.</p>
+  {{- $s := partial "case_state.html" . }}
+  <p class="cct-follow-q">{{ if $s.pastdue }}<b>{{ $s.over }} day{{ if ne $s.over 1 }}s{{ end }} past the due date, and still no outcome.</b> We'll email you the verdict the day a source states what happened.{{ else }}<b>Want to know how this ends?</b> We'll email you the verdict the day this case closes.{{ end }}</p>
   <div class="cct-follow-row">
     <label class="cct-sr" for="cct-follow-email">Email address</label>
     <input type="email" id="cct-follow-email" name="email_address" required autocomplete="email" placeholder="you@example.com">

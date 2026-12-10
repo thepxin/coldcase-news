@@ -33,6 +33,7 @@
 <p class="rec-empty">The first articles are being checked now. New articles are published three times a day, morning, afternoon and night (IST), after they pass every check.</p>
 {{- end }}
 
+{{- if $first }}{{ partial "home_front.html" . }}<h2 class="rec-sec rec-sec--latest">Latest on the record</h2>{{ end }}
 {{- range $index, $page := $paginator.Pages }}
 {{- if and $first (eq $index 0) }}
 {{ partial "rec_entry.html" (dict "p" $page "lead" true) }}

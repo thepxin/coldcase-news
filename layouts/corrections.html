@@ -1,0 +1,44 @@
+{{- define "main" }}
+{{- /* Corrections log (10 Dec 2026): every correction noted on an article (front matter "corrections": date + note)
+       and every verdict that changed after a case was published (its dated updates), newest first. Built from the
+       articles themselves, so the log and the articles can never disagree. */}}
+{{- $rows := slice }}
+{{- range where site.RegularPages "Section" "posts" }}
+  {{- $p := . }}
+  {{- range .Params.corrections | default slice }}
+    {{- $rows = $rows | append (dict "date" (string .date) "p" $p "kind" "Correction" "note" .note) }}
+  {{- end }}
+  {{- range .Params.updates | default slice }}
+    {{- if and .verdict_from .verdict_to (ne (string .verdict_from) (string .verdict_to)) }}
+      {{- $rows = $rows | append (dict "date" (string .date) "p" $p "kind" "Verdict changed" "note" (printf "%s → %s. %s" .verdict_from .verdict_to (.summary | default ""))) }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+<header class="page-header rec-page-h">
+  <p class="rec-kicker">Standards</p>
+  <h1>Corrections</h1>
+  <div class="post-description">When we get something wrong, we fix it on the article, say what changed and when, and list it here. A verdict that changes is shown openly on its case, never swapped silently.</div>
+</header>
+{{- with $rows }}
+<ol class="cct-corr-log">
+  {{- range sort . "date" "desc" }}
+  <li>
+    <p class="cct-corr-k"><time datetime="{{ .date }}">{{ (time.AsTime .date).Format "2 Jan 2006" }}</time> · {{ .kind }}</p>
+    <p class="cct-corr-t"><a href="{{ .p.RelPermalink }}">{{ .p.Title }}</a></p>
+    <p class="cct-corr-n">{{ .note }}</p>
+  </li>
+  {{- end }}
+</ol>
+{{- else }}
+<p class="rec-empty">No corrections have been noted on an article yet. When one is, it appears here with its date and what changed.</p>
+{{- end }}
+<section class="cct-corr-how">
+  <h2>How we correct</h2>
+  <ul>
+    <li><b>Spotted an error?</b> Write to <a href="mailto:editor@coldcasetech.com">editor@coldcasetech.com</a> with the article link and the source that shows the mistake.</li>
+    <li><b>We fix the wrong line only,</b> add a dated note at the end of the article saying what changed, and list it here.</li>
+    <li><b>Verdicts change only on a source,</b> and the old verdict stays visible on the case with the date it changed.</li>
+  </ul>
+  <p><a href="{{ "about/#how-we-verify" | relURL }}">How we verify</a></p>
+</section>
+{{- end }}

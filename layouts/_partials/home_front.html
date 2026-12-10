@@ -1,0 +1,28 @@
+{{- /* Homepage first screen (10 Dec 2026). In the first glance a new visitor should get: what ColdCaseTech uniquely
+       does (one line), who it is for (one line), live proof (counts that link to the full lists) and the latest
+       verdict. Every number is real build-time data. The wordmark stays the page's only H1. */ -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $verdicts := where (where $posts "Params.status" "closed") "Params.closed_by" "eq" nil -}}
+{{- $open := where $posts "Params.status" "open" -}}
+{{- $over := 0 }}{{ range $open }}{{ if (partial "case_state.html" .).pastdue }}{{ $over = add $over 1 }}{{ end }}{{ end -}}
+<section class="cct-front" aria-labelledby="cct-front-h">
+  <h2 id="cct-front-h" class="cct-front-h">Tech companies make promises. We come back on the due date.</h2>
+  <p class="cct-front-d">For people who'd rather see proof than a press release. Every line links to its source.</p>
+  <nav class="cct-front-n" aria-label="The record in numbers">
+    <a href="{{ "verdicts/" | relURL }}"><b>{{ len $verdicts }}</b><span>verdict{{ if ne (len $verdicts) 1 }}s{{ end }}</span></a>
+    <a class="cct-front-over" href="{{ "overdue/" | relURL }}"><b>{{ $over }}</b><span>overdue</span></a>
+    <a class="cct-front-open" href="{{ "developing/" | relURL }}"><b>{{ len $open }}</b><span>open case{{ if ne (len $open) 1 }}s{{ end }}</span></a>
+  </nav>
+  {{- with first 1 $verdicts.ByDate.Reverse }}{{ range . }}
+  {{- $sk := partial "seal_kind.html" . }}
+  <article class="cct-front-v cct-front-v--{{ $sk.k }}">
+    <a class="cct-front-seal" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "seal.html" (dict "page" . "small" true) }}</a>
+    <div>
+      <p class="cct-front-k">Latest verdict · <time datetime="{{ .Date.UTC.Format "2006-01-02" }}">{{ .Date.UTC.Format "2 Jan 2006" }}</time></p>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      {{- with .Description }}<p class="cct-front-dek">{{ . }}</p>{{ end }}
+      <p class="cct-front-go"><a href="{{ .RelPermalink }}">Read the verdict and every source <span aria-hidden="true">→</span></a></p>
+    </div>
+  </article>
+  {{- end }}{{ end }}
+</section>

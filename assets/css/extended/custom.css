@@ -148,7 +148,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[
 
 /* ---------- Labels shared by entries and articles ---------- */
 .cct-upd{display:inline-block;font:700 10.5px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--paper);background:var(--brass);border-radius:3px;padding:0 6px;white-space:nowrap;vertical-align:2px}
-.cct-vchange s{opacity:.8}
+.cct-vchange s{opacity:1}
 .cct-vchange b{font-weight:700}
 .cct-v--ok{color:var(--ok)}.cct-v--warn{color:var(--warn)}.cct-v--bad{color:var(--bad)}
 .cct-arr{width:14px;height:8px;vertical-align:middle;color:var(--muted)}
@@ -523,11 +523,11 @@ a.so-what:hover{text-decoration:underline;text-underline-offset:3px}
   font:13.5px var(--mono);color:var(--ink);text-decoration:none;background:var(--surface);transition:border-color .15s,color .15s}
 .cct-social-list a:hover{border-color:var(--brass);color:var(--brass)}
 .cct-social-list svg,.cct-social-foot svg{width:18px;height:18px;flex:none}
-.cct-social-foot{display:flex;justify-content:center;gap:18px;margin:0 0 12px}
-.cct-social-foot a{color:var(--muted);display:inline-flex}
+.cct-social-foot{display:flex;justify-content:center;gap:6px;margin:0 0 12px}
+.cct-social-foot a{color:var(--muted);display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:36px}
 .cct-social-foot a:hover{color:var(--brass)}
 /* About masthead: fine print under the editor bio */
-.rec-masthead .rec-fine{display:block;margin-top:6px;font-size:13px;line-height:1.45;opacity:.72}
+.rec-masthead .rec-fine{display:block;margin-top:6px;font-size:13px;line-height:1.45;color:var(--muted)}
 
 /* ---------- Dec 2026: light/dark switch, motion, small fixes ---------- */
 /* Due soon: the "All open cases" link sat inside the countdown grid and wrapped one word per line */
@@ -616,7 +616,7 @@ html.cct-theme-anim,html.cct-theme-anim *{transition:background-color .35s ease,
 .rec-seal{font:700 9.5px/1.25 var(--serif);letter-spacing:.06em}
 .rec-seal span{white-space:nowrap}
 .rec-seal--sm{font-size:7.5px;letter-spacing:.05em}
-@media (max-width:620px){.rec-art-title .rec-seal{font-size:8px}}
+@media (max-width:620px){.rec-art-title .rec-seal{width:76px;height:76px;font-size:8.5px;letter-spacing:.03em}}
 .cct-stamp{font-family:var(--serif);letter-spacing:.12em}
 /* end of the royal type pass */
 
@@ -776,3 +776,50 @@ a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--pap
 .rec-hn-title{width:100%;resize:vertical;box-sizing:border-box;padding:6px 8px;font:14px/1.4 var(--serif);color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:3px}
 .rec-hn-count{margin:4px 0 0;font:12px/1.4 var(--mono);color:var(--ok)}
 .rec-hn-count.rec-hn-over{color:var(--bad);font-weight:700}
+
+/* ---- Homepage first screen, 10 Dec 2026: what we do, for whom, live proof, the latest verdict ---- */
+.cct-front{margin:4px 0 30px;padding:0 0 26px;border-bottom:1px solid var(--rule)}
+.cct-front-h{margin:0;font:400 clamp(30px,3.8vw,44px)/1.12 var(--display);letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.cct-front-d{margin:10px 0 0;font:italic 17px/1.5 var(--serif);color:var(--muted)}
+.cct-front-n{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 0;border-top:2px solid var(--brass);border-bottom:1px solid var(--rule)}
+.cct-front-n a{display:block;padding:10px 12px 10px 0;text-decoration:none;color:var(--ink);border-left:1px solid var(--rule);padding-left:14px}
+.cct-front-n a:first-child{border-left:0;padding-left:0}
+.cct-front-n b{display:block;font:400 38px/1.05 var(--display)}
+.cct-front-n span{font:italic 14px/1.3 var(--serif);color:var(--muted)}
+.cct-front-n a:hover span,.cct-front-n a:focus-visible span{text-decoration:underline;color:var(--ink)}
+.cct-front-n .cct-front-over b{color:var(--warn)}
+.cct-front-n .cct-front-open b{color:var(--open)}
+.cct-front-v{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin:20px 0 0;padding:14px 16px;background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--brass);border-radius:3px}
+.cct-front-v--ok{border-left-color:var(--ok)}.cct-front-v--warn{border-left-color:var(--warn)}.cct-front-v--bad{border-left-color:var(--bad)}
+.cct-front-seal{display:block;line-height:0}
+.cct-front-k{margin:0;font:700 11px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.cct-front-v h3{margin:4px 0 6px;font:400 23px/1.22 var(--display)}
+.cct-front-v h3 a{color:var(--ink);text-decoration:none}.cct-front-v h3 a:hover{text-decoration:underline}
+.cct-front-dek{margin:0;font:15px/1.5 var(--serif);color:var(--muted)}
+.cct-front-go{margin:8px 0 0;font:600 14px/1.4 var(--serif)}
+.cct-front-go a{color:var(--ink)}
+@media (max-width:640px){.cct-front-h{font-size:30px}.cct-front-d{font-size:16px}.cct-front-n b{font-size:32px}
+  .cct-front-v{grid-template-columns:1fr;gap:8px}.cct-front-seal{display:none}.cct-front-v h3{font-size:19px}}
+.rec-sec--latest{margin-top:0}
+.rec-due--closed b{font-weight:700}
+/* Corrections log */
+.cct-corr-log{list-style:none;margin:20px 0;padding:0}
+.cct-corr-log li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.cct-corr-k{margin:0;font:12px/1.5 var(--mono);color:var(--muted)}
+.cct-corr-t{margin:2px 0;font:600 17px/1.35 var(--serif)}
+.cct-corr-t a{color:var(--ink)}
+.cct-corr-n{margin:0;font:15px/1.5 var(--serif)}
+.cct-corr-how{margin:28px 0;padding:16px;border:1px solid var(--rule);border-radius:3px;background:var(--surface)}
+.cct-corr-how h2{margin:0 0 8px;font:400 22px/1.3 var(--serif)}
+
+/* ---- Design audit fixes, 10 Dec 2026 ---- */
+/* the newsletter band's beige background: darker secondary text in light mode (WCAG AA 4.5:1) */
+:root[data-theme="light"] .cct-news,:root:not([data-theme="dark"]) .cct-news{--muted:#575d6a;--brass:#765a20}
+:root[data-theme="dark"] .cct-news{--muted:#9a9fab;--brass:#c9a862}
+/* verdict line on a case: the verdict in its own colour */
+.rec-due--closed b{color:var(--ink)}
+.rec-due--closed b.cct-v--ok{color:var(--ok)}.rec-due--closed b.cct-v--warn{color:var(--warn)}.rec-due--closed b.cct-v--bad{color:var(--bad)}
+/* bigger touch targets for the Overdue label on phones and tablets */
+@media (pointer:coarse){a.cct-over{padding:3px 7px}}
+/* very narrow phones (320px): keep the menu on two lines */
+@media (max-width:350px){.rec-menu ul{gap:0 10px}.rec-menu a{font-size:14.5px}}
