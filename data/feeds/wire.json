@@ -1,10 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-10T05:27:52Z",
+   "date": "2026-12-10T08:27:00Z",
    "outlet": "The Register",
-   "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
-   "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"
+   "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745"
+  },
+  {
+   "date": "2026-12-10T08:00:00Z",
+   "outlet": "Wired",
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+  },
+  {
+   "date": "2026-12-10T08:00:00Z",
+   "outlet": "Wired",
+   "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  {
+   "date": "2026-12-10T07:29:00Z",
+   "outlet": "The Register",
+   "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+   "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
   },
   {
    "date": "2026-12-10T05:05:00Z",
@@ -29,26 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-  },
-  {
-   "date": "2026-12-10T02:00:00Z",
-   "outlet": "Google",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"
-  },
-  {
-   "date": "2026-12-10T01:36:41Z",
-   "outlet": "GitHub",
-   "title": "GitHub availability report: November 2026",
-   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"
-  },
-  {
-   "date": "2026-12-10T00:55:59Z",
-   "outlet": "9to5Mac",
-   "title": "Here are five Messages features I’ve been loving lately on iPhone",
-   "url": "https://9to5mac.com/2026/12/09/best-messages-features-iphone/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-10T06:17:48Z"
+ "updated": "2026-12-10T09:17:48Z"
 }
