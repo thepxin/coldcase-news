@@ -1,4 +1,7 @@
 {
+ "cases/roman_space.md": {
+  "first_seen": "2026-12-10T02:41:52Z"
+ },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -432,8 +435,19 @@
   "published": "2026-12-09T02:47:59Z",
   "status": "published"
  },
+ "published/2026-12-10-helldivers.md": {
+  "article": "content/posts/2026-12-10-helldivers-2-dune-desert-legionnaires-warbond.md",
+  "first_seen": "2026-12-10T02:41:52Z",
+  "hash": "711e19680eb73af0",
+  "kind": "open",
+  "published": "2026-12-10T02:45:58Z",
+  "status": "published"
+ },
  "ready/binance.md": {
   "first_seen": "2026-12-07T02:42:03Z"
+ },
+ "ready/mars.md": {
+  "first_seen": "2026-12-10T02:41:52Z"
  },
  "ready/marvel_wolverine.md": {
   "first_seen": "2026-12-07T02:42:03Z"
@@ -456,6 +470,9 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "ready/sec_broker.md": {
+  "first_seen": "2026-12-10T02:41:52Z"
  },
  "ready/sec_fraud.md": {
   "first_seen": "2026-12-07T02:42:03Z"
