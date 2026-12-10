@@ -28,6 +28,10 @@ writes them itself), but with them nothing on the page comes from anyone except 
 **Case work goes in `drafts/cases/` instead** (verdicts, updates, open cases, reopenings): see the README there.
 This folder is for news reports. A draft in the wrong folder still publishes, in the right order.
 
+**Want this one out before everything else?** Add `first: yes` on its own line under the headline. The next run
+publishes it first, ahead of case work and past the one-report-a-day rule. The line is never published. Details:
+`drafts/README.md`.
+
 **Sourcing rule:** at least one official source (the company's own page, an SEC filing, a regulator) or articles
 from two different newsrooms. Two TechCrunch articles count as one newsroom.
 

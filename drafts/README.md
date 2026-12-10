@@ -55,3 +55,16 @@ https://www.reuters.com/...
 To publish a draft right away instead of waiting for the next slot: **Actions → Daily Cold-Case News Generator →
 Run workflow**, set "What to run" to **tech**, then **Run workflow**. This publishes one extra article, using your
 oldest waiting draft.
+
+## Want one draft out before all the others?
+
+Add this line on its own, just under the title (any draft, in any of the three folders):
+
+```
+first: yes
+```
+
+The next run publishes it ahead of everything else, case work included, even if today's report slot is used. The
+line itself is never published, and it is used up when the draft is published (the draft moves to
+`drafts/published/`). Several drafts with `first: yes` go oldest first. It does not get past the five-a-day limit:
+when today's five are out, it goes first tomorrow (or use **Run workflow → tech** above to publish it now).

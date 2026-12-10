@@ -13,6 +13,10 @@ right order):
 4. **Verdicts** on promises we never covered.
 5. **News reports** from `drafts/ready/`: one a day while case work is waiting, more when nothing else waits.
 
+**Want this one out before everything else?** Add `first: yes` on its own line under the headline. The next run
+publishes it first, ahead of case work and past the one-report-a-day rule. The line is never published. Details:
+`drafts/README.md`.
+
 **One of our own cases? Add a `case:` line** (the case number from the case page, or the page's address):
 
 ```

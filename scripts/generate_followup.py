@@ -2511,13 +2511,19 @@ def run_drafts(used_urls: set, call_limit: int, known, want: int = 1, fields_tod
                drafts.parse_ready(open(p, encoding="utf-8").read())["type"] == "update")]   # updates: run_editor_updates
     # Case work first (verdicts, reopenings, open cases), then reports, then plain drafts; oldest first within each.
     # While case drafts wait, at most one report a day (drafts.REPORTS_PER_DAY_WHILE_CASES_WAIT).
+    # A draft with the editor's "first: yes" line goes ahead of everything, case work included, and is never held
+    # back by the one-report-a-day rule (oldest first if there are several).
     rank = {p: drafts.priority(p) for p in waiting}
-    waiting = sorted(waiting, key=lambda p: rank[p])
+    first = {p: drafts.is_first(p) for p in waiting}
+    waiting = sorted(waiting, key=lambda p: (not first[p], rank[p]))
+    if any(first.values()):
+        print("[drafts] 'first: yes' goes ahead of everything: "
+              + ", ".join(drafts.key(p) for p in waiting if first[p]))
     if any(rank[p] < 4 for p in waiting) and drafts.reports_today(log) >= drafts.REPORTS_PER_DAY_WHILE_CASES_WAIT:
-        later = [p for p in waiting if rank[p] == 4]
+        later = [p for p in waiting if rank[p] == 4 and not first[p]]
         if later:
             print(f"[drafts] {len(later)} report(s) wait: today's report slot is used and case drafts are waiting.")
-        waiting = [p for p in waiting if rank[p] != 4]
+        waiting = [p for p in waiting if rank[p] != 4 or first[p]]
     reports_left = (drafts.REPORTS_PER_DAY_WHILE_CASES_WAIT - drafts.reports_today(log)
                     if any(rank[p] < 4 for p in waiting) else 99)
     published = []
@@ -2539,7 +2545,7 @@ def run_drafts(used_urls: set, call_limit: int, known, want: int = 1, fields_tod
         name = drafts.key(path)
         text = open(path, encoding="utf-8").read()
         if drafts.is_ready(path):
-            if rank[path] == 4 and reports_left <= 0:
+            if rank[path] == 4 and reports_left <= 0 and not first[path]:
                 print(f"[drafts] {name} waits: today's report slot is used and case drafts are waiting.")
                 continue
             result = _run_ready(path, text, log, cfg, fields_done, used_urls, known)

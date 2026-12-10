@@ -88,7 +88,8 @@ def is_ready(path: str) -> bool:
 def priority(path: str) -> int:
     """Publishing order (7 Dec 2026). The type line and the case: line decide it, not the folder, so a draft in the
     wrong folder still goes in the right order: 0 verdict on our case, 1 reopening, 2 new open case,
-    3 verdict on a promise we never covered, 4 news report, 5 a plain draft the site rewrites."""
+    3 verdict on a promise we never covered, 4 news report, 5 a plain draft the site rewrites.
+    A draft with the editor's "first: yes" line goes ahead of all of these (see is_first and run_drafts)."""
     if not is_ready(path):
         return 5
     try:
@@ -172,6 +173,29 @@ FIELD_KEYS = {"verdict": "verdict_score", "then": "original_claim", "now": "curr
               "summary": "summary_description", "due": "due_text", "due date": "due_date",
               "case": "case_ref"}   # case: CC-0057 (or the case's address) = a verdict, update or reopening on our case
 FIELD_LINE = re.compile(r"^(verdict|then|now|summary|due date|due_date|due|case)\s*:\s*(\S.*)$", re.I)
+# "first: yes" on its own line (10 Dec 2026): the editor's "publish this one next" flag. It jumps ahead of every other
+# draft, case work included, and is never published (the line is taken out before the article is read).
+FIRST_LINE = re.compile(r"^\s*\**\s*first\s*:\s*(yes|y|true|no|n|false)\s*\**\s*$", re.I)
+
+
+def take_first(text: str) -> tuple[str, bool]:
+    """Remove any "first: yes" / "first: no" line. Returns (text without it, True when the editor wrote first: yes)."""
+    first, kept = False, []
+    for line in text.splitlines():
+        m = FIRST_LINE.match(line)
+        if m:
+            first = first or m.group(1).lower() in ("yes", "y", "true")
+            continue
+        kept.append(line)
+    return "\n".join(kept), first
+
+
+def is_first(path: str) -> bool:
+    """True when the draft carries the editor's "first: yes" line."""
+    try:
+        return take_first(unmangle(open(path, encoding="utf-8").read()))[1]
+    except (OSError, UnicodeDecodeError):
+        return False
 VERDICTS = {"delivered": "Delivered", "partially delivered": "Partially Delivered", "not delivered": "Not Delivered"}
 
 
@@ -179,8 +203,9 @@ def parse_ready(text: str) -> dict:
     """An approved article from the chat desk: first line "# Headline", then "type: closed|open|report|update"
     (optional; "update" = a dated update to one of our open cases, with a "case:" line),
     then the body with inline [Outlet](URL) citations. Code-fence lines (```) and any "## Sources" section are
-    ignored, so the chat's code block can be pasted as it is. Text that went through Google Docs is repaired."""
-    text = unmangle(text)
+    ignored, so the chat's code block can be pasted as it is. Text that went through Google Docs is repaired.
+    A "first: yes" line (the editor's publish-next flag) is taken out and reported as "first"."""
+    text, first = take_first(unmangle(text))
     lines = [l for l in text.strip().splitlines() if not l.strip().startswith("```")]
     headline, kind = "", ""
     while lines and not headline:
@@ -209,13 +234,14 @@ def parse_ready(text: str) -> dict:
         if u not in links:
             links.append(u)
     return {"headline": headline, "type": kind, "fields": fields, "body": body, "links": links,
-            "words": len(re.sub(URL_RE, " ", body).split()), "html": bool(HTML_CITE.search(body))}
+            "words": len(re.sub(URL_RE, " ", body).split()), "html": bool(HTML_CITE.search(body)), "first": first}
 
 
 def parse(text: str) -> dict:
     """Title = the first non-empty line (a leading # is fine). Body = the rest. Links = every http(s) address
-    in the draft, in order, without duplicates. Text that went through Google Docs is repaired."""
-    text = unmangle(text)
+    in the draft, in order, without duplicates. Text that went through Google Docs is repaired.
+    A "first: yes" line is taken out (it is the editor's publish-next flag, not part of the article)."""
+    text, first = take_first(unmangle(text))
     lines = text.strip().splitlines()
     title = ""
     while lines and not title:
@@ -227,7 +253,8 @@ def parse(text: str) -> dict:
         u = u.rstrip(".,;:!?*_")
         if u not in links:
             links.append(u)
-    return {"title": title, "body": body, "links": links, "words": len(re.sub(URL_RE, " ", body).split())}
+    return {"title": title, "body": body, "links": links, "words": len(re.sub(URL_RE, " ", body).split()),
+            "first": first}
 
 
 def load_extra(path=EXTRA_PATH) -> list[dict]:
