@@ -54,13 +54,6 @@
     "date": "2026-12-10"
    },
    {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Google Nest Doorbells throwing unwarranted ‘extreme temperature’ error",
-    "url": "https://9to5google.com/2026/12/09/google-nest-doorbell-extreme-temperature-bug/",
-    "date": "2026-12-09"
-   },
-   {
     "outlet": "Engadget",
     "tier": "B",
     "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
@@ -79,6 +72,13 @@
     "tier": "B",
     "title": "Android XR audio glasses review: No display, no problem",
     "url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
+    "url": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
     "date": "2026-12-10"
    }
   ]
