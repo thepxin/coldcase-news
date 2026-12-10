@@ -1,13 +1,13 @@
 {
  "items": [
   {
-   "mission": "Unknown Payload",
-   "net": "2026-12-09T23:25:00Z",
+   "mission": "Yaogan 56-22 to 27",
+   "net": "2026-12-09T23:27:00Z",
    "pad": "Jiuquan Satellite Launch Center, China",
-   "precision": "Hour",
+   "precision": "Minute",
    "provider": "CASC (China)",
    "rocket": "Long March 4B",
-   "status": "Go"
+   "status": "Success"
   },
   {
    "mission": "NROL-53",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-09T21:17:53Z"
+ "updated": "2026-12-10T00:17:50Z"
 }
