@@ -13,6 +13,29 @@
   <p class="rec-share-note">Trends are checked on each robot run; until the first one, picks use case type, big names and freshness.</p>
   {{- end }}{{ end }}
 </header>
+{{- /* Verdict leads (10 Dec 2026): while AI-written updates are paused, the robot still checks every open case each
+       day (no AI) and saves new coverage here, so the editor can write the verdict or update. */}}
+{{- $leads := hugo.Data.case_leads | default dict }}
+{{- $rows := slice }}
+{{- range $cp := where (where site.RegularPages "Section" "posts") "Params.status" "in" (slice "open" "closed") }}
+  {{- with index $leads $cp.File.ContentBaseName }}{{ $rows = $rows | append (dict "p" $cp "l" . "date" .date) }}{{ end }}
+{{- end }}
+{{- with $rows }}
+<section class="rec-leads" aria-labelledby="rec-leads-h">
+  <h2 id="rec-leads-h">Verdict leads <span class="rec-of">the robot found new coverage on these cases; write the verdict or update yourself</span></h2>
+  <ul>
+  {{- range sort . "date" "desc" }}
+    {{- $p := .p }}{{ $l := .l }}{{ $s := partial "case_state.html" $p }}
+    <li>
+      <p class="rec-lead-t"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></p>
+      <p class="rec-lead-m">{{ with $l.cc }}{{ . }} · {{ end }}found {{ (time.AsTime $l.date).Format "2 Jan" }}{{ if $s.pastdue }} · <span class="cct-over">Overdue · {{ $s.over }} day{{ if ne $s.over 1 }}s{{ end }}</span>{{ end }}{{ if $l.past_due }} · from the company's own pages{{ end }}</p>
+      <ul class="rec-lead-src">{{ range $l.sources }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .outlet }}{{ if eq .tier "A" }} (official){{ end }}: {{ .title | default .url }}</a>{{ with .date }} <span class="rec-of">{{ (time.AsTime .).Format "2 Jan" }}</span>{{ end }}</li>{{ end }}</ul>
+      <p class="rec-share-tip">For your writer: type: closed (or update) · case: {{ $l.cc | default $p.Permalink }}</p>
+    </li>
+  {{- end }}
+  </ul>
+</section>
+{{- end }}
 {{- $cut := now.AddDate 0 0 -14 }}
 {{- $all := slice }}
 {{- range (where site.RegularPages "Section" "posts").ByDate.Reverse }}

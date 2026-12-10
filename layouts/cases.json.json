@@ -9,10 +9,13 @@
 {{- $over := slice }}{{ $week := slice }}{{ $later := slice -}}
 {{- range sort (where $posts "Params.status" "open") "Params.due_by" "asc" -}}
   {{- $due := .Params.due_by | default "" -}}
-  {{- $checked := .Params.checked | default (.Date.UTC.Format "2006-01-02") -}}
+  {{- $checked := (partial "case_state.html" .).checked | default (.Date.UTC.Format "2006-01-02") -}}
   {{- $item := dict "case" (index $ids .RelPermalink) "title" .Title "url" .Permalink "due" (.Params.due | default "")
         "due_by" $due "opened" (.Date.UTC.Format "2006-01-02") "last_checked" $checked
         "updates" (len (.Params.updates | default slice)) -}}
+  {{- with index (hugo.Data.case_leads | default dict) .File.ContentBaseName }}
+    {{- $item = merge $item (dict "lead" (dict "found" .date "sources" .sources)) }}
+  {{- end -}}
   {{- if and $due (lt $due $today) -}}
     {{- $d := int (math.Floor (div ($now.Sub (time.AsTime (printf "%sT23:59:59Z" $due))).Hours 24)) -}}
     {{- $over = $over | append (merge $item (dict "status" "overdue" "days_overdue" (add $d 1) "label" "Overdue, no outcome stated")) -}}

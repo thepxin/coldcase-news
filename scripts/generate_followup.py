@@ -1841,9 +1841,12 @@ def finder_for(desk: str) -> Finder:
     return FINDERS[desk]
 
 
-def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None, waiting_run=False):
+def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None, waiting_run=False, leads_only=False):
     """Look for new, verified developments in open and recent cases; write at most one update per run.
-    only: optional list of case slugs to look at (the due-day watch). Returns dict(file, desk, entry) or None."""
+    only: optional list of case slugs to look at (the due-day watch). Returns dict(file, desk, entry) or None.
+    leads_only (while AI-written articles are paused): look exactly the same way, which needs no AI requests (approved
+    feeds and the company's own pages), record "last checked", and save any new coverage as a lead for the editor
+    (data/case_leads.json, shown in the share kit and /cases.json). Nothing is written or published."""
     global DESK, DESK_OUT, DESK_CALL_LIMIT, WRITE_CALLS
     DESK_OUT, WRITE_CALLS = False, 0
     DESK_CALL_LIMIT = AI_CALLS + call_limit
@@ -1878,8 +1881,9 @@ def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None,
         return hashlib.sha1("\n".join(sorted(x["url"] for x in sources)).encode()).hexdigest()[:16]
 
     looked = set()   # cases actually examined in this run (a run that stops early keeps the rest of the queue)
+    leads = {}
     for case in todo:
-        if AI_EXHAUSTED or AI_BUSY:
+        if (AI_EXHAUSTED or AI_BUSY) and not leads_only:
             break
         looked.add(case["_slug"])
         desk = case["desk"]
@@ -1919,6 +1923,14 @@ def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None,
             print(f"  {label}: {reason}")
             if case.get("status") == "open":
                 checks[case["_slug"]] = {"checked": today_str, "result": reason}
+            continue
+        if leads_only:
+            outlets = ", ".join(sorted({s["outlet"] for s in found}))
+            print(f"  {label}: new coverage found ({outlets}); saved as a lead for the editor (AI writing is paused).")
+            leads[slug] = {"date": today_str, "past_due": past_due, "cc": cases.case_number(case),
+                           "sources": [{k: x.get(k, "") for k in ("outlet", "tier", "title", "url", "date")} for x in found]}
+            if case.get("status") == "open":
+                checks[slug] = {"checked": today_str, "result": "new coverage found; waiting for the editor"}
             continue
         if result or DESK_OUT or AI_BUSY or AI_EXHAUSTED:
             print(f"  {label}: new verified coverage found; it will be written on the next run (one update per run).")
@@ -1997,12 +2009,35 @@ def run_update_desk(all_cases: list, used_urls: set, call_limit: int, only=None,
         checks["_seen"], checks["_queue"] = new_seen, new_queue
     if checks:
         cases.record_checks(checks)
+    if leads_only:
+        save_leads(leads, live, looked, today)
     if waiting:
         print(f"[updates] {len(waiting)} case(s) with new coverage are first in line for the next run "
               f"(waiting in all: {len(new_queue)}).")
     if not result:
         print("[updates] No case update today. This is expected on most days.")
     return result
+
+
+CASE_LEADS = "data/case_leads.json"
+LEAD_DAYS = 14   # a lead the editor has not used is dropped after two weeks (it would be found again if still new)
+
+
+def save_leads(new: dict, live: set, looked: set, today) -> None:
+    """Keep the editor's leads file current: new leads replace older ones for the same case; a case looked at today
+    with nothing new keeps its earlier lead (it may still be unused); closed-and-gone cases and old leads drop out."""
+    try:
+        old = json.load(open(CASE_LEADS, encoding="utf-8"))
+    except Exception:
+        old = {}
+    cut = (today - timedelta(days=LEAD_DAYS)).strftime("%Y-%m-%d")
+    merged = {k: v for k, v in old.items() if k in live and str(v.get("date", "")) >= cut}
+    merged.update(new)
+    if merged != old:
+        with open(CASE_LEADS, "w", encoding="utf-8") as f:
+            json.dump(merged, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+    print(f"[updates] Leads for the editor: {len(new)} new, {len(merged)} in all ({CASE_LEADS}).")
 
 
 TRENDING_NOW = {}   # {word: weight} from trends.Hot, set when a desk run starts
@@ -2722,9 +2757,15 @@ if __name__ == "__main__":
             run_log["jobs"][job] = "cut"
             continue
         if AI_ARTICLES_PAUSED and job in ("updates", "duewatch", "backlog"):
-            print(f"'{job}': paused. New AI-written articles are off (1 Dec 2026 search review); only the editor's "
-                  "articles are published. Set AI_ARTICLES=on in the workflow to turn them back on.")
-            run_log["jobs"][job] = "done"
+            if job == "backlog":
+                run_log["jobs"][job] = "done"
+                continue
+            # AI-written updates stay off (1 Dec 2026 search review), but the cases are still checked every day: the
+            # search uses no AI requests, "last checked" stays true, and new coverage becomes a lead for the editor.
+            print(f"'{job}': check-only (AI-written updates are paused; new coverage is saved as a lead for the editor).")
+            run_update_desk(all_cases, used_urls, 0, only=watch if job == "duewatch" else None, leads_only=True)
+            if job == "updates":
+                run_log["jobs"][job] = "done"
             continue
         if job == "backlog":
             owed = 0 if forced == "tech" else max(0, ARTICLES_PER_DAY - done_today)

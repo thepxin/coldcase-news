@@ -823,3 +823,11 @@ a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--pap
 @media (pointer:coarse){a.cct-over{padding:3px 7px}}
 /* very narrow phones (320px): keep the menu on two lines */
 @media (max-width:350px){.rec-menu ul{gap:0 10px}.rec-menu a{font-size:14.5px}}
+/* Share kit: verdict leads from the robot's daily case check, 10 Dec 2026 */
+.rec-leads{margin:18px 0 30px;padding:14px 16px;border:1px solid var(--rule);border-left:4px solid var(--warn);border-radius:3px;background:var(--surface)}
+.rec-leads h2{margin:0 0 6px;font:400 22px/1.3 var(--display)}
+.rec-leads>ul{list-style:none;margin:0;padding:0}
+.rec-leads>ul>li{padding:10px 0;border-top:1px solid var(--rule)}
+.rec-lead-t{margin:0;font:600 16px/1.35 var(--serif)}.rec-lead-t a{color:var(--ink)}
+.rec-lead-m{margin:2px 0 4px;font:12px/1.5 var(--mono);color:var(--muted)}
+.rec-lead-src{margin:4px 0;padding-left:18px;font-size:14px}
