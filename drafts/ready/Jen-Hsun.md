@@ -1,4 +1,5 @@
 # Jen-Hsun Huang agrees to a $1 NVIDIA base salary, with no cash incentive plan through fiscal 2028
+first: yes
 type: report
 then: NVIDIA stated in a filing that Jen-Hsun Huang resigned on November 11, 2026, and forfeited unvested equity awards valued at approximately $189 million ([Securities and Exchange Commission](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm)).
 now: In a filing signed on December 9, 2026, NVIDIA reported that Huang agreed to reduce his annual base salary to $1 and that he will not participate in any cash incentive plan through the end of fiscal year 2028 ([Securities and Exchange Commission](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm)).
