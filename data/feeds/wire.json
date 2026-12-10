@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-10T08:27:00Z",
-   "outlet": "The Register",
-   "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745"
+   "date": "2026-12-10T12:00:00Z",
+   "outlet": "Google",
+   "title": "How we’re supporting a quantum-ready workforce in Illinois.",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/"
   },
   {
-   "date": "2026-12-10T08:00:00Z",
-   "outlet": "Wired",
-   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
-  },
-  {
-   "date": "2026-12-10T08:00:00Z",
-   "outlet": "Wired",
-   "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
-  },
-  {
-   "date": "2026-12-10T07:29:00Z",
-   "outlet": "The Register",
-   "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
-   "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
-  },
-  {
-   "date": "2026-12-10T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
-  },
-  {
-   "date": "2026-12-10T05:01:00Z",
-   "outlet": "NASA",
-   "title": "A Wet Turnaround for the Four Corners",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
-  },
-  {
-   "date": "2026-12-10T05:00:00Z",
+   "date": "2026-12-10T12:00:00Z",
    "outlet": "The Verge",
-   "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-   "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered"
+   "title": "How do you capture a data center?",
+   "url": "https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss"
   },
   {
-   "date": "2026-12-10T02:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+   "date": "2026-12-10T12:00:00Z",
+   "outlet": "Wired",
+   "title": "Meta Muse Charm Review: Spectacularly Pointless",
+   "url": "https://www.wired.com/review/meta-muse-charm/"
+  },
+  {
+   "date": "2026-12-10T12:00:00Z",
+   "outlet": "Wired",
+   "title": "The 5 Best Lightweight Laptops (2026): Quality Without Compromise",
+   "url": "https://www.wired.com/story/the-best-lightweight-laptops/"
+  },
+  {
+   "date": "2026-12-10T11:59:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years",
+   "url": "https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games"
+  },
+  {
+   "date": "2026-12-10T11:53:37Z",
+   "outlet": "9to5Mac",
+   "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches",
+   "url": "https://9to5mac.com/2026/12/10/t-mobile-lets-you-upgrade-to-a-new-iphone-early-with-some-catches/"
+  },
+  {
+   "date": "2026-12-10T11:28:00Z",
+   "outlet": "The Register",
+   "title": "Developer gives vintage Sun workstation a reason to boot again",
+   "url": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597"
+  },
+  {
+   "date": "2026-12-10T11:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume"
   }
  ],
  "status": "ok",
- "updated": "2026-12-10T09:17:48Z"
+ "updated": "2026-12-10T12:17:47Z"
 }
