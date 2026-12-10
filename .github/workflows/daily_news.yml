@@ -119,6 +119,7 @@ jobs:
           if [ -d static/reels ]; then git add -A static/reels; fi
           # "last checked" dates for open cases, and today's job log (used by the catch-up run)
           if [ -f data/case_checks.json ]; then git add data/case_checks.json; fi
+          if [ -f data/case_leads.json ]; then git add data/case_leads.json; fi   # new coverage on cases, for the editor
           if [ -f data/hot.json ]; then git add data/hot.json; fi
           if [ -f data/daily_runs.json ]; then git add data/daily_runs.json; fi
           if [ -d drafts ]; then git add -A drafts; fi   # published drafts move to drafts/published; held ones get a .NOTE.md
