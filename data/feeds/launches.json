@@ -1,21 +1,21 @@
 {
  "items": [
   {
-   "mission": "NROL-53",
-   "net": "2026-12-10T14:00:00Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Unknown Payload",
    "net": "2026-12-11T03:10:00Z",
    "pad": "Taiyuan Satellite Launch Center, China",
    "precision": "Hour",
    "provider": "CASC (China)",
    "rocket": "Long March 4B",
+   "status": "Go"
+  },
+  {
+   "mission": "Kosmos (Unknown Payload)",
+   "net": "2026-12-11T06:00:00Z",
+   "pad": "Plesetsk Cosmodrome, Russia",
+   "precision": "Day",
+   "provider": "Russian Space Forces",
+   "rocket": "Angara 1.2",
    "status": "Go"
   },
   {
@@ -28,8 +28,17 @@
    "status": "Go"
   },
   {
+   "mission": "NROL-53",
+   "net": "2026-12-11T14:00:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
+  },
+  {
    "mission": "USSF-321",
-   "net": "2026-12-13T00:20:00Z",
+   "net": "2026-12-14T00:11:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
@@ -44,19 +53,10 @@
    "provider": "CASC (China)",
    "rocket": "Long March 12",
    "status": "Go"
-  },
-  {
-   "mission": "Blizzard",
-   "net": "2026-12-14T17:30:00Z",
-   "pad": "Wallops Flight Facility, Virginia, USA",
-   "precision": "Hour",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-10T02:56:40Z"
+ "updated": "2026-12-10T15:17:53Z"
 }
