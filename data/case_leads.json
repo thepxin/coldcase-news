@@ -33,5 +33,54 @@
     "date": "2026-12-10"
    }
   ]
+ },
+ "2026-11-12-google-intelligent-eyewear-pre-orders-december-10": {
+  "date": "2026-12-10",
+  "past_due": false,
+  "cc": "CC-0061",
+  "sources": [
+   {
+    "outlet": "Google",
+    "tier": "A",
+    "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+    "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "Google (official statement)",
+    "tier": "A",
+    "title": "Engadget",
+    "url": "https://profile.google.com/@engadget",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google Nest Doorbells throwing unwarranted ‘extreme temperature’ error",
+    "url": "https://9to5google.com/2026/12/09/google-nest-doorbell-extreme-temperature-bug/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+    "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "Wired",
+    "tier": "B",
+    "title": "Google Lens on Your Face: A Week With ‘Intelligent Eyewear’",
+    "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Android XR audio glasses review: No display, no problem",
+    "url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/",
+    "date": "2026-12-10"
+   }
+  ]
  }
 }
