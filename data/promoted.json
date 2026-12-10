@@ -1188,6 +1188,16 @@
   "telegram": "162",
   "youtube_reel": "https://youtu.be/qugHRY7R7K8"
  },
+ "2026-12-10-nasdaq-settles-microcap-ipo-review-charge": {
+  "at": "2026-12-10T08:54:45Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4civ7zcpu2x",
+  "facebook": "1033870865740056",
+  "facebook_reel": "1033870865740056",
+  "instagram": "18157362166553609",
+  "instagram_reel": "18157362166553609",
+  "telegram": "164",
+  "youtube_reel": "https://youtu.be/5Jyuuux0wBw"
+ },
  "2026-12-10-roman-space-telescope-full-science-operations": {
   "at": "2026-12-10T05:52:51Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4c6q3f6sa2o",
@@ -1199,11 +1209,11 @@
   "youtube_reel": "https://youtu.be/4sNbUTPoxWE"
  },
  "_last_post": {
-  "facebook": "2026-12-10T05:52:49Z",
-  "instagram": "2026-12-10T05:52:36Z"
+  "facebook": "2026-12-10T08:54:44Z",
+  "instagram": "2026-12-10T08:54:34Z"
  },
  "_reel_count": {
-  "2026-12-10": 2
+  "2026-12-10": 3
  },
  "_reels": {
   "2026-12-02": {
