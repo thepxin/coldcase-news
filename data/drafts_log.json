@@ -1,7 +1,4 @@
 {
- "cases/roman_space.md": {
-  "first_seen": "2026-12-10T02:41:52Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -441,6 +438,14 @@
   "hash": "711e19680eb73af0",
   "kind": "open",
   "published": "2026-12-10T02:45:58Z",
+  "status": "published"
+ },
+ "published/2026-12-10-roman_space.md": {
+  "article": "content/posts/2026-12-10-roman-space-telescope-full-science-operations.md",
+  "first_seen": "2026-12-10T02:41:52Z",
+  "hash": "3e55f68378e23885",
+  "kind": "open",
+  "published": "2026-12-10T05:48:18Z",
   "status": "published"
  },
  "ready/binance.md": {
