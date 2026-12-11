@@ -1,4 +1,13 @@
 {
+ "cases/apple_arcade.md": {
+  "first_seen": "2026-12-11T02:42:05Z"
+ },
+ "cases/github.md": {
+  "first_seen": "2026-12-11T02:42:05Z"
+ },
+ "cases/playstation_plus.md": {
+  "first_seen": "2026-12-11T02:42:05Z"
+ },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -470,6 +479,14 @@
   "hash": "40a6cadfd9882228",
   "kind": "report",
   "published": "2026-12-10T11:45:57Z",
+  "status": "published"
+ },
+ "published/2026-12-11-google_eyewear.md": {
+  "article": "content/posts/2026-12-11-google-intelligent-eyewear-sale-date-kept.md",
+  "first_seen": "2026-12-11T02:42:05Z",
+  "hash": "a7f3a447224786e3",
+  "kind": "closed",
+  "published": "2026-12-11T02:48:35Z",
   "status": "published"
  },
  "ready/BepiColombo.md": {
