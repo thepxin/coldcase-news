@@ -41,6 +41,11 @@ https://www.reuters.com/...
 - **Price tables** (Stock Analysis, Nasdaq) can back share prices and percentage changes only.
 - **Paywalls:** the checker can't read most paywalled pages (Bloomberg, NYT, WSJ, FT). A line that rests only on one
   is held, so give each line a readable source too.
+- **Official page won't open for the robot?** Some official sites block GitHub's servers (nhtsa.gov,
+  news.samsung.com/global) or build the page by script (binance.com). The robot then reads the Internet Archive's
+  copy of that same page (up to 3 a run; official pages only, never a newsroom). The article still cites the
+  original page. If the Archive has no readable copy either, the note says so: add another official source or two
+  of the editor's newsrooms.
 - **Every fact must be in one of your linked sources.** Names, numbers, dates, quotes, who said what.
 - **No opinions, advice or predictions.** ColdCaseTech reports what sources state.
 
