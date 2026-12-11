@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "NROL-53",
-   "net": "2026-12-11T14:00:00Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "BlackSky Gen-3 6",
    "net": "2026-12-12T12:45:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -53,10 +44,19 @@
    "provider": "CAS Space",
    "rocket": "Kinetica 1",
    "status": "Go"
+  },
+  {
+   "mission": "USSF-xxx (\"R-8\")",
+   "net": "2026-12-17T02:21:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "TBC"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-11T09:10:58Z"
+ "updated": "2026-12-11T15:17:53Z"
 }
