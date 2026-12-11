@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-11T00:00:13Z",
-   "outlet": "Wired",
-   "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
-   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+   "date": "2026-12-11T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung Expands Smart Home Savings to 42 US States",
+   "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states"
   },
   {
-   "date": "2026-12-10T23:59:31Z",
+   "date": "2026-12-11T03:08:48Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+   "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/"
+  },
+  {
+   "date": "2026-12-11T03:00:00Z",
+   "outlet": "Google",
+   "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+   "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/"
+  },
+  {
+   "date": "2026-12-11T02:57:18Z",
+   "outlet": "The Verge",
+   "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+   "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards"
+  },
+  {
+   "date": "2026-12-11T02:55:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
+   "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/"
+  },
+  {
+   "date": "2026-12-11T02:22:13Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+   "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/"
+  },
+  {
+   "date": "2026-12-11T02:00:31Z",
    "outlet": "9to5Mac",
-   "title": "You’ll soon be vibe coding too, whether you know it or not",
-   "url": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/"
+   "title": "Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV",
+   "url": "https://9to5mac.com/2026/12/10/four-part-docuseries-timberlake-premieres-on-apple-tv/"
   },
   {
-   "date": "2026-12-10T23:56:51Z",
-   "outlet": "The Register",
-   "title": "Acorn Computers co-founder Chris Curry ushered in the Arm processor",
-   "url": "https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952"
-  },
-  {
-   "date": "2026-12-10T23:50:57Z",
-   "outlet": "9to5Mac",
-   "title": "HomeView 27.3 adds fresh evidence of a major security feature",
-   "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/"
-  },
-  {
-   "date": "2026-12-10T23:30:40Z",
-   "outlet": "9to5Google",
-   "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
-   "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/"
-  },
-  {
-   "date": "2026-12-10T23:26:11Z",
-   "outlet": "The Register",
-   "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937"
-  },
-  {
-   "date": "2026-12-10T23:21:20Z",
-   "outlet": "Wired",
-   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
-  },
-  {
-   "date": "2026-12-10T23:08:36Z",
-   "outlet": "TechCrunch",
-   "title": "It shouldn’t be this easy to launch an online smear campaign",
-   "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
+   "date": "2026-12-11T01:59:20Z",
+   "outlet": "The Verge",
+   "title": "Fallout season 3 streams in the summer",
+   "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video"
   }
  ],
  "status": "ok",
- "updated": "2026-12-11T00:17:53Z"
+ "updated": "2026-12-11T03:17:51Z"
 }
