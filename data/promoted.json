@@ -1239,8 +1239,12 @@
   "youtube_reel": "https://youtu.be/wKNYQKTdRmU"
  },
  "2026-12-11-cloudflare-r2-standard-storage-price-rise": {
-  "at": "2026-12-11T14:55:26Z",
+  "at": "2026-12-11T22:25:00Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4fnkun4dg2v",
+  "facebook": "1156405080705347",
+  "facebook_reel": "1156405080705347",
+  "instagram": "18138075451669300",
+  "instagram_reel": "18138075451669300",
   "telegram": "170",
   "youtube_reel": "https://youtu.be/djwjswzNjc8"
  },
@@ -1275,8 +1279,8 @@
   "youtube_reel": "https://youtu.be/JM2MDzuZezA"
  },
  "_last_post": {
-  "facebook": "2026-12-11T17:57:46Z",
-  "instagram": "2026-12-11T17:57:35Z"
+  "facebook": "2026-12-11T22:25:00Z",
+  "instagram": "2026-12-11T22:24:45Z"
  },
  "_reel_count": {
   "2026-12-11": 5
