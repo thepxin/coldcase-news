@@ -1,6 +1,6 @@
 {
  "2026-12-06-bepicolombo-two-orbiters-separation-plan": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "past_due": true,
   "cc": "CC-0140",
   "sources": [
@@ -9,33 +9,33 @@
     "tier": "A",
     "title": "BepiColombo orbiters to separate on 9–10 December",
     "url": "https://www.esa.int/cs/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "BepiColombo orbiters to separate on 9–10 December",
     "url": "https://www.esa.int/nl/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "BepiColombo orbiters to separate on 9–10 December",
     "url": "https://www.esa.int/et/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "BepiColombo orbiters to separate on 9–10 December",
     "url": "https://www.esa.int/fi/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    }
   ]
  },
  "2026-11-12-google-intelligent-eyewear-pre-orders-december-10": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "past_due": false,
   "cc": "CC-0061",
   "sources": [
@@ -80,6 +80,349 @@
     "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
     "url": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
     "date": "2026-12-10"
+   }
+  ]
+ },
+ "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0022",
+  "sources": [
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
+    "url": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/",
+    "date": "2026-11-30"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
+    "url": "https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/",
+    "date": "2026-12-04"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
+    "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
+    "date": "2026-12-07"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
+    "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "2026-11-14-apple-arcade-four-new-games-december-3": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0066",
+  "sources": [
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+    "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+    "date": "2026-12-07"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple’s Sneaky Sasquatch is getting a new way to play",
+    "url": "https://9to5mac.com/2026/12/08/apples-sneaky-sasquatch-is-getting-a-new-way-to-play/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple cautions Apple Card users to take these four steps to protect account",
+    "url": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "New 'iPhone 20' leak raises a very big question about Apple's lineup",
+    "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "2026-12-09-path-of-exile-2-xbox-release-listing": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0153",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
+    "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0015",
+  "sources": [
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple partnerships expand access to news content in Siri AI responses",
+    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    "date": "2026-11-30"
+   },
+   {
+    "outlet": "IEEE Spectrum",
+    "tier": "B",
+    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+    "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+    "date": "2026-11-29"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
+    "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+    "date": "2026-12-07"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple releases HomeView 27.3 update with these new features",
+    "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "HomeView 27.3 adds support for new languages and regional variants",
+    "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-support-for-new-languages-and-regional-variants/",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ "2026-12-05-lori-glaze-retirement-human-spaceflight": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0137",
+  "sources": [
+   {
+    "outlet": "Microsoft",
+    "tier": "A",
+    "title": "AI safety can't wait—We need bold action now to protect the public",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "date": "2026-12-08"
+   }
+  ]
+ },
+ "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0134",
+  "sources": [
+   {
+    "outlet": "OpenAI",
+    "tier": "A",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "OpenAI",
+    "tier": "A",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Chatgpt (official statement)",
+    "tier": "A",
+    "title": "ChatGPT Business",
+    "url": "https://chatgpt.com/business/",
+    "date": "2026-12-11"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here's how to set it up",
+    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "Wired",
+    "tier": "B",
+    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+    "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
+    "url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "2026-12-04-state-of-decay-3-early-access-launch": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0133",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
+    "url": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
+    "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
+    "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "BioShock Memento Mori and BioShock (2028) Revealed",
+    "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ "2026-12-06-state-of-decay-3-early-access": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0142",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
+    "url": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
+    "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
+    "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "BioShock Memento Mori and BioShock (2028) Revealed",
+    "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0051",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "IEEE Spectrum",
+    "tier": "B",
+    "title": "How the Europa Clipper Will Survive Orbiting Jupiter’s Icy Moon",
+    "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+    "date": "2026-11-26"
+   },
+   {
+    "outlet": "Ars Technica",
+    "tier": "B",
+    "title": "NASA’s Mars Odyssey orbiter runs out of fuel after 25 years",
+    "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+    "date": "2026-12-09"
+   }
+  ]
+ },
+ "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0087",
+  "sources": [
+   {
+    "outlet": "NVIDIA",
+    "tier": "A",
+    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "date": "2026-12-01"
+   },
+   {
+    "outlet": "NVIDIA",
+    "tier": "A",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "date": "2026-12-01"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns — former sales director was fired because of subpar performance, company claims",
+    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+    "date": "2026-12-10"
+   }
+  ]
+ },
+ "2026-11-18-nvidia-kinsus-substrate-capacity-2028": {
+  "date": "2026-12-11",
+  "past_due": false,
+  "cc": "CC-0077",
+  "sources": [
+   {
+    "outlet": "NVIDIA",
+    "tier": "A",
+    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+    "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+    "date": "2026-12-01"
    }
   ]
  }

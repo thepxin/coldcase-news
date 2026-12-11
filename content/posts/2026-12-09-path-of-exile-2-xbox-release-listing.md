@@ -36,6 +36,8 @@ social:
 snapshots:
   - date: "2026-12-09"
     url: "https://web.archive.org/web/20261209024847/https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
+  - date: "2026-12-11"
+    url: "https://web.archive.org/web/20261211015914/https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/"
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
   alt: "XBOX lists the Path of Exile 2 1.0 release for December 11 and Attack on Titan 3 for December 10"
