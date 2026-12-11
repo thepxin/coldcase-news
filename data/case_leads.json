@@ -169,15 +169,22 @@
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
   "date": "2026-12-11",
-  "past_due": false,
+  "past_due": true,
   "cc": "CC-0153",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
-    "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
-    "date": "2026-12-10"
+    "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+    "url": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
+    "date": "2026-12-11"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Path of Exile 2 (Game Preview)",
+    "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
+    "date": "2026-12-11"
    }
   ]
  },
