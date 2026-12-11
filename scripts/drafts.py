@@ -31,6 +31,16 @@ LOG_PATH = os.path.join("data", "drafts_log.json")
 RULES = 7
 FETCH_TRIES = 2          # each source page is tried twice in a run, RETRY_PAUSE seconds apart
 RETRY_PAUSE = 10
+# Archive fallback (11 Dec 2026): some official sites (nhtsa.gov, news.samsung.com/global) refuse GitHub's servers,
+# and some pages are built by script (binance.com). When a page cannot be read directly, the Internet Archive's copy
+# of the SAME page is read instead. The article still cites the original page; the copy only lets the robot read it.
+ARCHIVE_API = "https://archive.org/wayback/available"
+ARCHIVE_SAVE = "https://web.archive.org/save/"
+ARCHIVE_UA = "ColdCaseTech/1.0 (+https://coldcasetech.com/about/; reading official pages cited by the editor)"
+ARCHIVE_FRESH_DAYS = 14   # an older copy may predate the news, so a new copy is asked for first
+ARCHIVE_STAMP = re.compile(r"/web/(\d{14})")
+ARCHIVE_MAX_PER_RUN = 3   # each try can take up to ~2 minutes, and the run has a time limit
+_archive_tries = 0
 MAX_WAITS = 2            # a page that will not open makes the article wait this many runs before it is re-sourced
 BYLINE = "Rishit K."
 DRAFT_EXT = (".md", ".txt")
@@ -314,13 +324,69 @@ def own_site(url: str, headline: str, host_of) -> str:
     return m.group(0) if m else ""
 
 
+def archive_copy(url: str, get=None, now=None) -> tuple[str, str]:
+    """The Internet Archive's copy of url: (html, copy address), or ("", "") when there is no readable copy.
+    A recent copy is used as it is; when the newest is older than ARCHIVE_FRESH_DAYS (or there is none), the Archive
+    is asked to save the page now, and the older copy is the fallback. Never raises."""
+    if get is None:
+        import requests
+        get = requests.get
+    now = now or _now()
+    head = {"User-Agent": ARCHIVE_UA}
+    stamp = ""
+    try:
+        r = get(ARCHIVE_API, params={"url": url, "timestamp": now.strftime("%Y%m%d%H%M%S")}, headers=head, timeout=20)
+        snap = ((r.json() or {}).get("archived_snapshots") or {}).get("closest") or {}
+        if snap.get("available") and str(snap.get("status", "200")) == "200":
+            stamp = str(snap.get("timestamp", ""))[:14]
+    except Exception:
+        stamp = ""
+    fresh = False
+    if stamp:
+        try:
+            age = now - datetime.strptime(stamp, "%Y%m%d%H%M%S").replace(tzinfo=timezone.utc)
+            fresh = age.days < ARCHIVE_FRESH_DAYS
+        except ValueError:
+            stamp = ""
+    if not fresh:
+        try:
+            r = get(ARCHIVE_SAVE + url, headers=head, timeout=60, allow_redirects=True)
+            m = ARCHIVE_STAMP.search(r.headers.get("Content-Location", "") or r.url or "")
+            if r.status_code == 200 and m:
+                stamp = m.group(1)
+        except Exception:
+            pass
+    if not stamp:
+        return "", ""
+    try:
+        r = get(f"https://web.archive.org/web/{stamp}id_/{url}", headers=head, timeout=45, allow_redirects=True)
+        html = r.text if r.status_code == 200 else ""
+    except Exception:
+        html = ""
+    if len(html or "") < 2000 or re.search(r"access denied|request blocked|just a moment\.\.\.|are you a robot|captcha",
+                                           (html or "")[:20000], re.I):
+        return "", ""
+    return html, f"https://web.archive.org/web/{stamp}/{url}"
+
+
+def archive_note(tried: bool, outlet: dict) -> str:
+    """The end of a "Not used" note: what happened with the Internet Archive's copy."""
+    if tried:
+        return ", and the Internet Archive had no readable copy)."
+    if outlet.get("tier") == "A":
+        return (f"; the Internet Archive was not tried: this run's {ARCHIVE_MAX_PER_RUN} tries were used. Save the "
+                "draft again to retry).")
+    return ")."
+
+
 def gather(links: list[str], cfg, fetch_html, extract, outlet_for, host_of, parse_date, iso, strip_tracking, extra=None,
-           headline: str = "", editor=None):
+           headline: str = "", editor=None, archive=None):
     """Open each link. Returns (sources, notes). Outlets on the approved list (data/sources.json) keep their tier;
     the extra draft-only outlets (data/draft_sources.json) count as Tier B newsrooms, as market data that may be
     cited for share prices only, or (kind "company") as a company's own website. A company's own website also counts
     when the headline names that company (decart.ai for a story about Decart): an official, Tier A source.
     The helpers are passed in from source_discovery so tests can replace the network."""
+    global _archive_tries
     sources, notes = [], []
     extra = load_extra() if extra is None else extra
     editor = load_editor_list() if editor is None else editor
@@ -359,11 +425,29 @@ def gather(links: list[str], cfg, fetch_html, extract, outlet_for, host_of, pars
                 break
             if attempt + 1 < FETCH_TRIES:
                 time.sleep(RETRY_PAUSE)
+        copy, tried = "", False
+        if (not html or len(text) < 300) and o["tier"] == "A" and _archive_tries < ARCHIVE_MAX_PER_RUN:
+            # An official page that is blocked or built by script: read the Internet Archive's copy instead.
+            # Official pages only, never a newsroom (a newsroom's paywall stays a paywall).
+            why = "the page did not open" if not html else "too little readable text on the page"
+            print(f"[drafts] {url}: {why}; trying the Internet Archive's copy.")
+            tried = True
+            _archive_tries += 1
+            a_html, a_where = (archive or archive_copy)(url)
+            a_data = extract(a_html, url) if a_html else None
+            a_text = (a_data or {}).get("text") or ""
+            if a_html and len(a_text) >= 300:
+                html, data, text, copy = a_html, a_data, a_text, a_where
+                notes.append(f"Read from the Internet Archive's copy: {url} ({why} for the site's robot; copy: "
+                             f"{a_where}). The article still cites the original page.")
+                print(f"[drafts] read from the Internet Archive's copy: {a_where}")
         if not html:
-            notes.append(f"Not used: {url} (the page did not open: blocked, moved or timed out).")
+            notes.append(f"Not used: {url} (the page did not open: blocked, moved or timed out"
+                         + archive_note(tried, o))
             continue
         if len(text) < 300:
-            notes.append(f"Not used: {url} (too little readable text on the page, often a paywall).")
+            notes.append(f"Not used: {url} (too little readable text on the page, often a paywall"
+                         + archive_note(tried, o))
             continue
         if any(s["url"] == url for s in sources):
             continue
@@ -375,6 +459,7 @@ def gather(links: list[str], cfg, fetch_html, extract, outlet_for, host_of, pars
             "url": url,
             "date": iso(parse_date((data or {}).get("date"))),
             "excerpt": text[:EXCERPT_CHARS],
+            **({"archive": copy} if copy else {}),
         })
     if len(links) > MAX_LINKS:
         notes.append(f"Only the first {MAX_LINKS} links were read.")
