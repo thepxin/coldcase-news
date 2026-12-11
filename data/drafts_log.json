@@ -1,4 +1,7 @@
 {
+ "cases/The Simpsons.md": {
+  "first_seen": "2026-12-11T17:48:09Z"
+ },
  "cases/apple_arcade.md": {
   "checked": "2026-12-11T05:43:08Z",
   "first_seen": "2026-12-11T02:42:05Z",
@@ -508,6 +511,14 @@
   "published": "2026-12-11T14:47:52Z",
   "status": "published"
  },
+ "published/2026-12-11-Forza Horizon 6.md": {
+  "article": "content/posts/2026-12-11-forza-horizon-6-racers-paradise-okinawa.md",
+  "first_seen": "2026-12-11T17:48:09Z",
+  "hash": "01821cc0576f5aab",
+  "kind": "open",
+  "published": "2026-12-11T17:51:54Z",
+  "status": "published"
+ },
  "published/2026-12-11-github.md": {
   "article": "content/posts/2026-12-11-dependabot-self-hosted-runners-docker-requirement.md",
   "first_seen": "2026-12-11T02:42:05Z",
@@ -524,15 +535,11 @@
   "published": "2026-12-11T02:48:35Z",
   "status": "published"
  },
- "ready/binance.md": {
-  "checked": "2026-12-10T08:42:13Z",
-  "first_seen": "2026-12-07T02:42:03Z",
-  "hash": "a88e4c59659d3794",
-  "reasons": [
-   "No approved source or newsroom could be read (price tables alone do not count)."
-  ],
-  "rules": 7,
-  "status": "held"
+ "ready/Securities and Exchange.md": {
+  "first_seen": "2026-12-11T17:48:09Z"
+ },
+ "ready/Voyager 1.md": {
+  "first_seen": "2026-12-11T17:48:09Z"
  },
  "ready/mars.md": {
   "first_seen": "2026-12-10T02:41:52Z"
