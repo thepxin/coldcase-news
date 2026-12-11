@@ -500,6 +500,14 @@
   "published": "2026-12-11T05:47:34Z",
   "status": "published"
  },
+ "published/2026-12-11-Cloudflare.md": {
+  "article": "content/posts/2026-12-11-cloudflare-r2-standard-storage-price-rise.md",
+  "first_seen": "2026-12-10T14:45:17Z",
+  "hash": "ef6a540d934bfb46",
+  "kind": "open",
+  "published": "2026-12-11T14:47:52Z",
+  "status": "published"
+ },
  "published/2026-12-11-github.md": {
   "article": "content/posts/2026-12-11-dependabot-self-hosted-runners-docker-requirement.md",
   "first_seen": "2026-12-11T02:42:05Z",
@@ -515,9 +523,6 @@
   "kind": "closed",
   "published": "2026-12-11T02:48:35Z",
   "status": "published"
- },
- "ready/Cloudflare.md": {
-  "first_seen": "2026-12-10T14:45:17Z"
  },
  "ready/binance.md": {
   "checked": "2026-12-10T08:42:13Z",

@@ -1,30 +1,26 @@
 ================================================================
-GitHub Dependabot self-hosted runners need Docker 23.0.0 or higher from February 1, 2027
+Cloudflare R2 Standard storage rises to $0.0185 per gigabyte-month in 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (259/280):
-Dependabot on self-hosted runners will require Docker Engine 23.0.0 or higher from February 1, 2027. Older Docker versions will fail.
+X (167/280):
+Cloudflare will raise R2 Standard storage to $0.0185 per gigabyte-month in 2027. Egress stays free, the company confirmed.
 
-Open case: due February 1, 2027. We check every day.
-
-Every line sourced: https://coldcasetech.com/posts/2026-12-11-dependabot-self-hosted-runners-docker-requirement/
-
-#GitHub #GitHubDependabot
+Every line sourced: https://coldcasetech.com/posts/2026-12-11-cloudflare-r2-standard-storage-price-rise/
 
 INSTAGRAM (post this caption with the image from the share kit):
-Dependabot on self-hosted runners will require Docker Engine 23.0.0 or higher from February 1, 2027. Older Docker versions will fail.
+Cloudflare will raise R2 Standard storage to $0.0185 per gigabyte-month in 2027. Egress stays free, the company confirmed.
 
-Open case: due February 1, 2027. We check every day.
+Open case: due on or after January 1, 2027, for new pay-as-you-go subscriptions and re-subscriptions, and from March 15, 2027, for existing pay-as-you-go subscriptions. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #github #githubdependabot #software #technews #tech
+#coldcasetech #cloudflarer2standard #cloud #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. GitHub announced on December 8, 2026 that Dependabot self-hosted runners using Docker will require Docker Engine 23.0.0 or higher.
-2. The requirement takes effect on February 1, 2027, and Dependabot self-hosted jobs on older Docker versions will then fail.
-3. Which Docker Engine version does your runner use today?
+1. Receipt: Cloudflare's changelog dated December 8, 2026 sets R2 Standard storage at $0.0185 per gigabyte-month from 2027, up from $0.015.
+2. Clock: new pay-as-you-go subscriptions pay the higher rate from January 1, 2027, and existing subscriptions from March 15, 2027.
+3. Egress stays free, and Infrequent Access storage is unchanged at $0.01 per gigabyte-month. Will the new rate apply on those dates?
