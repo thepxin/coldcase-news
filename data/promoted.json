@@ -1229,8 +1229,12 @@
   "youtube_reel": "https://youtu.be/4sNbUTPoxWE"
  },
  "2026-12-11-bepicolombo-orbiters-separate-at-mercury": {
-  "at": "2026-12-11T05:51:27Z",
+  "at": "2026-12-11T06:10:10Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ep65x37k2o",
+  "facebook": "1683723909781366",
+  "facebook_reel": "1683723909781366",
+  "instagram": "17987544290906008",
+  "instagram_reel": "17987544290906008",
   "telegram": "168",
   "youtube_reel": "https://youtu.be/wKNYQKTdRmU"
  },
@@ -1245,8 +1249,8 @@
   "youtube_reel": "https://youtu.be/JM2MDzuZezA"
  },
  "_last_post": {
-  "facebook": "2026-12-11T02:52:39Z",
-  "instagram": "2026-12-11T02:52:33Z"
+  "facebook": "2026-12-11T06:10:10Z",
+  "instagram": "2026-12-11T06:09:59Z"
  },
  "_reel_count": {
   "2026-12-11": 2
