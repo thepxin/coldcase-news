@@ -1,0 +1,13 @@
+# Security headers for every page (Cloudflare Pages reads this file). Added 11 Dec 2026 after a PageSpeed check.
+# - HSTS: browsers always use https for coldcasetech.com (180 days; subdomains not included).
+# - Frame protection: other websites cannot show our pages inside a frame (stops "clickjacking"). Google's own
+#   pages may (so AdSense's "preview my site" tool keeps working). This CSP line only controls framing; it does not
+#   limit scripts, so the ads keep working.
+# - COOP: our pages stay separate from windows other sites open; pop-ups (ads, affiliate links) still work.
+# - nosniff and referrer policy: browser safety defaults, written out.
+/*
+  Strict-Transport-Security: max-age=15552000
+  Content-Security-Policy: frame-ancestors 'self' https://*.google.com
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

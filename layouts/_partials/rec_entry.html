@@ -14,7 +14,7 @@
     <h3><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
     {{- end }}
   </div>
-  {{- if $isCase }}{{ partial "seal.html" (dict "page" $p "small" (not $lead) "href" $p.RelPermalink "go" "open the case") }}{{ end }}
+  {{- if $isCase }}{{ partial "seal.html" (dict "page" $p "small" (not $lead) "href" $p.RelPermalink "go" $p.Title) }}{{ end }}
   {{- $dek := $p.Description | default ($p.Summary | plainify | htmlUnescape | truncate 220) }}
   {{- with $dek }}<p class="rec-dek">{{ . }}</p>{{ end }}
   {{- if and $lead $p.Params.then $p.Params.now }}
