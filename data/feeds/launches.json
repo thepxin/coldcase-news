@@ -19,21 +19,21 @@
    "status": "Go"
   },
   {
-   "mission": "BlackSky Gen-3 6",
-   "net": "2026-12-11T13:15:00Z",
-   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "precision": "Hour",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "Go"
-  },
-  {
    "mission": "NROL-53",
    "net": "2026-12-11T14:00:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
+   "status": "Go"
+  },
+  {
+   "mission": "BlackSky Gen-3 6",
+   "net": "2026-12-12T12:45:00Z",
+   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "precision": "Hour",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
    "status": "Go"
   },
   {
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-10T15:17:53Z"
+ "updated": "2026-12-11T00:17:54Z"
 }

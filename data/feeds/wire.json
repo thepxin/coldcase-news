@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-10T23:00:00Z",
-   "outlet": "Samsung",
-   "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
-   "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran"
+   "date": "2026-12-11T00:00:13Z",
+   "outlet": "Wired",
+   "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
+   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
   },
   {
-   "date": "2026-12-10T21:14:59Z",
-   "outlet": "TechCrunch",
-   "title": "Google engineer resigns over ‘reckless pace of AI development’",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-  },
-  {
-   "date": "2026-12-10T21:09:57Z",
-   "outlet": "TechCrunch",
-   "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-   "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
-  },
-  {
-   "date": "2026-12-10T21:02:41Z",
-   "outlet": "Electrek",
-   "title": "This new no-defrost heat pump can heat down to −31F (−35C)",
-   "url": "https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%e2%88%9231f-%e2%88%9235c/"
-  },
-  {
-   "date": "2026-12-10T21:01:41Z",
+   "date": "2026-12-10T23:59:31Z",
    "outlet": "9to5Mac",
-   "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
-   "url": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/"
+   "title": "You’ll soon be vibe coding too, whether you know it or not",
+   "url": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/"
   },
   {
-   "date": "2026-12-10T21:01:33Z",
+   "date": "2026-12-10T23:56:51Z",
+   "outlet": "The Register",
+   "title": "Acorn Computers co-founder Chris Curry ushered in the Arm processor",
+   "url": "https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952"
+  },
+  {
+   "date": "2026-12-10T23:50:57Z",
    "outlet": "9to5Mac",
-   "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
-   "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/"
+   "title": "HomeView 27.3 adds fresh evidence of a major security feature",
+   "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/"
   },
   {
-   "date": "2026-12-10T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Android's Quick Share can automatically back up photos to Windows PCs",
-   "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/"
+   "date": "2026-12-10T23:30:40Z",
+   "outlet": "9to5Google",
+   "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
+   "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/"
   },
   {
-   "date": "2026-12-10T21:00:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "Bringing RuneScape’s Iconic Prayer Skill to Dragonwilds",
-   "url": "https://news.xbox.com/en-us/2026/12/10/bringing-runescapes-iconic-prayer-skill-to-dragonwilds/"
+   "date": "2026-12-10T23:26:11Z",
+   "outlet": "The Register",
+   "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937"
+  },
+  {
+   "date": "2026-12-10T23:21:20Z",
+   "outlet": "Wired",
+   "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+   "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+  },
+  {
+   "date": "2026-12-10T23:08:36Z",
+   "outlet": "TechCrunch",
+   "title": "It shouldn’t be this easy to launch an online smear campaign",
+   "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-10T21:17:54Z"
+ "updated": "2026-12-11T00:17:53Z"
 }
