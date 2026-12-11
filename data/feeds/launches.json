@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Kosmos (Unknown Payload)",
-   "net": "2026-12-11T06:00:00Z",
-   "pad": "Plesetsk Cosmodrome, Russia",
-   "precision": "Day",
-   "provider": "Russian Space Forces",
-   "rocket": "Angara 1.2",
-   "status": "Go"
-  },
-  {
    "mission": "NROL-53",
    "net": "2026-12-11T14:00:00Z",
    "pad": "Vandenberg SFB, CA, USA",
@@ -53,10 +44,19 @@
    "provider": "Rocket Lab",
    "rocket": "Electron",
    "status": "Go"
+  },
+  {
+   "mission": "Unknown Payload",
+   "net": "2026-12-15T03:15:00Z",
+   "pad": "Haiyang Oriental Spaceport",
+   "precision": "Hour",
+   "provider": "CAS Space",
+   "rocket": "Kinetica 1",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-11T06:18:00Z"
+ "updated": "2026-12-11T09:10:58Z"
 }

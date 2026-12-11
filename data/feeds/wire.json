@@ -1,10 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-11T09:07:13Z",
+   "outlet": "The Verge",
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+  },
+  {
+   "date": "2026-12-11T08:30:00Z",
+   "outlet": "The Register",
+   "title": "At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained",
+   "url": "https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786"
+  },
+  {
    "date": "2026-12-11T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung Expands Smart Home Savings to 42 US States",
    "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states"
+  },
+  {
+   "date": "2026-12-11T07:41:20Z",
+   "outlet": "TechCrunch",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
   },
   {
    "date": "2026-12-11T06:13:00Z",
@@ -15,8 +33,8 @@
   {
    "date": "2026-12-11T05:57:00Z",
    "outlet": "The Register",
-   "title": "P802.3dj standard spins Ethernet to 1.6 terabits per second",
-   "url": "https://www.theregister.com/networks/2026/12/11/p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002"
+   "title": "Newly approved P802.3dj standard spins Ethernet to 1.6 terabits per second",
+   "url": "https://www.theregister.com/networks/2026/12/11/newly-approved-p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002"
   },
   {
    "date": "2026-12-11T05:08:13Z",
@@ -29,26 +47,8 @@
    "outlet": "NASA",
    "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
-  },
-  {
-   "date": "2026-12-11T05:00:00Z",
-   "outlet": "NASA",
-   "title": "Twin Cyclones, Opposite Spin",
-   "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
-  },
-  {
-   "date": "2026-12-11T04:44:32Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "[Asia] PlayStation Store: November 2026’s top downloads",
-   "url": "https://blog.playstation.com/2026/12/10/20261211-top/"
-  },
-  {
-   "date": "2026-12-11T04:42:52Z",
-   "outlet": "Wired",
-   "title": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
-   "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-11T06:17:58Z"
+ "updated": "2026-12-11T09:10:57Z"
 }
