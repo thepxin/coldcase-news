@@ -934,6 +934,11 @@
   "devto": "https://dev.to/coldcasetech/bepicolombos-two-orbiters-separate-at-mercury-on-the-night-of-december-9-as-scheduled-500i",
   "done": true
  },
+ "content/posts/2026-12-11-cloudflare-r2-standard-storage-price-rise.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/cloudflare-r2-standard-storage-rises-to-00185-per-gigabyte-month-in-2027-ea1",
+  "done": true
+ },
  "content/posts/2026-12-11-dependabot-self-hosted-runners-docker-requirement.md": {
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/github-dependabot-self-hosted-runners-need-docker-2300-or-higher-from-february-1-2027-3jlh",
