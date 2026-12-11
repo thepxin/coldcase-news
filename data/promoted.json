@@ -1238,6 +1238,12 @@
   "telegram": "168",
   "youtube_reel": "https://youtu.be/wKNYQKTdRmU"
  },
+ "2026-12-11-dependabot-self-hosted-runners-docker-requirement": {
+  "at": "2026-12-11T08:48:16Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ez2dvhdf2q",
+  "telegram": "169",
+  "youtube_reel": "https://youtu.be/lqDtUZ_Krx4"
+ },
  "2026-12-11-google-intelligent-eyewear-sale-date-kept": {
   "at": "2026-12-11T02:52:41Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ef4zkmrw24",
@@ -1253,7 +1259,7 @@
   "instagram": "2026-12-11T06:09:59Z"
  },
  "_reel_count": {
-  "2026-12-11": 2
+  "2026-12-11": 3
  },
  "_reels": {
   "2026-12-02": {
