@@ -9,9 +9,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/github.md": {
-  "first_seen": "2026-12-11T02:42:05Z"
- },
  "cases/playstation_plus.md": {
   "first_seen": "2026-12-11T02:42:05Z"
  },
@@ -494,6 +491,14 @@
   "hash": "e28d52cdc714b779",
   "kind": "closed",
   "published": "2026-12-11T05:47:34Z",
+  "status": "published"
+ },
+ "published/2026-12-11-github.md": {
+  "article": "content/posts/2026-12-11-dependabot-self-hosted-runners-docker-requirement.md",
+  "first_seen": "2026-12-11T02:42:05Z",
+  "hash": "3ba82fcab8814bbc",
+  "kind": "open",
+  "published": "2026-12-11T08:44:35Z",
   "status": "published"
  },
  "published/2026-12-11-google_eyewear.md": {

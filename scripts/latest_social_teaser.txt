@@ -1,32 +1,30 @@
 ================================================================
-BepiColombo's two orbiters separate at Mercury on the night of December 9, as scheduled
+GitHub Dependabot self-hosted runners need Docker 23.0.0 or higher from February 1, 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (210/280):
-BepiColombo's two orbiters have separated at Mercury, as the European Space Agency scheduled for the night of December 9.
+X (259/280):
+Dependabot on self-hosted runners will require Docker Engine 23.0.0 or higher from February 1, 2027. Older Docker versions will fail.
 
-Verdict: Delivered.
+Open case: due February 1, 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-11-bepicolombo-orbiters-separate-at-mercury/
+Every line sourced: https://coldcasetech.com/posts/2026-12-11-dependabot-self-hosted-runners-docker-requirement/
 
-#BepiColombo #Mercury
+#GitHub #GitHubDependabot
 
 INSTAGRAM (post this caption with the image from the share kit):
-BepiColombo's two orbiters have separated at Mercury, as the European Space Agency scheduled for the night of December 9.
+Dependabot on self-hosted runners will require Docker Engine 23.0.0 or higher from February 1, 2027. Older Docker versions will fail.
 
-The European Space Agency reports that BepiColombo's Mercury Planetary Orbiter and Mio have separated in orbit around Mercury, as scheduled.
-
-Verdict: Delivered.
+Open case: due February 1, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #bepicolombo #mercury #space #technews #tech
+#coldcasetech #github #githubdependabot #software #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The European Space Agency reports that BepiColombo's two orbiters have separated in orbit around Mercury, as scheduled for the night of December 9.
-2. Mission control gave the go for separation at 21:17 Central European Time, and Mio's first signal showed it was outside the sunshield.
-3. Initial telemetry showed the Mercury Planetary Orbiter recognised the separation. Will the press briefing on December 10 confirm full success?
+1. GitHub announced on December 8, 2026 that Dependabot self-hosted runners using Docker will require Docker Engine 23.0.0 or higher.
+2. The requirement takes effect on February 1, 2027, and Dependabot self-hosted jobs on older Docker versions will then fail.
+3. Which Docker Engine version does your runner use today?
