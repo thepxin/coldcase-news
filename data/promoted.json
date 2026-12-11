@@ -1239,8 +1239,12 @@
   "youtube_reel": "https://youtu.be/wKNYQKTdRmU"
  },
  "2026-12-11-dependabot-self-hosted-runners-docker-requirement": {
-  "at": "2026-12-11T08:48:16Z",
+  "at": "2026-12-11T11:57:45Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ez2dvhdf2q",
+  "facebook": "1170993315379679",
+  "facebook_reel": "1170993315379679",
+  "instagram": "18234789604336745",
+  "instagram_reel": "18234789604336745",
   "telegram": "169",
   "youtube_reel": "https://youtu.be/lqDtUZ_Krx4"
  },
@@ -1255,8 +1259,8 @@
   "youtube_reel": "https://youtu.be/JM2MDzuZezA"
  },
  "_last_post": {
-  "facebook": "2026-12-11T06:10:10Z",
-  "instagram": "2026-12-11T06:09:59Z"
+  "facebook": "2026-12-11T11:57:45Z",
+  "instagram": "2026-12-11T11:57:33Z"
  },
  "_reel_count": {
   "2026-12-11": 3
