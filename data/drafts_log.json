@@ -1,6 +1,13 @@
 {
  "cases/apple_arcade.md": {
-  "first_seen": "2026-12-11T02:42:05Z"
+  "checked": "2026-12-11T05:43:08Z",
+  "first_seen": "2026-12-11T02:42:05Z",
+  "hash": "f54598dc056b3468",
+  "reasons": [
+   "Delivered needs official evidence that it arrived (the product on sale, the release notes, the company's own statement) dated after the promise. A news report can add to it, not carry it."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "cases/github.md": {
   "first_seen": "2026-12-11T02:42:05Z"
@@ -481,6 +488,14 @@
   "published": "2026-12-10T11:45:57Z",
   "status": "published"
  },
+ "published/2026-12-11-BepiColombo.md": {
+  "article": "content/posts/2026-12-11-bepicolombo-orbiters-separate-at-mercury.md",
+  "first_seen": "2026-12-10T14:45:17Z",
+  "hash": "e28d52cdc714b779",
+  "kind": "closed",
+  "published": "2026-12-11T05:47:34Z",
+  "status": "published"
+ },
  "published/2026-12-11-google_eyewear.md": {
   "article": "content/posts/2026-12-11-google-intelligent-eyewear-sale-date-kept.md",
   "first_seen": "2026-12-11T02:42:05Z",
@@ -488,9 +503,6 @@
   "kind": "closed",
   "published": "2026-12-11T02:48:35Z",
   "status": "published"
- },
- "ready/BepiColombo.md": {
-  "first_seen": "2026-12-10T14:45:17Z"
  },
  "ready/Cloudflare.md": {
   "first_seen": "2026-12-10T14:45:17Z"
