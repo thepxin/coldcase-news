@@ -1,43 +1,12 @@
 {
- "cases/apple_arcade.md": {
-  "checked": "2026-12-11T05:43:08Z",
-  "first_seen": "2026-12-11T02:42:05Z",
-  "hash": "f54598dc056b3468",
-  "reasons": [
-   "Delivered needs official evidence that it arrived (the product on sale, the release notes, the company's own statement) dated after the promise. A news report can add to it, not carry it."
-  ],
-  "rules": 7,
-  "status": "held"
+ "cases/Cloudflare.md": {
+  "first_seen": "2026-12-12T17:21:39Z"
  },
- "cases/granturismo.md": {
-  "checked": "2026-12-12T11:48:54Z",
-  "first_seen": "2026-12-12T02:42:05Z",
-  "hash": "616fee729b24204b",
-  "reasons": [
-   "Too much would change (8 lines reworded): the then/now lines are not supported. then: On September 3, 2026, Kazunori Yamauchi, president of Polyphony Digital, wrote that the Spec IV update for Gran Turismo 7 would arrive in two parts, the second in December, with Autumn Ring and Family Mode ([PlayStation Blog](https://blog.playstation.com/2026/09/03/gran-turismo-7-spec-iv-update-launching-in-two-parts-later-this-year/)). | now: On December 9, 2026, the PlayStation Blog announced that Spec IV Part 2 arrives that day with Autumn Ring and Family Mode, free from December 10 at 6:00 in the morning, Greenwich Mean Time ([PlayStation Blog](https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/)). | Kazunori Yamauchi is named as the author of the September 3 post, and described as president of Polyphony Digital and creator of Gran Turismo; the source excerpt names no author and gives no title (original_claim and first paragraph). | In his September post, Kazunori Yamauchi described Autumn Ring: the source does not name him as the author. | Timeline: Kazunori Yamauchi announced that Spec IV would arrive in two parts: the source does not name him. | Details: Kazunori Yamauchi linked Spec IV to the 30th anniversary: the source does not name him.."
-  ],
-  "rules": 7,
-  "status": "held"
+ "cases/Microsoft .NET.md": {
+  "first_seen": "2026-12-12T17:21:39Z"
  },
- "cases/jegex.md": {
-  "checked": "2026-12-12T11:49:57Z",
-  "first_seen": "2026-12-12T02:42:05Z",
-  "hash": "2e048b3ce0b2bb8a",
-  "reasons": [
-   "A verdict on a promise we never covered needs its outcome source from the last 7 days (the newest source is from 2026-12-04)."
-  ],
-  "rules": 7,
-  "status": "held"
- },
- "cases/playstation_plus.md": {
-  "checked": "2026-12-11T11:52:12Z",
-  "first_seen": "2026-12-11T02:42:05Z",
-  "hash": "8e4a4a83250c69e4",
-  "reasons": [
-   "Still wrong after the site's fixes: the then/now lines are not supported. then: On December 9, 2026, Sony Interactive Entertainment announced the PlayStation Plus Game Catalog for December on the PlayStation Blog, featuring Astro Bot, Mass Effect Legendary Edition and Dynasty Warriors: Origins ([PlayStation Blog](https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/)). | now: The full lineup is scheduled to be available to play on December 15, unless otherwise noted, with Marvel Cosmic Invasion and Tales of the Shire: A The Lord of The Rings Game among the titles due on December 22 ([PlayStation Blog](https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/)). | Sony Interactive Entertainment is named as the announcer and scheduler; the source names only PlayStation (Sony) and the PlayStation Blog, not Sony Interactive Entertainment.."
-  ],
-  "rules": 7,
-  "status": "held"
+ "cases/Vera C.md": {
+  "first_seen": "2026-12-12T17:21:39Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -550,6 +519,14 @@
   "hash": "a7f3a447224786e3",
   "kind": "closed",
   "published": "2026-12-11T02:48:35Z",
+  "status": "published"
+ },
+ "published/2026-12-12-Cloudflare plans.md": {
+  "article": "content/posts/2026-12-12-cloudflare-managed-certificates-p-384-reissue.md",
+  "first_seen": "2026-12-12T17:21:39Z",
+  "hash": "0ceb0ebc92dd7a85",
+  "kind": "open",
+  "published": "2026-12-12T17:25:25Z",
   "status": "published"
  },
  "published/2026-12-12-The Simpsons.md": {

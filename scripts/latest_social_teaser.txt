@@ -1,28 +1,32 @@
 ================================================================
-Marvel's Wolverine December update adds a Permadeath Mode, The Death of Wolverine
+Cloudflare plans to move its managed certificates to P-384 by January 15, 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (195/280):
-Marvel's Wolverine received its December update on PlayStation 5. The Death of Wolverine mode resets story progress after a death.
+X (247/280):
+Cloudflare plans to move its managed certificates to P-384 by January 15, 2027. Managed customers are required to do nothing.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-12-wolverine-december-update-permadeath-mode/
+Open case: due by January 15, 2027. We check every day.
 
-#Marvel #Wolverine
+Every line sourced: https://coldcasetech.com/posts/2026-12-12-cloudflare-managed-certificates-p-384-reissue/
+
+#Cloudflare #Cloud
 
 INSTAGRAM (post this caption with the image from the share kit):
-Marvel's Wolverine received its December update on PlayStation 5. The Death of Wolverine mode resets story progress after a death.
+Cloudflare plans to move its managed certificates to P-384 by January 15, 2027. Managed customers are required to do nothing.
 
-The December update for Marvel's Wolverine on PlayStation 5 adds a Permadeath Mode, four Nightmare Trials and the Bone Claw Animated suit.
+Cloudflare states it will reissue the certificates it manages on the visitor-to-Cloudflare connection on P-384 by January 15, 2027.
+
+Open case: due by January 15, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #marvel #wolverine #gaming #technews #tech
+#coldcasetech #cloudflare #cloud #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The December update for Marvel's Wolverine is out on PlayStation 5 and adds The Death of Wolverine Permadeath Mode, according to the PlayStation Blog.
-2. The update arrived on December 4, 2026, and includes four new Nightmare Trials alongside the Bone Claw Animated suit.
-3. The new mode resets story progress when the player fails, and the update also adds new toggles. Which of the new toggles will players use most?
+1. Cloudflare announced on 2026-12-11 that it is reissuing the certificates it manages on the visitor-to-Cloudflare connection.
+2. The company plans to finish by January 15, 2027, with every managed certificate on P-384 by then.
+3. Customers who upload their own certificates may need to replace them by February 23, 2027. Will the January target hold?
