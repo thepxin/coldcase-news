@@ -9,9 +9,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/bioshock.md": {
-  "first_seen": "2026-12-12T02:42:05Z"
- },
  "cases/granturismo.md": {
   "first_seen": "2026-12-12T02:42:05Z"
  },
@@ -550,6 +547,14 @@
   "hash": "36a7b50f8751515e",
   "kind": "open",
   "published": "2026-12-12T02:48:13Z",
+  "status": "published"
+ },
+ "published/2026-12-12-bioshock.md": {
+  "article": "content/posts/2026-12-12-bioshock-rebuilt-xbox-series-xs.md",
+  "first_seen": "2026-12-12T02:42:05Z",
+  "hash": "f9cc5d11fed32b5a",
+  "kind": "open",
+  "published": "2026-12-12T05:45:10Z",
   "status": "published"
  },
  "ready/Securities and Exchange.md": {
