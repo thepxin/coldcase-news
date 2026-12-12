@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-12T08:33:00Z",
+   "outlet": "The Register",
+   "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+   "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030"
+  },
+  {
    "date": "2026-12-12T06:00:00Z",
    "outlet": "Wired",
    "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
@@ -41,14 +47,8 @@
    "outlet": "Electrek",
    "title": "Fully electric cars just outsold ICE cars in China over 12 months",
    "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/"
-  },
-  {
-   "date": "2026-12-11T22:44:19Z",
-   "outlet": "Ars Technica",
-   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-12T06:17:52Z"
+ "updated": "2026-12-12T09:17:50Z"
 }
