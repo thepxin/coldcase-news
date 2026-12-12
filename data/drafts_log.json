@@ -1,7 +1,4 @@
 {
- "cases/The Simpsons.md": {
-  "first_seen": "2026-12-11T17:48:09Z"
- },
  "cases/apple_arcade.md": {
   "checked": "2026-12-11T05:43:08Z",
   "first_seen": "2026-12-11T02:42:05Z",
@@ -12,6 +9,15 @@
   "rules": 7,
   "status": "held"
  },
+ "cases/bioshock.md": {
+  "first_seen": "2026-12-12T02:42:05Z"
+ },
+ "cases/granturismo.md": {
+  "first_seen": "2026-12-12T02:42:05Z"
+ },
+ "cases/jegex.md": {
+  "first_seen": "2026-12-12T02:42:05Z"
+ },
  "cases/playstation_plus.md": {
   "checked": "2026-12-11T11:52:12Z",
   "first_seen": "2026-12-11T02:42:05Z",
@@ -21,6 +27,9 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "cases/sypro.md": {
+  "first_seen": "2026-12-12T02:42:05Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -535,11 +544,22 @@
   "published": "2026-12-11T02:48:35Z",
   "status": "published"
  },
+ "published/2026-12-12-The Simpsons.md": {
+  "article": "content/posts/2026-12-12-simpsons-hit-run-remaster-beenox-release.md",
+  "first_seen": "2026-12-11T17:48:09Z",
+  "hash": "36a7b50f8751515e",
+  "kind": "open",
+  "published": "2026-12-12T02:48:13Z",
+  "status": "published"
+ },
  "ready/Securities and Exchange.md": {
   "first_seen": "2026-12-11T17:48:09Z"
  },
  "ready/Voyager 1.md": {
   "first_seen": "2026-12-11T17:48:09Z"
+ },
+ "ready/hera.md": {
+  "first_seen": "2026-12-12T02:42:05Z"
  },
  "ready/mars.md": {
   "first_seen": "2026-12-10T02:41:52Z"
