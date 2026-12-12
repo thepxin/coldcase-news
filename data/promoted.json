@@ -1278,6 +1278,12 @@
   "telegram": "167",
   "youtube_reel": "https://youtu.be/JM2MDzuZezA"
  },
+ "2026-12-12-bioshock-rebuilt-xbox-series-xs": {
+  "at": "2026-12-12T05:49:14Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4h7j3v5kp24",
+  "telegram": "173",
+  "youtube_reel": "https://youtu.be/k3il28CoZm8"
+ },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
   "at": "2026-12-12T02:52:59Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4gvm5up3s2v",
@@ -1293,7 +1299,7 @@
   "instagram": "2026-12-12T02:52:50Z"
  },
  "_reel_count": {
-  "2026-12-12": 1
+  "2026-12-12": 2
  },
  "_reels": {
   "2026-12-02": {
