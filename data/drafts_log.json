@@ -568,6 +568,14 @@
   "published": "2026-12-12T05:45:10Z",
   "status": "published"
  },
+ "published/2026-12-12-marvel_wolverine.md": {
+  "article": "content/posts/2026-12-12-wolverine-december-update-permadeath-mode.md",
+  "first_seen": "2026-12-07T02:42:03Z",
+  "hash": "a50c4c60f2343ff4",
+  "kind": "report",
+  "published": "2026-12-12T14:44:12Z",
+  "status": "published"
+ },
  "published/2026-12-12-sypro.md": {
   "article": "content/posts/2026-12-12-spyro-a-realm-beyond-launch-date.md",
   "first_seen": "2026-12-12T02:42:05Z",
@@ -587,16 +595,6 @@
  },
  "ready/mars.md": {
   "first_seen": "2026-12-10T02:41:52Z"
- },
- "ready/marvel_wolverine.md": {
-  "checked": "2026-12-10T08:47:20Z",
-  "first_seen": "2026-12-07T02:42:03Z",
-  "hash": "690ce9fe40215165",
-  "reasons": [
-   "Too much would change (8 lines reworded): the then/now lines are not supported. then: On December 4, 2026, Insomniac Games stated that Marvel's Wolverine is available now on PlayStation 5 ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). | now: On December 4, 2026, Insomniac Games announced that the December update for Marvel's Wolverine was out that day, adding a new Permadeath Mode called The Death of Wolverine ([PlayStation Blog](https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/)). | Original claim attributes the statement to Insomniac Games; the source does not name Insomniac Games. | Current reality says Insomniac Games announced the update; the source does not name Insomniac Games. | Aaron Jason Espinoza, senior community manager at Insomniac Games, is not named or described in the source. | Quote and Challenge Level statements are attributed to a named person (He described) who is not identified in the source. | Timeline and Details attribute statements to Insomniac Games and the studio, which the source does not name.."
-  ],
-  "rules": 7,
-  "status": "held"
  },
  "ready/meta.md": {
   "first_seen": "2026-12-09T02:41:49Z"
