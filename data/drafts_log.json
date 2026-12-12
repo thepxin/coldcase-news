@@ -25,9 +25,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/sypro.md": {
-  "first_seen": "2026-12-12T02:42:05Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -555,6 +552,14 @@
   "hash": "f9cc5d11fed32b5a",
   "kind": "open",
   "published": "2026-12-12T05:45:10Z",
+  "status": "published"
+ },
+ "published/2026-12-12-sypro.md": {
+  "article": "content/posts/2026-12-12-spyro-a-realm-beyond-launch-date.md",
+  "first_seen": "2026-12-12T02:42:05Z",
+  "hash": "5021c05f0ab1a047",
+  "kind": "open",
+  "published": "2026-12-12T08:45:28Z",
   "status": "published"
  },
  "ready/Securities and Exchange.md": {
