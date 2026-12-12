@@ -84,7 +84,7 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
@@ -112,9 +112,9 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
-    "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
-    "date": "2026-12-08"
+    "title": "You can run Grand Theft Auto V on an M5 MacBook Pro, but have to really want to",
+    "url": "https://9to5mac.com/2026/12/09/you-can-run-grand-theft-auto-v-on-an-m5-macbook-pro-but-have-to-really-want-to/",
+    "date": "2026-12-09"
    },
    {
     "outlet": "Electrek",
@@ -126,7 +126,7 @@
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -135,20 +135,6 @@
     "tier": "A",
     "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
     "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-    "date": "2026-12-08"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
-    "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
-    "date": "2026-12-07"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Apple’s Sneaky Sasquatch is getting a new way to play",
-    "url": "https://9to5mac.com/2026/12/08/apples-sneaky-sasquatch-is-getting-a-new-way-to-play/",
     "date": "2026-12-08"
    },
    {
@@ -164,11 +150,18 @@
     "title": "New 'iPhone 20' leak raises a very big question about Apple's lineup",
     "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
     "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
+    "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+    "date": "2026-12-11"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -177,15 +170,22 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    }
   ]
  },
  "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0015",
   "sources": [
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple HomeView available today",
+    "url": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/",
+    "date": "2026-11-13"
+   },
    {
     "outlet": "Apple",
     "tier": "A",
@@ -203,13 +203,6 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "iOS 27.3 has four exciting new features for iPhone Duo",
-    "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
-    "date": "2026-12-07"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
     "title": "Apple releases HomeView 27.3 update with these new features",
     "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
     "date": "2026-12-10"
@@ -220,11 +213,18 @@
     "title": "HomeView 27.3 adds support for new languages and regional variants",
     "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-support-for-new-languages-and-regional-variants/",
     "date": "2026-12-11"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
+    "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+    "date": "2026-12-11"
    }
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -238,7 +238,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -261,7 +261,7 @@
     "tier": "A",
     "title": "ChatGPT Business",
     "url": "https://chatgpt.com/business/",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
    },
    {
     "outlet": "9to5Mac",
@@ -271,121 +271,114 @@
     "date": "2026-12-08"
    },
    {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-    "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-    "date": "2026-12-09"
-   },
-   {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
     "url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
     "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "OpenAI announces GPT-6.3 Astra: What’s new",
+    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "date": "2026-12-11"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
-    "url": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/",
-    "date": "2026-12-09"
+    "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
+    "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
+    "date": "2026-12-11"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
-    "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
-    "date": "2026-12-09"
+    "title": "Next Week on XBOX: New Games for December 14 to 18",
+    "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+    "date": "2026-12-11"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
-    "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
-    "date": "2026-12-10"
+    "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+    "date": "2026-12-11"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "BioShock Memento Mori and BioShock (2028) Revealed",
-    "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+    "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+    "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
     "date": "2026-12-11"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "The Most Requested Online Co-op Feature Comes to Lost Twins 2 in the New Update",
-    "url": "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2/",
-    "date": "2026-12-09"
+    "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
+    "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
+    "date": "2026-12-11"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "From Children’s Book to Horror Game: The Story of Don’t Fret",
-    "url": "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror/",
-    "date": "2026-12-09"
+    "title": "Next Week on XBOX: New Games for December 14 to 18",
+    "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+    "date": "2026-12-11"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Free Play Days – EA SPORTS Takeover: FC 27, Madden NFL 27, NHL 27, and More",
-    "url": "https://news.xbox.com/en-us/2026/12/10/free-play-days-ea-sports-takeover-december-2026/",
-    "date": "2026-12-10"
+    "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
+    "date": "2026-12-11"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "BioShock Memento Mori and BioShock (2028) Revealed",
-    "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+    "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+    "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
     "date": "2026-12-11"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-    "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+    "title": "NASA’s Voyager 1 Sending Data to Earth Again",
+    "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
     "date": "2026-12-10"
-   },
-   {
-    "outlet": "IEEE Spectrum",
-    "tier": "B",
-    "title": "How the Europa Clipper Will Survive Orbiting Jupiter’s Icy Moon",
-    "url": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
-    "date": "2026-11-26"
    },
    {
     "outlet": "Ars Technica",
     "tier": "B",
-    "title": "NASA’s Mars Odyssey orbiter runs out of fuel after 25 years",
-    "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-    "date": "2026-12-09"
+    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+    "date": "2026-12-11"
    }
   ]
  },
  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0087",
   "sources": [
@@ -397,11 +390,11 @@
     "date": "2026-12-01"
    },
    {
-    "outlet": "NVIDIA",
-    "tier": "A",
-    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-    "date": "2026-12-01"
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized — company has delayed its quarterly filing over ‘material weaknesses in its internal control over financial reporting’",
+    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
+    "date": "2026-12-09"
    },
    {
     "outlet": "Tom's Hardware",
@@ -409,11 +402,18 @@
     "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns — former sales director was fired because of subpar performance, company claims",
     "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
     "date": "2026-12-10"
+   },
+   {
+    "outlet": "The Register",
+    "tier": "B",
+    "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+    "date": "2026-12-11"
    }
   ]
  },
  "2026-11-18-nvidia-kinsus-substrate-capacity-2028": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "past_due": false,
   "cc": "CC-0077",
   "sources": [
@@ -423,6 +423,34 @@
     "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
     "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
     "date": "2026-12-01"
+   }
+  ]
+ },
+ "2026-12-07-samsung-first-look-new-products-showcase": {
+  "date": "2026-12-12",
+  "past_due": false,
+  "cc": "CC-0145",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
+    "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
+  "date": "2026-12-12",
+  "past_due": false,
+  "cc": "CC-0147",
+  "sources": [
+   {
+    "outlet": "Cloudflare",
+    "tier": "A",
+    "title": "Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography",
+    "url": "https://blog.cloudflare.com/pq-your-domain/",
+    "date": "2026-12-11"
    }
   ]
  }
