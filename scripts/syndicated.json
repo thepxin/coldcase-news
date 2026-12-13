@@ -994,6 +994,11 @@
   "devto": "https://dev.to/coldcasetech/microsoft-net-framework-vulnerability-under-active-exploitation-united-kingdom-agency-warns-41mj",
   "done": true
  },
+ "content/posts/2026-12-13-microsoft-reports-exchange-outlook-web-access-exploitat.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/microsoft-reports-exploitation-of-exchange-server-flaw-cve-2026-145693-in-outlook-web-access-cl",
+  "done": true
+ },
  "content/posts/2026-12-13-rubin-observatory-survey-start-timing.md": {
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/vera-c-rubin-observatory-survey-set-for-later-in-2025-began-in-june-2026-5178",
