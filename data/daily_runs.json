@@ -6,12 +6,13 @@
   "backlog": "done"
  },
  "ai_day": "2026-12-13",
- "ai_calls": 12,
+ "ai_calls": 14,
  "gemini_day": "2026-12-13",
  "gemini_calls": 0,
- "tech_published": 3,
+ "tech_published": 4,
  "tech_fields": [
   "cloud and infrastructure",
+  "gaming",
   "software",
   "space"
  ]

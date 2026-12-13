@@ -576,6 +576,14 @@
   "published": "2026-12-13T05:51:20Z",
   "status": "published"
  },
+ "published/2026-12-13-xbox.md": {
+  "article": "content/posts/2026-12-13-invincible-vs-agent-spider-season-three.md",
+  "first_seen": "2026-12-07T02:42:03Z",
+  "hash": "25ada0fd96e822a3",
+  "kind": "report",
+  "published": "2026-12-13T11:45:12Z",
+  "status": "published"
+ },
  "ready/Securities and Exchange.md": {
   "first_seen": "2026-12-11T17:48:09Z"
  },
@@ -599,15 +607,5 @@
  },
  "ready/tesla_space.md": {
   "first_seen": "2026-12-09T02:41:49Z"
- },
- "ready/xbox.md": {
-  "checked": "2026-12-08T11:43:04Z",
-  "first_seen": "2026-12-07T02:42:03Z",
-  "hash": "e76451119251aed9",
-  "reasons": [
-   "Open case due date 2026-12-08 is not in the future."
-  ],
-  "rules": 7,
-  "status": "held"
  }
 }
