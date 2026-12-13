@@ -2,9 +2,6 @@
  "cases/Microsoft .NET.md": {
   "first_seen": "2026-12-12T17:21:39Z"
  },
- "cases/Vera C.md": {
-  "first_seen": "2026-12-12T17:21:39Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -564,6 +561,14 @@
   "hash": "033945163acd1545",
   "kind": "open",
   "published": "2026-12-13T02:43:56Z",
+  "status": "published"
+ },
+ "published/2026-12-13-Vera C.md": {
+  "article": "content/posts/2026-12-13-rubin-observatory-survey-start-timing.md",
+  "first_seen": "2026-12-12T17:21:39Z",
+  "hash": "22519c4d17eb069b",
+  "kind": "closed",
+  "published": "2026-12-13T05:51:20Z",
   "status": "published"
  },
  "ready/Securities and Exchange.md": {
