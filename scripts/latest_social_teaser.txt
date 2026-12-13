@@ -1,25 +1,26 @@
 ================================================================
-Vera C. Rubin Observatory survey set for later in 2025 began in June 2026
+Microsoft .NET Framework vulnerability under active exploitation, United Kingdom agency warns
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (220/280):
-The Vera C. Rubin Observatory began its Legacy Survey of Space and Time in June 2026, against a stated start of later in 2025.
+X (221/280):
+The National Cyber Security Centre says a Microsoft .NET Framework ASP.NET flaw is under active exploitation. Organisations are urged to take immediate action.
 
-Verdict: Partially Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-13-microsoft-net-framework-vulnerability-active-exploitati/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-13-rubin-observatory-survey-start-timing/
-
-#Space #TechNews
+#Microsoft #NET
 
 INSTAGRAM (post this caption with the image from the share kit):
-The Vera C. Rubin Observatory began its Legacy Survey of Space and Time in June 2026, against a stated start of later in 2025.
-
-Verdict: Partially Delivered.
+The National Cyber Security Centre says a Microsoft .NET Framework ASP.NET flaw is under active exploitation. Organisations are urged to take immediate action.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #space #technews #tech
+#coldcasetech #microsoft #net #unitedkingdom #software #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. The receipt: the National Cyber Security Centre has published its warning on CVE-2026-142748 affecting Microsoft .NET Framework ASP.NET.
+2. The clock: the agency urges immediate action and states that it is aware of active exploitation of this vulnerability.
+3. The agency notes that Microsoft has released security updates to address this vulnerability. Which affected systems have been checked so far?

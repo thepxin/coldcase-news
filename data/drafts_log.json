@@ -1,7 +1,4 @@
 {
- "cases/Microsoft .NET.md": {
-  "first_seen": "2026-12-12T17:21:39Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -561,6 +558,14 @@
   "hash": "033945163acd1545",
   "kind": "open",
   "published": "2026-12-13T02:43:56Z",
+  "status": "published"
+ },
+ "published/2026-12-13-Microsoft .NET.md": {
+  "article": "content/posts/2026-12-13-microsoft-net-framework-vulnerability-active-exploitati.md",
+  "first_seen": "2026-12-12T17:21:39Z",
+  "hash": "91ebc53719fa8d55",
+  "kind": "report",
+  "published": "2026-12-13T08:53:47Z",
   "status": "published"
  },
  "published/2026-12-13-Vera C.md": {
