@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-13T15:15:00Z",
+   "date": "2026-12-13T18:15:00Z",
    "outlet": "Engadget",
-   "title": "The common mistake that's filling your iPhone's storage (and how to fix it)",
-   "url": "https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/"
+   "title": "Some older Android phones just lost Android Auto privileges",
+   "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/"
   },
   {
-   "date": "2026-12-13T15:00:00Z",
+   "date": "2026-12-13T18:00:00Z",
    "outlet": "Engadget",
-   "title": "What the small water drop icon means on your Samsung Galaxy phone",
-   "url": "https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/"
+   "title": "How to enable Secure Boot in Windows 11",
+   "url": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/"
   },
   {
-   "date": "2026-12-13T15:00:00Z",
-   "outlet": "The Verge",
-   "title": "Boox’s Picco takes the tiny e-reader crown",
-   "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+   "date": "2026-12-13T17:05:00Z",
+   "outlet": "TechCrunch",
+   "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
   },
   {
-   "date": "2026-12-13T14:55:00Z",
+   "date": "2026-12-13T16:59:26Z",
+   "outlet": "NASA",
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+  },
+  {
+   "date": "2026-12-13T16:30:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Electronics whiz stranded by proprietary Sony SSD, so they built their own",
-   "url": "https://www.tomshardware.com/pc-components/ssds/electronics-whiz-stranded-by-proprietary-sony-ssd-built-their-own-open-source-replacement-drive-design-shared-on-github-sony-vaio-p-series-umpc-lives-again"
+   "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
+   "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying"
   },
   {
-   "date": "2026-12-13T14:25:00Z",
+   "date": "2026-12-13T16:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+  },
+  {
+   "date": "2026-12-13T15:53:09Z",
    "outlet": "Tom's Hardware",
-   "title": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually"
+   "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
+   "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff"
   },
   {
-   "date": "2026-12-13T14:00:00Z",
+   "date": "2026-12-13T15:28:44Z",
    "outlet": "The Verge",
-   "title": "Why I’m returning the hottest cameras of the year",
-   "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins"
-  },
-  {
-   "date": "2026-12-13T14:00:00Z",
-   "outlet": "9to5Google",
-   "title": "How I’m setting up my Google Pixel to unplug for a week",
-   "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/"
-  },
-  {
-   "date": "2026-12-13T12:05:14Z",
-   "outlet": "Ars Technica",
-   "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-   "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+   "title": "Sega wants players to vote on what franchise to bring back in 2027",
+   "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
   }
  ],
  "status": "ok",
- "updated": "2026-12-13T15:17:53Z"
+ "updated": "2026-12-13T18:17:58Z"
 }
