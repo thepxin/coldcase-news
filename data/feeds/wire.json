@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-13T12:05:14Z",
+   "outlet": "Ars Technica",
+   "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+   "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
+  },
+  {
+   "date": "2026-12-13T12:05:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+  },
+  {
+   "date": "2026-12-13T12:00:00Z",
+   "outlet": "Wired",
+   "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+   "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/"
+  },
+  {
+   "date": "2026-12-13T11:35:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+   "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser"
+  },
+  {
+   "date": "2026-12-13T11:30:00Z",
+   "outlet": "Wired",
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+  },
+  {
    "date": "2026-12-13T08:33:00Z",
    "outlet": "The Register",
    "title": "Voyager 1 resumes talking to engineers after a computer reset",
@@ -17,38 +47,8 @@
    "outlet": "Engadget",
    "title": "The biggest issues with using OLED TVs as PC monitors",
    "url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/"
-  },
-  {
-   "date": "2026-12-13T00:45:00Z",
-   "outlet": "Engadget",
-   "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-   "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/"
-  },
-  {
-   "date": "2026-12-12T22:36:14Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
-   "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
-  },
-  {
-   "date": "2026-12-12T22:10:44Z",
-   "outlet": "TechCrunch",
-   "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-   "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
-  },
-  {
-   "date": "2026-12-12T21:33:21Z",
-   "outlet": "9to5Mac",
-   "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
-   "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/"
-  },
-  {
-   "date": "2026-12-12T21:05:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
-   "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps"
   }
  ],
  "status": "ok",
- "updated": "2026-12-13T09:17:48Z"
+ "updated": "2026-12-13T12:17:49Z"
 }
