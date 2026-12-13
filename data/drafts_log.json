@@ -1,7 +1,4 @@
 {
- "cases/Cloudflare.md": {
-  "first_seen": "2026-12-12T17:21:39Z"
- },
  "cases/Microsoft .NET.md": {
   "first_seen": "2026-12-12T17:21:39Z"
  },
@@ -559,6 +556,14 @@
   "hash": "5021c05f0ab1a047",
   "kind": "open",
   "published": "2026-12-12T08:45:28Z",
+  "status": "published"
+ },
+ "published/2026-12-13-Cloudflare.md": {
+  "article": "content/posts/2026-12-13-cloudflare-1111-belgium-withdrawal.md",
+  "first_seen": "2026-12-12T17:21:39Z",
+  "hash": "033945163acd1545",
+  "kind": "open",
+  "published": "2026-12-13T02:43:56Z",
   "status": "published"
  },
  "ready/Securities and Exchange.md": {

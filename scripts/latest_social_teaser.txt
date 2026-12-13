@@ -1,32 +1,30 @@
 ================================================================
-Cloudflare plans to move its managed certificates to P-384 by January 15, 2027
+Cloudflare will stop offering 1.1.1.1 in Belgium on January 2, 2027, citing a court order
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (247/280):
-Cloudflare plans to move its managed certificates to P-384 by January 15, 2027. Managed customers are required to do nothing.
+X (250/280):
+Cloudflare will stop offering 1.1.1.1 in Belgium on January 2, 2027, citing a court order. The company has appealed that order.
 
-Open case: due by January 15, 2027. We check every day.
+Open case: due On January 2, 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-12-cloudflare-managed-certificates-p-384-reissue/
+Every line sourced: https://coldcasetech.com/posts/2026-12-13-cloudflare-1111-belgium-withdrawal/
 
-#Cloudflare #Cloud
+#Cloudflare #Belgium
 
 INSTAGRAM (post this caption with the image from the share kit):
-Cloudflare plans to move its managed certificates to P-384 by January 15, 2027. Managed customers are required to do nothing.
+Cloudflare will stop offering 1.1.1.1 in Belgium on January 2, 2027, citing a court order. The company has appealed that order.
 
-Cloudflare states it will reissue the certificates it manages on the visitor-to-Cloudflare connection on P-384 by January 15, 2027.
-
-Open case: due by January 15, 2027. We check every day.
+Open case: due On January 2, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #cloudflare #cloud #technews #tech
+#coldcasetech #cloudflare #belgium #cloud #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Cloudflare announced on 2026-12-11 that it is reissuing the certificates it manages on the visitor-to-Cloudflare connection.
-2. The company plans to finish by January 15, 2027, with every managed certificate on P-384 by then.
-3. Customers who upload their own certificates may need to replace them by February 23, 2027. Will the January target hold?
+1. Receipt: Cloudflare announced on 2026-12-10 that it will stop offering 1.1.1.1 in Belgium.
+2. The withdrawal is scheduled for January 2, 2027, and the company has appealed the underlying court order.
+3. Penalties of €100,000 per day of noncompliance were imposed, and fines are set to begin accruing in January. Will the appeal be heard before then?
