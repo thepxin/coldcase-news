@@ -1338,6 +1338,12 @@
   "telegram": "177",
   "youtube_reel": "https://youtu.be/70Gq4E4CEKM"
  },
+ "2026-12-13-invincible-vs-agent-spider-season-three": {
+  "at": "2026-12-13T11:49:45Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ke4p4d6z2x",
+  "telegram": "180",
+  "youtube_reel": "https://youtu.be/hb6Yl3-1imk"
+ },
  "2026-12-13-microsoft-net-framework-vulnerability-active-exploitati": {
   "at": "2026-12-13T08:58:46Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4k2i36ohn2q",
@@ -1363,7 +1369,7 @@
   "instagram": "2026-12-13T08:58:32Z"
  },
  "_reel_count": {
-  "2026-12-13": 3
+  "2026-12-13": 4
  },
  "_reels": {
   "2026-12-02": {
