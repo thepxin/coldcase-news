@@ -1,19 +1,10 @@
 {
  "items": [
   {
-   "mission": "BlackSky Gen-3 6",
-   "net": "2026-12-13T12:45:00Z",
-   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "precision": "Minute",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "Go"
-  },
-  {
    "mission": "USSF-321",
-   "net": "2026-12-14T00:11:00Z",
+   "net": "2026-12-14T02:10:58Z",
    "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
@@ -25,6 +16,15 @@
    "precision": "Hour",
    "provider": "CASC (China)",
    "rocket": "Long March 12",
+   "status": "Go"
+  },
+  {
+   "mission": "BlackSky Gen-3 6",
+   "net": "2026-12-14T12:00:00Z",
+   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "precision": "Minute",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
    "status": "Go"
   },
   {
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-13T07:31:22Z"
+ "updated": "2026-12-13T15:17:53Z"
 }
