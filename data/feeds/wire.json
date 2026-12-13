@@ -1,16 +1,16 @@
 {
  "items": [
   {
-   "date": "2026-12-13T00:00:00Z",
+   "date": "2026-12-13T01:00:00Z",
    "outlet": "Engadget",
-   "title": "4 things you need to know before buying a drone",
-   "url": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/"
+   "title": "The biggest issues with using OLED TVs as PC monitors",
+   "url": "https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/"
   },
   {
-   "date": "2026-12-12T23:45:00Z",
+   "date": "2026-12-13T00:45:00Z",
    "outlet": "Engadget",
-   "title": "Ways to make your PlayStation 5 run faster",
-   "url": "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/"
+   "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+   "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/"
   },
   {
    "date": "2026-12-12T22:36:14Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-13T00:17:57Z"
+ "updated": "2026-12-13T03:17:52Z"
 }
