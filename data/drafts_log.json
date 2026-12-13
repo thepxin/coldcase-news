@@ -576,6 +576,14 @@
   "published": "2026-12-13T05:51:20Z",
   "status": "published"
  },
+ "published/2026-12-13-microsoft.md": {
+  "article": "content/posts/2026-12-13-microsoft-reports-exchange-outlook-web-access-exploitat.md",
+  "first_seen": "2026-12-08T02:42:04Z",
+  "hash": "06d8899ffc67bded",
+  "kind": "report",
+  "published": "2026-12-13T14:46:27Z",
+  "status": "published"
+ },
  "published/2026-12-13-xbox.md": {
   "article": "content/posts/2026-12-13-invincible-vs-agent-spider-season-three.md",
   "first_seen": "2026-12-07T02:42:03Z",
@@ -598,9 +606,6 @@
  },
  "ready/meta.md": {
   "first_seen": "2026-12-09T02:41:49Z"
- },
- "ready/microsoft.md": {
-  "first_seen": "2026-12-08T02:42:04Z"
  },
  "ready/sec_broker.md": {
   "first_seen": "2026-12-10T02:41:52Z"
