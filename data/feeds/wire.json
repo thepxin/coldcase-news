@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-13T08:33:00Z",
+   "outlet": "The Register",
+   "title": "Voyager 1 resumes talking to engineers after a computer reset",
+   "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115"
+  },
+  {
    "date": "2026-12-13T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
@@ -41,14 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
    "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps"
-  },
-  {
-   "date": "2026-12-12T20:50:56Z",
-   "outlet": "TechCrunch",
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-13T06:17:46Z"
+ "updated": "2026-12-13T09:17:48Z"
 }
