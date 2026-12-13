@@ -1,22 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-12-13T18:15:00Z",
+   "date": "2026-12-13T21:15:00Z",
    "outlet": "Engadget",
-   "title": "Some older Android phones just lost Android Auto privileges",
-   "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/"
+   "title": "Don't overspend on an expensive PC case when a cheaper one works just as well",
+   "url": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/"
   },
   {
-   "date": "2026-12-13T18:00:00Z",
+   "date": "2026-12-13T21:00:00Z",
    "outlet": "Engadget",
-   "title": "How to enable Secure Boot in Windows 11",
-   "url": "https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11/"
+   "title": "What is Apple's iCloud Activation Lock and can it be removed?",
+   "url": "https://www.engadget.com/2338824/what-is-apple-icloud-activation-lock/"
   },
   {
-   "date": "2026-12-13T17:05:00Z",
+   "date": "2026-12-13T20:00:00Z",
    "outlet": "TechCrunch",
-   "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-   "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+   "title": "The best apps to make new friends right now",
+   "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"
+  },
+  {
+   "date": "2026-12-13T19:43:13Z",
+   "outlet": "The Verge",
+   "title": "Justice made more music for GTA VI than the rest of their albums combined",
+   "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
+  },
+  {
+   "date": "2026-12-13T19:33:17Z",
+   "outlet": "TechCrunch",
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  },
+  {
+   "date": "2026-12-13T19:22:59Z",
+   "outlet": "Tom's Hardware",
+   "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
+   "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
   },
   {
    "date": "2026-12-13T16:59:26Z",
@@ -29,26 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "Uniformation S10 resin 3D printer review: Less mess with automated washing and drying",
    "url": "https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying"
-  },
-  {
-   "date": "2026-12-13T16:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
-  },
-  {
-   "date": "2026-12-13T15:53:09Z",
-   "outlet": "Tom's Hardware",
-   "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
-   "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff"
-  },
-  {
-   "date": "2026-12-13T15:28:44Z",
-   "outlet": "The Verge",
-   "title": "Sega wants players to vote on what franchise to bring back in 2027",
-   "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
   }
  ],
  "status": "ok",
- "updated": "2026-12-13T18:17:58Z"
+ "updated": "2026-12-13T21:17:50Z"
 }

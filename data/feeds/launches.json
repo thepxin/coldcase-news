@@ -28,21 +28,21 @@
    "status": "Go"
   },
   {
-   "mission": "Blizzard",
-   "net": "2026-12-14T17:30:00Z",
-   "pad": "Wallops Flight Facility, Virginia, USA",
-   "precision": "Hour",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "Go"
-  },
-  {
    "mission": "Unknown Payload",
    "net": "2026-12-15T03:15:00Z",
    "pad": "Haiyang Oriental Spaceport",
    "precision": "Hour",
    "provider": "CAS Space",
    "rocket": "Kinetica 1",
+   "status": "Go"
+  },
+  {
+   "mission": "Blizzard",
+   "net": "2026-12-15T17:30:00Z",
+   "pad": "Wallops Flight Facility, Virginia, USA",
+   "precision": "Hour",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
    "status": "Go"
   },
   {
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-13T15:17:53Z"
+ "updated": "2026-12-13T21:17:50Z"
 }
