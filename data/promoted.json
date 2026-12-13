@@ -1338,12 +1338,22 @@
   "telegram": "177",
   "youtube_reel": "https://youtu.be/70Gq4E4CEKM"
  },
+ "2026-12-13-rubin-observatory-survey-start-timing": {
+  "at": "2026-12-13T05:55:38Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4jqbmmxpb2r",
+  "facebook": "1124123003993357",
+  "facebook_reel": "1124123003993357",
+  "instagram": "18113189690624456",
+  "instagram_reel": "18113189690624456",
+  "telegram": "178",
+  "youtube_reel": "https://youtu.be/xNMrsL285n8"
+ },
  "_last_post": {
-  "facebook": "2026-12-13T02:48:26Z",
-  "instagram": "2026-12-13T02:48:09Z"
+  "facebook": "2026-12-13T05:55:36Z",
+  "instagram": "2026-12-13T05:55:25Z"
  },
  "_reel_count": {
-  "2026-12-13": 1
+  "2026-12-13": 2
  },
  "_reels": {
   "2026-12-02": {
