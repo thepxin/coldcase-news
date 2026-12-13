@@ -1338,6 +1338,16 @@
   "telegram": "177",
   "youtube_reel": "https://youtu.be/70Gq4E4CEKM"
  },
+ "2026-12-13-microsoft-net-framework-vulnerability-active-exploitati": {
+  "at": "2026-12-13T08:58:46Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4k2i36ohn2q",
+  "facebook": "2366095657512978",
+  "facebook_reel": "2366095657512978",
+  "instagram": "18102854120668442",
+  "instagram_reel": "18102854120668442",
+  "telegram": "179",
+  "youtube_reel": "https://youtu.be/ik_rc_Ut_R4"
+ },
  "2026-12-13-rubin-observatory-survey-start-timing": {
   "at": "2026-12-13T05:55:38Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4jqbmmxpb2r",
@@ -1349,11 +1359,11 @@
   "youtube_reel": "https://youtu.be/xNMrsL285n8"
  },
  "_last_post": {
-  "facebook": "2026-12-13T05:55:36Z",
-  "instagram": "2026-12-13T05:55:25Z"
+  "facebook": "2026-12-13T08:58:44Z",
+  "instagram": "2026-12-13T08:58:32Z"
  },
  "_reel_count": {
-  "2026-12-13": 2
+  "2026-12-13": 3
  },
  "_reels": {
   "2026-12-02": {
