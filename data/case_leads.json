@@ -84,24 +84,10 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
-    "url": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/",
-    "date": "2026-11-30"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
-    "url": "https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/",
-    "date": "2026-12-04"
-   },
    {
     "outlet": "Electrek",
     "tier": "B",
@@ -122,11 +108,25 @@
     "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
     "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
     "date": "2026-12-10"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+    "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+    "date": "2026-12-12"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Here's why Apple TV gaming isn't more prominent, despite the powerful hardware",
+    "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
+    "date": "2026-12-12"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -161,7 +161,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,12 +170,12 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
    }
   ]
  },
  "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0015",
   "sources": [
@@ -224,7 +224,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -238,30 +238,16 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
    {
     "outlet": "OpenAI",
     "tier": "A",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "date": "2026-12-08"
-   },
-   {
-    "outlet": "OpenAI",
-    "tier": "A",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "date": "2026-12-09"
-   },
-   {
-    "outlet": "Chatgpt (official statement)",
-    "tier": "A",
-    "title": "ChatGPT Business",
-    "url": "https://chatgpt.com/business/",
-    "date": "2026-12-12"
+    "title": "Set up and use your dot’s email",
+    "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+    "date": "2026-12-13"
    },
    {
     "outlet": "9to5Mac",
@@ -276,18 +262,11 @@
     "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
     "url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
     "date": "2026-12-10"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "OpenAI announces GPT-6.3 Astra: What’s new",
-    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-    "date": "2026-12-11"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -322,7 +301,7 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -357,7 +336,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -378,7 +357,7 @@
   ]
  },
  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0087",
   "sources": [
@@ -390,11 +369,11 @@
     "date": "2026-12-01"
    },
    {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized — company has delayed its quarterly filing over ‘material weaknesses in its internal control over financial reporting’",
-    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
-    "date": "2026-12-09"
+    "outlet": "NVIDIA",
+    "tier": "A",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "date": "2026-12-01"
    },
    {
     "outlet": "Tom's Hardware",
@@ -427,7 +406,7 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
@@ -437,11 +416,18 @@
     "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
     "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
     "date": "2026-12-11"
+   },
+   {
+    "outlet": "PlayStation (Sony)",
+    "tier": "A",
+    "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+    "date": "2026-12-12"
    }
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -451,6 +437,48 @@
     "title": "Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography",
     "url": "https://blog.cloudflare.com/pq-your-domain/",
     "date": "2026-12-11"
+   }
+  ]
+ },
+ "2026-10-30-apple-macbook-pro-proled-xdr-november-6": {
+  "date": "2026-12-13",
+  "past_due": false,
+  "cc": "CC-0020",
+  "sources": [
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "You can run Grand Theft Auto V on an M5 MacBook Pro, but have to really want to",
+    "url": "https://9to5mac.com/2026/12/09/you-can-run-grand-theft-auto-v-on-an-m5-macbook-pro-but-have-to-really-want-to/",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+    "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+    "date": "2026-12-12"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Here's why Apple TV gaming isn't more prominent, despite the powerful hardware",
+    "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
+  "date": "2026-12-13",
+  "past_due": false,
+  "cc": "CC-0165",
+  "sources": [
+   {
+    "outlet": "PlayStation (Sony)",
+    "tier": "A",
+    "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+    "date": "2026-12-12"
    }
   ]
  }
