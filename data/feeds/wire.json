@@ -1,16 +1,40 @@
 {
  "items": [
   {
+   "date": "2026-12-13T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "4 things you need to know before buying a drone",
+   "url": "https://www.engadget.com/2338746/things-to-know-before-buying-drone/"
+  },
+  {
+   "date": "2026-12-12T23:45:00Z",
+   "outlet": "Engadget",
+   "title": "Ways to make your PlayStation 5 run faster",
+   "url": "https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/"
+  },
+  {
+   "date": "2026-12-12T22:36:14Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+   "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/"
+  },
+  {
+   "date": "2026-12-12T22:10:44Z",
+   "outlet": "TechCrunch",
+   "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+   "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+  },
+  {
+   "date": "2026-12-12T21:33:21Z",
+   "outlet": "9to5Mac",
+   "title": "Hands-on: Baseus PicoGo Air is a purpose-built 5K MagSafe battery for iPhone Duo",
+   "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/"
+  },
+  {
    "date": "2026-12-12T21:05:00Z",
    "outlet": "Tom's Hardware",
    "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
    "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps"
-  },
-  {
-   "date": "2026-12-12T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Are your smart home devices increasing your electric bill?",
-   "url": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/"
   },
   {
    "date": "2026-12-12T20:50:56Z",
@@ -19,36 +43,12 @@
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
   },
   {
-   "date": "2026-12-12T20:45:00Z",
-   "outlet": "Engadget",
-   "title": "What is considered a midrange graphics card?",
-   "url": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/"
-  },
-  {
    "date": "2026-12-12T20:30:00Z",
    "outlet": "9to5Mac",
    "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
    "url": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/"
-  },
-  {
-   "date": "2026-12-12T20:05:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Two-thirds of planned Texas data centers don’t have customers yet as 'phantom' AI projects increase",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher"
-  },
-  {
-   "date": "2026-12-12T20:01:40Z",
-   "outlet": "9to5Mac",
-   "title": "Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware",
-   "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/"
-  },
-  {
-   "date": "2026-12-12T20:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-12T21:17:54Z"
+ "updated": "2026-12-13T00:17:57Z"
 }
