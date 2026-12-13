@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-13T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+  },
+  {
    "date": "2026-12-13T01:00:00Z",
    "outlet": "Engadget",
    "title": "The biggest issues with using OLED TVs as PC monitors",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Google may have paused its work with data labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-  },
-  {
-   "date": "2026-12-12T20:30:00Z",
-   "outlet": "9to5Mac",
-   "title": "Indie App Spotlight: ‘Tunelapse’ creates perfectly tuned playlists for your commute",
-   "url": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-13T03:17:52Z"
+ "updated": "2026-12-13T06:17:46Z"
 }
