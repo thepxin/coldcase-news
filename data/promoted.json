@@ -1354,6 +1354,16 @@
   "telegram": "179",
   "youtube_reel": "https://youtu.be/ik_rc_Ut_R4"
  },
+ "2026-12-13-microsoft-reports-exchange-outlook-web-access-exploitat": {
+  "at": "2026-12-13T14:50:34Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ko6pagls2o",
+  "facebook": "1161593383525238",
+  "facebook_reel": "1161593383525238",
+  "instagram": "18224579752342874",
+  "instagram_reel": "18224579752342874",
+  "telegram": "181",
+  "youtube_reel": "https://youtu.be/WAwH_LUXX5Y"
+ },
  "2026-12-13-rubin-observatory-survey-start-timing": {
   "at": "2026-12-13T05:55:38Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4jqbmmxpb2r",
@@ -1365,11 +1375,11 @@
   "youtube_reel": "https://youtu.be/xNMrsL285n8"
  },
  "_last_post": {
-  "facebook": "2026-12-13T08:58:44Z",
-  "instagram": "2026-12-13T08:58:32Z"
+  "facebook": "2026-12-13T14:50:32Z",
+  "instagram": "2026-12-13T14:50:20Z"
  },
  "_reel_count": {
-  "2026-12-13": 4
+  "2026-12-13": 5
  },
  "_reels": {
   "2026-12-02": {
