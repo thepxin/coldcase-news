@@ -592,6 +592,14 @@
   "published": "2026-12-13T11:45:12Z",
   "status": "published"
  },
+ "published/2026-12-14-Securities and Exchange.md": {
+  "article": "content/posts/2026-12-14-sec-proposes-investment-adviser-recordkeeping-amendment.md",
+  "first_seen": "2026-12-11T17:48:09Z",
+  "hash": "223385cf911e22d6",
+  "kind": "report",
+  "published": "2026-12-14T14:46:20Z",
+  "status": "published"
+ },
  "published/2026-12-14-mars.md": {
   "article": "content/posts/2026-12-14-mars-odyssey-orbiter-ends-mission-fuel.md",
   "first_seen": "2026-12-10T02:41:52Z",
@@ -623,9 +631,6 @@
   "kind": "report",
   "published": "2026-12-14T05:45:35Z",
   "status": "published"
- },
- "ready/Securities and Exchange.md": {
-  "first_seen": "2026-12-11T17:48:09Z"
  },
  "ready/Voyager 1.md": {
   "first_seen": "2026-12-11T17:48:09Z"
