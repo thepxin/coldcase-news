@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "BlackSky Gen-3 6",
-   "net": "2026-12-14T12:15:00Z",
-   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "precision": "Minute",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "Go"
-  },
-  {
    "mission": "Blizzard",
    "net": "2026-12-15T17:30:00Z",
    "pad": "Wallops Flight Facility, Virginia, USA",
@@ -53,10 +44,19 @@
    "provider": "CASC (China)",
    "rocket": "Long March 6A",
    "status": "Go"
+  },
+  {
+   "mission": "Amazon Leo (LF-04)",
+   "net": "2026-12-19T08:53:00Z",
+   "pad": "Cape Canaveral SFS, FL, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-14T09:17:50Z"
+ "updated": "2026-12-14T15:17:56Z"
 }
