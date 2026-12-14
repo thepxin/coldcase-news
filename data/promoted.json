@@ -1379,8 +1379,12 @@
   "youtube_reel": "https://youtu.be/xNMrsL285n8"
  },
  "2026-12-14-mars-odyssey-orbiter-ends-mission-fuel": {
-  "at": "2026-12-14T08:49:27Z",
+  "at": "2026-12-14T18:01:18Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4mkj6zlp32p",
+  "facebook": "1725149169251387",
+  "facebook_reel": "1725149169251387",
+  "instagram": "17876656683640637",
+  "instagram_reel": "17876656683640637",
   "telegram": "184",
   "youtube_reel": "https://youtu.be/zEAor9kOS7g"
  },
@@ -1425,8 +1429,8 @@
   "youtube_reel": "https://youtu.be/wJ9cf4qEOlY"
  },
  "_last_post": {
-  "facebook": "2026-12-14T14:51:30Z",
-  "instagram": "2026-12-14T14:51:17Z"
+  "facebook": "2026-12-14T18:01:18Z",
+  "instagram": "2026-12-14T18:01:07Z"
  },
  "_reel_count": {
   "2026-12-14": 5
