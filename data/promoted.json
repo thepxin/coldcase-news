@@ -1388,12 +1388,22 @@
   "telegram": "182",
   "youtube_reel": "https://youtu.be/gQZrEZ1SB3M"
  },
+ "2026-12-14-tesla-spacex-end-combination-talks": {
+  "at": "2026-12-14T05:51:34Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4mah63vzm2v",
+  "fails": {
+   "facebook_reel": 1,
+   "instagram_reel": 1
+  },
+  "telegram": "183",
+  "youtube_reel": "https://youtu.be/wJ9cf4qEOlY"
+ },
  "_last_post": {
   "facebook": "2026-12-14T02:47:02Z",
   "instagram": "2026-12-14T02:46:49Z"
  },
  "_reel_count": {
-  "2026-12-14": 1
+  "2026-12-14": 2
  },
  "_reels": {
   "2026-12-02": {
