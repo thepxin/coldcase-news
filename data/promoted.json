@@ -1378,6 +1378,12 @@
   "telegram": "178",
   "youtube_reel": "https://youtu.be/xNMrsL285n8"
  },
+ "2026-12-14-mars-odyssey-orbiter-ends-mission-fuel": {
+  "at": "2026-12-14T08:49:27Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4mkj6zlp32p",
+  "telegram": "184",
+  "youtube_reel": "https://youtu.be/zEAor9kOS7g"
+ },
  "2026-12-14-meta-muse-agent-available-european-union": {
   "at": "2026-12-14T02:47:03Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4lw7lfrzr2p",
@@ -1403,7 +1409,7 @@
   "instagram": "2026-12-14T07:13:43Z"
  },
  "_reel_count": {
-  "2026-12-14": 2
+  "2026-12-14": 3
  },
  "_reels": {
   "2026-12-02": {
