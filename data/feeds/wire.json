@@ -7,6 +7,18 @@
    "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience"
   },
   {
+   "date": "2026-12-14T06:29:00Z",
+   "outlet": "The Register",
+   "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+   "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010"
+  },
+  {
+   "date": "2026-12-14T06:12:56Z",
+   "outlet": "The Register",
+   "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+   "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307"
+  },
+  {
    "date": "2026-12-14T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
@@ -17,12 +29,6 @@
    "outlet": "NASA",
    "title": "Record Heat in California’s Coastal Waters",
    "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
-  },
-  {
-   "date": "2026-12-14T04:50:21Z",
-   "outlet": "The Register",
-   "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
-   "url": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299"
   },
   {
    "date": "2026-12-14T01:30:00Z",
@@ -37,12 +43,6 @@
    "url": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/"
   },
   {
-   "date": "2026-12-13T22:22:10Z",
-   "outlet": "The Register",
-   "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
-  },
-  {
    "date": "2026-12-13T21:51:05Z",
    "outlet": "TechCrunch",
    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-14T06:17:50Z"
+ "updated": "2026-12-14T09:17:48Z"
 }
