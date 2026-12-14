@@ -84,17 +84,10 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
-    "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
-    "date": "2026-12-07"
-   },
    {
     "outlet": "9to5Mac",
     "tier": "B",
@@ -110,23 +103,30 @@
     "date": "2026-12-10"
    },
    {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
-    "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
-    "date": "2026-12-12"
-   },
-   {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "Here's why Apple TV gaming isn't more prominent, despite the powerful hardware",
     "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
     "date": "2026-12-12"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "How to easily factory reset your MacBook Pro",
+    "url": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
+    "date": "2026-12-13"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "9to5Mac Overtime 094: A proof of concept",
+    "url": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
+    "date": "2026-12-13"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -161,7 +161,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,12 +170,12 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
    }
   ]
  },
  "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0015",
   "sources": [
@@ -224,7 +224,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -238,23 +238,30 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
    {
     "outlet": "OpenAI",
     "tier": "A",
-    "title": "Set up and use your dot’s email",
-    "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
-    "date": "2026-12-13"
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-09"
+   },
+   {
+    "outlet": "Chatgpt (official statement)",
+    "tier": "A",
+    "title": "ChatGPT Business",
+    "url": "https://chatgpt.com/business/",
+    "date": "2026-12-14"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here's how to set it up",
-    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
-    "date": "2026-12-08"
+    "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls",
+    "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+    "date": "2026-12-09"
    },
    {
     "outlet": "9to5Mac",
@@ -262,11 +269,25 @@
     "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
     "url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
     "date": "2026-12-10"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "OpenAI announces GPT-6.3 Astra: What’s new",
+    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "date": "2026-12-11"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "date": "2026-12-12"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -301,7 +322,7 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -336,7 +357,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -357,7 +378,7 @@
   ]
  },
  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0087",
   "sources": [
@@ -374,13 +395,6 @@
     "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
     "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
     "date": "2026-12-01"
-   },
-   {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns — former sales director was fired because of subpar performance, company claims",
-    "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
-    "date": "2026-12-10"
    },
    {
     "outlet": "The Register",
@@ -406,7 +420,7 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
@@ -427,7 +441,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -441,7 +455,7 @@
   ]
  },
  "2026-10-30-apple-macbook-pro-proled-xdr-november-6": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0020",
   "sources": [
@@ -453,23 +467,23 @@
     "date": "2026-12-09"
    },
    {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
-    "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
-    "date": "2026-12-12"
-   },
-   {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "Here's why Apple TV gaming isn't more prominent, despite the powerful hardware",
     "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
     "date": "2026-12-12"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "How to easily factory reset your MacBook Pro",
+    "url": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
+    "date": "2026-12-13"
    }
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -479,6 +493,90 @@
     "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
     "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
     "date": "2026-12-12"
+   }
+  ]
+ },
+ "2026-11-23-nintendo-switch-2-bundle-50-off-december-5": {
+  "date": "2026-12-14",
+  "past_due": false,
+  "cc": "CC-0092",
+  "sources": [
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "The best Switch 2 screen protector you should buy",
+    "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+    "date": "2026-12-12"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "What to do when your Nintendo Switch won't charge",
+    "url": "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/",
+    "date": "2026-12-13"
+   }
+  ]
+ },
+ "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
+  "date": "2026-12-14",
+  "past_due": false,
+  "cc": "CC-0048",
+  "sources": [
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
+    "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/",
+    "date": "2026-12-11"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google opens Android Auto beta to everyone as redesign rolls out",
+    "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
+    "date": "2026-12-12"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple planning multiple Apple Watch redesigns, watchOS 'rethink' in 2027: report",
+    "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+    "date": "2026-12-13"
+   }
+  ]
+ },
+ "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
+  "date": "2026-12-14",
+  "past_due": false,
+  "cc": "CC-0067",
+  "sources": [
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
+    "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
+    "date": "2026-12-03"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+    "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
+    "date": "2026-12-04"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+    "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+    "date": "2026-12-11"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch — Elon Musk promises ‘improvements are coming’ after two-minute standoff",
+    "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
+    "date": "2026-12-13"
    }
   ]
  }

@@ -1,19 +1,10 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "jobs": {
-  "updates": "done",
-  "tech": "published",
-  "backlog": "done"
+  "updates": "done"
  },
- "ai_day": "2026-12-13",
- "ai_calls": 18,
+ "ai_day": "2026-12-14",
+ "ai_calls": 0,
  "gemini_day": "2026-12-13",
- "gemini_calls": 0,
- "tech_published": 5,
- "tech_fields": [
-  "cloud and infrastructure",
-  "gaming",
-  "software",
-  "space"
- ]
+ "gemini_calls": 0
 }
