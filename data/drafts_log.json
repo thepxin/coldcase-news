@@ -600,6 +600,14 @@
   "published": "2026-12-14T02:42:48Z",
   "status": "published"
  },
+ "published/2026-12-14-tesla_space.md": {
+  "article": "content/posts/2026-12-14-tesla-spacex-end-combination-talks.md",
+  "first_seen": "2026-12-09T02:41:49Z",
+  "hash": "aba7e8825adc9f33",
+  "kind": "report",
+  "published": "2026-12-14T05:45:35Z",
+  "status": "published"
+ },
  "ready/Securities and Exchange.md": {
   "first_seen": "2026-12-11T17:48:09Z"
  },
@@ -614,8 +622,5 @@
  },
  "ready/sec_broker.md": {
   "first_seen": "2026-12-10T02:41:52Z"
- },
- "ready/tesla_space.md": {
-  "first_seen": "2026-12-09T02:41:49Z"
  }
 }
