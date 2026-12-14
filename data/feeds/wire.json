@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-14T15:15:00Z",
-   "outlet": "The Register",
-   "title": "Users report December Windows 11 update falling at the final hurdle",
-   "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324"
+   "date": "2026-12-14T20:00:00Z",
+   "outlet": "OpenAI",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026"
   },
   {
-   "date": "2026-12-14T15:00:47Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "Behind the scenes of Outbound’s Meet the Locals update, out today on PS5",
-   "url": "https://blog.playstation.com/2026/12/14/behind-the-scenes-of-outbounds-meet-the-locals-update-out-today-on-ps5/"
+   "date": "2026-12-14T18:16:53Z",
+   "outlet": "9to5Mac",
+   "title": "watchOS 27.3 available now for Apple Watch, here’s what’s new",
+   "url": "https://9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new/"
   },
   {
-   "date": "2026-12-14T15:00:00Z",
-   "outlet": "Engadget",
-   "title": "Nothing Ear (note) review: Great case, unfinished software",
-   "url": "https://www.engadget.com/2344950/nothing-ear-note-review/"
-  },
-  {
-   "date": "2026-12-14T15:00:00Z",
+   "date": "2026-12-14T18:16:12Z",
    "outlet": "The Verge",
-   "title": "Stack Overflow’s boss insists it isn’t dying",
-   "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
   },
   {
-   "date": "2026-12-14T15:00:00Z",
-   "outlet": "The Verge",
-   "title": "First Love is the most charming synth I’ve played in a long time",
-   "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"
+   "date": "2026-12-14T18:15:51Z",
+   "outlet": "9to5Mac",
+   "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+   "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/"
   },
   {
-   "date": "2026-12-14T14:59:03Z",
-   "outlet": "Ars Technica",
-   "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-   "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/"
+   "date": "2026-12-14T18:07:49Z",
+   "outlet": "MIT Technology Review",
+   "title": "The AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
   },
   {
-   "date": "2026-12-14T14:56:39Z",
-   "outlet": "9to5Google",
-   "title": "The first Xreal Aura update improves hand tracking, thermals, wired mirror quality, and more",
-   "url": "https://9to5google.com/2026/12/14/the-first-xreal-aura-update-improves-hand-tracking-thermals-wired-mirror-quality-and-more/"
+   "date": "2026-12-14T18:03:33Z",
+   "outlet": "Wired",
+   "title": "MultiPail’s Creator Has Big Plans for His Viral Bucket",
+   "url": "https://www.wired.com/story/multipail-creator-has-big-plans-for-his-viral-bucket/"
   },
   {
-   "date": "2026-12-14T14:47:31Z",
-   "outlet": "Tom's Hardware",
-   "title": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million",
-   "url": "https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers"
+   "date": "2026-12-14T17:55:49Z",
+   "outlet": "Wired",
+   "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+   "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/"
+  },
+  {
+   "date": "2026-12-14T17:52:26Z",
+   "outlet": "Electrek",
+   "title": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
+   "url": "https://electrek.co/2026/12/14/faraday-future-exits-ev-manufacturing-sells-car-business/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-14T15:17:55Z"
+ "updated": "2026-12-14T18:17:55Z"
 }
