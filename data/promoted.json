@@ -1378,12 +1378,22 @@
   "telegram": "178",
   "youtube_reel": "https://youtu.be/xNMrsL285n8"
  },
+ "2026-12-14-meta-muse-agent-available-european-union": {
+  "at": "2026-12-14T02:47:03Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4lw7lfrzr2p",
+  "facebook": "1025050673996121",
+  "facebook_reel": "1025050673996121",
+  "instagram": "18122597617973532",
+  "instagram_reel": "18122597617973532",
+  "telegram": "182",
+  "youtube_reel": "https://youtu.be/gQZrEZ1SB3M"
+ },
  "_last_post": {
-  "facebook": "2026-12-13T20:23:02Z",
-  "instagram": "2026-12-13T20:22:49Z"
+  "facebook": "2026-12-14T02:47:02Z",
+  "instagram": "2026-12-14T02:46:49Z"
  },
  "_reel_count": {
-  "2026-12-13": 5
+  "2026-12-14": 1
  },
  "_reels": {
   "2026-12-02": {
