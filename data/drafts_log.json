@@ -608,6 +608,14 @@
   "published": "2026-12-14T02:42:48Z",
   "status": "published"
  },
+ "published/2026-12-14-sec_broker.md": {
+  "article": "content/posts/2026-12-14-securities-exchange-commission-broker-dealer-crypto-rul.md",
+  "first_seen": "2026-12-10T02:41:52Z",
+  "hash": "c73ed2de4e5eed6d",
+  "kind": "report",
+  "published": "2026-12-14T11:46:03Z",
+  "status": "published"
+ },
  "published/2026-12-14-tesla_space.md": {
   "article": "content/posts/2026-12-14-tesla-spacex-end-combination-talks.md",
   "first_seen": "2026-12-09T02:41:49Z",
@@ -624,8 +632,5 @@
  },
  "ready/hera.md": {
   "first_seen": "2026-12-12T02:42:05Z"
- },
- "ready/sec_broker.md": {
-  "first_seen": "2026-12-10T02:41:52Z"
  }
 }
