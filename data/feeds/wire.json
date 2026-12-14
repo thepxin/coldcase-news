@@ -1,16 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-14T00:30:00Z",
-   "outlet": "Engadget",
-   "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
-   "url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/"
+   "date": "2026-12-14T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
+   "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience"
   },
   {
-   "date": "2026-12-14T00:15:00Z",
+   "date": "2026-12-14T01:30:00Z",
    "outlet": "Engadget",
-   "title": "Never do these 10 things while on public Wi-Fi",
-   "url": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/"
+   "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
+   "url": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/"
+  },
+  {
+   "date": "2026-12-14T01:00:00Z",
+   "outlet": "Engadget",
+   "title": "What personal computers looked like in the '80s vs. today",
+   "url": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/"
+  },
+  {
+   "date": "2026-12-13T22:22:10Z",
+   "outlet": "The Register",
+   "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
+   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
   },
   {
    "date": "2026-12-13T21:51:05Z",
@@ -35,20 +47,8 @@
    "outlet": "The Verge",
    "title": "Justice made more music for GTA VI than the rest of their albums combined",
    "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
-  },
-  {
-   "date": "2026-12-13T19:22:59Z",
-   "outlet": "Tom's Hardware",
-   "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
-   "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
-  },
-  {
-   "date": "2026-12-13T16:59:26Z",
-   "outlet": "NASA",
-   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-14T00:49:29Z"
+ "updated": "2026-12-14T03:17:51Z"
 }
