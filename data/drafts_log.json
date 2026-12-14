@@ -592,6 +592,14 @@
   "published": "2026-12-13T11:45:12Z",
   "status": "published"
  },
+ "published/2026-12-14-meta.md": {
+  "article": "content/posts/2026-12-14-meta-muse-agent-available-european-union.md",
+  "first_seen": "2026-12-09T02:41:49Z",
+  "hash": "17d326fbe8b19a88",
+  "kind": "report",
+  "published": "2026-12-14T02:42:48Z",
+  "status": "published"
+ },
  "ready/Securities and Exchange.md": {
   "first_seen": "2026-12-11T17:48:09Z"
  },
@@ -603,9 +611,6 @@
  },
  "ready/mars.md": {
   "first_seen": "2026-12-10T02:41:52Z"
- },
- "ready/meta.md": {
-  "first_seen": "2026-12-09T02:41:49Z"
  },
  "ready/sec_broker.md": {
   "first_seen": "2026-12-10T02:41:52Z"

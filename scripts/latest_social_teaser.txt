@@ -1,28 +1,21 @@
 ================================================================
-Microsoft reports exploitation of Exchange Server flaw CVE-2026-145693 in Outlook Web Access
+Meta announces Muse agent is available in the European Union to anyone aged 18 and over
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (196/280):
-Microsoft says exploitation of an Exchange Server flaw in Outlook Web Access has been detected, and a mitigation is already published.
+X (216/280):
+Meta announced that its Muse personal agent is available from December 7, 2026, to anyone aged 18 and over in the European Union, on iOS, Android and muse.ai.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-13-microsoft-reports-exchange-outlook-web-access-exploitat/
+Every line sourced: https://coldcasetech.com/posts/2026-12-14-meta-muse-agent-available-european-union/
 
-#Microsoft #CVE
+#Meta #Muse
 
 INSTAGRAM (post this caption with the image from the share kit):
-Microsoft says exploitation of an Exchange Server flaw in Outlook Web Access has been detected, and a mitigation is already published.
-
-Microsoft disclosed the exploited Exchange Server flaw CVE-2026-145693 in Outlook Web Access on December 6 and is working on a security update.
+Meta announced that its Muse personal agent is available from December 7, 2026, to anyone aged 18 and over in the European Union, on iOS, Android and muse.ai.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #microsoft #cve #exchangeserver #outlookwebaccess #software #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: Microsoft disclosed CVE-2026-145693 on December 6, 2026, in an announcement from its Exchange Server Team.
-2. Clock and verdict: this is a news report with no dated promise, so no verdict applies to this story.
-3. Exchange Online is not affected, according to Microsoft. Will Subscription Edition customers see the promised security update when it is released?
+#coldcasetech #meta #muse #europeanunion #ai #technews #tech
