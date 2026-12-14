@@ -1,22 +1,16 @@
 {
  "items": [
   {
+   "date": "2026-12-14T00:30:00Z",
+   "outlet": "Engadget",
+   "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+   "url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/"
+  },
+  {
    "date": "2026-12-14T00:15:00Z",
    "outlet": "Engadget",
    "title": "Never do these 10 things while on public Wi-Fi",
    "url": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/"
-  },
-  {
-   "date": "2026-12-14T00:00:00Z",
-   "outlet": "Engadget",
-   "title": "What happens when you plug too many things into your USB ports",
-   "url": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/"
-  },
-  {
-   "date": "2026-12-13T22:22:10Z",
-   "outlet": "The Register",
-   "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-   "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
   },
   {
    "date": "2026-12-13T21:51:05Z",
@@ -47,8 +41,14 @@
    "outlet": "Tom's Hardware",
    "title": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028",
    "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
+  },
+  {
+   "date": "2026-12-13T16:59:26Z",
+   "outlet": "NASA",
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-14T00:17:52Z"
+ "updated": "2026-12-14T00:49:29Z"
 }
