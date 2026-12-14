@@ -1394,6 +1394,16 @@
   "telegram": "182",
   "youtube_reel": "https://youtu.be/gQZrEZ1SB3M"
  },
+ "2026-12-14-securities-exchange-commission-broker-dealer-crypto-rul": {
+  "at": "2026-12-14T11:50:24Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4mul4tx6g2x",
+  "facebook": "1815375423075935",
+  "facebook_reel": "1815375423075935",
+  "instagram": "18010762658991361",
+  "instagram_reel": "18010762658991361",
+  "telegram": "185",
+  "youtube_reel": "https://youtu.be/RZVBxZyiCCQ"
+ },
  "2026-12-14-tesla-spacex-end-combination-talks": {
   "at": "2026-12-14T07:13:57Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4mah63vzm2v",
@@ -1405,11 +1415,11 @@
   "youtube_reel": "https://youtu.be/wJ9cf4qEOlY"
  },
  "_last_post": {
-  "facebook": "2026-12-14T07:13:57Z",
-  "instagram": "2026-12-14T07:13:43Z"
+  "facebook": "2026-12-14T11:50:22Z",
+  "instagram": "2026-12-14T11:50:09Z"
  },
  "_reel_count": {
-  "2026-12-14": 3
+  "2026-12-14": 4
  },
  "_reels": {
   "2026-12-02": {
