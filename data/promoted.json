@@ -1428,12 +1428,22 @@
   "telegram": "183",
   "youtube_reel": "https://youtu.be/wJ9cf4qEOlY"
  },
+ "2026-12-15-artemis-crewed-moon-return-kick-stage": {
+  "at": "2026-12-15T02:57:06Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ohaibjnu2i",
+  "facebook": "4836965196591840",
+  "facebook_reel": "4836965196591840",
+  "instagram": "18134072215861584",
+  "instagram_reel": "18134072215861584",
+  "telegram": "187",
+  "youtube_reel": "https://youtu.be/yfBPBKcU9vc"
+ },
  "_last_post": {
-  "facebook": "2026-12-14T18:01:18Z",
-  "instagram": "2026-12-14T18:01:07Z"
+  "facebook": "2026-12-15T02:57:04Z",
+  "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-14": 5
+  "2026-12-15": 1
  },
  "_reels": {
   "2026-12-02": {
