@@ -1458,8 +1458,10 @@
   "youtube_reel": "https://youtu.be/rIL9BKur7q4"
  },
  "2026-12-15-npm-bypass-token-direct-publishing-deadline": {
-  "at": "2026-12-15T14:57:50Z",
+  "at": "2026-12-15T17:49:06Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ppkseek72w",
+  "facebook": "2232305294835508",
+  "facebook_reel": "2232305294835508",
   "telegram": "191",
   "youtube_reel": "https://youtu.be/It4Tr5aaXUY"
  },
@@ -1470,7 +1472,7 @@
   "youtube_reel": "https://youtu.be/qELQh42dK_E"
  },
  "_last_post": {
-  "facebook": "2026-12-15T13:30:27Z",
+  "facebook": "2026-12-15T17:49:06Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
