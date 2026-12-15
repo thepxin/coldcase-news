@@ -799,7 +799,8 @@ a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--pap
 .cct-front-go{margin:8px 0 0;font:600 14px/1.4 var(--serif)}
 .cct-front-go a{color:var(--ink)}
 @media (max-width:640px){.cct-front-h{font-size:30px}.cct-front-d{font-size:16px}.cct-front-n b{font-size:32px}
-  .cct-front-v{grid-template-columns:1fr;gap:8px}.cct-front-seal{display:none}.cct-front-v h3{font-size:19px}}
+  .cct-front-v{grid-template-columns:1fr auto;gap:10px}.cct-front-v>div{order:-1}.cct-front-v h3{font-size:19px}
+  .cct-front-v .rec-seal--sm{width:58px;height:58px;font-size:7px;letter-spacing:.03em}}
 .rec-sec--latest{margin-top:0}
 .rec-due--closed b{font-weight:700}
 /* Corrections log */
@@ -838,3 +839,51 @@ a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--pap
   .cct-pc-from{min-height:24px;display:flex;align-items:center;margin-top:4px}
   .cct-item{padding:2px 0}
 }
+
+/* ---- 15 Dec 2026: the stamp, the welcome ribbon and the "alive" touches (all motion off for "reduce motion", by the rule above) ----
+   One curve for everything: --cct-ease (fast start, long soft landing). Only opacity and transform move, so nothing reflows. */
+:root{--cct-ease:cubic-bezier(.22,.8,.24,1)}
+/* 1. The stamp: the latest verdict's seal is stamped onto its card, once per visit; the card takes the hit. */
+.cct-front-v .rec-seal{animation:cct-stamp .62s var(--cct-ease) .35s both}
+.cct-front-v{animation:cct-thud .42s var(--cct-ease) .68s both}
+@keyframes cct-thud{0%,100%{transform:none}30%{transform:translateY(1.5px)}}
+.cct-stamped .cct-front-v,.cct-stamped .cct-front-v .rec-seal{animation:none}
+/* 2. The welcome ribbon: a slim note under the menu for a new visitor's first three pages. */
+.cct-welcome{display:flex;gap:10px;align-items:center;justify-content:center;margin:0;padding:9px 16px;text-align:center;
+  background:var(--brass-soft);border-bottom:1px solid var(--rule);font:15px/1.45 var(--serif);color:var(--ink)}
+.cct-welcome[hidden]{display:none}
+.cct-welcome p{margin:0;flex:0 1 auto;max-width:900px}
+.cct-welcome a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;white-space:nowrap}
+.cct-welcome-x{flex:none;min-width:36px;min-height:36px;border:0;background:none;color:var(--muted);font-size:16px;cursor:pointer;border-radius:3px}
+.cct-welcome-x:hover{color:var(--ink)}
+.cct-welcome-x:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (max-width:640px){.cct-welcome{font-size:14px;padding:8px 6px 8px 14px;text-align:left;justify-content:space-between}}
+/* Both wait until they are on screen (the script adds cct-wait only when it can watch; without it they just play). */
+.cct-front-v.cct-wait,.cct-front-v.cct-wait .rec-seal{animation-play-state:paused}
+/* Ribbon: fades in on arrival, folds away softly when closed */
+.cct-welcome{animation:cct-rise .5s var(--cct-ease) both}
+.cct-welcome--bye{animation:cct-bye .28s var(--cct-ease) both}
+@keyframes cct-rise{from{opacity:0}to{opacity:1}}
+@keyframes cct-bye{to{opacity:0;transform:translateY(-4px)}}
+/* 1. New since your last visit */
+.cct-since{margin:2px 0 18px;font:italic 15px/1.45 var(--serif);color:var(--muted);animation:cct-rise .6s var(--cct-ease) .2s both}
+.cct-since b{font-style:normal;color:var(--brass)}
+.cct-new{display:inline-block;margin-right:8px;padding:1px 7px;border-radius:2px;background:var(--brass);color:var(--brass-ink);
+  font:700 10.5px/1.6 var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;font-style:normal;vertical-align:1px;
+  animation:cct-rise .6s var(--cct-ease) .15s both}
+/* 2. Live countdown in Due soon */
+.rec-due-box ul.cct-has-live a{grid-template-columns:88px minmax(0,1fr)}
+.cct-tick .cct-tick-n{display:block;font-size:17px;line-height:1.35;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+/* 3. Heartbeat dot: a slow, calm pulse */
+.cct-beat{white-space:nowrap}
+.cct-beat i{display:inline-block;width:7px;height:7px;margin:0 6px 1px 0;border-radius:50%;background:var(--ok);vertical-align:middle;
+  animation:cct-pulse 2.6s ease-in-out infinite}
+@keyframes cct-pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgb(46 125 80 / .35)}50%{opacity:.55;box-shadow:0 0 0 5px rgb(46 125 80 / 0)}}
+/* 4. Count-up keeps its width */
+.cct-front-n b{font-variant-numeric:tabular-nums}
+/* 5. Following stamp */
+.cct-following{display:inline-grid;place-items:center;flex:none;margin-left:12px;padding:5px 10px;border:2px solid var(--brass);border-radius:3px;
+  color:var(--brass);font:700 11px/1 var(--mono,monospace);letter-spacing:.12em;text-transform:uppercase;rotate:-4deg;
+  box-shadow:inset 0 0 0 2px var(--paper),inset 0 0 0 3px var(--brass)}
+.cct-following--new{animation:cct-stamp .62s var(--cct-ease) both}
+@media (max-width:640px){.cct-following{margin:10px 0 0}}
