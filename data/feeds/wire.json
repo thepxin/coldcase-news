@@ -7,9 +7,33 @@
    "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition"
   },
   {
+   "date": "2026-12-15T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+  },
+  {
+   "date": "2026-12-15T05:01:00Z",
+   "outlet": "NASA",
+   "title": "Many Shades of Lake Magadi",
+   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
+  },
+  {
+   "date": "2026-12-15T03:53:29Z",
+   "outlet": "Engadget",
+   "title": "Apple's Siri AI is now on HomePod mini 2",
+   "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/"
+  },
+  {
+   "date": "2026-12-15T03:44:55Z",
+   "outlet": "The Register",
+   "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+   "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"
+  },
+  {
    "date": "2026-12-15T03:01:19Z",
    "outlet": "9to5Mac",
-   "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago",
+   "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
    "url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/"
   },
   {
@@ -23,32 +47,8 @@
    "outlet": "9to5Mac",
    "title": "There are now more than half a million iPhone Duo-ready apps",
    "url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/"
-  },
-  {
-   "date": "2026-12-15T01:38:13Z",
-   "outlet": "Electrek",
-   "title": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
-   "url": "https://electrek.co/2026/12/14/san-pedro-bay-ports-pony-up-31-million-to-put-more-electric-trucks-to-work/"
-  },
-  {
-   "date": "2026-12-15T01:30:00Z",
-   "outlet": "Engadget",
-   "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-   "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/"
-  },
-  {
-   "date": "2026-12-15T01:06:42Z",
-   "outlet": "TechCrunch",
-   "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
-  },
-  {
-   "date": "2026-12-15T00:46:47Z",
-   "outlet": "TechCrunch",
-   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-15T03:17:52Z"
+ "updated": "2026-12-15T06:17:53Z"
 }
