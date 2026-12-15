@@ -1,10 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-15T15:25:00Z",
+   "outlet": "Samsung",
+   "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
+   "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai"
+  },
+  {
+   "date": "2026-12-15T08:24:23Z",
+   "outlet": "MIT Technology Review",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+  },
+  {
    "date": "2026-12-15T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
    "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition"
+  },
+  {
+   "date": "2026-12-15T05:52:19Z",
+   "outlet": "The Register",
+   "title": "Red Hat’s latest VM migration kit targets Microsoft's Hyper-V",
+   "url": "https://www.theregister.com/virtualization/2026/12/15/red-hats-latest-vm-migration-kit-targets-microsofts-hyper-v/5316610"
   },
   {
    "date": "2026-12-15T05:05:00Z",
@@ -29,26 +47,8 @@
    "outlet": "The Register",
    "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
    "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"
-  },
-  {
-   "date": "2026-12-15T03:01:19Z",
-   "outlet": "9to5Mac",
-   "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]",
-   "url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/"
-  },
-  {
-   "date": "2026-12-15T02:44:35Z",
-   "outlet": "Engadget",
-   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
-  },
-  {
-   "date": "2026-12-15T02:30:15Z",
-   "outlet": "9to5Mac",
-   "title": "There are now more than half a million iPhone Duo-ready apps",
-   "url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-15T06:17:53Z"
+ "updated": "2026-12-15T09:17:51Z"
 }
