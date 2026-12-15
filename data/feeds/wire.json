@@ -1,54 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-15T21:12:44Z",
+   "outlet": "9to5Google",
+   "title": "Someone put Android XR on an HTC Vive headset and I have a lot of questions",
+   "url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/"
+  },
+  {
+   "date": "2026-12-15T21:02:40Z",
+   "outlet": "Electrek",
+   "title": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
+   "url": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images/"
+  },
+  {
    "date": "2026-12-15T21:00:00Z",
    "outlet": "Samsung",
    "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
    "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change"
   },
   {
-   "date": "2026-12-15T18:12:17Z",
-   "outlet": "The Verge",
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
-  },
-  {
-   "date": "2026-12-15T18:10:42Z",
-   "outlet": "9to5Mac",
-   "title": "Apple releases beta 1 for iPadOS 27.4, watchOS 27.4, more",
-   "url": "https://9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more/"
-  },
-  {
-   "date": "2026-12-15T18:07:20Z",
-   "outlet": "9to5Mac",
-   "title": "Apple releases macOS 27.4 beta 1 for developers, here’s what to expect",
-   "url": "https://9to5mac.com/2026/12/15/apple-releases-macos-27-4-beta-1-for-developers-heres-what-to-expect/"
-  },
-  {
-   "date": "2026-12-15T18:00:31Z",
-   "outlet": "Ars Technica",
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
-  },
-  {
-   "date": "2026-12-15T18:00:00Z",
-   "outlet": "Google",
-   "title": "A more helpful creative agent in Google Flow",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-  },
-  {
-   "date": "2026-12-15T18:00:00Z",
-   "outlet": "Google",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-  },
-  {
-   "date": "2026-12-15T18:00:00Z",
+   "date": "2026-12-15T21:00:00Z",
    "outlet": "Engadget",
-   "title": "Why you should never ignore updates on your iOS device",
-   "url": "https://www.engadget.com/2340330/why-you-should-never-ignore-updates-ios-devices/"
+   "title": "Why you should never throw your old power banks in the trash",
+   "url": "https://www.engadget.com/2340487/why-you-should-never-throw-old-power-banks-in-trash/"
+  },
+  {
+   "date": "2026-12-15T20:58:28Z",
+   "outlet": "9to5Mac",
+   "title": "You can now doodle your way through Apple’s SF Symbols library",
+   "url": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/"
+  },
+  {
+   "date": "2026-12-15T20:58:23Z",
+   "outlet": "9to5Google",
+   "title": "Android Canary 2612 rolling out with new Color filter",
+   "url": "https://9to5google.com/2026/12/15/android-canary-2612/"
+  },
+  {
+   "date": "2026-12-15T20:54:12Z",
+   "outlet": "Amazon",
+   "title": "New York City and the Delivery Protection Act",
+   "url": "https://www.aboutamazon.com/news/policy-news-views/nyc-delivery-protection-act-amazon?utm_source=rss"
+  },
+  {
+   "date": "2026-12-15T20:52:43Z",
+   "outlet": "9to5Mac",
+   "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+   "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-15T18:17:55Z"
+ "updated": "2026-12-15T21:18:05Z"
 }
