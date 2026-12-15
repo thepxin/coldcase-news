@@ -1,4 +1,10 @@
 {
+ "cases/kazakghistan.md": {
+  "first_seen": "2026-12-15T02:43:14Z"
+ },
+ "cases/polsir.md": {
+  "first_seen": "2026-12-15T02:43:14Z"
+ },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -632,10 +638,27 @@
   "published": "2026-12-14T05:45:35Z",
   "status": "published"
  },
+ "published/2026-12-15-artemis.md": {
+  "article": "content/posts/2026-12-15-artemis-crewed-moon-return-kick-stage.md",
+  "first_seen": "2026-12-15T02:43:14Z",
+  "hash": "cd9a30c46f30717e",
+  "kind": "open",
+  "published": "2026-12-15T02:50:03Z",
+  "status": "published"
+ },
  "ready/Voyager 1.md": {
   "first_seen": "2026-12-11T17:48:09Z"
  },
+ "ready/budget.md": {
+  "first_seen": "2026-12-15T02:43:14Z"
+ },
+ "ready/gptastra.md": {
+  "first_seen": "2026-12-15T02:43:14Z"
+ },
  "ready/hera.md": {
   "first_seen": "2026-12-12T02:42:05Z"
+ },
+ "ready/sec.md": {
+  "first_seen": "2026-12-15T02:43:14Z"
  }
 }

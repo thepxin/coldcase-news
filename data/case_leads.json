@@ -84,16 +84,30 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
    {
-    "outlet": "9to5Mac",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "You can run Grand Theft Auto V on an M5 MacBook Pro, but have to really want to",
-    "url": "https://9to5mac.com/2026/12/09/you-can-run-grand-theft-auto-v-on-an-m5-macbook-pro-but-have-to-really-want-to/",
-    "date": "2026-12-09"
+    "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
+    "url": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/",
+    "date": "2026-11-30"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
+    "url": "https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/",
+    "date": "2026-12-04"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
+    "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
+    "date": "2026-12-07"
    },
    {
     "outlet": "Electrek",
@@ -105,28 +119,14 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Here's why Apple TV gaming isn't more prominent, despite the powerful hardware",
-    "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
-    "date": "2026-12-12"
-   },
-   {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "How to easily factory reset your MacBook Pro",
-    "url": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
-    "date": "2026-12-13"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "9to5Mac Overtime 094: A proof of concept",
-    "url": "https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/",
-    "date": "2026-12-13"
+    "title": "MacBook Pro in 2027: What to expect from Apple’s M7 lineup",
+    "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
+    "date": "2026-12-14"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -138,11 +138,18 @@
     "date": "2026-12-08"
    },
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Apple cautions Apple Card users to take these four steps to protect account",
-    "url": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account/",
-    "date": "2026-12-09"
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple Arcade presenta una sorpresa para las fiestas en Sneaky Sasquatch",
+    "url": "https://www.apple.com/cl/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple Arcade 為《Sneaky Sasquatch》送上佳節驚喜",
+    "url": "https://www.apple.com/tw/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+    "date": "2026-12-08"
    },
    {
     "outlet": "9to5Mac",
@@ -161,7 +168,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,41 +177,27 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0015",
   "sources": [
    {
     "outlet": "Apple",
     "tier": "A",
-    "title": "Apple HomeView available today",
-    "url": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/",
-    "date": "2026-11-13"
-   },
-   {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple partnerships expand access to news content in Siri AI responses",
-    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-    "date": "2026-11-30"
-   },
-   {
-    "outlet": "IEEE Spectrum",
-    "tier": "B",
-    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
-    "url": "https://spectrum.ieee.org/hands-on-diy-2678501503",
-    "date": "2026-11-29"
+    "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+    "date": "2026-12-14"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Apple releases HomeView 27.3 update with these new features",
-    "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
+    "title": "New 'iPhone 20' leak raises a very big question about Apple's lineup",
+    "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
     "date": "2026-12-10"
    },
    {
@@ -224,7 +217,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -287,7 +280,7 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -315,14 +308,14 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
-    "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
-    "date": "2026-12-11"
+    "title": "Judas",
+    "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+    "date": "2026-12-14"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -350,35 +343,35 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
-    "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
-    "date": "2026-12-11"
+    "title": "Judas",
+    "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+    "date": "2026-12-14"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s Voyager 1 Sending Data to Earth Again",
-    "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
-    "date": "2026-12-10"
+    "title": "NASA Data to Discovery Challenge",
+    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+    "date": "2026-12-14"
    },
    {
-    "outlet": "Ars Technica",
+    "outlet": "The Register",
     "tier": "B",
-    "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-    "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-    "date": "2026-12-11"
+    "title": "NASA explains how to stop Mars Odyssey coming back from the dead",
+    "url": "https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342",
+    "date": "2026-12-14"
    }
   ]
  },
  "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0087",
   "sources": [
@@ -420,17 +413,10 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
-    "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
-    "date": "2026-12-11"
-   },
    {
     "outlet": "PlayStation (Sony)",
     "tier": "A",
@@ -441,7 +427,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -451,6 +437,13 @@
     "title": "Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography",
     "url": "https://blog.cloudflare.com/pq-your-domain/",
     "date": "2026-12-11"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+    "date": "2026-12-14"
    }
   ]
  },
@@ -483,7 +476,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -518,7 +511,7 @@
   ]
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0048",
   "sources": [
@@ -539,14 +532,28 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Apple planning multiple Apple Watch redesigns, watchOS 'rethink' in 2027: report",
-    "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
-    "date": "2026-12-13"
+    "title": "Apple delays Siri Recap and Live Rewind for Apple Watch",
+    "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "Claude can build widgets for iOS and Android devices",
+    "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Android Auto redesign will probably remove your weather card again, at least for now",
+    "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
+    "date": "2026-12-14"
    }
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
@@ -577,6 +584,111 @@
     "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch — Elon Musk promises ‘improvements are coming’ after two-minute standoff",
     "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
     "date": "2026-12-13"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
+    "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ "2026-10-29-apple-ipad-mini-oled-november-6": {
+  "date": "2026-12-15",
+  "past_due": false,
+  "cc": "CC-0018",
+  "sources": [
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iOS 28 could revamp iPhone multitasking, per report",
+    "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+    "date": "2026-12-13"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iPhone Handoff rolls out to Verizon for $10 per month",
+    "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "How long can you expect your Apple iPad to last?",
+    "url": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple releases iPadOS 27.3, here's everything new for iPad",
+    "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "MacBook Pro in 2027: What to expect from Apple’s M7 lineup",
+    "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
+  "date": "2026-12-15",
+  "past_due": false,
+  "cc": "CC-0170",
+  "sources": [
+   {
+    "outlet": "Cloudflare",
+    "tier": "A",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
+  "date": "2026-12-15",
+  "past_due": false,
+  "cc": "CC-0166",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Judas",
+    "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
+    "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
+    "date": "2026-12-14"
+   }
+  ]
+ },
+ "2026-12-08-amazon-trainium4-launch-timeline": {
+  "date": "2026-12-15",
+  "past_due": false,
+  "cc": "CC-0149",
+  "sources": [
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iPhone Handoff rolls out to Verizon for $10 per month",
+    "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+    "date": "2026-12-14"
    }
   ]
  }

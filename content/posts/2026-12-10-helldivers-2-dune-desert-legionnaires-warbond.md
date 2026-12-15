@@ -39,6 +39,8 @@ social:
 snapshots:
   - date: "2026-12-10"
     url: "https://web.archive.org/web/20261210024647/https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/"
+  - date: "2026-12-15"
+    url: "https://web.archive.org/web/20261215025140/https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/"
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
   alt: "Helldivers 2 Dune warbond due December 15 with the Wings of Annihilation update"

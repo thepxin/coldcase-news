@@ -35,6 +35,8 @@ social:
 snapshots:
   - date: "2026-12-07"
     url: "https://web.archive.org/web/20261207025747/https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule"
+  - date: "2026-12-15"
+    url: "https://web.archive.org/web/20261215025105/https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule"
 cover:
   image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
   alt: "Ethereum's Glamsterdam upgrade set for the Hoodi testnet on December 15, 2026"
