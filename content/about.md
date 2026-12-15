@@ -18,7 +18,7 @@ disableShare: true   # no share bar on this page
   {{< editor >}}
   <div><dt>Corrections</dt><dd>Write to the editor with the article link. Every correction is noted on the article, with its date.</dd></div>
   <div><dt>Follow</dt><dd>{{< follow inline >}} · <a href="/index.xml">RSS</a></dd></div>
-  <div><dt>Tips &amp; press</dt><dd><a href="mailto:editor@coldcasetech.com">editor@coldcasetech.com</a> · <a href="https://www.instagram.com/coldcasetech/">Instagram (@coldcasetech)</a></dd></div>
+  <div><dt>Tips &amp; press</dt><dd><a href="mailto:editor@coldcasetech.com">editor@coldcasetech.com</a> · <a href="https://bsky.app/profile/coldcasetech.com">Bluesky (@coldcasetech.com)</a></dd></div>
 </dl>
 
 ### Three kinds of articles
