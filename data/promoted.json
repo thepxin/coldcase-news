@@ -1457,6 +1457,12 @@
   "telegram": "190",
   "youtube_reel": "https://youtu.be/rIL9BKur7q4"
  },
+ "2026-12-15-npm-bypass-token-direct-publishing-deadline": {
+  "at": "2026-12-15T14:57:50Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ppkseek72w",
+  "telegram": "191",
+  "youtube_reel": "https://youtu.be/It4Tr5aaXUY"
+ },
  "2026-12-15-polsir-ice-cloud-satellites-rocket-lab-launch": {
   "at": "2026-12-15T05:42:47Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4oqkebhf42p",
@@ -1468,7 +1474,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-15": 4
+  "2026-12-15": 5
  },
  "_reels": {
   "2026-12-02": {
