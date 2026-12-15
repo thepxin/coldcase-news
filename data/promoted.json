@@ -1450,8 +1450,10 @@
   "youtube_reel": "https://youtu.be/yfBPBKcU9vc"
  },
  "2026-12-15-cloudflare-updated-terms-standard-customers": {
-  "at": "2026-12-15T11:47:27Z",
+  "at": "2026-12-15T13:30:27Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4pewfedy62e",
+  "facebook": "2383089325845775",
+  "facebook_reel": "2383089325845775",
   "telegram": "190",
   "youtube_reel": "https://youtu.be/rIL9BKur7q4"
  },
@@ -1462,7 +1464,7 @@
   "youtube_reel": "https://youtu.be/qELQh42dK_E"
  },
  "_last_post": {
-  "facebook": "2026-12-15T08:49:20Z",
+  "facebook": "2026-12-15T13:30:27Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
