@@ -509,6 +509,12 @@ def facebook_reel(p, slug):
     return vid, ""
 
 
+def is_case(a):
+    """An open case or a verdict (status open or closed). News reports are not cases. (15 Dec 2026: YouTube Shorts
+    carry cases only, the format that is most representative of the site.)"""
+    return a["fm"].get("status") in ("open", "closed")
+
+
 def reel_rank(a):
     """Which article makes the day's Reel: a verdict first, then an open case, then a news report; the editor's
     articles before AI-written ones; then the newest."""
@@ -553,8 +559,8 @@ def reels_for_articles(log, articles, on, yt_token, tries, last, mode="post"):
             e = log.get(x["slug"], {})
             if e.get(ch + "_reel"):
                 return False
-            if ch == "youtube":
-                return not str(e.get("youtube", "")).startswith("https://youtu.be")
+            if ch == "youtube":   # cases only: open cases and verdicts, never news reports (15 Dec 2026)
+                return is_case(x) and not str(e.get("youtube", "")).startswith("https://youtu.be")
             return True   # even after a photo post: photos reach followers, Reels reach new people
         a = next((x for x in queue if wanted(x)), None)
         if not a:
@@ -604,7 +610,7 @@ def main():
     want = {"bluesky": bool(os.environ.get("BLUESKY_HANDLE") and os.environ.get("BLUESKY_APP_PASSWORD")),
             "telegram": bool(os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")),
             "facebook": meta and bool(os.environ.get("META_PAGE_ID", "").strip()),
-            "instagram": meta and bool(os.environ.get("META_IG_USER_ID", "").strip()),
+            "instagram": False,   # off: the Instagram account was disabled by Meta on 15 Dec 2026
             "youtube": all(os.environ.get(k, "").strip() for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))}
     on = [k for k, v in want.items() if v]
     if not on and mode != "dry-run":
