@@ -1,9 +1,12 @@
 {
+ "cases/judas.md": {
+  "first_seen": "2026-12-15T14:42:04Z"
+ },
  "cases/kazakghistan.md": {
   "first_seen": "2026-12-15T02:43:14Z"
  },
- "cases/npm.md": {
-  "first_seen": "2026-12-15T08:41:56Z"
+ "cases/metop.md": {
+  "first_seen": "2026-12-15T14:42:04Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -662,6 +665,14 @@
   "published": "2026-12-15T11:43:36Z",
   "status": "published"
  },
+ "published/2026-12-15-npm.md": {
+  "article": "content/posts/2026-12-15-npm-bypass-token-direct-publishing-deadline.md",
+  "first_seen": "2026-12-15T08:41:56Z",
+  "hash": "2accd4f32e9fadac",
+  "kind": "open",
+  "published": "2026-12-15T14:53:20Z",
+  "status": "published"
+ },
  "published/2026-12-15-polsir.md": {
   "article": "content/posts/2026-12-15-polsir-ice-cloud-satellites-rocket-lab-launch.md",
   "first_seen": "2026-12-15T02:43:14Z",
@@ -681,6 +692,9 @@
  },
  "ready/hera.md": {
   "first_seen": "2026-12-12T02:42:05Z"
+ },
+ "ready/openai.md": {
+  "first_seen": "2026-12-15T14:42:04Z"
  },
  "ready/rocket_money.md": {
   "first_seen": "2026-12-15T08:41:56Z"

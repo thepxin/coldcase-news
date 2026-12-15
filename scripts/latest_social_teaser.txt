@@ -1,28 +1,32 @@
 ================================================================
-Cloudflare's updated terms take effect January 15, 2027, for customers on standard terms
+npm now targets February 28, 2027, not January 2027, to end bypass-token direct publishing
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (262/280):
-Cloudflare's updated terms take effect January 15, 2027, for customers on standard terms. The company says its fundamental privacy commitments have not changed.
+X (241/280):
+npm targets February 28, 2027, to end direct publishing with bypass tokens. Those tokens will then expire automatically.
 
-Open case: due on January 15, 2027. We check every day.
+Open case: due February 28, 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-15-cloudflare-updated-terms-standard-customers/
+Every line sourced: https://coldcasetech.com/posts/2026-12-15-npm-bypass-token-direct-publishing-deadline/
+
+#Software #TechNews
 
 INSTAGRAM (post this caption with the image from the share kit):
-Cloudflare's updated terms take effect January 15, 2027, for customers on standard terms. The company says its fundamental privacy commitments have not changed.
+npm targets February 28, 2027, to end direct publishing with bypass tokens. Those tokens will then expire automatically.
 
-Open case: due on January 15, 2027. We check every day.
+npm targets February 28, 2027, to end direct publishing with granular access tokens that bypass two-factor authentication, GitHub states.
+
+Open case: due February 28, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #cloudflare #privacy #technews #tech
+#coldcasetech #software #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: Cloudflare published updated subscription agreements and its Privacy Policy on December 14, 2026.
-2. Clock: the updates take effect January 15, 2027, for customers on standard terms, according to the company.
-3. Fact: the Privacy Policy age threshold changes from 18 to 16, subject to local legal requirements. Will the change be applied everywhere on schedule?
+1. GitHub's changelog dated December 14, 2026 says npm is targeting February 28, 2027, to end direct publishing with bypass tokens.
+2. The July 31, 2026 changelog had set January 2027 for the same update. The clock now points to February 28, 2027.
+3. Direct publishing with two-factor authentication remains available. Will your workflow move to trusted publishing before that date?
