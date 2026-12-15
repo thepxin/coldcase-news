@@ -1,7 +1,4 @@
 {
- "cases/cloudflare.md": {
-  "first_seen": "2026-12-15T08:41:56Z"
- },
  "cases/kazakghistan.md": {
   "first_seen": "2026-12-15T02:43:14Z"
  },
@@ -655,6 +652,14 @@
   "hash": "cd9a30c46f30717e",
   "kind": "open",
   "published": "2026-12-15T02:50:03Z",
+  "status": "published"
+ },
+ "published/2026-12-15-cloudflare.md": {
+  "article": "content/posts/2026-12-15-cloudflare-updated-terms-standard-customers.md",
+  "first_seen": "2026-12-15T08:41:56Z",
+  "hash": "f14c609462daeac3",
+  "kind": "open",
+  "published": "2026-12-15T11:43:36Z",
   "status": "published"
  },
  "published/2026-12-15-polsir.md": {
