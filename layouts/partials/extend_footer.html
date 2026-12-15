@@ -70,6 +70,7 @@ document.addEventListener('submit', async function (e) {
   } catch (err) {}
   input.value = '';
   btn.textContent = followed ? "You're on the list" : 'Check your inbox';
+  if (followed) { cctFollowStamp(form, true); try { localStorage.setItem('cct-follow-' + form.dataset.slug, '1'); } catch (err) {} }
   msg.hidden = false;
   msg.textContent = followed
     ? 'Done. If you are new here, open the email we just sent to ' + email + ' and click confirm, or the verdict cannot reach you.'
@@ -337,5 +338,84 @@ sb.forEach(function(e){io.observe(e)});})();
       if (last) store.set(POS, { m: 'r', h: last.id, t: Date.now() });
     });
   }, { passive: true });
+})();
+</script>
+<script>
+/* ---- 15 Dec 2026: the "alive" touches. Everything here works from this page and this browser only; nothing is sent
+   anywhere. Without JavaScript the page shows the same facts, just still. ---- */
+function cctFollowStamp(form, fresh){
+  if (!form || form.querySelector('.cct-following')) return;
+  var st = document.createElement('span'); st.className = 'cct-following' + (fresh ? ' cct-following--new' : '');
+  st.setAttribute('aria-hidden', 'true'); st.textContent = 'Following';
+  var row = form.querySelector('.cct-follow-row'); (row || form).appendChild(st);
+}
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* 5b. A case you follow shows its stamp when you come back */
+  document.querySelectorAll('form.cct-follow').forEach(function(f){
+    try { if (localStorage.getItem('cct-follow-' + f.dataset.slug)) cctFollowStamp(f, false); } catch (e) {}
+  });
+  /* 1. NEW tags on articles published since this reader's last visit (the homepage line counts them) */
+  var prev = 0; try { prev = +(sessionStorage.getItem('cct-prev') || 0); } catch (e) {}
+  if (prev) document.querySelectorAll('.rec-entry[data-pub]').forEach(function(a){
+    if (+a.getAttribute('data-pub') > prev) {
+      var k = a.querySelector('.rec-kicker'); if (!k || k.querySelector('.cct-new')) return;
+      var t = document.createElement('span'); t.className = 'cct-new'; t.textContent = 'New'; k.insertBefore(t, k.firstChild);
+    }
+  });
+  /* 3. Heartbeat: "Updated 14 min ago" (the page says the exact time if this script does not run) */
+  var beat = document.querySelector('.cct-beat[data-built]');
+  if (beat) {
+    var built = +beat.getAttribute('data-built'), tm = beat.querySelector('time');
+    var ago = function(){
+      var m = Math.max(0, Math.round((Date.now()/1000 - built) / 60));
+      tm.textContent = m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.floor(m/60) + ' h ' + (m % 60) + ' min ago';
+      if (m > 24*60) { tm.textContent = Math.floor(m/1440) + ' day' + (m >= 2880 ? 's' : '') + ' ago'; }
+    };
+    ago(); setInterval(ago, 30000);
+  }
+  /* 2. Live countdown for cases due within 48 hours (to the end of the due day, UTC) */
+  var rows = document.querySelectorAll('li[data-due]');
+  if (rows.length) {
+    var pad = function(n){ return (n < 10 ? '0' : '') + n; };
+    var live = [];
+    rows.forEach(function(li){
+      var d = String(li.getAttribute('data-due')).slice(0, 10), at = li.getAttribute('data-due-at');
+      if (at) at = at.split(':').map(function(x){ return (x.length < 2 ? '0' : '') + x; }).join(':');
+      var end = Date.parse(d + 'T' + (at || '23:59:59') + 'Z');
+      if (isNaN(end)) return;
+      var left = end - Date.now(); if (left <= 0 || left > 48*3600*1000) return;
+      var c = li.querySelector('.rec-count'); if (!c) return;
+      c.classList.add('cct-tick'); c.setAttribute('title', at ? 'Time left until the stated due time (UTC)' : 'Time left on the due date (UTC)');
+      live.push({ end: end, c: c });
+    });
+    var tick = function(){
+      live.forEach(function(x){
+        var s = Math.round((x.end - Date.now()) / 1000);
+        if (s <= 0) { x.c.innerHTML = '<span class="cct-tick-n">Due</span><small>checking now</small>'; return; }
+        var h = Math.floor(s/3600), m = Math.floor(s%3600/60), sec = s%60;
+        x.c.innerHTML = '<span class="cct-tick-n">' + pad(h) + ':' + pad(m) + ':' + pad(sec) + '</span><small>left</small>';
+      });
+    };
+    if (live.length) { var ul = live[0].c.closest('ul'); if (ul) ul.classList.add('cct-has-live'); tick(); setInterval(tick, 1000); }
+  }
+  /* 4. The homepage numbers count up once per visit, when they come into view */
+  var nums = document.querySelectorAll('.cct-front-n b');
+  var counted = false; try { counted = !!sessionStorage.getItem('cct-counted'); sessionStorage.setItem('cct-counted', '1'); } catch (e) {}
+  if (nums.length && !reduce && !counted && 'IntersectionObserver' in window) {
+    var run = function(b){
+      var to = parseInt(b.textContent, 10); if (!(to > 0)) return;
+      var t0 = performance.now(), dur = 900;
+      b.style.minWidth = b.offsetWidth + 'px';   /* the box keeps its size: nothing beside it moves */
+      var step = function(t){ var p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        b.textContent = Math.round(to * e); if (p < 1) requestAnimationFrame(step); };
+      b.textContent = '0'; requestAnimationFrame(step);
+    };
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { run(e.target); io.unobserve(e.target); } }); }, { threshold: .6 });
+    nums.forEach(function(b){ io.observe(b); });
+  }
+  /* The welcome ribbon closes softly */
+  var w = document.getElementById('cct-welcome');
+  if (w) w.addEventListener('click', function(e){ if (e.target.closest('.cct-welcome-x')) { w.hidden = false; w.classList.add('cct-welcome--bye'); setTimeout(function(){ w.hidden = true; }, 280); } }, true);
 })();
 </script>

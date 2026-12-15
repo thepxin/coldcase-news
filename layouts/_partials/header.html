@@ -8,7 +8,11 @@
     {{- if .IsHome }}
     <div class="rec-dateline">
       <span><b>{{ now.UTC.Format "Monday, 2 January 2006" }}</b> · The daily record of tech promises</span>
-      <span class="rec-mono">{{ $c.total }} on the record{{ if $c.today }} · {{ $c.today }} new today{{ end }}</span>
+      {{- /* Heartbeat (15 Dec 2026): when the site was last rebuilt (it rebuilds after every robot run) and how many open
+             cases the robot checked today, from its own log (data/case_checks.json). Both are real; nothing is estimated. */}}
+      {{- $today := now.UTC.Format "2006-01-02" }}{{ $checked := 0 }}
+      {{- range $k, $v := hugo.Data.case_checks }}{{ if and (reflect.IsMap $v) (eq (printf "%.10s" (string (index $v "checked"))) $today) }}{{ $checked = add $checked 1 }}{{ end }}{{ end }}
+      <span class="rec-mono"><span class="cct-beat" data-built="{{ now.Unix }}"><i aria-hidden="true"></i>Updated <time datetime="{{ now.UTC.Format "2006-01-02T15:04:05Z" }}">{{ now.UTC.Format "15:04" }} UTC</time></span>{{ if $checked }} · {{ $checked }} open case{{ if ne $checked 1 }}s{{ end }} checked today{{ end }} · {{ $c.total }} on the record{{ if $c.today }} · {{ $c.today }} new today{{ end }}</span>
     </div>
     {{- end }}
     {{- if .IsHome }}
@@ -39,3 +43,13 @@
     </nav>
   </div>
 </header>
+{{- /* Welcome ribbon (15 Dec 2026): a new visitor's first three page views, until they close it. It never covers
+       anything, and the script runs before the page below it is drawn, so nothing jumps. No cookie: the browser's own
+       storage only. */}}
+{{- if not (in (slice "share") .Layout) }}
+<div class="cct-welcome" id="cct-welcome" role="note" hidden>
+  <p><b>New here?</b> We write down what tech companies promise, then come back on the due date to check. <a href="{{ "about/#how-we-verify" | relURL }}">How it works <span aria-hidden="true">→</span></a></p>
+  <button type="button" class="cct-welcome-x" aria-label="Close this message"><span aria-hidden="true">✕</span></button>
+</div>
+<script>(function(){try{var s=localStorage,n=+(s.getItem("cct-welcome-n")||0),w=document.getElementById("cct-welcome");if(!w||s.getItem("cct-welcome-x")||n>=3)return;s.setItem("cct-welcome-n",n+1);w.hidden=false;w.querySelector("button").addEventListener("click",function(){s.setItem("cct-welcome-x","1")})}catch(e){}})();</script>
+{{- end }}

@@ -14,7 +14,9 @@
     {{- range $show }}
     {{- /* whole calendar days (UTC) from today to the due date: on the 17th, a case due on the 19th is 2 days away */ -}}
     {{- $days := int (math.Round (div ((time.AsTime .Params.due_by).Sub $today).Hours 24)) }}
-    <li><a href="{{ .RelPermalink }}"><span class="rec-count">{{ if lt $days 0 }}—{{ else }}{{ $days }}{{ end }}<small>{{ if lt $days 0 }}past due{{ else if eq $days 0 }}today{{ else }}day{{ if ne $days 1 }}s{{ end }}{{ end }}</small></span>
+    {{- /* the live countdown runs to the end of the due day (UTC), or to the exact time when the due line states one */}}
+    {{- $at := "" }}{{ with findRESubmatch `(\d{1,2}):(\d{2})(?::(\d{2}))?\s*(?:UTC|Coordinated Universal Time)` (string .Params.due) 1 }}{{ $m := index . 0 }}{{ $at = printf "%s:%s:%s" (index $m 1) (index $m 2) (index $m 3 | default "00") }}{{ end }}
+    <li{{ if ge $days 0 }} data-due="{{ .Params.due_by }}"{{ with $at }} data-due-at="{{ . }}"{{ end }}{{ end }}><a href="{{ .RelPermalink }}"><span class="rec-count">{{ if lt $days 0 }}—{{ else }}{{ $days }}{{ end }}<small>{{ if lt $days 0 }}past due{{ else if eq $days 0 }}today{{ else }}day{{ if ne $days 1 }}s{{ end }}{{ end }}</small></span>
       <span class="rec-due-t">{{ .Title | truncate 70 }}<small>{{ if lt $days 0 }}was due {{ .Params.due }} · verdict pending{{ else }}due {{ .Params.due }}{{ end }}</small></span></a></li>
     {{- end }}
   </ul>

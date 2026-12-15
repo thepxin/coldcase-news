@@ -5,7 +5,7 @@
 {{- $s := partial "case_state.html" $p -}}
 {{- $sk := partial "seal_kind.html" $p -}}
 {{- $field := partial "field.html" $p -}}
-<article class="rec-entry{{ if $lead }} rec-lead{{ end }}">
+<article class="rec-entry{{ if $lead }} rec-lead{{ end }}" data-pub="{{ $p.Date.Unix }}">
   <div class="rec-entry-h">
     <p class="rec-kicker">{{ with $field }}<span>{{ . }}</span> · {{ end }}{{ if $isCase }}{{ $sk.label }}{{ else }}Page{{ end }}{{ with partial "overdue_label.html" $s }} {{ . }}{{ end }}{{ with partial "upd_label.html" $s }} {{ . }}{{ end }}</p>
     {{- if $lead }}

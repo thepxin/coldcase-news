@@ -15,6 +15,9 @@
   </nav>
   {{- with first 1 $verdicts.ByDate.Reverse }}{{ range . }}
   {{- $sk := partial "seal_kind.html" . }}
+  {{- /* The stamp lands once per visit (15 Dec 2026): the first homepage view of a browser session plays it; later views
+         in the same session show the seal at rest. The text is readable from the first frame. */}}
+  <script>try{if(sessionStorage.getItem("cct-stamped"))document.documentElement.classList.add("cct-stamped");else sessionStorage.setItem("cct-stamped","1")}catch(e){}</script>
   <article class="cct-front-v cct-front-v--{{ $sk.k }}">
     <a class="cct-front-seal" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "seal.html" (dict "page" . "small" true) }}</a>
     <div>
@@ -24,5 +27,7 @@
       <p class="cct-front-go"><a href="{{ .RelPermalink }}">Read the verdict and every source <span aria-hidden="true">→</span></a></p>
     </div>
   </article>
+  {{- /* plays when the card is on screen (on phones it starts below the first screen) */}}
+  <script>(function(){var e=document.currentScript.previousElementSibling,d=document.documentElement;if(!e||!("IntersectionObserver" in window))return;e.classList.add("cct-wait");var o=new IntersectionObserver(function(x){if(x[0].isIntersecting){e.classList.remove("cct-wait");o.disconnect()}},{threshold:.35});o.observe(e)})();</script>
   {{- end }}{{ end }}
 </section>

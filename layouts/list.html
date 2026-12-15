@@ -33,7 +33,17 @@
 <p class="rec-empty">The first articles are being checked now. New articles are published three times a day, morning, afternoon and night (IST), after they pass every check.</p>
 {{- end }}
 
-{{- if $first }}{{ partial "home_front.html" . }}<h2 class="rec-sec rec-sec--latest">Latest on the record</h2>{{ end }}
+{{- if $first }}{{ partial "home_front.html" . }}<h2 class="rec-sec rec-sec--latest">Latest on the record</h2>
+{{- /* "New since your last visit" (15 Dec 2026): the browser remembers when this reader last came (nothing leaves the
+       browser). The count is worked out here, before the list is drawn, so nothing jumps. First visit: nothing shown. */}}
+{{- $pubs := slice }}{{ range first 60 (where site.RegularPages "Section" "posts").ByDate.Reverse }}{{ $pubs = $pubs | append .Date.Unix }}{{ end }}
+<p class="cct-since" id="cct-since" hidden></p>
+<script>(function(){try{var ss=sessionStorage,ls=localStorage,now=Math.floor(Date.now()/1000),prev=ss.getItem("cct-prev");
+if(prev===null){prev=ls.getItem("cct-last-visit")||"";ss.setItem("cct-prev",prev)}ls.setItem("cct-last-visit",now);
+prev=+prev;if(!prev)return;var pubs={{ $pubs | jsonify | safeJS }},n=0;for(var i=0;i<pubs.length;i++)if(pubs[i]>prev)n++;if(!n)return;
+var d=new Date(prev*1000),m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][d.getMonth()],el=document.getElementById("cct-since");
+el.innerHTML="<b>"+n+" new</b> on the record since your last visit, "+d.getDate()+" "+m+(n>=60?" (and more)":"")+".";el.hidden=false}catch(e){}})();</script>
+{{- end }}
 {{- range $index, $page := $paginator.Pages }}
 {{- if and $first (eq $index 0) }}
 {{ partial "rec_entry.html" (dict "p" $page "lead" true) }}
