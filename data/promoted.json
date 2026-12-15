@@ -1428,6 +1428,17 @@
   "telegram": "183",
   "youtube_reel": "https://youtu.be/wJ9cf4qEOlY"
  },
+ "2026-12-15-apple-siri-ai-four-languages-year-end": {
+  "at": "2026-12-15T08:49:21Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4p2xgbz2r2o",
+  "facebook": "3512474068926140",
+  "facebook_reel": "3512474068926140",
+  "fails": {
+   "instagram_reel": 1
+  },
+  "telegram": "189",
+  "youtube_reel": "https://youtu.be/31rX5AoqV9M"
+ },
  "2026-12-15-artemis-crewed-moon-return-kick-stage": {
   "at": "2026-12-15T02:57:06Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ohaibjnu2i",
@@ -1445,11 +1456,11 @@
   "youtube_reel": "https://youtu.be/qELQh42dK_E"
  },
  "_last_post": {
-  "facebook": "2026-12-15T02:57:04Z",
+  "facebook": "2026-12-15T08:49:20Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-15": 2
+  "2026-12-15": 3
  },
  "_reels": {
   "2026-12-02": {
