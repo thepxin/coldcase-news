@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-15T21:00:00Z",
+   "outlet": "Samsung",
+   "title": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
+   "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change"
+  },
+  {
    "date": "2026-12-15T15:25:00Z",
    "outlet": "Samsung",
    "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
@@ -41,14 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI — LLMs absorbed 3,759 logged messages, and 1986 Soviet manual, but m",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured"
-  },
-  {
-   "date": "2026-12-15T15:02:42Z",
-   "outlet": "TechCrunch",
-   "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-   "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-15T15:17:55Z"
+ "updated": "2026-12-15T15:23:32Z"
 }
