@@ -2,9 +2,6 @@
  "cases/kazakghistan.md": {
   "first_seen": "2026-12-15T02:43:14Z"
  },
- "cases/metop.md": {
-  "first_seen": "2026-12-15T14:42:04Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -684,6 +681,14 @@
   "hash": "10b8ab24c1049d91",
   "kind": "open",
   "published": "2026-12-16T02:50:33Z",
+  "status": "published"
+ },
+ "published/2026-12-16-metop.md": {
+  "article": "content/posts/2026-12-16-metop-sg-b1-launch-on-ariane-6.md",
+  "first_seen": "2026-12-15T14:42:04Z",
+  "hash": "21971c32692117e8",
+  "kind": "open",
+  "published": "2026-12-16T05:47:30Z",
   "status": "published"
  },
  "ready/Voyager 1.md": {
