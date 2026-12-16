@@ -84,17 +84,10 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
-    "url": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/",
-    "date": "2026-11-30"
-   },
    {
     "outlet": "Electrek",
     "tier": "B",
@@ -122,11 +115,18 @@
     "title": "MacBook Pro in 2027: What to expect from Apple’s M7 lineup",
     "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen",
+    "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -140,23 +140,9 @@
    {
     "outlet": "Apple",
     "tier": "A",
-    "title": "Apple Arcade presenta una sorpresa para las fiestas en Sneaky Sasquatch",
-    "url": "https://www.apple.com/cl/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
+    "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
+    "url": "https://www.apple.com/lt/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
     "date": "2026-12-08"
-   },
-   {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple Arcade 為《Sneaky Sasquatch》送上佳節驚喜",
-    "url": "https://www.apple.com/tw/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-    "date": "2026-12-08"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "New 'iPhone 20' leak raises a very big question about Apple's lineup",
-    "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
-    "date": "2026-12-10"
    },
    {
     "outlet": "9to5Mac",
@@ -164,11 +150,25 @@
     "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
     "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
     "date": "2026-12-11"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple launches new ‘Creators Call’ video series to showcase its creative apps",
+    "url": "https://9to5mac.com/2026/12/15/apple-launches-new-creators-call-video-series-to-showcase-its-creative-apps/",
+    "date": "2026-12-15"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iCloud+ now includes Apple TV and Apple Arcade free in more countries",
+    "url": "https://9to5mac.com/2026/12/15/icloud-now-includes-apple-tv-and-apple-arcade-free-in-more-countries/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -177,7 +177,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    }
   ]
  },
@@ -217,7 +217,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -231,37 +231,23 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
    {
     "outlet": "OpenAI",
     "tier": "A",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "OpenAI",
+    "tier": "A",
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
     "date": "2026-12-09"
-   },
-   {
-    "outlet": "Chatgpt (official statement)",
-    "tier": "A",
-    "title": "ChatGPT Business",
-    "url": "https://chatgpt.com/business/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls",
-    "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
-    "date": "2026-12-09"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
-    "url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
-    "date": "2026-12-10"
    },
    {
     "outlet": "9to5Mac",
@@ -271,16 +257,23 @@
     "date": "2026-12-11"
    },
    {
-    "outlet": "The Verge",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-    "date": "2026-12-12"
+    "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+    "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "ChatGPT Dots can now send emails on your behalf",
+    "url": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -294,28 +287,21 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Next Week on XBOX: New Games for December 14 to 18",
-    "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
-    "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
     "title": "Judas",
     "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -329,28 +315,21 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Next Week on XBOX: New Games for December 14 to 18",
-    "url": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "From Springfield to Okinawa: New XBOX Announcements from The Game Awards 2026",
-    "url": "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
     "title": "Judas",
     "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -359,13 +338,6 @@
     "tier": "A",
     "title": "NASA Data to Discovery Challenge",
     "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "The Register",
-    "tier": "B",
-    "title": "NASA explains how to stop Mars Odyssey coming back from the dead",
-    "url": "https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342",
     "date": "2026-12-14"
    }
   ]
@@ -413,7 +385,7 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
@@ -423,11 +395,25 @@
     "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
     "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
     "date": "2026-12-12"
+   },
+   {
+    "outlet": "NVIDIA",
+    "tier": "A",
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "date": "2026-12-15"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -476,7 +462,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -511,10 +497,24 @@
   ]
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0048",
   "sources": [
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "The redesigned Apple Health app is now available",
+    "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "重新設計「健康」app 登場",
+    "url": "https://www.apple.com/hk/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+    "date": "2026-12-14"
+   },
    {
     "outlet": "9to5Google",
     "tier": "B",
@@ -530,39 +530,32 @@
     "date": "2026-12-12"
    },
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Apple delays Siri Recap and Live Rewind for Apple Watch",
-    "url": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "Claude can build widgets for iOS and Android devices",
-    "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-    "date": "2026-12-14"
-   },
-   {
     "outlet": "9to5Google",
     "tier": "B",
     "title": "Android Auto redesign will probably remove your weather card again, at least for now",
     "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
+    "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
    {
-    "outlet": "Electrek",
+    "outlet": "Ars Technica",
     "tier": "B",
-    "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
-    "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting/",
-    "date": "2026-12-03"
+    "title": "Category: AI",
+    "url": "https://arstechnica.com/ai/",
+    "date": "2026-11-23"
    },
    {
     "outlet": "Electrek",
@@ -591,33 +584,33 @@
     "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
     "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "Ars Technica",
+    "tier": "B",
+    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "date": "2026-12-15"
    }
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iOS 28 could revamp iPhone multitasking, per report",
-    "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
-    "date": "2026-12-13"
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple begins Mac mini final assembly in Houston",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+    "date": "2026-12-15"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "iPhone Handoff rolls out to Verizon for $10 per month",
     "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "How long can you expect your Apple iPad to last?",
-    "url": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
     "date": "2026-12-14"
    },
    {
@@ -630,14 +623,21 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "MacBook Pro in 2027: What to expect from Apple’s M7 lineup",
-    "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
-    "date": "2026-12-14"
+    "title": "The first Mac minis built in the US are now shipping to customers",
+    "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
+    "date": "2026-12-15"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+    "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+    "date": "2026-12-16"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -651,23 +651,23 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Judas",
-    "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+    "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
+    "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
     "date": "2026-12-14"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-    "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-    "date": "2026-12-14"
+    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+    "date": "2026-12-15"
    }
   ]
  },
@@ -689,6 +689,20 @@
     "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
     "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
     "date": "2026-12-14"
+   }
+  ]
+ },
+ "2026-12-10-roman-space-telescope-full-science-operations": {
+  "date": "2026-12-16",
+  "past_due": false,
+  "cc": "CC-0159",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+    "date": "2026-12-15"
    }
   ]
  }
