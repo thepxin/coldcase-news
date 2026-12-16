@@ -1473,12 +1473,20 @@
   "telegram": "188",
   "youtube_reel": "https://youtu.be/qELQh42dK_E"
  },
+ "2026-12-16-judas-xbox-series-launch-promise": {
+  "at": "2026-12-16T02:55:06Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4qxn27rbk26",
+  "facebook": "1872257600582249",
+  "facebook_reel": "1872257600582249",
+  "telegram": "192",
+  "youtube_reel": "https://youtu.be/LMcahN6SNYc"
+ },
  "_last_post": {
-  "facebook": "2026-12-15T22:11:30Z",
+  "facebook": "2026-12-16T02:55:04Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-15": 5
+  "2026-12-16": 1
  },
  "_reels": {
   "2026-12-02": {
