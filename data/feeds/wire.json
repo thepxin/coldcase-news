@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-16T14:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
-   "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
+   "date": "2026-12-16T15:15:05Z",
+   "outlet": "TechCrunch",
+   "title": "Orange Collective has a new playbook for AI-native venture capital",
+   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
   },
   {
-   "date": "2026-12-16T12:05:48Z",
+   "date": "2026-12-16T15:14:56Z",
+   "outlet": "Ars Technica",
+   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+  },
+  {
+   "date": "2026-12-16T15:09:30Z",
+   "outlet": "The Verge",
+   "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+   "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale"
+  },
+  {
+   "date": "2026-12-16T15:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Modder gets Doom running on a 2014 Android touchscreen light switch",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter"
+   "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
   },
   {
-   "date": "2026-12-16T12:04:49Z",
+   "date": "2026-12-16T15:00:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "How to Build an XBOX Controller With XBOX Design Lab",
+   "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/"
+  },
+  {
+   "date": "2026-12-16T14:59:53Z",
+   "outlet": "The Verge",
+   "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
+  },
+  {
+   "date": "2026-12-16T14:53:00Z",
    "outlet": "9to5Mac",
-   "title": "Giving the gift of Apple? Here’s the last day for Dec 24 delivery",
-   "url": "https://9to5mac.com/2026/12/16/giving-the-gift-of-apple-heres-the-last-day-for-dec-24-delivery/"
+   "title": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
+   "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/"
   },
   {
-   "date": "2026-12-16T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
-  },
-  {
-   "date": "2026-12-16T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "Detroit can’t hide from Chinese cars forever",
-   "url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy"
-  },
-  {
-   "date": "2026-12-16T12:00:00Z",
-   "outlet": "Wired",
-   "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-   "url": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/"
-  },
-  {
-   "date": "2026-12-16T11:55:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
-   "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments"
-  },
-  {
-   "date": "2026-12-16T11:45:00Z",
-   "outlet": "Wired",
-   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
+   "date": "2026-12-16T14:44:00Z",
+   "outlet": "The Register",
+   "title": "Autonomy for the Europeans: ESA given the go for astro launching",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972"
   }
  ],
  "status": "ok",
- "updated": "2026-12-16T12:18:05Z"
+ "updated": "2026-12-16T15:18:01Z"
 }
