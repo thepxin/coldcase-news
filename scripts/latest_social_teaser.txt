@@ -1,32 +1,25 @@
 ================================================================
-npm now targets February 28, 2027, not January 2027, to end bypass-token direct publishing
+Judas launches on Xbox Series X|S in 2027, Xbox states
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (241/280):
-npm targets February 28, 2027, to end direct publishing with bypass tokens. Those tokens will then expire automatically.
+X (228/280):
+Xbox states that Judas launches on Xbox Series X|S in 2027, following a brand-new look at the game shown at The Game Awards.
 
-Open case: due February 28, 2027. We check every day.
+Open case: due in 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-15-npm-bypass-token-direct-publishing-deadline/
+Every line sourced: https://coldcasetech.com/posts/2026-12-16-judas-xbox-series-launch-promise/
 
-#Software #TechNews
+#Judas #Xbox
 
 INSTAGRAM (post this caption with the image from the share kit):
-npm targets February 28, 2027, to end direct publishing with bypass tokens. Those tokens will then expire automatically.
+Xbox states that Judas launches on Xbox Series X|S in 2027, following a brand-new look at the game shown at The Game Awards.
 
-npm targets February 28, 2027, to end direct publishing with granular access tokens that bypass two-factor authentication, GitHub states.
-
-Open case: due February 28, 2027. We check every day.
+Open case: due in 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #software #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. GitHub's changelog dated December 14, 2026 says npm is targeting February 28, 2027, to end direct publishing with bypass tokens.
-2. The July 31, 2026 changelog had set January 2027 for the same update. The clock now points to February 28, 2027.
-3. Direct publishing with two-factor authentication remains available. Will your workflow move to trusted publishing before that date?
+#coldcasetech #judas #xbox #gaming #technews #tech

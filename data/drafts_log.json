@@ -1,7 +1,4 @@
 {
- "cases/judas.md": {
-  "first_seen": "2026-12-15T14:42:04Z"
- },
  "cases/kazakghistan.md": {
   "first_seen": "2026-12-15T02:43:14Z"
  },
@@ -679,6 +676,14 @@
   "hash": "0e47f7d0cd0100a2",
   "kind": "open",
   "published": "2026-12-15T05:38:59Z",
+  "status": "published"
+ },
+ "published/2026-12-16-judas.md": {
+  "article": "content/posts/2026-12-16-judas-xbox-series-launch-promise.md",
+  "first_seen": "2026-12-15T14:42:04Z",
+  "hash": "10b8ab24c1049d91",
+  "kind": "open",
+  "published": "2026-12-16T02:50:33Z",
   "status": "published"
  },
  "ready/Voyager 1.md": {
