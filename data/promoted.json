@@ -1494,8 +1494,14 @@
   "telegram": "193",
   "youtube_reel": "https://youtu.be/in5Frf5QajI"
  },
+ "2026-12-16-voyager-1-resumes-sending-engineering-data": {
+  "at": "2026-12-16T11:50:24Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4rvkfcvba22",
+  "facebook": "1489437024244341_122119473795546323",
+  "telegram": "195"
+ },
  "_last_post": {
-  "facebook": "2026-12-16T07:09:39Z",
+  "facebook": "2026-12-16T11:50:24Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
