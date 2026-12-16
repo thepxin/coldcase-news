@@ -1,54 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-16T14:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+   "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
+  },
+  {
    "date": "2026-12-16T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
    "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies"
   },
   {
-   "date": "2026-12-16T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
-   "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets"
+   "date": "2026-12-16T05:24:13Z",
+   "outlet": "Meta",
+   "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
   },
   {
-   "date": "2026-12-16T02:58:09Z",
-   "outlet": "9to5Mac",
-   "title": "The Weather Channel’s new iPhone app can tell you why your flight might be delayed",
-   "url": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/"
+   "date": "2026-12-16T05:16:27Z",
+   "outlet": "Meta",
+   "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
   },
   {
-   "date": "2026-12-16T02:00:00Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
-   "url": "https://blog.playstation.com/2026/12/15/20261216-sale/"
+   "date": "2026-12-16T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
   },
   {
-   "date": "2026-12-16T01:00:00Z",
+   "date": "2026-12-16T05:01:00Z",
+   "outlet": "NASA",
+   "title": "Aqua Satellite Eyes Punjab Fires",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+  },
+  {
+   "date": "2026-12-16T04:43:02Z",
    "outlet": "Engadget",
-   "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
-   "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/"
+   "title": "NASA probe reveals a heliosphere structure we've never seen before",
+   "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/"
   },
   {
-   "date": "2026-12-16T01:00:00Z",
-   "outlet": "Engadget",
-   "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
-   "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/"
-  },
-  {
-   "date": "2026-12-16T01:00:00Z",
-   "outlet": "The Verge",
-   "title": "Sky blue is the future of LG’s RGB LED TVs",
-   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
-  },
-  {
-   "date": "2026-12-16T00:59:00Z",
-   "outlet": "9to5Google",
-   "title": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
-   "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout/"
+   "date": "2026-12-16T03:50:45Z",
+   "outlet": "The Register",
+   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920"
   }
  ],
  "status": "ok",
- "updated": "2026-12-16T03:18:02Z"
+ "updated": "2026-12-16T06:17:58Z"
 }

@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Unknown Payload",
-   "net": "2026-12-16T03:15:00Z",
-   "pad": "Haiyang Oriental Spaceport",
-   "precision": "Hour",
-   "provider": "CAS Space",
-   "rocket": "Kinetica 1",
-   "status": "Go"
-  },
-  {
    "mission": "Blizzard",
    "net": "2026-12-16T17:30:00Z",
    "pad": "Wallops Flight Facility, Virginia, USA",
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
+  },
+  {
+   "mission": "Starlink Group 15-21",
+   "net": "2026-12-19T16:35:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-14T21:17:57Z"
+ "updated": "2026-12-16T06:18:00Z"
 }
