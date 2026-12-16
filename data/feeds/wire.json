@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-15T23:54:49Z",
+   "date": "2026-12-16T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+   "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies"
+  },
+  {
+   "date": "2026-12-16T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+   "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets"
+  },
+  {
+   "date": "2026-12-16T02:58:09Z",
    "outlet": "9to5Mac",
-   "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
-   "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/"
+   "title": "The Weather Channel’s new iPhone app can tell you why your flight might be delayed",
+   "url": "https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/"
   },
   {
-   "date": "2026-12-15T23:35:00Z",
-   "outlet": "TechCrunch",
-   "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+   "date": "2026-12-16T02:00:00Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+   "url": "https://blog.playstation.com/2026/12/15/20261216-sale/"
   },
   {
-   "date": "2026-12-15T23:33:33Z",
-   "outlet": "Ars Technica",
-   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
-   "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
-  },
-  {
-   "date": "2026-12-15T23:00:00Z",
+   "date": "2026-12-16T01:00:00Z",
    "outlet": "Engadget",
-   "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
-   "url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/"
+   "title": "Why your SSD speeds may drop during big file transfers (and how to improve it)",
+   "url": "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/"
   },
   {
-   "date": "2026-12-15T23:00:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-   "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/"
-  },
-  {
-   "date": "2026-12-15T22:44:13Z",
-   "outlet": "9to5Mac",
-   "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
-   "url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/"
-  },
-  {
-   "date": "2026-12-15T22:36:34Z",
+   "date": "2026-12-16T01:00:00Z",
    "outlet": "Engadget",
-   "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-   "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/"
+   "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
+   "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/"
   },
   {
-   "date": "2026-12-15T22:11:52Z",
-   "outlet": "Tom's Hardware",
-   "title": "The state of CXL in 2026: What’s in production, and what isn’t",
-   "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment"
+   "date": "2026-12-16T01:00:00Z",
+   "outlet": "The Verge",
+   "title": "Sky blue is the future of LG’s RGB LED TVs",
+   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+  },
+  {
+   "date": "2026-12-16T00:59:00Z",
+   "outlet": "9to5Google",
+   "title": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
+   "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-16T00:17:52Z"
+ "updated": "2026-12-16T03:18:02Z"
 }
