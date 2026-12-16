@@ -672,6 +672,14 @@
   "published": "2026-12-15T05:38:59Z",
   "status": "published"
  },
+ "published/2026-12-16-Voyager 1.md": {
+  "article": "content/posts/2026-12-16-voyager-1-resumes-sending-engineering-data.md",
+  "first_seen": "2026-12-11T17:48:09Z",
+  "hash": "400fb9a57be84eea",
+  "kind": "report",
+  "published": "2026-12-16T11:46:11Z",
+  "status": "published"
+ },
  "published/2026-12-16-judas.md": {
   "article": "content/posts/2026-12-16-judas-xbox-series-launch-promise.md",
   "first_seen": "2026-12-15T14:42:04Z",
@@ -695,9 +703,6 @@
   "kind": "open",
   "published": "2026-12-16T05:47:30Z",
   "status": "published"
- },
- "ready/Voyager 1.md": {
-  "first_seen": "2026-12-11T17:48:09Z"
  },
  "ready/budget.md": {
   "first_seen": "2026-12-15T02:43:14Z"
