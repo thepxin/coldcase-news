@@ -680,6 +680,14 @@
   "published": "2026-12-16T11:46:11Z",
   "status": "published"
  },
+ "published/2026-12-16-hera.md": {
+  "article": "content/posts/2026-12-16-hera-asteroid-spacecraft-steers-itself-first-european.md",
+  "first_seen": "2026-12-12T02:42:05Z",
+  "hash": "cb4018ab6787d055",
+  "kind": "report",
+  "published": "2026-12-16T14:46:28Z",
+  "status": "published"
+ },
  "published/2026-12-16-judas.md": {
   "article": "content/posts/2026-12-16-judas-xbox-series-launch-promise.md",
   "first_seen": "2026-12-15T14:42:04Z",
@@ -709,9 +717,6 @@
  },
  "ready/gptastra.md": {
   "first_seen": "2026-12-15T02:43:14Z"
- },
- "ready/hera.md": {
-  "first_seen": "2026-12-12T02:42:05Z"
  },
  "ready/openai.md": {
   "first_seen": "2026-12-15T14:42:04Z"
