@@ -7,13 +7,13 @@
    "precision": "Hour",
    "provider": "Rocket Lab",
    "rocket": "Electron",
-   "status": "Go"
+   "status": "Hold"
   },
   {
    "mission": "USSF-491",
-   "net": "2026-12-17T02:21:00Z",
+   "net": "2026-12-17T02:25:37Z",
    "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-16T06:18:00Z"
+ "updated": "2026-12-16T18:18:04Z"
 }

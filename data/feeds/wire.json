@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-16T15:15:05Z",
+   "date": "2026-12-16T20:00:00Z",
+   "outlet": "Google",
+   "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+   "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/"
+  },
+  {
+   "date": "2026-12-16T18:15:00Z",
+   "outlet": "9to5Google",
+   "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
+   "url": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/"
+  },
+  {
+   "date": "2026-12-16T18:06:54Z",
+   "outlet": "Engadget",
+   "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+   "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/"
+  },
+  {
+   "date": "2026-12-16T18:06:43Z",
+   "outlet": "9to5Google",
+   "title": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
+   "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/"
+  },
+  {
+   "date": "2026-12-16T18:02:12Z",
+   "outlet": "Engadget",
+   "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+   "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/"
+  },
+  {
+   "date": "2026-12-16T18:00:00Z",
    "outlet": "TechCrunch",
-   "title": "Orange Collective has a new playbook for AI-native venture capital",
-   "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
   },
   {
-   "date": "2026-12-16T15:14:56Z",
+   "date": "2026-12-16T18:00:00Z",
+   "outlet": "The Verge",
+   "title": "Even Apple can’t make ‘health age’ a good idea",
+   "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app"
+  },
+  {
+   "date": "2026-12-16T17:49:10Z",
    "outlet": "Ars Technica",
-   "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-   "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
-  },
-  {
-   "date": "2026-12-16T15:09:30Z",
-   "outlet": "The Verge",
-   "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-   "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale"
-  },
-  {
-   "date": "2026-12-16T15:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
-  },
-  {
-   "date": "2026-12-16T15:00:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "How to Build an XBOX Controller With XBOX Design Lab",
-   "url": "https://news.xbox.com/en-us/2026/12/16/xbox-design-lab-how-to-build-controller-2026/"
-  },
-  {
-   "date": "2026-12-16T14:59:53Z",
-   "outlet": "The Verge",
-   "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california"
-  },
-  {
-   "date": "2026-12-16T14:53:00Z",
-   "outlet": "9to5Mac",
-   "title": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
-   "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/"
-  },
-  {
-   "date": "2026-12-16T14:44:00Z",
-   "outlet": "The Register",
-   "title": "Autonomy for the Europeans: ESA given the go for astro launching",
-   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972"
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-16T15:18:01Z"
+ "updated": "2026-12-16T18:18:02Z"
 }
