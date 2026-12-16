@@ -2,12 +2,12 @@
  "items": [
   {
    "mission": "Blizzard",
-   "net": "2026-12-16T20:00:00Z",
+   "net": "2026-12-16T20:40:00Z",
    "pad": "Wallops Flight Facility, Virginia, USA",
-   "precision": "Hour",
+   "precision": "Minute",
    "provider": "Rocket Lab",
    "rocket": "Electron",
-   "status": "Go"
+   "status": "In Flight"
   },
   {
    "mission": "USSF-491",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-16T19:25:43Z"
+ "updated": "2026-12-16T21:17:54Z"
 }
