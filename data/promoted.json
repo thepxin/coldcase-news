@@ -1473,6 +1473,13 @@
   "telegram": "188",
   "youtube_reel": "https://youtu.be/qELQh42dK_E"
  },
+ "2026-12-16-hera-asteroid-spacecraft-steers-itself-first-european": {
+  "at": "2026-12-16T14:50:55Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4s7mxh2rw2t",
+  "facebook": "1493661349558367",
+  "facebook_reel": "1493661349558367",
+  "telegram": "196"
+ },
  "2026-12-16-judas-xbox-series-launch-promise": {
   "at": "2026-12-16T02:55:06Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4qxn27rbk26",
@@ -1501,7 +1508,7 @@
   "telegram": "195"
  },
  "_last_post": {
-  "facebook": "2026-12-16T11:50:24Z",
+  "facebook": "2026-12-16T14:50:55Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
