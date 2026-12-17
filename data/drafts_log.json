@@ -1,6 +1,22 @@
 {
- "cases/rosalind.md": {
-  "first_seen": "2026-12-17T02:43:41Z"
+ "cases/applearcade.md": {
+  "checked": "2026-12-17T05:43:35Z",
+  "first_seen": "2026-12-17T05:41:51Z",
+  "hash": "02047b83e44a03b1",
+  "reasons": [
+   "Delivered needs official evidence that it arrived (the product on sale, the release notes, the company's own statement) dated after the promise. A news report can add to it, not carry it."
+  ],
+  "rules": 7,
+  "status": "held"
+ },
+ "cases/applehouston.md": {
+  "first_seen": "2026-12-17T05:41:51Z"
+ },
+ "cases/megaman.md": {
+  "first_seen": "2026-12-17T05:41:51Z"
+ },
+ "cases/micronandapple.md": {
+  "first_seen": "2026-12-17T05:41:51Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -723,6 +739,14 @@
   "published": "2026-12-17T02:47:46Z",
   "status": "published"
  },
+ "published/2026-12-17-rosalind.md": {
+  "article": "content/posts/2026-12-17-european-space-agency-rosalind-franklin-priority.md",
+  "first_seen": "2026-12-17T02:43:41Z",
+  "hash": "24ebb8cfcfb567b3",
+  "kind": "open",
+  "published": "2026-12-17T05:46:20Z",
+  "status": "published"
+ },
  "ready/akira.md": {
   "first_seen": "2026-12-17T02:43:41Z"
  },
@@ -740,6 +764,9 @@
  },
  "ready/rocket_money.md": {
   "first_seen": "2026-12-15T08:41:56Z"
+ },
+ "ready/rtw.md": {
+  "first_seen": "2026-12-17T05:41:51Z"
  },
  "ready/russia.md": {
   "first_seen": "2026-12-17T02:43:41Z"
