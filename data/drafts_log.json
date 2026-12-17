@@ -9,9 +9,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/applehouston.md": {
-  "first_seen": "2026-12-17T05:41:51Z"
- },
  "cases/megaman.md": {
   "checked": "2026-12-17T08:49:20Z",
   "first_seen": "2026-12-17T05:41:51Z",
@@ -733,6 +730,14 @@
   "hash": "21971c32692117e8",
   "kind": "open",
   "published": "2026-12-16T05:47:30Z",
+  "status": "published"
+ },
+ "published/2026-12-17-applehouston.md": {
+  "article": "content/posts/2026-12-17-apple-mac-mini-houston-production.md",
+  "first_seen": "2026-12-17T05:41:51Z",
+  "hash": "82d599e930938125",
+  "kind": "closed",
+  "published": "2026-12-17T11:45:41Z",
   "status": "published"
  },
  "published/2026-12-17-micronandapple.md": {
