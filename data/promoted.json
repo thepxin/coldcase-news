@@ -1509,6 +1509,12 @@
   "facebook": "1489437024244341_122119473795546323",
   "telegram": "195"
  },
+ "2026-12-17-european-space-agency-rosalind-franklin-priority": {
+  "at": "2026-12-17T05:50:28Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4trvwbjk72r",
+  "telegram": "198",
+  "youtube_reel": "https://youtu.be/9Fkmi73iAs0"
+ },
  "2026-12-17-nasa-muse-solar-explorer-launch-target": {
   "at": "2026-12-17T02:51:33Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4thver7vk2i",
@@ -1522,7 +1528,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-17": 1
+  "2026-12-17": 2
  },
  "_reels": {
   "2026-12-02": {
