@@ -2,7 +2,7 @@
  "items": [
   {
    "mission": "USSF-491",
-   "net": "2026-12-17T04:16:56Z",
+   "net": "2026-12-17T06:19:16Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Second",
    "provider": "SpaceX",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-17T00:18:02Z"
+ "updated": "2026-12-17T03:17:53Z"
 }
