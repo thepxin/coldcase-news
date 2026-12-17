@@ -1517,6 +1517,12 @@
   "telegram": "198",
   "youtube_reel": "https://youtu.be/9Fkmi73iAs0"
  },
+ "2026-12-17-micron-apple-virginia-memory-modems": {
+  "at": "2026-12-17T09:11:07Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4u54p7hev26",
+  "telegram": "199",
+  "youtube_reel": "https://youtu.be/PScYvCjWMvg"
+ },
  "2026-12-17-nasa-muse-solar-explorer-launch-target": {
   "at": "2026-12-17T02:51:33Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4thver7vk2i",
@@ -1530,7 +1536,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-17": 2
+  "2026-12-17": 3
  },
  "_reels": {
   "2026-12-02": {
