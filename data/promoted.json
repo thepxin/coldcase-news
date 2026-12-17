@@ -1509,6 +1509,11 @@
   "facebook": "1489437024244341_122119473795546323",
   "telegram": "195"
  },
+ "2026-12-17-accounting-oversight-board-budget-approved": {
+  "at": "2026-12-17T14:49:51Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4uq2fp5dc2n",
+  "telegram": "201"
+ },
  "2026-12-17-apple-mac-mini-houston-production": {
   "at": "2026-12-17T11:49:46Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ufxzsoh22p",
@@ -1526,8 +1531,10 @@
   "youtube_reel": "https://youtu.be/9Fkmi73iAs0"
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "at": "2026-12-17T09:11:07Z",
+  "at": "2026-12-17T14:50:04Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4u54p7hev26",
+  "facebook": "1527946885876288",
+  "facebook_reel": "1527946885876288",
   "telegram": "199",
   "youtube_reel": "https://youtu.be/PScYvCjWMvg"
  },
@@ -1540,7 +1547,7 @@
   "youtube_reel": "https://youtu.be/TM8dgsEF_oE"
  },
  "_last_post": {
-  "facebook": "2026-12-17T11:49:44Z",
+  "facebook": "2026-12-17T14:50:04Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
