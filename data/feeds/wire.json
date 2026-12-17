@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-17T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+   "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027"
+  },
+  {
    "date": "2026-12-17T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
    "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
-  },
-  {
-   "date": "2026-12-17T00:30:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-   "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-17T06:18:03Z"
+ "updated": "2026-12-17T09:17:53Z"
 }

@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "USSF-491",
-   "net": "2026-12-17T06:19:16Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Second",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Metop-SG B1",
    "net": "2026-12-18T00:36:00Z",
    "pad": "Guiana Space Centre, French Guiana",
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Starship",
    "status": "Go"
+  },
+  {
+   "mission": "SatNet LEO Group",
+   "net": "2026-12-20T23:00:00Z",
+   "pad": "Wenchang Space Launch Site, China",
+   "precision": "Hour",
+   "provider": "CASC (China)",
+   "rocket": "Long March 8A",
+   "status": "TBC"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-17T03:17:53Z"
+ "updated": "2026-12-17T09:17:54Z"
 }
