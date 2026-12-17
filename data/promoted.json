@@ -1509,6 +1509,14 @@
   "facebook": "1489437024244341_122119473795546323",
   "telegram": "195"
  },
+ "2026-12-17-apple-mac-mini-houston-production": {
+  "at": "2026-12-17T11:49:46Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ufxzsoh22p",
+  "facebook": "1150733290912454",
+  "facebook_reel": "1150733290912454",
+  "telegram": "200",
+  "youtube_reel": "https://youtu.be/limq18MYIDc"
+ },
  "2026-12-17-european-space-agency-rosalind-franklin-priority": {
   "at": "2026-12-17T06:36:32Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4trvwbjk72r",
@@ -1532,11 +1540,11 @@
   "youtube_reel": "https://youtu.be/TM8dgsEF_oE"
  },
  "_last_post": {
-  "facebook": "2026-12-17T06:36:32Z",
+  "facebook": "2026-12-17T11:49:44Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-17": 3
+  "2026-12-17": 4
  },
  "_reels": {
   "2026-12-02": {
