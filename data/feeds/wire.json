@@ -7,6 +7,24 @@
    "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027"
   },
   {
+   "date": "2026-12-17T01:25:21Z",
+   "outlet": "TechCrunch",
+   "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+   "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+  },
+  {
+   "date": "2026-12-17T01:09:22Z",
+   "outlet": "TechCrunch",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+   "date": "2026-12-17T00:29:16Z",
+   "outlet": "The Register",
+   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171"
+  },
+  {
    "date": "2026-12-17T00:09:42Z",
    "outlet": "Engadget",
    "title": "Muse can now create and edit longer videos",
@@ -29,26 +47,8 @@
    "outlet": "9to5Google",
    "title": "Gemini agent is widely rolling out in 4 countries for free",
    "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
-  },
-  {
-   "date": "2026-12-16T23:10:24Z",
-   "outlet": "Electrek",
-   "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
-   "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
-  },
-  {
-   "date": "2026-12-16T23:03:19Z",
-   "outlet": "NASA",
-   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-   "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
-  },
-  {
-   "date": "2026-12-16T22:58:59Z",
-   "outlet": "9to5Google",
-   "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
-   "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-17T00:18:01Z"
+ "updated": "2026-12-17T01:46:17Z"
 }
