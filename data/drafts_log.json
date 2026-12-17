@@ -22,9 +22,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/micronandapple.md": {
-  "first_seen": "2026-12-17T05:41:51Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -736,6 +733,14 @@
   "hash": "21971c32692117e8",
   "kind": "open",
   "published": "2026-12-16T05:47:30Z",
+  "status": "published"
+ },
+ "published/2026-12-17-micronandapple.md": {
+  "article": "content/posts/2026-12-17-micron-apple-virginia-memory-modems.md",
+  "first_seen": "2026-12-17T05:41:51Z",
+  "hash": "6d62f8c990c0ebf8",
+  "kind": "open",
+  "published": "2026-12-17T09:07:41Z",
   "status": "published"
  },
  "published/2026-12-17-muse.md": {
