@@ -1510,8 +1510,10 @@
   "telegram": "195"
  },
  "2026-12-17-european-space-agency-rosalind-franklin-priority": {
-  "at": "2026-12-17T05:50:28Z",
+  "at": "2026-12-17T06:36:32Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4trvwbjk72r",
+  "facebook": "1708352614012167",
+  "facebook_reel": "1708352614012167",
   "telegram": "198",
   "youtube_reel": "https://youtu.be/9Fkmi73iAs0"
  },
@@ -1524,7 +1526,7 @@
   "youtube_reel": "https://youtu.be/TM8dgsEF_oE"
  },
  "_last_post": {
-  "facebook": "2026-12-17T02:51:31Z",
+  "facebook": "2026-12-17T06:36:32Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
