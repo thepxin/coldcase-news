@@ -1509,12 +1509,20 @@
   "facebook": "1489437024244341_122119473795546323",
   "telegram": "195"
  },
+ "2026-12-17-nasa-muse-solar-explorer-launch-target": {
+  "at": "2026-12-17T02:51:33Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4thver7vk2i",
+  "facebook": "1899965617807456",
+  "facebook_reel": "1899965617807456",
+  "telegram": "197",
+  "youtube_reel": "https://youtu.be/TM8dgsEF_oE"
+ },
  "_last_post": {
-  "facebook": "2026-12-16T19:07:44Z",
+  "facebook": "2026-12-17T02:51:31Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-16": 2
+  "2026-12-17": 1
  },
  "_reels": {
   "2026-12-02": {
