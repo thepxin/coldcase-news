@@ -740,6 +740,14 @@
   "published": "2026-12-17T11:45:41Z",
   "status": "published"
  },
+ "published/2026-12-17-budget.md": {
+  "article": "content/posts/2026-12-17-accounting-oversight-board-budget-approved.md",
+  "first_seen": "2026-12-15T02:43:14Z",
+  "hash": "9a4e71e721fa8d6e",
+  "kind": "report",
+  "published": "2026-12-17T14:45:55Z",
+  "status": "published"
+ },
  "published/2026-12-17-micronandapple.md": {
   "article": "content/posts/2026-12-17-micron-apple-virginia-memory-modems.md",
   "first_seen": "2026-12-17T05:41:51Z",
@@ -766,9 +774,6 @@
  },
  "ready/akira.md": {
   "first_seen": "2026-12-17T02:43:41Z"
- },
- "ready/budget.md": {
-  "first_seen": "2026-12-15T02:43:14Z"
  },
  "ready/gptastra.md": {
   "first_seen": "2026-12-15T02:43:14Z"
