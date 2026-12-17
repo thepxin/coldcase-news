@@ -1,4 +1,7 @@
 {
+ "cases/rosalind.md": {
+  "first_seen": "2026-12-17T02:43:41Z"
+ },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -712,17 +715,34 @@
   "published": "2026-12-16T05:47:30Z",
   "status": "published"
  },
+ "published/2026-12-17-muse.md": {
+  "article": "content/posts/2026-12-17-nasa-muse-solar-explorer-launch-target.md",
+  "first_seen": "2026-12-17T02:43:41Z",
+  "hash": "0a01ffd298291c03",
+  "kind": "open",
+  "published": "2026-12-17T02:47:46Z",
+  "status": "published"
+ },
+ "ready/akira.md": {
+  "first_seen": "2026-12-17T02:43:41Z"
+ },
  "ready/budget.md": {
   "first_seen": "2026-12-15T02:43:14Z"
  },
  "ready/gptastra.md": {
   "first_seen": "2026-12-15T02:43:14Z"
  },
+ "ready/klarna.md": {
+  "first_seen": "2026-12-17T02:43:41Z"
+ },
  "ready/openai.md": {
   "first_seen": "2026-12-15T14:42:04Z"
  },
  "ready/rocket_money.md": {
   "first_seen": "2026-12-15T08:41:56Z"
+ },
+ "ready/russia.md": {
+  "first_seen": "2026-12-17T02:43:41Z"
  },
  "ready/sec.md": {
   "first_seen": "2026-12-15T02:43:14Z"

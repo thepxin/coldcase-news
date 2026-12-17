@@ -84,31 +84,10 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "MOD Christmas e-bike Sale drops Easy 3 cruiser to $2,159 low, EcoFlow PowerPulse EV charger new $549 low in flash sale, more",
-    "url": "https://electrek.co/2026/12/04/mod-christmas-e-bike-sale-easy-3-cruiser-ecoflow-flash-sale-more/",
-    "date": "2026-12-04"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
-    "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
-    "date": "2026-12-07"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
-    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
-    "date": "2026-12-10"
-   },
    {
     "outlet": "9to5Mac",
     "tier": "B",
@@ -117,16 +96,37 @@
     "date": "2026-12-14"
    },
    {
-    "outlet": "Tom's Hardware",
+    "outlet": "The Verge",
     "tier": "B",
-    "title": "Baseus Spacemate RD1 Plus 14-port USB-C dock review: Sleek design with dual HDMI ports, GbE, and a 1.5-inch status screen",
-    "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/baseus-spacemate-rd1-plus-14-port-usb-c-dock-review",
-    "date": "2026-12-15"
+    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+    "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Vision Pro pickup is unavailable at 99% of US Apple stores",
+    "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Seven 'Apple Home Collection' products now available, including smart lock",
+    "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "Apple's Vision Pro \"feels like a dead product\" to its own retail staff",
+    "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -138,18 +138,11 @@
     "date": "2026-12-08"
    },
    {
-    "outlet": "Apple",
+    "outlet": "PlayStation (Sony)",
     "tier": "A",
-    "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-    "url": "https://www.apple.com/lt/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-    "date": "2026-12-08"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-    "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-    "date": "2026-12-11"
+    "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+    "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+    "date": "2026-12-16"
    },
    {
     "outlet": "9to5Mac",
@@ -164,11 +157,18 @@
     "title": "iCloud+ now includes Apple TV and Apple Arcade free in more countries",
     "url": "https://9to5mac.com/2026/12/15/icloud-now-includes-apple-tv-and-apple-arcade-free-in-more-countries/",
     "date": "2026-12-15"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
+    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -177,7 +177,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
    }
   ]
  },
@@ -217,7 +217,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -231,7 +231,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -252,13 +252,6 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "OpenAI announces GPT-6.3 Astra: What’s new",
-    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
     "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
     "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
     "date": "2026-12-14"
@@ -269,21 +262,21 @@
     "title": "ChatGPT Dots can now send emails on your behalf",
     "url": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/",
     "date": "2026-12-15"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "The risks of giving ChatGPT access to your computer",
+    "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+    "date": "2026-12-16"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
-    "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
-    "date": "2026-12-11"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -301,17 +294,10 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
-    "url": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
-    "date": "2026-12-11"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -329,16 +315,37 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA Data to Discovery Challenge",
-    "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-    "date": "2026-12-14"
+    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "EIC: BioSCape - Tracking Biodiversity Using NASA Satellites",
+    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "OSIRIS-APEX Sees Earth from a Distance",
+    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+    "date": "2026-12-16"
    }
   ]
  },
@@ -385,7 +392,7 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
@@ -395,25 +402,11 @@
     "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
     "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
     "date": "2026-12-12"
-   },
-   {
-    "outlet": "NVIDIA",
-    "tier": "A",
-    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-    "date": "2026-12-15"
-   },
-   {
-    "outlet": "TechCrunch",
-    "tier": "B",
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "date": "2026-12-15"
    }
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -462,7 +455,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -497,7 +490,7 @@
   ]
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0048",
   "sources": [
@@ -511,23 +504,16 @@
    {
     "outlet": "Apple",
     "tier": "A",
-    "title": "重新設計「健康」app 登場",
-    "url": "https://www.apple.com/hk/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-    "date": "2026-12-14"
+    "title": "The redesigned Apple Health app is now available",
+    "url": "https://www.apple.com/sg/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+    "date": "2026-12-15"
    },
    {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
-    "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Google opens Android Auto beta to everyone as redesign rolls out",
-    "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
-    "date": "2026-12-12"
+    "outlet": "Google",
+    "tier": "A",
+    "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+    "date": "2026-12-16"
    },
    {
     "outlet": "9to5Google",
@@ -542,11 +528,18 @@
     "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
     "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
     "date": "2026-12-15"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "Even Apple can’t make ‘health age’ a good idea",
+    "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+    "date": "2026-12-16"
    }
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
@@ -555,7 +548,7 @@
     "tier": "B",
     "title": "Category: AI",
     "url": "https://arstechnica.com/ai/",
-    "date": "2026-11-23"
+    "date": "2026-11-24"
    },
    {
     "outlet": "Electrek",
@@ -572,13 +565,6 @@
     "date": "2026-12-11"
    },
    {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch — Elon Musk promises ‘improvements are coming’ after two-minute standoff",
-    "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
-    "date": "2026-12-13"
-   },
-   {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
@@ -591,11 +577,18 @@
     "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
     "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
     "date": "2026-12-15"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+    "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+    "date": "2026-12-16"
    }
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
@@ -605,20 +598,6 @@
     "title": "Apple begins Mac mini final assembly in Houston",
     "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
     "date": "2026-12-15"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iPhone Handoff rolls out to Verizon for $10 per month",
-    "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Apple releases iPadOS 27.3, here's everything new for iPad",
-    "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
-    "date": "2026-12-14"
    },
    {
     "outlet": "9to5Mac",
@@ -633,11 +612,25 @@
     "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
     "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
     "date": "2026-12-16"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Plexamp adds Apple Music-style pins to CarPlay",
+    "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
+    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -651,23 +644,30 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
-    "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
-    "date": "2026-12-14"
+    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+    "date": "2026-12-15"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
-    "date": "2026-12-15"
+    "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
+    "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
+    "date": "2026-12-16"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
+    "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
+    "date": "2026-12-16"
    }
   ]
  },
@@ -693,16 +693,16 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-    "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-    "date": "2026-12-15"
+    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+    "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+    "date": "2026-12-16"
    }
   ]
  }
