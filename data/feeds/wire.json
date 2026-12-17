@@ -1,10 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-12-17T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
-   "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027"
+   "date": "2026-12-17T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+  },
+  {
+   "date": "2026-12-17T05:00:00Z",
+   "outlet": "NASA",
+   "title": "Terra’s Parting Shot",
+   "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+  },
+  {
+   "date": "2026-12-17T04:53:24Z",
+   "outlet": "TechCrunch",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+  },
+  {
+   "date": "2026-12-17T03:56:04Z",
+   "outlet": "The Register",
+   "title": "Redis recovering after attackers creamed creds, boosted backups",
+   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+  },
+  {
+   "date": "2026-12-17T03:41:54Z",
+   "outlet": "Engadget",
+   "title": "US Senate approves ban on cars made by Chinese automakers",
+   "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/"
+  },
+  {
+   "date": "2026-12-17T03:34:28Z",
+   "outlet": "9to5Mac",
+   "title": "Gemini agent is widely rolling out in 4 countries for free",
+   "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
   },
   {
    "date": "2026-12-17T01:25:21Z",
@@ -13,42 +43,12 @@
    "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
   },
   {
-   "date": "2026-12-17T01:09:22Z",
-   "outlet": "TechCrunch",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-  },
-  {
    "date": "2026-12-17T00:30:00Z",
    "outlet": "Xbox (Microsoft)",
    "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
    "url": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
-  },
-  {
-   "date": "2026-12-17T00:29:16Z",
-   "outlet": "The Register",
-   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171"
-  },
-  {
-   "date": "2026-12-17T00:09:42Z",
-   "outlet": "Engadget",
-   "title": "Muse can now create and edit longer videos",
-   "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
-  },
-  {
-   "date": "2026-12-17T00:09:01Z",
-   "outlet": "9to5Mac",
-   "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
-   "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/"
-  },
-  {
-   "date": "2026-12-16T23:39:07Z",
-   "outlet": "Electrek",
-   "title": "The verdict is in: Rosenbauer RT electric fire truck SLASHES departmet response times",
-   "url": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-17T03:17:52Z"
+ "updated": "2026-12-17T06:18:03Z"
 }
