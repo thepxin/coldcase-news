@@ -47,16 +47,16 @@
   },
   {
    "mission": "SatNet LEO Group",
-   "net": "2026-12-20T23:00:00Z",
+   "net": "2026-12-21T00:40:00Z",
    "pad": "Wenchang Space Launch Site, China",
    "precision": "Hour",
    "provider": "CASC (China)",
    "rocket": "Long March 8A",
-   "status": "TBC"
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-17T09:17:54Z"
+ "updated": "2026-12-17T21:17:55Z"
 }
