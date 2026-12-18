@@ -780,6 +780,14 @@
   "published": "2026-12-18T02:52:33Z",
   "status": "published"
  },
+ "published/2026-12-18-rocket_money.md": {
+  "article": "content/posts/2026-12-18-rocket-money-pays-settlement-federal-trade-commission.md",
+  "first_seen": "2026-12-15T08:41:56Z",
+  "hash": "e9dc2700f72640ed",
+  "kind": "report",
+  "published": "2026-12-18T08:44:54Z",
+  "status": "published"
+ },
  "published/2026-12-18-sec.md": {
   "article": "content/posts/2026-12-18-securities-exchange-commission-cross-border-fraud-charg.md",
   "first_seen": "2026-12-15T02:43:14Z",
@@ -796,9 +804,6 @@
  },
  "ready/openai.md": {
   "first_seen": "2026-12-15T14:42:04Z"
- },
- "ready/rocket_money.md": {
-  "first_seen": "2026-12-15T08:41:56Z"
  },
  "ready/rtw.md": {
   "first_seen": "2026-12-17T05:41:51Z"
