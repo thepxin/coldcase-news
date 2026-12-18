@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-17T21:56:23Z",
+   "date": "2026-12-18T00:09:49Z",
+   "outlet": "Engadget",
+   "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+   "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+  },
+  {
+   "date": "2026-12-18T00:01:00Z",
+   "outlet": "The Register",
+   "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+   "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072"
+  },
+  {
+   "date": "2026-12-17T23:52:44Z",
    "outlet": "The Verge",
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
   },
   {
-   "date": "2026-12-17T21:54:20Z",
-   "outlet": "9to5Google",
-   "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
-   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/"
+   "date": "2026-12-17T23:34:10Z",
+   "outlet": "GitHub",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
   },
   {
-   "date": "2026-12-17T21:51:33Z",
-   "outlet": "9to5Mac",
-   "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
-   "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/"
+   "date": "2026-12-17T23:32:20Z",
+   "outlet": "The Register",
+   "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+   "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
   },
   {
-   "date": "2026-12-17T21:45:45Z",
-   "outlet": "Ars Technica",
-   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/"
+   "date": "2026-12-17T23:25:27Z",
+   "outlet": "Engadget",
+   "title": "Scout Motors will manufacture an Audi vehicle in the US",
+   "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/"
   },
   {
-   "date": "2026-12-17T21:38:03Z",
-   "outlet": "Electrek",
-   "title": "Wawa now offers EV charging at 1 in 4 stores",
-   "url": "https://electrek.co/2026/12/17/wawa-now-offers-ev-charging-at-1-in-4-stores/"
-  },
-  {
-   "date": "2026-12-17T21:19:42Z",
+   "date": "2026-12-17T23:18:08Z",
    "outlet": "Wired",
-   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-   "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"
+   "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+   "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/"
   },
   {
-   "date": "2026-12-17T21:19:33Z",
-   "outlet": "9to5Google",
-   "title": "Android 18 Beta 2 for Pixel rolling out",
-   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/"
-  },
-  {
-   "date": "2026-12-17T21:08:11Z",
-   "outlet": "Electrek",
-   "title": "Chevy, GMC, and Cadillac EV drivers gain access to another 900 fast chargers",
-   "url": "https://electrek.co/2026/12/17/chevy-gmc-cadillac-ev-drivers-gain-access-to-another-900-fast-chargers/"
+   "date": "2026-12-17T23:11:51Z",
+   "outlet": "NASA",
+   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-17T21:59:48Z"
+ "updated": "2026-12-18T00:17:59Z"
 }

@@ -2,9 +2,9 @@
  "items": [
   {
    "mission": "Metop-SG B1",
-   "net": "2026-12-18T00:36:00Z",
+   "net": "2026-12-18T00:37:05Z",
    "pad": "Guiana Space Centre, French Guiana",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "Arianespace",
    "rocket": "Ariane 62",
    "status": "Go"
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-17T21:17:55Z"
+ "updated": "2026-12-18T00:18:00Z"
 }
