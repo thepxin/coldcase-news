@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-18T09:02:13Z",
+   "date": "2026-12-18T12:10:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
+  },
+  {
+   "date": "2026-12-18T12:00:01Z",
+   "outlet": "Ars Technica",
+   "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+   "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+  },
+  {
+   "date": "2026-12-18T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+   "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+  },
+  {
+   "date": "2026-12-18T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "In 2026, we asked what TVs were really doing with our data",
+   "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying"
+  },
+  {
+   "date": "2026-12-18T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+   "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day"
+  },
+  {
+   "date": "2026-12-18T12:00:00Z",
+   "outlet": "Wired",
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+  },
+  {
+   "date": "2026-12-18T11:30:00Z",
+   "outlet": "Wired",
+   "title": "The Best Internet and Cell Phone Bundles (2026)",
+   "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/"
+  },
+  {
+   "date": "2026-12-18T11:19:43Z",
    "outlet": "Engadget",
-   "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-   "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
-  },
-  {
-   "date": "2026-12-18T08:30:00Z",
-   "outlet": "The Register",
-   "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
-   "url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864"
-  },
-  {
-   "date": "2026-12-18T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-   "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"
-  },
-  {
-   "date": "2026-12-18T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-   "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
-  },
-  {
-   "date": "2026-12-18T07:09:56Z",
-   "outlet": "Engadget",
-   "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-   "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/"
-  },
-  {
-   "date": "2026-12-18T06:12:30Z",
-   "outlet": "NASA",
-   "title": "Perseverance Update: The Martian Graffiti Artist",
-   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
-  },
-  {
-   "date": "2026-12-18T06:11:16Z",
-   "outlet": "The Register",
-   "title": "Three critical VMware vulns allow attackers to execute code on the host",
-   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
-  },
-  {
-   "date": "2026-12-18T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+   "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+   "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-18T09:18:03Z"
+ "updated": "2026-12-18T12:17:55Z"
 }
