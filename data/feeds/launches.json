@@ -10,15 +10,6 @@
    "status": "Go"
   },
   {
-   "mission": "Metop-SG B1",
-   "net": "2026-12-19T00:37:05Z",
-   "pad": "Guiana Space Centre, French Guiana",
-   "precision": "Second",
-   "provider": "Arianespace",
-   "rocket": "Ariane 62",
-   "status": "TBC"
-  },
-  {
    "mission": "Amazon Leo (LF-04)",
    "net": "2026-12-19T08:53:00Z",
    "pad": "Cape Canaveral SFS, FL, USA",
@@ -53,10 +44,19 @@
    "provider": "CASC (China)",
    "rocket": "Long March 8A",
    "status": "Go"
+  },
+  {
+   "mission": "Unknown Payload",
+   "net": "2026-12-21T18:35:00Z",
+   "pad": "Jiuquan Satellite Launch Center, China",
+   "precision": "Hour",
+   "provider": "ExPace",
+   "rocket": "Kuaizhou 11",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-18T03:17:58Z"
+ "updated": "2026-12-18T15:17:58Z"
 }
