@@ -44,6 +44,8 @@ social:
 snapshots:
   - date: "2026-12-16"
     url: "https://web.archive.org/web/20261216054820/https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/MetOp-SG_facts_and_figures"
+  - date: "2026-12-18"
+    url: "https://web.archive.org/web/20261218025328/https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/MetOp-SG_facts_and_figures"
 cover:
   image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80"
   alt: "MetOp-SG-B1 weather satellite is scheduled to launch on Ariane 6 on December 18"

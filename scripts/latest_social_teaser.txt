@@ -1,21 +1,28 @@
 ================================================================
-Public Company Accounting Oversight Board gets a $349.9 million budget for 2027
+OpenAI releases GPT-6.3 Astra at GPT-6.2 Astra prices, with stricter cybersecurity defaults
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (215/280):
-The Securities and Exchange Commission approved a $349.9 million budget for 2027 for the Public Company Accounting Oversight Board, down 3.4 per cent.
+X (190/280):
+OpenAI releases GPT-6.3 Astra at the same prices as GPT-6.2 Astra. Stricter cybersecurity defaults apply to higher-risk assistance.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-17-accounting-oversight-board-budget-approved/
+Every line sourced: https://coldcasetech.com/posts/2026-12-18-openai-releases-gpt-6-3-astra-stricter-safeguards/
 
-#Privacy #TechNews
+#OpenAI #GPT
 
 INSTAGRAM (post this caption with the image from the share kit):
-The Securities and Exchange Commission approved a $349.9 million budget for 2027 for the Public Company Accounting Oversight Board, down 3.4 per cent.
+OpenAI releases GPT-6.3 Astra at the same prices as GPT-6.2 Astra. Stricter cybersecurity defaults apply to higher-risk assistance.
+
+OpenAI released GPT-6.3 Astra with prices unchanged from GPT-6.2 Astra and stricter default limits on higher-risk cybersecurity help.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #privacy #technews #tech
+#coldcasetech #openai #gpt #ai #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. OpenAI released GPT-6.3 Astra on December 11, 2026, and says prices per million tokens are unchanged from GPT-6.2 Astra.
+2. The system card places GPT-6.3 Astra at the Critical threshold for cybersecurity capabilities under the Preparedness Framework.
+3. OpenAI says its safeguards may still block legitimate work more often than the company intends. Will users see fewer blocks over time?

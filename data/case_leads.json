@@ -84,49 +84,49 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
    {
-    "outlet": "9to5Mac",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "MacBook Pro in 2027: What to expect from Apple’s M7 lineup",
-    "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
-    "date": "2026-12-14"
+    "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
+    "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
+    "date": "2026-12-07"
    },
    {
-    "outlet": "The Verge",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-    "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-    "date": "2026-12-16"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Vision Pro pickup is unavailable at 99% of US Apple stores",
-    "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
-    "date": "2026-12-16"
+    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+    "date": "2026-12-10"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Seven 'Apple Home Collection' products now available, including smart lock",
-    "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
-    "date": "2026-12-16"
+    "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+    "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "TechCrunch",
     "tier": "B",
-    "title": "Apple's Vision Pro \"feels like a dead product\" to its own retail staff",
-    "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
     "date": "2026-12-17"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -168,7 +168,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -177,7 +177,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
    }
   ]
  },
@@ -217,7 +217,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -227,11 +227,18 @@
     "title": "AI safety can't wait—We need bold action now to protect the public",
     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
     "date": "2026-12-08"
+   },
+   {
+    "outlet": "Ars Technica",
+    "tier": "B",
+    "title": "ESA member states approve 1% of funding required for human spaceflight program",
+    "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -250,11 +257,18 @@
     "date": "2026-12-09"
    },
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
-    "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
-    "date": "2026-12-14"
+    "outlet": "OpenAI",
+    "tier": "A",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "OpenAI",
+    "tier": "A",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "date": "2026-12-17"
    },
    {
     "outlet": "9to5Mac",
@@ -262,60 +276,67 @@
     "title": "ChatGPT Dots can now send emails on your behalf",
     "url": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/",
     "date": "2026-12-15"
-   },
-   {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "The risks of giving ChatGPT access to your computer",
-    "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-    "date": "2026-12-16"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Judas",
-    "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
-    "date": "2026-12-14"
+    "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
-    "date": "2026-12-15"
+    "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+    "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+    "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Judas",
-    "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
-    "date": "2026-12-14"
+    "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
-    "date": "2026-12-15"
+    "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+    "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+    "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -336,16 +357,23 @@
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "OSIRIS-APEX Sees Earth from a Distance",
-    "url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-    "date": "2026-12-16"
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-    "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-    "date": "2026-12-16"
+    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Terra’s Parting Shot",
+    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "date": "2026-12-17"
    }
   ]
  },
@@ -406,7 +434,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -418,11 +446,25 @@
     "date": "2026-12-11"
    },
    {
+    "outlet": "Cloudflare",
+    "tier": "A",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "date": "2026-12-16"
+   },
+   {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
     "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "Wired",
+    "tier": "B",
+    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+    "date": "2026-12-17"
    }
   ]
  },
@@ -469,28 +511,35 @@
   ]
  },
  "2026-11-23-nintendo-switch-2-bundle-50-off-december-5": {
-  "date": "2026-12-14",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0092",
   "sources": [
    {
     "outlet": "The Verge",
     "tier": "B",
-    "title": "The best Switch 2 screen protector you should buy",
-    "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-    "date": "2026-12-12"
+    "title": "I’ve tested many Switch 2 controllers, and these are the best",
+    "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+    "date": "2026-12-17"
    },
    {
-    "outlet": "Engadget",
+    "outlet": "Tom's Hardware",
     "tier": "B",
-    "title": "What to do when your Nintendo Switch won't charge",
-    "url": "https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix/",
-    "date": "2026-12-13"
+    "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion — GTA VI dethrones Avengers: Endgame as highest-grossing entertainment launch of all time",
+    "url": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "The best Switch 2 controller for most people",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0048",
   "sources": [
@@ -504,8 +553,8 @@
    {
     "outlet": "Apple",
     "tier": "A",
-    "title": "The redesigned Apple Health app is now available",
-    "url": "https://www.apple.com/sg/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+    "title": "再設計されたAppleのヘルスケアアプリが利用可能に",
+    "url": "https://www.apple.com/jp/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
     "date": "2026-12-15"
    },
    {
@@ -514,6 +563,13 @@
     "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
     "date": "2026-12-16"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google opens Android Auto beta to everyone as redesign rolls out",
+    "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
+    "date": "2026-12-12"
    },
    {
     "outlet": "9to5Google",
@@ -528,35 +584,14 @@
     "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
     "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
     "date": "2026-12-15"
-   },
-   {
-    "outlet": "The Verge",
-    "tier": "B",
-    "title": "Even Apple can’t make ‘health age’ a good idea",
-    "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-    "date": "2026-12-16"
    }
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
-   {
-    "outlet": "Ars Technica",
-    "tier": "B",
-    "title": "Category: AI",
-    "url": "https://arstechnica.com/ai/",
-    "date": "2026-11-24"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
-    "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting/",
-    "date": "2026-12-04"
-   },
    {
     "outlet": "Electrek",
     "tier": "B",
@@ -572,53 +607,60 @@
     "date": "2026-12-14"
    },
    {
-    "outlet": "Ars Technica",
-    "tier": "B",
-    "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-    "date": "2026-12-15"
-   },
-   {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
     "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
     "date": "2026-12-16"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
+    "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+    "date": "2026-12-17"
    }
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
    {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple begins Mac mini final assembly in Houston",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-    "date": "2026-12-15"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "The first Mac minis built in the US are now shipping to customers",
-    "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
-    "date": "2026-12-15"
-   },
-   {
     "outlet": "Engadget",
     "tier": "B",
-    "title": "LG debuts its next Micro RGB TV tech coming to CES 2027",
-    "url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
-    "date": "2026-12-16"
+    "title": "The new Apple products and services you can expect in 2027",
+    "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Plexamp adds Apple Music-style pins to CarPlay",
-    "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
-    "date": "2026-12-16"
+    "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+    "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "LG's 45-inch Tandem OLED pumps peak brightness to 1700 nits — UltraGear 45GX950C boasts 5K2K resolution and an AI-powered assistant",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "9to5Mac",
@@ -630,7 +672,7 @@
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -644,30 +686,30 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
-    "url": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
-    "date": "2026-12-15"
+    "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+    "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "PlayStation (Sony)",
+    "tier": "A",
+    "title": "An inside look at how PS5 is tested for quality and reliability",
+    "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
+    "date": "2026-12-17"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
-    "url": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
-    "date": "2026-12-16"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
-    "url": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
-    "date": "2026-12-16"
+    "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+    "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
+    "date": "2026-12-17"
    }
   ]
  },
@@ -693,7 +735,7 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
@@ -703,6 +745,76 @@
     "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
     "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
     "date": "2026-12-16"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Northern Coalsack Nebula",
+    "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ "2026-11-19-aawireless-nexus-nano-adapters-december-8": {
+  "date": "2026-12-18",
+  "past_due": false,
+  "cc": "CC-0082",
+  "sources": [
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed",
+    "url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion — GTA VI dethrones Avengers: Endgame as highest-grossing entertainment launch of all time",
+    "url": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
+    "date": "2026-12-17"
+   }
+  ]
+ },
+ "2026-12-16-metop-sg-b1-launch-on-ariane-6": {
+  "date": "2026-12-18",
+  "past_due": true,
+  "cc": "CC-0186",
+  "sources": [
+   {
+    "outlet": "ESA",
+    "tier": "A",
+    "title": "Time to wake up MetOp-SG-B1 weather satellite",
+    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/time-to-wake-up-metop-sg-b1-weather-satellite",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "ESA",
+    "tier": "A",
+    "title": "MetOp-SG-B1 weather satellite arrives at Europe’s Spaceport",
+    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-weather-satellite-arrives-at-europe-s-spaceport",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "ESA",
+    "tier": "A",
+    "title": "Live mitverfolgen: Start von MetOp-SG-B1 mit der Ariane 6",
+    "url": "https://www.esa.int/de/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "ESA",
+    "tier": "A",
+    "title": "Ariane 6 overview",
+    "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/launch-vehicles/ariane-6-overview",
+    "date": "2026-12-18"
    }
   ]
  }

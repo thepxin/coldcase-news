@@ -772,11 +772,16 @@
   "published": "2026-12-17T05:46:20Z",
   "status": "published"
  },
+ "published/2026-12-18-gptastra.md": {
+  "article": "content/posts/2026-12-18-openai-releases-gpt-6-3-astra-stricter-safeguards.md",
+  "first_seen": "2026-12-15T02:43:14Z",
+  "hash": "b6399bfc635b5a3f",
+  "kind": "report",
+  "published": "2026-12-18T02:52:33Z",
+  "status": "published"
+ },
  "ready/akira.md": {
   "first_seen": "2026-12-17T02:43:41Z"
- },
- "ready/gptastra.md": {
-  "first_seen": "2026-12-15T02:43:14Z"
  },
  "ready/klarna.md": {
   "first_seen": "2026-12-17T02:43:41Z"
