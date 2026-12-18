@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Unknown Payload",
-   "net": "2026-12-18T17:10:00Z",
-   "pad": "Taiyuan Satellite Launch Center, China",
-   "precision": "Hour",
-   "provider": "CASC (China)",
-   "rocket": "Long March 6A",
-   "status": "Go"
-  },
-  {
    "mission": "Amazon Leo (LF-04)",
    "net": "2026-12-19T08:53:00Z",
    "pad": "Cape Canaveral SFS, FL, USA",
@@ -53,10 +44,19 @@
    "provider": "ExPace",
    "rocket": "Kuaizhou 11",
    "status": "Go"
+  },
+  {
+   "mission": "LOXSAT 1",
+   "net": "2026-12-22T01:45:00Z",
+   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "precision": "Minute",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-18T15:17:58Z"
+ "updated": "2026-12-18T18:18:02Z"
 }
