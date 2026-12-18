@@ -780,6 +780,14 @@
   "published": "2026-12-18T02:52:33Z",
   "status": "published"
  },
+ "published/2026-12-18-openai.md": {
+  "article": "content/posts/2026-12-18-openai-skydive-chatgpt-mac-rollout.md",
+  "first_seen": "2026-12-15T14:42:04Z",
+  "hash": "e619c202c928e197",
+  "kind": "report",
+  "published": "2026-12-18T11:39:47Z",
+  "status": "published"
+ },
  "published/2026-12-18-rocket_money.md": {
   "article": "content/posts/2026-12-18-rocket-money-pays-settlement-federal-trade-commission.md",
   "first_seen": "2026-12-15T08:41:56Z",
@@ -801,9 +809,6 @@
  },
  "ready/klarna.md": {
   "first_seen": "2026-12-17T02:43:41Z"
- },
- "ready/openai.md": {
-  "first_seen": "2026-12-15T14:42:04Z"
  },
  "ready/rtw.md": {
   "first_seen": "2026-12-17T05:41:51Z"

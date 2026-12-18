@@ -1,21 +1,26 @@
 ================================================================
-Rocket Money to pay $27.5 million in Federal Trade Commission and state settlement
+OpenAI rolls out Skydive for ChatGPT on Mac, an interface that turns words into actions
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (226/280):
-Rocket Money will pay $27.5 million to settle a Federal Trade Commission and state action over its savings claims and hard-to-cancel subscriptions.
+X (213/280):
+OpenAI rolls out Skydive in the ChatGPT desktop app for macOS, an interface that turns words into actions. OpenAI says Windows support is coming soon.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-18-rocket-money-pays-settlement-federal-trade-commission/
+Every line sourced: https://coldcasetech.com/posts/2026-12-18-openai-skydive-chatgpt-mac-rollout/
 
-#FederalTradeCommission #Privacy
+#OpenAI #Skydive
 
 INSTAGRAM (post this caption with the image from the share kit):
-Rocket Money will pay $27.5 million to settle a Federal Trade Commission and state action over its savings claims and hard-to-cancel subscriptions.
+OpenAI rolls out Skydive in the ChatGPT desktop app for macOS, an interface that turns words into actions. OpenAI says Windows support is coming soon.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #federaltradecommission #privacy #technews #tech
+#coldcasetech #openai #skydive #chatgpt #ai #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. OpenAI began rolling out Skydive in the ChatGPT desktop app for macOS on December 14, 2026.
+2. The company says Skydive is over 10 times faster than existing ChatGPT computer use, by its own measure.
+3. Skydive pauses for a few seconds before sending a message or permanently deleting files. Which task would you hand it first?
