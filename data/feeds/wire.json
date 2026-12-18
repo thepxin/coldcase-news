@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-18T09:02:13Z",
+   "outlet": "Engadget",
+   "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+   "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
+  },
+  {
+   "date": "2026-12-18T08:30:00Z",
+   "outlet": "The Register",
+   "title": "'Twas the night before Christmas and the angry client couldn't identify an Ethernet cable",
+   "url": "https://www.theregister.com/networks/2026/12/18/twas-the-night-before-christmas-and-the-angry-client-couldnt-identify-an-ethernet-cable/5316864"
+  },
+  {
    "date": "2026-12-18T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
@@ -13,42 +25,30 @@
    "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
   },
   {
-   "date": "2026-12-18T06:11:10Z",
+   "date": "2026-12-18T07:09:56Z",
    "outlet": "Engadget",
-   "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
-   "url": "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/"
+   "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+   "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/"
+  },
+  {
+   "date": "2026-12-18T06:12:30Z",
+   "outlet": "NASA",
+   "title": "Perseverance Update: The Martian Graffiti Artist",
+   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+  },
+  {
+   "date": "2026-12-18T06:11:16Z",
+   "outlet": "The Register",
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
   },
   {
    "date": "2026-12-18T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
-  },
-  {
-   "date": "2026-12-18T05:01:00Z",
-   "outlet": "NASA",
-   "title": "A Gold View of the Blue Planet",
-   "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
-  },
-  {
-   "date": "2026-12-18T02:58:07Z",
-   "outlet": "9to5Mac",
-   "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
-   "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
-  },
-  {
-   "date": "2026-12-18T02:01:55Z",
-   "outlet": "The Verge",
-   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-  },
-  {
-   "date": "2026-12-18T01:32:25Z",
-   "outlet": "TechCrunch",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-18T06:18:13Z"
+ "updated": "2026-12-18T09:18:03Z"
 }
