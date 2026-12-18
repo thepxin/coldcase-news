@@ -1,0 +1,5 @@
+{{- /* Epoch AI's "Model accessibility" in plain words */ -}}
+{{- $a := lower (string .) -}}
+{{- $out := "" -}}
+{{- if strings.Contains $a "open weights" }}{{ $out = "Open weights" }}{{ else if strings.Contains $a "api" }}{{ $out = "API" }}{{ else if strings.Contains $a "hosted" }}{{ $out = "App only" }}{{ else if strings.Contains $a "unreleased" }}{{ $out = "Not released" }}{{ else }}{{ $out = . }}{{ end -}}
+{{- return $out -}}

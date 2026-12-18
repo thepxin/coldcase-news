@@ -12,6 +12,7 @@ Rules:
 
 Sources (all free):
   wire    newest headlines from the approved tech outlets in data/sources.json (their public RSS feeds)
+  ai      AI model watch: LMArena's people's leaderboard + Epoch AI's newest models (both CC BY 4.0)
   crypto  Bitcoin, Ethereum and Solana prices in USD and INR from CoinGecko's free public API (credit shown)
   launches  the next rocket launches from The Space Devs' Launch Library 2 (free: 15 requests an hour without a key;
             we use 8 a day; they ask sites to keep a copy instead of sending visitors to them, which is what we do)
@@ -229,6 +230,177 @@ def fetch_support():
     return {"items": items, "source": "endoflife.date", "source_url": "https://endoflife.date/"}
 
 
+# ---------------------------------------------------------------- AI model watch (19 Dec 2026)
+# Two open datasets, both CC BY 4.0 and credited on the page:
+#  - LMArena's leaderboard (people vote between two anonymous answers), read from its Hugging Face dataset;
+#  - Epoch AI's database of AI models (release dates, who made them, open or closed), read about once a day.
+# Only what the page shows is kept. Nothing is estimated: a model with no matching release row simply shows "—".
+ARENA_ROWS = "https://datasets-server.huggingface.co/rows"
+ARENA_DATASET = "lmarena-ai/leaderboard-dataset"
+ARENA_CONFIGS = ("text_style_control", "text")     # first one that answers
+ARENA_KEEP = 40                                     # top models kept for the compare tool
+EPOCH_CSV = "https://epoch.ai/data/all_ai_models.csv"
+RELEASES_DAYS = 120
+RELEASES_EVERY_HOURS = 20
+MAJOR_LABS = ("openai", "anthropic", "google", "deepmind", "meta", "xai", "mistral", "deepseek", "alibaba", "qwen",
+              "moonshot", "zhipu", "z.ai", "microsoft", "amazon", "nvidia", "tencent", "bytedance", "baidu", "cohere",
+              "minimax", "ai21", "apple", "ibm", "samsung")
+ORG_NAMES = {"openai": "OpenAI", "anthropic": "Anthropic", "google": "Google", "meta": "Meta", "xai": "xAI",
+             "deepseek": "DeepSeek", "moonshot": "Moonshot AI", "zai": "Z.ai", "mistral": "Mistral", "alibaba": "Alibaba",
+             "amazon": "Amazon", "microsoft": "Microsoft", "nvidia": "NVIDIA", "tencent": "Tencent", "minimax": "MiniMax",
+             "bytedance": "ByteDance", "cohere": "Cohere", "ibm": "IBM", "baidu": "Baidu"}
+
+
+def slugify(name):
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", str(name).lower())).strip("-")[:60]
+
+
+def _norm(name):
+    return re.sub(r"[^a-z0-9]", "", str(name).lower())
+
+
+def _num(v):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def _pick(row, *keys):
+    return next((row[k] for k in keys if row.get(k) not in (None, "")), None)
+
+
+def _arena_rows():
+    """All rows of the leaderboard's 'latest' split, from the first config that answers."""
+    last = None
+    for cfg in ARENA_CONFIGS:
+        try:
+            rows, off = [], 0
+            while True:
+                d = get_json(ARENA_ROWS, params={"dataset": ARENA_DATASET, "config": cfg, "split": "latest",
+                                                 "offset": off, "length": 100})
+                batch = [r.get("row") or {} for r in d.get("rows") or []]
+                rows += batch
+                off += len(batch)
+                if not batch or off >= int(d.get("num_rows_total") or 0) or off >= 3000:
+                    break
+            if rows:
+                return cfg, rows
+        except Exception as e:  # try the next config
+            last = e
+    raise RuntimeError(f"LMArena leaderboard did not answer ({last})")
+
+
+def fetch_arena():
+    cfg, rows = _arena_rows()
+    date_of = lambda r: str(_pick(r, "leaderboard_publish_date", "publish_date") or "")[:10]
+    published = max(date_of(r) for r in rows)
+    rows = [r for r in rows if date_of(r) == published]
+    by_cat = {}
+    for r in rows:
+        by_cat.setdefault(str(r.get("category") or "overall").lower(), []).append(r)
+    overall = by_cat.get("overall") or []
+    if len(overall) < 5:
+        raise RuntimeError(f"LMArena: only {len(overall)} overall rows")
+    score_of = lambda r: _num(_pick(r, "rating", "index_score", "score"))
+    overall.sort(key=lambda r: (_num(_pick(r, "rank")) or 9999, -(score_of(r) or 0)))
+    models, seen = [], set()
+    for r in overall:
+        name = str(_pick(r, "model_name", "model") or "").strip()
+        if not name or slugify(name) in seen:
+            continue
+        seen.add(slugify(name))
+        lic = str(_pick(r, "license") or "").strip()
+        org = str(_pick(r, "organization") or "").strip()
+        lo, hi = _num(_pick(r, "index_score_ci_lower", "rating_q025", "rating_lower")), \
+            _num(_pick(r, "index_score_ci_upper", "rating_q975", "rating_upper"))
+        models.append({
+            "name": name, "slug": slugify(name),
+            "org": ORG_NAMES.get(org.lower(), org[:1].upper() + org[1:] if org else ""),
+            "license": lic, "open": bool(lic) and lic.lower() not in ("proprietary", "closed"),
+            "score": round(score_of(r) or 0, 1),
+            "lo": round(lo, 1) if lo is not None else None, "hi": round(hi, 1) if hi is not None else None,
+            "votes": int(_num(_pick(r, "session_count", "vote_count", "num_battles", "votes")) or 0),
+            "rank": int(_num(_pick(r, "rank")) or 0), "cats": {}})
+        if len(models) >= ARENA_KEEP:
+            break
+    keep = {m["name"]: m for m in models}
+    cats = []
+    for cat, crow in sorted(by_cat.items()):
+        if cat == "overall":
+            continue
+        hit = 0
+        for r in crow:
+            m = keep.get(str(_pick(r, "model_name", "model") or "").strip())
+            rk = int(_num(_pick(r, "rank")) or 0)
+            if m and rk:
+                m["cats"][cat] = rk
+                hit += 1
+        if hit:
+            cats.append(cat)
+    return {"config": cfg, "published": published, "categories": cats, "models": models,
+            "source": "LMArena leaderboard", "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
+            "license": "CC BY 4.0"}
+
+
+def fetch_releases():
+    """Newest AI models from Epoch AI's database: language or multimodal models from the last RELEASES_DAYS days,
+    notable ones or from a major lab."""
+    import csv
+    import io
+    r = requests.get(EPOCH_CSV, headers={"User-Agent": UA}, timeout=90)
+    r.raise_for_status()
+    rows = csv.DictReader(io.StringIO(r.content.decode("utf-8-sig", errors="replace")))
+    today = now_utc().date()
+    out = []
+    for row in rows:
+        get = lambda *ks: next((str(row[k]).strip() for k in ks if k in row and str(row[k] or "").strip()), "")
+        try:
+            d = datetime.strptime(get("Publication date")[:10], "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if (today - d).days > RELEASES_DAYS or d > today:
+            continue
+        dom = get("Domain").lower()
+        if "language" not in dom and "multimodal" not in dom:
+            continue
+        org = get("Organization")
+        if not get("Notability criteria") and not any(k in org.lower() for k in MAJOR_LABS):
+            continue
+        link = get("Link").split(",")[0].strip()
+        out.append({"name": get("Model"), "org": org.split(",")[0].strip(), "date": d.isoformat(),
+                    "link": link if link.startswith("https://") else "", "access": get("Model accessibility")})
+    out = [o for o in out if o["name"]]
+    out.sort(key=lambda o: o["date"], reverse=True)
+    if not out:
+        raise RuntimeError("Epoch AI: no recent language models found")
+    return {"items": out[:40], "source": "Epoch AI, Data on AI Models", "source_url": "https://epoch.ai/data/ai-models",
+            "license": "CC BY 4.0", "fetched": iso(now_utc())}
+
+
+def fetch_ai():
+    """The AI model watch feed: the leaderboard (every run) plus new releases (about once a day)."""
+    old = load("ai") or {}
+    arena = fetch_arena()
+    rel = old.get("releases") if old.get("status") == "ok" and (old.get("releases") or {}).get("items") else None
+    try:
+        fresh = bool(rel) and (now_utc() - datetime.strptime(rel["fetched"], "%Y-%m-%dT%H:%M:%SZ").replace(
+            tzinfo=timezone.utc)) < timedelta(hours=RELEASES_EVERY_HOURS)
+    except Exception:
+        fresh = False
+    if not fresh:
+        try:
+            rel = fetch_releases()
+        except Exception as e:
+            print(f"ai: releases FAILED ({e}); " + ("keeping the last list" if rel else "none to show"))
+    by_name = {_norm(i["name"]): i for i in (rel or {}).get("items", [])}
+    for m in arena["models"]:
+        hit = by_name.get(_norm(m["name"]))
+        if hit:   # Epoch AI writes the lab's own spelling of the name ("GPT-6 Astra"), so it is shown when known
+            m["released"], m["link"], m["label"] = hit["date"], hit["link"], hit["name"]
+    return {"arena": arena, "releases": rel or {"items": []}, "items": arena["models"]}
+
+
 # ---------------------------------------------------------------- writing
 
 def load(name):
@@ -291,7 +463,7 @@ def run(name, fn, *args):
 
 def main():
     for name, fn in (("wire", fetch_wire), ("crypto", fetch_crypto), ("launches", fetch_launches),
-                     ("support", fetch_support)):
+                     ("support", fetch_support), ("ai", fetch_ai)):
         data = run(name, fn)
         if data:
             save(name, data)

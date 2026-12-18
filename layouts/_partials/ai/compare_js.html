@@ -1,0 +1,111 @@
+<script>
+/* AI compare tool + reader vote (19 Dec 2026). Reads the data printed on the page; talks only to our own
+   /api/vote. Nothing about the reader is stored in the browser except which pairs they voted on today. */
+(function(){
+  var root = document.querySelector('[data-ai-cmp]'); if (!root) return;
+  var D; try { D = JSON.parse(root.querySelector('[data-ai-json]').textContent); } catch (e) { return; }
+  var M = {}; D.models.forEach(function(m){ M[m.s] = m; });
+  var selA = root.querySelector('select[data-side="a"]'), selB = root.querySelector('select[data-side="b"]');
+  var REASONS = { coding: 'Better at coding', accuracy: 'Fewer mistakes', writing: 'Writes better', speed: 'Faster',
+                  price: 'Cheaper', open: 'Open weights', privacy: 'Privacy' };
+  var esc = function(t){ return String(t == null ? '' : t).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+  var fmt = function(n){ try { return Number(n).toLocaleString('en-IN'); } catch (e) { return n; } };
+  var day = function(){ return new Date().toISOString().slice(0, 10); };
+  var date = function(iso){ if (!iso) return '—'; var d = new Date(iso + 'T00:00:00Z');
+    return d.getUTCDate() + ' ' + ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getUTCMonth()] + ' ' + d.getUTCFullYear(); };
+  var pm = function(m){ return (m.hi != null && m.lo != null) ? Math.round(Math.max(m.hi - m.sc, m.sc - m.lo)) : null; };
+
+  /* ?a=..&b=.. on /ai/ picks the pair */
+  var q = new URLSearchParams(location.search);
+  if (M[q.get('a')]) selA.value = q.get('a'); if (M[q.get('b')]) selB.value = q.get('b');
+
+  function draw(first){
+    var a = M[selA.value], b = M[selB.value]; if (!a || !b) return;
+    root.querySelector('[data-col="a"]').innerHTML = esc(a.n) + '<small>' + esc(a.o) + '</small>';
+    root.querySelector('[data-col="b"]').innerHTML = esc(b.n) + '<small>' + esc(b.o) + '</small>';
+    var row = function(th, sub, fa){ return '<tr><th scope="row">' + th + '<small>' + sub + '</small></th><td>' + fa(a) + '</td><td>' + fa(b) + '</td></tr>'; };
+    var h = row("People's leaderboard", 'rank, all topics', function(m){ return '#' + m.r; })
+      + row('Score', 'higher wins more often', function(m){ var p = pm(m); return Math.round(m.sc) + (p != null ? '<small>± ' + p + '</small>' : ''); });
+    D.cats.forEach(function(c){ h += row(esc(D.labels[c] || c.replace(/_/g, ' ')), 'rank in this topic', function(m){ return (m.c && m.c[c]) ? '#' + m.c[c] : '—'; }); });
+    h += row('Votes behind the score', 'counted by LMArena', function(m){ return fmt(m.v); })
+      + row('Weights', 'can you download it?', function(m){ return (m.op ? 'Open' : 'Closed') + (m.lic ? '<small>' + esc(m.lic) + '</small>' : ''); })
+      + row('Released', "and the lab's own announcement", function(m){ return date(m.rel) + (m.lk ? '<small><a href="' + esc(m.lk) + '" target="_blank" rel="noopener">announcement ↗</a></small>' : ''); });
+    root.querySelector('[data-rows]').innerHTML = h;
+    var v = root.querySelector('[data-verdict]');
+    if (a.s === b.s) { v.innerHTML = '<b>Same model twice.</b> Pick a different second model.'; }
+    else {
+      var tie = (a.lo != null && b.lo != null && a.lo <= b.hi && b.lo <= a.hi) || a.r === b.r;
+      var up = a.r < b.r ? a : b, dn = up === a ? b : a;
+      v.innerHTML = tie ? "<b>Too close to call.</b> On the people's leaderboard their score ranges overlap, so treat them as tied."
+        : '<b>' + esc(up.n) + " is ahead</b> on the people's leaderboard (#" + up.r + ' vs #' + dn.r + '), by more than the margin of error.';
+    }
+    /* the address: a comparison with its own page links to it; any other pair keeps ?a=&b= on /ai/ */
+    var link = root.querySelector('[data-permalink]'), path = null;
+    [a.s + '-vs-' + b.s, b.s + '-vs-' + a.s].forEach(function(p){ if (D.pairs.indexOf(p) >= 0) path = p; });
+    var here = location.pathname.replace(/\/$/, '').split('/').pop();
+    if (path && path !== here) { link.innerHTML = 'This comparison has its own page: <a href="/ai/' + path + '/">' + esc(a.n) + ' vs ' + esc(b.n) + ' ›</a>'; link.hidden = false; }
+    else link.hidden = true;
+    if (!first && /^\/ai\/?$/.test(location.pathname)) { try { history.replaceState(null, '', '/ai/?a=' + a.s + '&b=' + b.s); } catch (e) {} }
+    vote(a, b);
+  }
+
+  /* ---- the reader vote ---- */
+  var box = root.querySelector('[data-vote]');
+  box.hidden = false;   /* the vote needs this script, so it only appears when the script runs */
+  var step = function(n){ ['pick', 'why', 'res'].forEach(function(s){ box.querySelector('[data-step="' + s + '"]').hidden = (s !== n); }); };
+  var cur = null;
+  function key(a, b){ return [a.s, b.s].sort().join('__'); }
+  function voted(k){ try { return localStorage.getItem('cct-vote-' + k) === day(); } catch (e) { return false; } }
+  function show(res, a, b){
+    var el = box.querySelector('[data-step="res"]'), t = res.total || 0;
+    if (!t) { el.innerHTML = '<p>No votes on this pair yet today or before. Yours can be the first.</p>'; step(voted(cur) ? 'res' : 'pick'); if (!voted(cur)) return; }
+    var na = (res.picks || {})[a.s] || 0, nb = (res.picks || {})[b.s] || 0;
+    var top = function(m){ var r = (res.reasons || {})[m.s] || {}, best = null; Object.keys(r).forEach(function(k){ if (k && (!best || r[k] > r[best])) best = k; });
+      return best ? 'Top reason: <b>' + esc(REASONS[best] || best) + '</b>' : ''; };
+    var line = function(m, n){ var pc = t >= 20 ? Math.round(100 * n / t) : null;
+      return '<div class="ai-res-row"><span class="ai-res-n">' + esc(m.n) + '</span><span class="ai-res-bar"><i style="width:' + (t ? Math.round(100 * n / t) : 0) + '%"></i></span>'
+        + '<span class="ai-res-v">' + (pc != null ? pc + '%' : n + ' vote' + (n === 1 ? '' : 's')) + '</span><span class="ai-res-why">' + top(m) + '</span></div>'; };
+    el.innerHTML = line(a, na) + line(b, nb) + '<p class="ai-res-t">' + fmt(t) + ' reader vote' + (t === 1 ? '' : 's') + (t < 20 ? ' so far: too few to call a winner' : '') + '.</p>';
+    if (t) step('res');
+  }
+  function load(a, b){
+    fetch('/api/vote?pair=' + encodeURIComponent(cur), { headers: { 'Accept': 'application/json' } })
+      .then(function(r){ if (r.status === 503) throw new Error('off'); return r.json(); })
+      .then(function(res){ if (voted(cur)) show(res, a, b); })
+      .catch(function(e){ if (e.message === 'off') { box.querySelector('[data-step="pick"]').innerHTML = '<p class="ai-vote-soon">Reader voting opens soon.</p>'; } });
+  }
+  function vote(a, b){
+    cur = key(a, b);
+    var pick = box.querySelector('[data-step="pick"]');
+    if (a.s === b.s) { step('pick'); pick.innerHTML = '<p class="ai-vote-soon">Pick two different models to vote.</p>'; return; }
+    pick.innerHTML = '<button type="button" data-pick="' + a.s + '">' + esc(a.n) + '</button><button type="button" data-pick="' + b.s + '">' + esc(b.n) + '</button>';
+    step(voted(cur) ? 'res' : 'pick');
+    load(a, b);
+  }
+  var chosen = null;
+  box.addEventListener('click', function(e){
+    var p = e.target.closest('[data-pick]'), r = e.target.closest('[data-reason]');
+    if (p) { chosen = p.getAttribute('data-pick'); box.querySelectorAll('[data-pick]').forEach(function(x){ x.classList.toggle('on', x === p); }); step('why'); return; }
+    if (r && chosen) {
+      var a = M[selA.value], b = M[selB.value], k = cur;
+      box.querySelectorAll('[data-reason]').forEach(function(x){ x.disabled = true; });
+      fetch('/api/vote', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ pair: k, pick: chosen, reason: r.getAttribute('data-reason') }) })
+        .then(function(res){ return res.json().then(function(j){ return { ok: res.ok || res.status === 409, j: j, st: res.status }; }); })
+        .then(function(x){
+          if (x.st === 503) { box.querySelector('[data-step="why"]').innerHTML = '<p class="ai-vote-soon">Reader voting opens soon. Thanks for trying!</p>'; return; }
+          if (!x.ok) throw new Error(x.j && x.j.error || 'failed');
+          try { localStorage.setItem('cct-vote-' + k, day()); } catch (e) {}
+          if (window.goatcounter && window.goatcounter.count) { try { window.goatcounter.count({ path: 'ai-vote', title: 'AI compare vote', event: true }); } catch (e) {} }
+          var st = document.createElement('p'); st.className = 'ai-voted'; st.textContent = x.st === 409 ? 'You already voted on this pair today.' : 'Vote counted. Thank you.';
+          show(x.j, a, b); box.querySelector('[data-step="res"]').prepend(st);
+        })
+        .catch(function(){ box.querySelector('[data-step="why"]').insertAdjacentHTML('beforeend', '<p class="ai-vote-soon">That did not go through. Please try again in a minute.</p>');
+          box.querySelectorAll('[data-reason]').forEach(function(x){ x.disabled = false; }); });
+    }
+  });
+
+  selA.addEventListener('change', function(){ draw(false); }); selB.addEventListener('change', function(){ draw(false); });
+  draw(true);
+})();
+</script>

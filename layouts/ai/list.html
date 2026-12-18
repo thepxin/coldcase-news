@@ -1,0 +1,10 @@
+{{- define "main" }}
+{{- /* /ai/: the AI compare tool (19 Dec 2026). */}}
+<header class="page-header rec-page-h ai-head">
+  <p class="rec-kicker"><span class="so-live" aria-hidden="true"></span>AI model watch · <a href="{{ "stakeout/" | relURL }}#ai">on the Stakeout board</a></p>
+  <h1>{{ .Title }}</h1>
+  <div class="post-description">Every AI launch claims to be the best. Pick any two models and see what an independent leaderboard actually measured, in plain words. Then tell us which one you'd use.</div>
+</header>
+{{ partial "ai/compare.html" (dict "a" "" "b" "") }}
+{{ partial "ai/popular.html" . }}
+{{- end }}

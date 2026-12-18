@@ -1,0 +1,10 @@
+{{- define "main" }}
+{{- /* One comparison (made by content/ai/_content.gotmpl). */}}
+<header class="page-header rec-page-h ai-head">
+  <p class="rec-kicker"><a href="{{ "ai/" | relURL }}">AI model watch</a> · Compare</p>
+  <h1>{{ .Title }}</h1>
+  <div class="post-description">{{ .Summary }}</div>
+</header>
+{{ partial "ai/compare.html" (dict "a" .Params.a "b" .Params.b) }}
+{{ partial "ai/popular.html" . }}
+{{- end }}

@@ -1,0 +1,82 @@
+{{- /* The AI compare tool (19 Dec 2026). Context: dict "a" slug "b" slug ("" = the top two).
+       Drawn here first (so it reads without JavaScript and search engines see it); a small script then lets the
+       reader pick any two models, keeps the address shareable, and runs the reader vote (functions/api/vote.js).
+       Every number comes from data/feeds/ai.json: LMArena's leaderboard and Epoch AI's release data. */ -}}
+{{- $ai := partial "ai/feed.html" . -}}
+{{- with $ai.arena -}}
+{{- $models := .models -}}
+{{- $cats := partial "ai/cats.html" . -}}
+{{- $a := index $models 0 }}{{ $b := index $models 1 -}}
+{{- with where $models "slug" $.a }}{{ $a = index . 0 }}{{ end -}}
+{{- with where $models "slug" $.b }}{{ $b = index . 0 }}{{ end -}}
+{{- $published := time.AsTime .published -}}
+{{- /* the pairs that have their own page (content/ai/_content.gotmpl makes them for the top six) */ -}}
+{{- $pairs := slice }}{{ $top := first 6 $models }}{{ range $i, $x := $top }}{{ range $j, $y := $top }}{{ if lt $i $j }}{{ $pairs = $pairs | append (printf "%s-vs-%s" $x.slug $y.slug) }}{{ end }}{{ end }}{{ end -}}
+{{- $slim := slice }}{{ range $models }}{{ $slim = $slim | append (dict "n" (partial "ai/name.html" .) "s" .slug "o" .org "lic" .license "op" .open "sc" .score "lo" .lo "hi" .hi "v" .votes "r" .rank "c" .cats "rel" .released "lk" .link) }}{{ end -}}
+<div class="ai-cmp" id="compare" data-ai-cmp>
+  <div class="ai-pick">
+    <label><span>First model</span>
+      <select data-side="a" aria-label="First model">{{ range $models }}<option value="{{ .slug }}"{{ if eq .slug $a.slug }} selected{{ end }}>#{{ .rank }} · {{ partial "ai/name.html" . }}</option>{{ end }}</select></label>
+    <span class="ai-vs" aria-hidden="true">vs</span>
+    <label><span>Second model</span>
+      <select data-side="b" aria-label="Second model">{{ range $models }}<option value="{{ .slug }}"{{ if eq .slug $b.slug }} selected{{ end }}>#{{ .rank }} · {{ partial "ai/name.html" . }}</option>{{ end }}</select></label>
+  </div>
+
+  <p class="ai-verdict" data-verdict>
+    {{- $tie := and $a.lo $a.hi $b.lo $b.hi (le $a.lo $b.hi) (le $b.lo $a.hi) -}}
+    {{- if or $tie (eq $a.rank $b.rank) -}}
+    <b>Too close to call.</b> On the people's leaderboard their score ranges overlap, so treat them as tied.
+    {{- else -}}
+    {{- $up := cond (lt $a.rank $b.rank) $a $b }}{{ $dn := cond (lt $a.rank $b.rank) $b $a -}}
+    <b>{{ partial "ai/name.html" $up }} is ahead</b> on the people's leaderboard (#{{ $up.rank }} vs #{{ $dn.rank }}), by more than the margin of error.
+    {{- end -}}
+  </p>
+
+  <table class="ai-tbl">
+    <thead><tr><th scope="col"><span class="ai-sr">What we compare</span></th>
+      <th scope="col" data-col="a">{{ partial "ai/name.html" $a }}<small>{{ $a.org }}</small></th>
+      <th scope="col" data-col="b">{{ partial "ai/name.html" $b }}<small>{{ $b.org }}</small></th></tr></thead>
+    <tbody data-rows>
+      <tr><th scope="row">People's leaderboard<small>rank, all topics</small></th><td>#{{ $a.rank }}</td><td>#{{ $b.rank }}</td></tr>
+      <tr><th scope="row">Score<small>higher wins more often</small></th>
+        {{- range slice $a $b }}<td>{{ printf "%.0f" .score }}{{ if and .hi .lo }}<small>± {{ printf "%.0f" (math.Max (sub .hi .score) (sub .score .lo)) }}</small>{{ end }}</td>{{ end }}</tr>
+      {{- range $cats }}{{ $c := . }}
+      <tr><th scope="row">{{ partial "ai/cat_label.html" . }}<small>rank in this topic</small></th><td>{{ with index $a.cats $c }}#{{ . }}{{ else }}—{{ end }}</td><td>{{ with index $b.cats $c }}#{{ . }}{{ else }}—{{ end }}</td></tr>
+      {{- end }}
+      <tr><th scope="row">Votes behind the score<small>counted by LMArena</small></th><td>{{ lang.FormatNumber 0 $a.votes }}</td><td>{{ lang.FormatNumber 0 $b.votes }}</td></tr>
+      <tr><th scope="row">Weights<small>can you download it?</small></th>
+        {{- range slice $a $b }}<td>{{ if .open }}Open{{ with .license }}<small>{{ . }}</small>{{ end }}{{ else }}Closed{{ with .license }}<small>{{ . }}</small>{{ end }}{{ end }}</td>{{ end }}</tr>
+      <tr><th scope="row">Released<small>and the lab's own announcement</small></th>
+        {{- range slice $a $b }}<td>{{ with .released }}{{ (time.AsTime .).Format "2 Jan 2006" }}{{ else }}—{{ end }}{{ with .link }}<small><a href="{{ . }}" target="_blank" rel="noopener">announcement ↗</a></small>{{ end }}</td>{{ end }}</tr>
+    </tbody>
+  </table>
+  <p class="ai-link" data-permalink hidden></p>
+
+  <div class="ai-vote" data-vote aria-live="polite" hidden>
+    <h3>Which would you use?</h3>
+    <div class="ai-vote-pick" data-step="pick">
+      <button type="button" data-pick="a">{{ partial "ai/name.html" $a }}</button>
+      <button type="button" data-pick="b">{{ partial "ai/name.html" $b }}</button>
+    </div>
+    <div class="ai-vote-why" data-step="why" hidden>
+      <p>Why? Tap one.</p>
+      <div class="ai-chips">
+        {{- range slice (slice "coding" "Better at coding") (slice "accuracy" "Fewer mistakes") (slice "writing" "Writes better") (slice "speed" "Faster") (slice "price" "Cheaper") (slice "open" "Open weights") (slice "privacy" "Privacy") }}
+        <button type="button" data-reason="{{ index . 0 }}">{{ index . 1 }}</button>
+        {{- end }}
+        <button type="button" class="ai-skip" data-reason="">Skip</button>
+      </div>
+    </div>
+    <div class="ai-vote-res" data-step="res" hidden></div>
+    <p class="ai-vote-note">Reader votes, not a scientific poll. One vote per person for each pair, each day. Nothing personal is kept: <a href="{{ "privacy/" | relURL }}#reader-votes">how votes are counted</a>.</p>
+  </div>
+
+  <p class="ai-what"><b>What the score means:</b> on LMArena, real people ask a question, read two answers from anonymous models, and pick the better one. A model's score is how often it wins, allowing for who it was up against. The ± is the margin of error: when two models' ranges overlap, the difference could be luck.</p>
+  <p class="ai-what"><b>Worth knowing:</b> this measures which answers people <i>prefer</i>, not whether they are correct. Labs can test unreleased versions on the leaderboard, and the version you use may not be the one that was tested.</p>
+  <p class="cct-feed-credit">Leaderboard of {{ $published.Format "2 January 2006" }}: <a href="{{ .source_url }}" target="_blank" rel="noopener">LMArena</a> ({{ .config | replaceRE "_" " " }}), CC BY 4.0. Release dates: <a href="{{ $ai.releases.source_url | default "https://epoch.ai/data/ai-models" }}" target="_blank" rel="noopener">Epoch AI</a>, CC BY 4.0. Licences: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. We changed nothing but the layout.</p>
+  <script type="application/json" data-ai-json>{{ dict "models" $slim "cats" $cats "labels" (dict "coding" "Coding" "math" "Maths" "creative_writing" "Creative writing" "hard_prompts" "Hard questions" "instruction_following" "Following instructions" "chat" "Everyday chat") "pairs" $pairs | jsonify | safeJS }}</script>
+</div>
+{{- partial "ai/compare_js.html" . -}}
+{{- else }}
+<p class="ai-wait">The leaderboard is being fetched for the first time. Please check back in a few hours.</p>
+{{- end -}}

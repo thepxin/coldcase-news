@@ -7,7 +7,7 @@
   <h1>Stakeout</h1>
   <div class="post-description">{{ .Description }}</div>
 </header>
-<nav class="so-jump" aria-label="On this page"><a href="#outages">Outage watch</a><a href="#promises">Promise clocks</a><a href="#launches">Launch watch</a><a href="#support">Support clock</a></nav>
+<nav class="so-jump" aria-label="On this page"><a href="#outages">Outage watch</a><a href="#promises">Promise clocks</a><a href="#ai">AI model watch</a><a href="#launches">Launch watch</a><a href="#support">Support clock</a></nav>
 
 {{- /* ---------- 0. Outage watch: what each company's own status page says. Filled in the reader's browser from
        /api/status (our own Cloudflare function, which asks the status pages at most once every 2 minutes). ---------- */}}
@@ -85,6 +85,9 @@
   </details>
   {{- end }}
 </section>
+
+{{- /* ---------- 1b. AI model watch (19 Dec 2026) ---------- */}}
+{{ partial "ai/stakeout.html" . }}
 
 {{- /* ---------- 2. Launch watch ---------- */}}
 {{- $l := partial "feeds/get.html" "launches" }}

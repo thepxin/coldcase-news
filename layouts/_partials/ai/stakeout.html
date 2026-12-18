@@ -1,0 +1,33 @@
+{{- /* Stakeout: AI model watch (19 Dec 2026): the people's leaderboard and the newest models, then the way into the
+       compare tool. Hidden until the first data arrives. */ -}}
+{{- $ai := partial "ai/feed.html" . -}}
+{{- with $ai.arena }}
+<section id="ai" class="so-sec">
+  <h2 class="so-h">AI model watch <span>who's ahead · what's new · what readers pick</span></h2>
+  <div class="ai-grid">
+    <div>
+      <h3 class="ai-h3">The people's leaderboard</h3>
+      <p class="ai-what">Real people compare two anonymous answers and pick the better one. Higher score, more wins.</p>
+      <ol class="ai-board">
+        {{- range first 10 .models }}
+        <li><span class="ai-rk">#{{ .rank }}</span><span class="ai-nm">{{ partial "ai/name.html" . }}<small>{{ .org }} · {{ if .open }}open weights{{ else }}closed{{ end }}</small></span><span class="ai-sc">{{ printf "%.0f" .score }}</span></li>
+        {{- end }}
+      </ol>
+      <p class="cct-feed-credit">Leaderboard of {{ (time.AsTime .published).Format "2 Jan 2006" }}: <a href="{{ .source_url }}" target="_blank" rel="noopener">LMArena</a>, CC BY 4.0. Close scores can be a tie.</p>
+    </div>
+    {{- with $ai.releases.items }}
+    <div>
+      <h3 class="ai-h3">New models</h3>
+      <p class="ai-what">The latest from the labs, newest first.</p>
+      <ol class="ai-new">
+        {{- range first 8 . }}
+        <li><time datetime="{{ .date }}">{{ (time.AsTime .date).Format "2 Jan" }}</time><span class="ai-nm">{{ if .link }}<a href="{{ .link }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}<small>{{ .org }}{{ with partial "ai/access.html" .access }} · {{ . }}{{ end }}</small></span></li>
+        {{- end }}
+      </ol>
+      <p class="cct-feed-credit">From <a href="{{ $ai.releases.source_url }}" target="_blank" rel="noopener">Epoch AI</a>'s database, CC BY 4.0. Big models usually appear within about two weeks of release.</p>
+    </div>
+    {{- end }}
+  </div>
+  <p class="ai-cta"><a class="ai-btn" href="{{ "ai/" | relURL }}">Compare any two models, and vote ›</a></p>
+</section>
+{{- end }}

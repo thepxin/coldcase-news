@@ -1,0 +1,11 @@
+{{- /* The comparisons that have their own page */ -}}
+{{- $here := .RelPermalink -}}
+{{- $ps := where site.RegularPages "Section" "ai" -}}
+{{- with $ps }}
+<section class="so-sec ai-pop" aria-labelledby="ai-pop-h">
+  <h2 class="so-h" id="ai-pop-h">Popular comparisons <span>the top six, two at a time</span></h2>
+  <ul class="ai-pop-list">
+    {{- range .ByTitle }}{{ if ne .RelPermalink $here }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}
+  </ul>
+</section>
+{{- end }}

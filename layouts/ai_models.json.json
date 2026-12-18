@@ -1,0 +1,3 @@
+{{- $ai := partial "ai/feed.html" . -}}
+{{- $s := slice }}{{ with $ai.arena }}{{ range .models }}{{ $s = $s | append .slug }}{{ end }}{{ end -}}
+{{- dict "slugs" $s "published" ($ai.arena.published | default "") | jsonify -}}

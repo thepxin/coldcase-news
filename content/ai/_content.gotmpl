@@ -1,0 +1,16 @@
+{{- /* One page per pair of the six models at the top of the people's leaderboard (15 pages), so each comparison has a
+       link that can be shared and found in search. They are made from data/feeds/ai.json and change with it. */ -}}
+{{- with index hugo.Data "feeds" }}{{ with index . "ai" }}{{ if eq .status "ok" }}{{ with .arena }}
+{{- $top := first 6 .models }}{{ $when := time.AsTime .published }}
+{{- range $i, $a := $top }}{{ range $j, $b := $top }}{{ if lt $i $j }}
+{{- $na := $a.label | default $a.name }}{{ $nb := $b.label | default $b.name }}
+{{- $.AddPage (dict
+    "kind" "page"
+    "path" (printf "%s-vs-%s" $a.slug $b.slug)
+    "title" (printf "%s vs %s" $na $nb)
+    "dates" (dict "date" $when "lastmod" $when)
+    "summary" (printf "%s vs %s: which is ahead on the people's leaderboard, in coding and maths, open or closed, when each came out, and which one readers pick." $na $nb)
+    "params" (dict "a" $a.slug "b" $b.slug "hideMeta" true "ShowToc" false
+      "description" (printf "%s vs %s: which is ahead on the people's leaderboard, in coding and maths, open or closed, when each came out, and which one readers pick. In plain words." $na $nb))) }}
+{{- end }}{{ end }}{{ end }}
+{{- end }}{{ end }}{{ end }}{{ end -}}

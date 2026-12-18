@@ -1,0 +1,5 @@
+{{- /* The AI model watch feed (data/feeds/ai.json, refreshed by scripts/fetch_feeds.py), or an empty dict. */ -}}
+{{- $f := partial "feeds/get.html" "ai" -}}
+{{- $out := dict -}}
+{{- with $f.arena }}{{ with .models }}{{ $out = $f }}{{ end }}{{ end -}}
+{{- return $out -}}

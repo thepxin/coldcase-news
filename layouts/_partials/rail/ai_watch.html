@@ -1,0 +1,12 @@
+{{- /* Rail: AI model watch teaser (19 Dec 2026). Real data only; hides until the first data arrives. */ -}}
+{{- $ai := partial "ai/feed.html" . -}}
+{{- with $ai.arena }}{{ $m := index .models 0 }}
+<section class="cct-feed ai-rail" aria-labelledby="rail-ai">
+  <h2 id="rail-ai">AI model watch</h2>
+  <p class="ai-rail-top"><span>#1 on the people's leaderboard</span><b>{{ partial "ai/name.html" $m }}</b><small>{{ $m.org }} · {{ (time.AsTime .published).Format "2 Jan" }}</small></p>
+  {{- with $ai.releases.items }}{{ $n := index . 0 }}
+  <p class="ai-rail-new"><span>Newest model</span>{{ $n.name }} <small>{{ $n.org }} · {{ (time.AsTime $n.date).Format "2 Jan" }}</small></p>
+  {{- end }}
+  <div class="cct-feed-foot"><a href="{{ "ai/" | relURL }}">Compare any two, and vote ›</a></div>
+</section>
+{{- end -}}

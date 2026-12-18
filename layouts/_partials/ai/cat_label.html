@@ -1,0 +1,4 @@
+{{- $l := dict "coding" "Coding" "math" "Maths" "creative_writing" "Creative writing" "hard_prompts" "Hard questions"
+  "instruction_following" "Following instructions" "multi_turn" "Long conversations" "longer_query" "Long questions"
+  "chat" "Everyday chat" "english" "English" "expert" "Expert questions" -}}
+{{- return (index $l . | default (replace . "_" " " | strings.FirstUpper)) -}}
