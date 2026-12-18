@@ -1548,6 +1548,13 @@
   "telegram": "197",
   "youtube_reel": "https://youtu.be/TM8dgsEF_oE"
  },
+ "2026-12-18-justice-department-disrupts-akira-ransomware-group": {
+  "at": "2026-12-18T14:49:59Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4xajbn53v26",
+  "facebook": "1820937080040154",
+  "facebook_reel": "1820937080040154",
+  "telegram": "206"
+ },
  "2026-12-18-openai-releases-gpt-6-3-astra-stricter-safeguards": {
   "at": "2026-12-18T02:57:41Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4vyphj3sx2e",
@@ -1573,7 +1580,7 @@
   "telegram": "203"
  },
  "_last_post": {
-  "facebook": "2026-12-18T08:49:02Z",
+  "facebook": "2026-12-18T14:49:59Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
