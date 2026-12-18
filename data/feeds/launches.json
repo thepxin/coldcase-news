@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Metop-SG B1",
-   "net": "2026-12-18T00:37:05Z",
-   "pad": "Guiana Space Centre, French Guiana",
-   "precision": "Second",
-   "provider": "Arianespace",
-   "rocket": "Ariane 62",
-   "status": "Go"
-  },
-  {
    "mission": "Unknown Payload",
    "net": "2026-12-18T17:10:00Z",
    "pad": "Taiyuan Satellite Launch Center, China",
@@ -17,6 +8,15 @@
    "provider": "CASC (China)",
    "rocket": "Long March 6A",
    "status": "Go"
+  },
+  {
+   "mission": "Metop-SG B1",
+   "net": "2026-12-19T00:37:05Z",
+   "pad": "Guiana Space Centre, French Guiana",
+   "precision": "Second",
+   "provider": "Arianespace",
+   "rocket": "Ariane 62",
+   "status": "TBC"
   },
   {
    "mission": "Amazon Leo (LF-04)",
@@ -29,7 +29,7 @@
   },
   {
    "mission": "Starlink Group 15-21",
-   "net": "2026-12-19T16:35:00Z",
+   "net": "2026-12-20T20:45:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-18T00:18:00Z"
+ "updated": "2026-12-18T03:17:58Z"
 }

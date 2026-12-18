@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-18T00:09:49Z",
-   "outlet": "Engadget",
-   "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-   "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+   "date": "2026-12-18T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+   "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"
   },
   {
-   "date": "2026-12-18T00:01:00Z",
-   "outlet": "The Register",
-   "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-   "url": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072"
+   "date": "2026-12-18T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+   "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
   },
   {
-   "date": "2026-12-17T23:52:44Z",
+   "date": "2026-12-18T02:58:07Z",
+   "outlet": "9to5Mac",
+   "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+   "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
+  },
+  {
+   "date": "2026-12-18T02:01:55Z",
    "outlet": "The Verge",
-   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
   },
   {
-   "date": "2026-12-17T23:34:10Z",
-   "outlet": "GitHub",
-   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+   "date": "2026-12-18T01:32:25Z",
+   "outlet": "TechCrunch",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
   {
-   "date": "2026-12-17T23:32:20Z",
+   "date": "2026-12-18T01:02:00Z",
+   "outlet": "TechCrunch",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+  },
+  {
+   "date": "2026-12-18T01:00:00Z",
    "outlet": "The Register",
-   "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-   "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+   "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+   "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061"
   },
   {
-   "date": "2026-12-17T23:25:27Z",
-   "outlet": "Engadget",
-   "title": "Scout Motors will manufacture an Audi vehicle in the US",
-   "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/"
-  },
-  {
-   "date": "2026-12-17T23:18:08Z",
-   "outlet": "Wired",
-   "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
-   "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/"
-  },
-  {
-   "date": "2026-12-17T23:11:51Z",
-   "outlet": "NASA",
-   "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
+   "date": "2026-12-18T01:00:00Z",
+   "outlet": "The Register",
+   "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457"
   }
  ],
  "status": "ok",
- "updated": "2026-12-18T00:17:59Z"
+ "updated": "2026-12-18T03:17:57Z"
 }
