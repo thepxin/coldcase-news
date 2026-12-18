@@ -772,6 +772,14 @@
   "published": "2026-12-17T05:46:20Z",
   "status": "published"
  },
+ "published/2026-12-18-akira.md": {
+  "article": "content/posts/2026-12-18-justice-department-disrupts-akira-ransomware-group.md",
+  "first_seen": "2026-12-17T02:43:41Z",
+  "hash": "8db8b7d8358b987a",
+  "kind": "report",
+  "published": "2026-12-18T14:45:51Z",
+  "status": "published"
+ },
  "published/2026-12-18-gptastra.md": {
   "article": "content/posts/2026-12-18-openai-releases-gpt-6-3-astra-stricter-safeguards.md",
   "first_seen": "2026-12-15T02:43:14Z",
@@ -803,9 +811,6 @@
   "kind": "report",
   "published": "2026-12-18T05:44:52Z",
   "status": "published"
- },
- "ready/akira.md": {
-  "first_seen": "2026-12-17T02:43:41Z"
  },
  "ready/klarna.md": {
   "first_seen": "2026-12-17T02:43:41Z"

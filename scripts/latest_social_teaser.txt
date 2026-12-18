@@ -1,26 +1,21 @@
 ================================================================
-OpenAI rolls out Skydive for ChatGPT on Mac, an interface that turns words into actions
+Justice Department disrupts the Akira ransomware group with 12 other international partners
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (213/280):
-OpenAI rolls out Skydive in the ChatGPT desktop app for macOS, an interface that turns words into actions. OpenAI says Windows support is coming soon.
+X (211/280):
+The Justice Department and 12 other international partners disrupted the Akira ransomware group, seizing approximately $3 million in ransom payments.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-18-openai-skydive-chatgpt-mac-rollout/
+Every line sourced: https://coldcasetech.com/posts/2026-12-18-justice-department-disrupts-akira-ransomware-group/
 
-#OpenAI #Skydive
+#Akira #Privacy
 
 INSTAGRAM (post this caption with the image from the share kit):
-OpenAI rolls out Skydive in the ChatGPT desktop app for macOS, an interface that turns words into actions. OpenAI says Windows support is coming soon.
+The Justice Department and 12 other international partners disrupted the Akira ransomware group, seizing approximately $3 million in ransom payments.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #openai #skydive #chatgpt #ai #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. OpenAI began rolling out Skydive in the ChatGPT desktop app for macOS on December 14, 2026.
-2. The company says Skydive is over 10 times faster than existing ChatGPT computer use, by its own measure.
-3. Skydive pauses for a few seconds before sending a message or permanently deleting files. Which task would you hand it first?
+#coldcasetech #akira #privacy #technews #tech
