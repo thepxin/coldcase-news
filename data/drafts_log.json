@@ -780,6 +780,14 @@
   "published": "2026-12-18T02:52:33Z",
   "status": "published"
  },
+ "published/2026-12-18-sec.md": {
+  "article": "content/posts/2026-12-18-securities-exchange-commission-cross-border-fraud-charg.md",
+  "first_seen": "2026-12-15T02:43:14Z",
+  "hash": "bbbcb77f2cc87535",
+  "kind": "report",
+  "published": "2026-12-18T05:44:52Z",
+  "status": "published"
+ },
  "ready/akira.md": {
   "first_seen": "2026-12-17T02:43:41Z"
  },
@@ -797,8 +805,5 @@
  },
  "ready/russia.md": {
   "first_seen": "2026-12-17T02:43:41Z"
- },
- "ready/sec.md": {
-  "first_seen": "2026-12-15T02:43:14Z"
  }
 }
