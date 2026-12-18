@@ -1,22 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-18T12:10:00Z",
+   "date": "2026-12-18T12:30:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship"
+   "title": "Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments",
+   "url": "https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions"
+  },
+  {
+   "date": "2026-12-18T12:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Researchers use AI to piece together a millennia-old Babylonian text",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda"
+  },
+  {
+   "date": "2026-12-18T12:19:08Z",
+   "outlet": "9to5Mac",
+   "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
+   "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/"
   },
   {
    "date": "2026-12-18T12:00:01Z",
    "outlet": "Ars Technica",
    "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
    "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
-  },
-  {
-   "date": "2026-12-18T12:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-   "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
   },
   {
    "date": "2026-12-18T12:00:00Z",
@@ -41,14 +47,8 @@
    "outlet": "Wired",
    "title": "The Best Internet and Cell Phone Bundles (2026)",
    "url": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/"
-  },
-  {
-   "date": "2026-12-18T11:19:43Z",
-   "outlet": "Engadget",
-   "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-   "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-18T12:17:55Z"
+ "updated": "2026-12-18T12:35:20Z"
 }
