@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Amazon Leo (LF-04)",
-   "net": "2026-12-19T10:52:00Z",
-   "pad": "Cape Canaveral SFS, FL, USA",
-   "precision": "Minute",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Metop-SG B1",
    "net": "2026-12-20T00:36:00Z",
    "pad": "Guiana Space Centre, French Guiana",
@@ -53,10 +44,19 @@
    "provider": "ExPace",
    "rocket": "Kuaizhou 11",
    "status": "Go"
+  },
+  {
+   "mission": "IRIDE 1",
+   "net": "2026-12-23T09:44:25Z",
+   "pad": "Guiana Space Centre, French Guiana",
+   "precision": "Second",
+   "provider": "Avio S.p.A",
+   "rocket": "Vega-C",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-19T09:05:38Z"
+ "updated": "2026-12-19T12:18:00Z"
 }
