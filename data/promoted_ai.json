@@ -1,0 +1,12 @@
+{
+ "days": {
+  "2026-12-19": {
+   "pair": "gemini-4-neon-xhigh-vs-muse-wonder-max",
+   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ze5btfy22r",
+   "telegram": "210"
+  }
+ },
+ "last": {
+  "gemini-4-neon-xhigh-vs-muse-wonder-max": "2026-12-19"
+ }
+}
