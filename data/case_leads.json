@@ -84,23 +84,23 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
    {
-    "outlet": "Electrek",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Bluetti Christmas Sale: 900Wh Na(Sodium) power station exclusive $759, Aventon e-bikes from $1,699 for December, more",
-    "url": "https://electrek.co/2026/12/07/bluetti-christmas-sale-900wh-nasodium-power-station-aventon-e-bikes-holiday-sale-more/",
-    "date": "2026-12-07"
+    "title": "Vision Pro pickup is unavailable at 99% of US Apple stores",
+    "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+    "date": "2026-12-16"
    },
    {
-    "outlet": "Electrek",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
-    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
-    "date": "2026-12-10"
+    "title": "Seven 'Apple Home Collection' products now available, including smart lock",
+    "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
+    "date": "2026-12-16"
    },
    {
     "outlet": "9to5Mac",
@@ -110,23 +110,23 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
-    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-    "date": "2026-12-17"
-   },
-   {
     "outlet": "TechCrunch",
     "tier": "B",
     "title": "Lovable now lets you vibe-code native iOS and Android apps",
     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
     "date": "2026-12-17"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
+    "url": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -147,28 +147,21 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Apple launches new ‘Creators Call’ video series to showcase its creative apps",
-    "url": "https://9to5mac.com/2026/12/15/apple-launches-new-creators-call-video-series-to-showcase-its-creative-apps/",
-    "date": "2026-12-15"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iCloud+ now includes Apple TV and Apple Arcade free in more countries",
-    "url": "https://9to5mac.com/2026/12/15/icloud-now-includes-apple-tv-and-apple-arcade-free-in-more-countries/",
-    "date": "2026-12-15"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
     "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
     "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
     "date": "2026-12-17"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Four Apple Watch AI apps to try, including ChatGPT and Claude",
+    "url": "https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -177,7 +170,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    }
   ]
  },
@@ -217,7 +210,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -227,60 +220,46 @@
     "title": "AI safety can't wait—We need bold action now to protect the public",
     "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
     "date": "2026-12-08"
-   },
-   {
-    "outlet": "Ars Technica",
-    "tier": "B",
-    "title": "ESA member states approve 1% of funding required for human spaceflight program",
-    "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-    "date": "2026-12-17"
    }
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
    {
     "outlet": "OpenAI",
     "tier": "A",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "url": "https://openai.com/index/millennium-expands-openai-access",
-    "date": "2026-12-08"
-   },
-   {
-    "outlet": "OpenAI",
-    "tier": "A",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "date": "2026-12-09"
-   },
-   {
-    "outlet": "OpenAI",
-    "tier": "A",
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "OpenAI",
-    "tier": "A",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "url": "https://openai.com/business/customer-stories/perfectted",
-    "date": "2026-12-17"
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "date": "2026-12-18"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "ChatGPT Dots can now send emails on your behalf",
-    "url": "https://9to5mac.com/2026/12/15/chatgpt-dots-send-emails-on-your-behalf/",
-    "date": "2026-12-15"
+    "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
+    "url": "https://9to5mac.com/2026/12/17/happy-hour-621/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+    "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "ChatGPT for Apple Watch lets you call or message your Dot",
+    "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -301,14 +280,21 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
-    "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-    "date": "2026-12-17"
+    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Next Week on XBOX: New Games for December 21 to 25",
+    "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -329,51 +315,37 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
-    "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-    "date": "2026-12-17"
+    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Next Week on XBOX: New Games for December 21 to 25",
+    "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-    "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "date": "2026-12-16"
+    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+    "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "date": "2026-12-18"
    },
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "EIC: BioSCape - Tracking Biodiversity Using NASA Satellites",
-    "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-    "date": "2026-12-16"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-    "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "Terra’s Parting Shot",
-    "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "date": "2026-12-17"
+    "title": "EIC: Earth Science Technology Office",
+    "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "date": "2026-12-18"
    }
   ]
  },
@@ -434,7 +406,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -446,25 +418,11 @@
     "date": "2026-12-11"
    },
    {
-    "outlet": "Cloudflare",
-    "tier": "A",
-    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "date": "2026-12-16"
-   },
-   {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
     "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
     "date": "2026-12-14"
-   },
-   {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-    "date": "2026-12-17"
    }
   ]
  },
@@ -539,7 +497,7 @@
   ]
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0048",
   "sources": [
@@ -553,8 +511,8 @@
    {
     "outlet": "Apple",
     "tier": "A",
-    "title": "再設計されたAppleのヘルスケアアプリが利用可能に",
-    "url": "https://www.apple.com/jp/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+    "title": "The redesigned Apple Health app is now available",
+    "url": "https://www.apple.com/sg/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
     "date": "2026-12-15"
    },
    {
@@ -581,14 +539,14 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
-    "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
-    "date": "2026-12-15"
+    "title": "iOS 27.3's redesigned Apple Health app requires newer iPhone model",
+    "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
@@ -630,16 +588,16 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
    {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "The new Apple products and services you can expect in 2027",
-    "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-    "date": "2026-12-17"
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple begins Mac mini final assembly in Houston",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+    "date": "2026-12-15"
    },
    {
     "outlet": "9to5Mac",
@@ -663,16 +621,16 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "9to5Mac",
+    "outlet": "Engadget",
     "tier": "B",
-    "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
-    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
-    "date": "2026-12-17"
+    "title": "How to adjust the onscreen keyboard on your iPad",
+    "url": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
+    "date": "2026-12-18"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -686,7 +644,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -707,9 +665,16 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
-    "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
-    "date": "2026-12-17"
+    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+    "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+    "date": "2026-12-19"
    }
   ]
  },
@@ -763,7 +728,7 @@
   ]
  },
  "2026-11-19-aawireless-nexus-nano-adapters-december-8": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": false,
   "cc": "CC-0082",
   "sources": [
@@ -814,6 +779,48 @@
     "tier": "A",
     "title": "Ariane 6 overview",
     "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/launch-vehicles/ariane-6-overview",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ "2026-11-01-xbox-new-games-november-2-to-6": {
+  "date": "2026-12-19",
+  "past_due": true,
+  "cc": "CC-0026",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   }
+  ]
+ },
+ "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
+  "date": "2026-12-19",
+  "past_due": false,
+  "cc": "CC-0148",
+  "sources": [
+   {
+    "outlet": "blog.github.com",
+    "tier": "B",
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "Silksong’s first expansion feels like a grand pirate adventure",
+    "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "Three more Verge-approved deals",
+    "url": "https://www.theverge.com/rss/index.xml",
     "date": "2026-12-18"
    }
   ]

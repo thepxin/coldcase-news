@@ -2,9 +2,6 @@
  "cases/Terra.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
- "cases/apple.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
- },
  "cases/applehome.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
@@ -829,6 +826,14 @@
   "hash": "bbbcb77f2cc87535",
   "kind": "report",
   "published": "2026-12-18T05:44:52Z",
+  "status": "published"
+ },
+ "published/2026-12-19-apple.md": {
+  "article": "content/posts/2026-12-19-apple-health-app-redesign-arrives.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "76221744a654043c",
+  "kind": "closed",
+  "published": "2026-12-19T02:47:18Z",
   "status": "published"
  },
  "ready/antitrust.md": {

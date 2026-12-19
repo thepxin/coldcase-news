@@ -1,21 +1,30 @@
 ================================================================
-Justice Department disrupts the Akira ransomware group with 12 other international partners
+Apple Health app redesign, promised for later this year, is available with iOS 27.3 on December 14
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (211/280):
-The Justice Department and 12 other international partners disrupted the Akira ransomware group, seizing approximately $3 million in ransom payments.
+X (224/280):
+Apple's redesigned Health app arrived on December 14 with iOS 27.3, as promised for later this year. The update adds Insights and Longevity tabs.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-18-justice-department-disrupts-akira-ransomware-group/
+Verdict: Delivered.
 
-#Akira #Privacy
+Every line sourced: https://coldcasetech.com/posts/2026-12-19-apple-health-app-redesign-arrives/
+
+#Apple #iOS
 
 INSTAGRAM (post this caption with the image from the share kit):
-The Justice Department and 12 other international partners disrupted the Akira ransomware group, seizing approximately $3 million in ransom payments.
+Apple's redesigned Health app arrived on December 14 with iOS 27.3, as promised for later this year. The update adds Insights and Longevity tabs.
+
+Verdict: Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #akira #privacy #technews #tech
+#coldcasetech #apple #ios #software #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. Apple said on November 3, 2026 that the redesigned Health app would roll out as a free software update later this year. Apple announced its availability on December 14, 2026.
+2. The verdict is Delivered. Apple announced on December 14, 2026 that the app is available with iOS 27.3 and iPadOS 27.3 on iPhone and iPad.
+3. Apple said in November that it will continue to expand language support for the Health app. Which new language would you most like to see added?
