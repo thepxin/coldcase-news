@@ -1589,6 +1589,14 @@
   "telegram": "207",
   "youtube_reel": "https://youtu.be/SWkQpyWyhtM"
  },
+ "2026-12-19-boeing-starliner-1-uncrewed-launch-target": {
+  "at": "2026-12-19T08:44:19Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4z4k74mgu22",
+  "facebook": "1599731155247574",
+  "facebook_reel": "1599731155247574",
+  "telegram": "209",
+  "youtube_reel": "https://youtu.be/OpG4uNQu3kY"
+ },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
   "at": "2026-12-19T05:50:03Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ysszov5g2t",
@@ -1596,11 +1604,11 @@
   "youtube_reel": "https://youtu.be/stgPgzY-zBg"
  },
  "_last_post": {
-  "facebook": "2026-12-19T02:50:58Z",
+  "facebook": "2026-12-19T08:44:16Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-19": 2
+  "2026-12-19": 3
  },
  "_reels": {
   "2026-12-02": {
