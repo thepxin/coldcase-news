@@ -1,16 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-19T18:45:00Z",
+   "outlet": "Engadget",
+   "title": "These Android apps can stop video playback when you accidentally fall asleep",
+   "url": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/"
+  },
+  {
+   "date": "2026-12-19T18:30:00Z",
+   "outlet": "Engadget",
+   "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+   "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/"
+  },
+  {
+   "date": "2026-12-19T18:28:08Z",
+   "outlet": "Electrek",
+   "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+   "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/"
+  },
+  {
    "date": "2026-12-19T18:00:00Z",
    "outlet": "TechCrunch",
    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
    "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
-  },
-  {
-   "date": "2026-12-19T18:00:00Z",
-   "outlet": "Engadget",
-   "title": "6 Subaru Trailseeker features we wish every car had",
-   "url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/"
   },
   {
    "date": "2026-12-19T18:00:00Z",
@@ -25,12 +37,6 @@
    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/"
   },
   {
-   "date": "2026-12-19T17:45:00Z",
-   "outlet": "Engadget",
-   "title": "Extended warranties aren't always the best bang for the buck – do this instead",
-   "url": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/"
-  },
-  {
    "date": "2026-12-19T17:23:18Z",
    "outlet": "TechCrunch",
    "title": "The best gadgets to make traveling easier this holiday season",
@@ -41,14 +47,8 @@
    "outlet": "Electrek",
    "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
    "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/"
-  },
-  {
-   "date": "2026-12-19T17:00:55Z",
-   "outlet": "9to5Mac",
-   "title": "Grok Build can now run Xcode on a virtual Mac",
-   "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-19T18:17:58Z"
+ "updated": "2026-12-19T19:05:41Z"
 }
