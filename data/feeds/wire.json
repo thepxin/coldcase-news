@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-19T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+  },
+  {
+   "date": "2026-12-19T04:00:00Z",
+   "outlet": "9to5Mac",
+   "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
+   "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/"
+  },
+  {
+   "date": "2026-12-19T03:21:02Z",
+   "outlet": "NASA",
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+  },
+  {
    "date": "2026-12-19T02:45:00Z",
    "outlet": "TechCrunch",
    "title": "Cybersecurity leaders are not alright",
@@ -29,26 +47,8 @@
    "outlet": "Xbox (Microsoft)",
    "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
    "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
-  },
-  {
-   "date": "2026-12-18T23:47:42Z",
-   "outlet": "The Verge",
-   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-   "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
-  },
-  {
-   "date": "2026-12-18T23:41:56Z",
-   "outlet": "Wired",
-   "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-   "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
-  },
-  {
-   "date": "2026-12-18T23:41:00Z",
-   "outlet": "9to5Google",
-   "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-   "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-19T03:17:55Z"
+ "updated": "2026-12-19T06:17:55Z"
 }
