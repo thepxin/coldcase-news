@@ -39,6 +39,25 @@
       v.innerHTML = tie ? "<b>Too close to call.</b> On the people's leaderboard their score ranges overlap, so treat them as tied."
         : '<b>' + esc(up.n) + " is ahead</b> on the people's leaderboard (#" + up.r + ' vs #' + dn.r + '), by more than the margin of error.';
     }
+    /* where each is stronger: the better rank wins each topic in the table (same as layouts/_partials/ai/strong.html) */
+    var st = root.querySelector('[data-strong]');
+    if (!st) { st = document.createElement('p'); st.className = 'ai-strong'; st.setAttribute('data-strong', ''); v.parentNode.insertBefore(st, v.nextSibling); }
+    var wa = [], wb = [], tie = [];
+    if (a.s !== b.s) D.cats.forEach(function(c){
+      var ra = a.c && a.c[c], rb = b.c && b.c[c]; if (!ra || !rb) return;
+      var l = (D.labels[c] || c.replace(/_/g, ' ')).toLowerCase();
+      (ra < rb ? wa : rb < ra ? wb : tie).push(l); });
+    var and = function(x){ return x.length > 1 ? x.slice(0, -1).join(', ') + ' and ' + x[x.length - 1] : x[0]; };
+    var s = '';
+    if (wa.length && !wb.length && !tie.length) s = ' <span><b>' + esc(a.n) + '</b> ranks higher in every topic we track.</span>';
+    else if (wb.length && !wa.length && !tie.length) s = ' <span><b>' + esc(b.n) + '</b> ranks higher in every topic we track.</span>';
+    else {
+      if (wa.length) s += ' <span><b>' + esc(a.n) + '</b>: ' + esc(and(wa)) + '</span>';
+      if (wb.length) s += ' <span><b>' + esc(b.n) + '</b>: ' + esc(and(wb)) + '</span>';
+      if (tie.length) s += ' <span><b>Same rank</b>: ' + esc(and(tie)) + '</span>';
+    }
+    st.innerHTML = s ? '<span class="ai-strong-k">Where each is stronger</span>' + s : '';
+    st.hidden = !s;
     /* the address: a comparison with its own page links to it; any other pair keeps ?a=&b= on /ai/ */
     var link = root.querySelector('[data-permalink]'), path = null;
     [a.s + '-vs-' + b.s, b.s + '-vs-' + a.s].forEach(function(p){ if (D.pairs.indexOf(p) >= 0) path = p; });

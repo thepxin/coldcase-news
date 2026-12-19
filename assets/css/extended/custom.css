@@ -386,6 +386,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* ---------- Share kit (/share/, not listed) ---------- */
+/* Share kit: YouTube polls (19 Dec 2026) */
+.rec-yt{margin:22px 0 8px;padding:16px 0 4px;border-top:2px solid var(--brass)}
+.rec-yt>h2{font:400 22px/1.3 var(--display);margin:0 0 6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.rec-yt-how{font:15px/1.5 var(--serif);color:var(--ink-2);margin:0 0 14px}
+.rec-yt-card{border:1px solid var(--rule);border-radius:4px;background:var(--surface);padding:14px 16px 6px;margin:0 0 14px}
+.rec-yt-card.is-today{border:2px solid var(--brass);box-shadow:0 1px 0 var(--brass-soft)}
+.rec-yt-card h3{font:400 18px/1.35 var(--display);margin:0 0 12px}
+.rec-yt-card h3 a{color:var(--ink);text-decoration:none}
+.rec-yt-step{margin:0 0 12px}
+.rec-yt-check{font:14px/1.45 var(--serif);color:var(--ink);background:var(--brass-soft);border-left:3px solid var(--brass);padding:6px 10px;margin:-4px 0 12px}
+.rec-yt-n{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font:600 14px var(--serif);color:var(--ink);margin:0 0 6px}
+.rec-yt-n>span:first-child{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--brass);color:var(--brass-ink);font:600 12px var(--mono)}
+.rec-yt textarea,.rec-yt-opts input{width:100%;box-sizing:border-box;border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--ink);font:14.5px/1.5 var(--serif);padding:8px 10px}
+.rec-yt textarea{resize:vertical}
+.rec-yt-opts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rec-yt-opts li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.rec-btn-s{padding:6px 10px;font-size:13px;min-height:36px}
+@media (max-width:560px){.rec-yt-opts li{grid-template-columns:minmax(0,1fr) auto}.rec-yt-opts input{grid-column:1/-1}.rec-yt-opts .rec-of{justify-self:start}}
+.rec-yt-more>summary,.rec-yt-tips>summary,.rec-yt-res>summary{cursor:pointer;font:600 15px var(--serif);color:var(--brass);padding:8px 0;min-height:24px}
+.rec-yt-more[open]>summary{margin-bottom:8px}
+.rec-yt-res{margin:0 0 10px}
+.rec-yt-tips ul{margin:4px 0 12px;padding-left:20px;font:15px/1.55 var(--serif);color:var(--ink-2)}
+.rec-yt-tips li{margin:0 0 6px}
 .rec-share{border-top:2px solid var(--brass);padding:12px 0 28px;margin-top:22px}
 .rec-share h2{font:400 26px/1.25 var(--display);margin:0 0 14px}
 .rec-share h2 a{color:var(--ink);text-decoration:none}
@@ -918,6 +941,12 @@ a.cct-over:hover,a.cct-over:focus-visible{background:var(--warn);color:var(--pap
 .ai-pick select:focus-visible{outline:2px solid var(--brass);outline-offset:1px}
 .ai-vs{font:italic 18px var(--display);color:var(--muted);padding-bottom:10px}
 .ai-verdict{margin:18px 0 10px;padding:12px 14px;border-left:3px solid var(--brass);background:var(--brass-soft);font:16.5px/1.5 var(--serif);color:var(--ink)}
+/* where each is stronger (19 Dec 2026): one line under the verdict, each model's topics as a small group */
+.ai-strong{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:0 0 12px;font:15px/1.5 var(--serif);color:var(--ink-2)}
+.ai-strong[hidden]{display:none}
+.ai-strong-k{font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);flex-basis:100%}
+.ai-strong>span:not(.ai-strong-k){padding:4px 12px;border:1px solid var(--rule);border-radius:14px;background:var(--surface)}
+.ai-strong b{font-weight:600;color:var(--ink)}
 .ai-tbl{display:table;width:100%;max-width:none;border-collapse:collapse;margin:8px 0 4px;font:15.5px/1.4 var(--serif);table-layout:fixed}
 .ai-tbl th,.ai-tbl td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 .ai-tbl thead th{font:400 17px/1.3 var(--display);color:var(--ink);border-bottom:2px solid var(--ink)}

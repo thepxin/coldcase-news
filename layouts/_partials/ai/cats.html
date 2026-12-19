@@ -1,6 +1,5 @@
-{{- /* Up to four topic rankings to show, the most useful first, from those the leaderboard actually has. */ -}}
+{{- /* Up to four topic rankings to show, the most useful first, from those the leaderboard actually has. Only these topics: languages and "exclude ties" are not topics a reader picks a model for. */ -}}
 {{- $have := .categories | default slice -}}
-{{- $want := slice "coding" "math" "creative_writing" "hard_prompts" "instruction_following" "chat" -}}
+{{- $want := slice "coding" "math" "creative_writing" "hard_prompts" "expert" "instruction_following" "multi_turn" "longer_query" -}}
 {{- $out := slice }}{{ range $want }}{{ if and (in $have .) (lt (len $out) 4) }}{{ $out = $out | append . }}{{ end }}{{ end -}}
-{{- range $have }}{{ if and (not (in $out .)) (lt (len $out) 4) }}{{ $out = $out | append . }}{{ end }}{{ end -}}
 {{- return $out -}}

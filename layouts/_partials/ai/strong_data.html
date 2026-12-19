@@ -1,0 +1,13 @@
+{{- /* Which topics each of two models ranks higher on (19 Dec 2026). Context: dict "a" "b" "cats".
+       Returns dict "a" (topics a leads), "b" (topics b leads), "tie" (same rank), each a list of lower-case topic names.
+       Used by ai/strong.html (the compare tool) and the share kit's YouTube polls. */ -}}
+{{- $a := .a }}{{ $b := .b -}}
+{{- $wa := slice }}{{ $wb := slice }}{{ $tie := slice -}}
+{{- range .cats -}}
+  {{- $ra := index ($a.cats | default dict) . }}{{ $rb := index ($b.cats | default dict) . -}}
+  {{- if and $ra $rb -}}
+    {{- $l := lower (partial "ai/cat_label.html" .) -}}
+    {{- if lt $ra $rb }}{{ $wa = $wa | append $l }}{{ else if lt $rb $ra }}{{ $wb = $wb | append $l }}{{ else }}{{ $tie = $tie | append $l }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "a" $wa "b" $wb "tie" $tie) -}}

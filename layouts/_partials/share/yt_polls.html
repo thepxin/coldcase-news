@@ -1,0 +1,114 @@
+{{- /* YouTube community polls (19 Dec 2026): ready-to-paste polls for the editor to post by hand (no automation).
+       Four kinds, built fresh on every site build from our own data only:
+         AI matchups (data/feeds/ai.json), cases due soon, overdue cases, and new verdicts (the articles themselves).
+       YouTube text polls take up to 4 options of 65 characters each (support.google.com/youtube/answer/7124474).
+       Every claim is the article's own description or a date it states; the options are the reader's opinion, never ours.
+       One poll is "today's" (it rotates by day); the rest sit in "More polls". */ -}}
+{{- $polls := slice -}}
+{{- $site := strings.TrimSuffix "/" site.BaseURL -}}
+
+{{- /* 1. AI matchups: #1 vs #2, then the closest races among the top six */ -}}
+{{- with partial "ai/feed.html" . }}{{ with .arena -}}
+  {{- $arena := . }}{{ $cats := partial "ai/cats.html" . }}{{ $top := first 6 .models -}}
+  {{- $pairs := slice -}}
+  {{- range $i, $x := $top }}{{ range $j, $y := $top }}{{ if lt $i $j -}}
+    {{- $pairs = $pairs | append (dict "a" $x "b" $y "gap" (math.Abs (sub $x.score $y.score)) "first" (and (eq $i 0) (eq $j 1))) -}}
+  {{- end }}{{ end }}{{ end -}}
+  {{- $pick := where $pairs "first" true -}}
+  {{- range first 2 (sort (where $pairs "first" false) "gap") }}{{ $pick = $pick | append . }}{{ end -}}
+  {{- range $pick -}}
+    {{- $a := .a }}{{ $b := .b -}}
+    {{- $sa := replaceRE `\s*\([^)]*\)\s*$` "" (partial "ai/name.html" $a) }}{{ $sb := replaceRE `\s*\([^)]*\)\s*$` "" (partial "ai/name.html" $b) -}}
+    {{- if eq $sa $sb }}{{ $sa = partial "ai/name.html" $a }}{{ $sb = partial "ai/name.html" $b }}{{ end -}}
+    {{- $tie := or (eq $a.rank $b.rank) (and $a.lo $a.hi $b.lo $b.hi (le $a.lo $b.hi) (le $b.lo $a.hi)) -}}
+    {{- $state := cond $tie "too close to call" (printf "%s is ahead" (cond (lt $a.rank $b.rank) $sa $sb)) -}}
+    {{- $s := partial "ai/strong_data.html" (dict "a" $a "b" $b "cats" $cats) -}}
+    {{- $where := slice -}}
+    {{- with $s.a }}{{ $where = $where | append (printf "%s ranks higher on %s" $sa (delimit . ", " " and ")) }}{{ end -}}
+    {{- with $s.b }}{{ $where = $where | append (printf "%s on %s" (cond (gt (len $s.a) 0) $sb (printf "%s ranks higher" $sb)) (delimit . ", " " and ")) }}{{ end -}}
+    {{- $url := printf "%s/ai/%s-vs-%s/" $site $a.slug $b.slug -}}
+    {{- $text := printf "%s or %s: which one would you actually use?\n\nOn the people's leaderboard (LMArena, real people rating blind answers) they're #%d and #%d: %s." $sa $sb (int $a.rank) (int $b.rank) $state -}}
+    {{- with $where }}{{ $text = printf "%s %s." $text (delimit . "; ") }}{{ end -}}
+    {{- $text = printf "%s\n\nVote, then tell us WHY in the comments. Waiting for the next model instead? Say what would make you switch. Best reason gets pinned 📌\n\nFull side-by-side: %s" $text $url -}}
+    {{- $polls = $polls | append (dict
+        "id" (printf "yt-ai-%s-%s" $a.slug $b.slug) "kind" "ai" "kicker" "AI matchup"
+        "title" (printf "%s vs %s" $sa $sb) "url" $url "text" $text
+        "opts" (slice (truncate 65 "" $sa) (truncate 65 "" $sb) "Neither: I'm waiting for the next one" "Another one (comment which!)")
+        "pin" (printf "📌 Every number and source, side by side: %s\nYou can vote there too, and pick your reason. Results update live." $url)
+        "result" (printf "Poll results: [__]%% of you picked %s, [__]%% %s, and [__]%% are waiting for the next model.\n\nThe top reason in the comments: \"[paste the best comment]\"\n\nOn the people's leaderboard it's #%d vs #%d. Full comparison: %s" $sa $sb (int $a.rank) (int $b.rank) $url)) -}}
+  {{- end -}}
+{{- end }}{{ end -}}
+
+{{- /* 2-4. Cases: due within 45 days, overdue (the longest-late first), and verdicts from the last 30 days */ -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $soon := slice }}{{ $late := slice }}{{ $verd := slice -}}
+{{- range $posts -}}
+  {{- $p := . }}{{ $st := partial "case_state.html" $p -}}
+  {{- if and (eq $p.Params.status "open") $p.Params.due_by -}}
+    {{- $left := int (math.Ceil (div ((time.AsTime (printf "%sT23:59:59Z" $p.Params.due_by)).Sub now.UTC).Hours 24)) -}}
+    {{- if $st.pastdue }}{{ $late = $late | append (dict "p" $p "n" $st.over) -}}
+    {{- else if and (ge $left 0) (le $left 45) }}{{ $soon = $soon | append (dict "p" $p "n" $left) }}{{ end -}}
+  {{- else if and $p.Params.verdict (ne $p.Params.status "open") (ne $p.Params.status "report") -}}
+    {{- $when := $p.Date }}{{ with $st.change.date }}{{ $when = time.AsTime . }}{{ end -}}
+    {{- if $when.After (now.AddDate 0 0 -30) }}{{ $verd = $verd | append (dict "p" $p "n" $when.Unix) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- range first 3 (sort $soon "n") -}}
+  {{- $p := .p }}{{ $url := $p.Permalink }}{{ $d := $p.Params.description | plainify | htmlUnescape -}}
+  {{- $in := cond (eq .n 0) "That's today" (cond (eq .n 1) "That's tomorrow" (printf "That's %d days away" .n)) -}}
+  {{- $polls = $polls | append (dict
+      "id" (printf "yt-soon-%s" $p.File.ContentBaseName) "kind" "soon" "kicker" (printf "Due soon · %s" ((time.AsTime $p.Params.due_by).Format "2 Jan 2006"))
+      "title" ($p.Title | plainify | htmlUnescape) "url" $url
+      "text" (printf "%s\n\n%s. Will it actually happen on time?\n\nVote, then comment what you think happens. We check this case every day and will post the outcome here.\n\nThe case and its sources: %s" $d $in $url)
+      "opts" (slice "Yes, on time" "It will slip" "It won't happen at all")
+      "pin" (printf "📌 Case file with every official source: %s\nWe'll post the update here the day it's due." $url)
+      "result" (printf "Update: [it happened on time / it slipped / no word yet].\n\n[__]%% of you said it would be on time. [Who called it?]\n\nFull case: %s" $url)) -}}
+{{- end -}}
+{{- range first 3 (sort $late "n" "desc") -}}
+  {{- $p := .p }}{{ $url := $p.Permalink }}{{ $d := $p.Params.description | plainify | htmlUnescape -}}
+  {{- $polls = $polls | append (dict
+      "id" (printf "yt-late-%s" $p.File.ContentBaseName) "kind" "late" "kicker" (printf "Past due · %d day%s" .n (cond (eq .n 1) "" "s"))
+      "title" ($p.Title | plainify | htmlUnescape) "url" $url
+      "text" (printf "It was due %s. That was %d day%s ago, and our case is still open: we haven't seen official proof that it arrived.\n\nWhat was said: %s\n\nDid it arrive where you are? Vote, and if it's out, drop the proof in the comments (a link or what you saw). We'll check it and close the case.\n\nThe case and its sources: %s" ((time.AsTime $p.Params.due_by).Format "2 January 2006") .n (cond (eq .n 1) "" "s") $d $url)
+      "opts" (slice "Yes, it's out" "Not where I am" "Still waiting, it's late" "No idea, following this")
+      "check" "Check first: open the case. If it did arrive, write the verdict and skip this poll."
+      "pin" (printf "📌 Every source and the original date: %s\nSeen it in shops or on your device? Reply here with what you saw. When we can confirm it, the case closes with a verdict." $url)
+      "result" (printf "Thanks for the reports: [__]%% of you said it's out, [__]%% are still waiting.\n\nWhat we confirmed: [one line, with the official source]\n\nThe case: %s" $url)) -}}
+{{- end -}}
+{{- range first 3 (sort $verd "n" "desc") -}}
+  {{- $p := .p }}{{ $url := $p.Permalink }}{{ $sk := partial "seal_kind.html" $p -}}
+  {{- $v := trim (printf "%s %s" $sk.top $sk.bot) " " -}}
+  {{- $polls = $polls | append (dict
+      "id" (printf "yt-verdict-%s" $p.File.ContentBaseName) "kind" "verdict" "kicker" (printf "New verdict · %s" $v)
+      "title" ($p.Title | plainify | htmlUnescape) "url" $url
+      "text" (printf "Our verdict: %s.\n\n%s\n\nIs that the right call? Read the evidence, then vote. Think we got it wrong? Tell us why in the comments: we read every one.\n\nThe evidence: %s" (upper $v) ($p.Title | plainify | htmlUnescape) $url)
+      "opts" (slice "Fair call" "Too harsh" "Too generous" "Need to read the evidence first")
+      "pin" (printf "📌 The full case, every source, and how we decide verdicts: %s" $url)
+      "result" (printf "You voted: [__]%% fair, [__]%% too harsh, [__]%% too generous.\n\nThe best counter-argument in the comments: \"[paste it]\"\n\nOur reasoning, line by line: %s" $url)) -}}
+{{- end -}}
+
+{{- if $polls -}}
+{{- /* today's poll: rotate through the kinds by day, so the channel gets a different kind each day */ -}}
+{{- $kinds := slice }}{{ range $polls }}{{ if not (in $kinds .kind) }}{{ $kinds = $kinds | append .kind }}{{ end }}{{ end -}}
+{{- $k := index $kinds (mod now.YearDay (len $kinds)) -}}
+{{- $today := index (where $polls "kind" $k) 0 -}}
+<section class="rec-yt" id="youtube-polls" aria-labelledby="rec-yt-h">
+  <h2 id="rec-yt-h">YouTube polls <span class="rec-of">copy, paste, post by hand · one a day is plenty</span></h2>
+  <p class="rec-yt-how">In YouTube: <b>Create → Create post → Poll</b>. Paste the post text in the box, the options in order, then post. Right after, add the pinned comment and pin it.</p>
+  {{- partial "share/yt_poll_card.html" (dict "p" $today "today" true) }}
+  <details class="rec-yt-more">
+    <summary>More polls ready to go ({{ sub (len $polls) 1 }})</summary>
+    {{- range $polls }}{{ if ne .id $today.id }}{{ partial "share/yt_poll_card.html" (dict "p" . "today" false) }}{{ end }}{{ end }}
+  </details>
+  <details class="rec-yt-tips">
+    <summary>How to get more votes and comments (honestly)</summary>
+    <ul>
+      <li><b>Reply fast.</b> Answer the first few comments within the first hour: replies are comments too, and people come back to see answers.</li>
+      <li><b>Pin the best reason</b>, even if it disagrees with us. People comment more when a real person might be picked.</li>
+      <li><b>Close the loop.</b> When a poll ends, post the "Results" text (fill in the blanks from YouTube's numbers). It rewards voters and gives them a reason to vote next time.</li>
+      <li><b>Vary the kind.</b> Today's poll rotates: AI matchup, due soon, overdue, new verdict.</li>
+      <li><b>Never</b> fake numbers, never write "everyone is switching", never promise prizes. The poll options are opinions; the facts stay as the article states them.</li>
+    </ul>
+  </details>
+</section>
+{{- end -}}

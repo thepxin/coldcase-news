@@ -1,0 +1,17 @@
+{{- /* "Where each is stronger" (19 Dec 2026): for each topic shown in the table, the model with the better rank wins
+       that topic; same rank = tied. Context: dict "a" "b" "cats". Prints one short line; the compare script redraws
+       it the same way when the reader picks another pair. Ranks only, no new numbers. */ -}}
+{{- $a := .a }}{{ $b := .b -}}
+{{- $s := partial "ai/strong_data.html" . -}}
+{{- $wa := $s.a }}{{ $wb := $s.b }}{{ $tie := $s.tie -}}
+{{- if or $wa $wb $tie -}}
+<p class="ai-strong" data-strong><span class="ai-strong-k">Where each is stronger</span>
+  {{- if and $wa (not $wb) (not $tie) }} <span><b>{{ partial "ai/name.html" $a }}</b> ranks higher in every topic we track.</span>
+  {{- else if and $wb (not $wa) (not $tie) }} <span><b>{{ partial "ai/name.html" $b }}</b> ranks higher in every topic we track.</span>
+  {{- else -}}
+  {{- with $wa }} <span><b>{{ partial "ai/name.html" $a }}</b>: {{ delimit . ", " " and " }}</span>{{ end -}}
+  {{- with $wb }} <span><b>{{ partial "ai/name.html" $b }}</b>: {{ delimit . ", " " and " }}</span>{{ end -}}
+  {{- with $tie }} <span><b>Same rank</b>: {{ delimit . ", " " and " }}</span>{{ end -}}
+  {{- end -}}
+</p>
+{{- end -}}

@@ -31,6 +31,9 @@
     <b>{{ partial "ai/name.html" $up }} is ahead</b> on the people's leaderboard (#{{ $up.rank }} vs #{{ $dn.rank }}), by more than the margin of error.
     {{- end -}}
   </p>
+  {{- if ne $a.slug $b.slug }}{{ partial "ai/strong.html" (dict "a" $a "b" $b "cats" $cats) }}{{ end }}
+  {{- /* an empty holder so the script has somewhere to draw the line when the reader changes the pair */ -}}
+  {{- if eq $a.slug $b.slug }}<p class="ai-strong" data-strong hidden></p>{{ end }}
 
   <table class="ai-tbl">
     <thead><tr><th scope="col"><span class="ai-sr">What we compare</span></th>
@@ -74,7 +77,7 @@
   <p class="ai-what"><b>What the score means:</b> on LMArena, real people ask a question, read two answers from anonymous models, and pick the better one. A model's score is how often it wins, allowing for who it was up against. The ± is the margin of error: when two models' ranges overlap, the difference could be luck.</p>
   <p class="ai-what"><b>Worth knowing:</b> this measures which answers people <i>prefer</i>, not whether they are correct. Labs can test unreleased versions on the leaderboard, and the version you use may not be the one that was tested.</p>
   <p class="cct-feed-credit">Leaderboard of {{ $published.Format "2 January 2006" }}: <a href="{{ .source_url }}" target="_blank" rel="noopener">LMArena</a> ({{ .config | replaceRE "_" " " }}), CC BY 4.0. Release dates: <a href="{{ $ai.releases.source_url | default "https://epoch.ai/data/ai-models" }}" target="_blank" rel="noopener">Epoch AI</a>, CC BY 4.0. Licences: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. We changed nothing but the layout.</p>
-  <script type="application/json" data-ai-json>{{ dict "models" $slim "cats" $cats "labels" (dict "coding" "Coding" "math" "Maths" "creative_writing" "Creative writing" "hard_prompts" "Hard questions" "instruction_following" "Following instructions" "chat" "Everyday chat") "pairs" $pairs | jsonify | safeJS }}</script>
+  <script type="application/json" data-ai-json>{{ dict "models" $slim "cats" $cats "labels" (dict "coding" "Coding" "math" "Maths" "creative_writing" "Creative writing" "hard_prompts" "Hard questions" "expert" "Expert questions" "instruction_following" "Following instructions" "multi_turn" "Long conversations" "longer_query" "Long questions") "pairs" $pairs | jsonify | safeJS }}</script>
 </div>
 {{- partial "ai/compare_js.html" . -}}
 {{- else }}

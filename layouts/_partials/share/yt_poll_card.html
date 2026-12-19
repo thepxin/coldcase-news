@@ -1,0 +1,32 @@
+{{- /* One YouTube poll, ready to paste. Context: dict "p" (a poll from share/yt_polls.html) "today" (bool). */ -}}
+{{- $p := .p }}{{ $id := $p.id -}}
+<article class="rec-yt-card{{ if .today }} is-today{{ end }}" id="{{ $id }}">
+  <p class="rec-kicker">{{ if .today }}Today's poll · {{ end }}{{ $p.kicker }}</p>
+  <h3><a href="{{ $p.url }}">{{ $p.title }}</a></h3>
+  {{- with $p.check }}<p class="rec-yt-check">{{ . }}</p>{{ end }}
+  <div class="rec-yt-step">
+    <p class="rec-yt-n"><span>1</span> Post text</p>
+    <textarea id="{{ $id }}-t" readonly rows="{{ if .today }}11{{ else }}9{{ end }}">{{ $p.text }}</textarea>
+    <p><button class="rec-btn" type="button" data-copy="{{ $id }}-t">Copy post text</button></p>
+  </div>
+  <div class="rec-yt-step">
+    <p class="rec-yt-n"><span>2</span> Poll options <span class="rec-of">up to 4, 65 characters each</span></p>
+    <ol class="rec-yt-opts">
+      {{- range $i, $o := $p.opts }}
+      <li><input id="{{ $id }}-o{{ $i }}" type="text" value="{{ $o }}" readonly aria-label="Option {{ add $i 1 }}">
+        <span class="rec-of">{{ len (split $o "") }}/65</span>
+        <button class="rec-btn rec-btn-s" type="button" data-copy="{{ $id }}-o{{ $i }}" aria-label="Copy option {{ add $i 1 }}">Copy</button></li>
+      {{- end }}
+    </ol>
+  </div>
+  <div class="rec-yt-step">
+    <p class="rec-yt-n"><span>3</span> Pinned comment <span class="rec-of">post it yourself, then pin it</span></p>
+    <textarea id="{{ $id }}-p" readonly rows="3">{{ $p.pin }}</textarea>
+    <p><button class="rec-btn" type="button" data-copy="{{ $id }}-p">Copy comment</button></p>
+  </div>
+  <details class="rec-yt-res">
+    <summary>When the poll ends: results post <span class="rec-of">fill in the [blanks] from YouTube's numbers</span></summary>
+    <textarea id="{{ $id }}-r" readonly rows="5">{{ $p.result }}</textarea>
+    <p><button class="rec-btn" type="button" data-copy="{{ $id }}-r">Copy results post</button></p>
+  </details>
+</article>

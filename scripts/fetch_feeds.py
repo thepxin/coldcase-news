@@ -240,7 +240,7 @@ ARENA_DATASET = "lmarena-ai/leaderboard-dataset"
 ARENA_CONFIGS = ("text_style_control", "text")     # first one that answers
 ARENA_KEEP = 40                                     # top models kept for the compare tool
 EPOCH_CSV = "https://epoch.ai/data/all_ai_models.csv"
-RELEASES_DAYS = 120
+RELEASES_DAYS = 365   # a year, so the top models can find their release date; the page shows the newest 8
 RELEASES_EVERY_HOURS = 20
 MAJOR_LABS = ("openai", "anthropic", "google", "deepmind", "meta", "xai", "mistral", "deepseek", "alibaba", "qwen",
               "moonshot", "zhipu", "z.ai", "microsoft", "amazon", "nvidia", "tencent", "bytedance", "baidu", "cohere",
@@ -259,6 +259,12 @@ def _norm(name):
     return re.sub(r"[^a-z0-9]", "", str(name).lower())
 
 
+def _base(name):
+    """A model's name without its setting in brackets: "GPT-6.3 Astra (Max)" -> "gpt63astra" (Epoch AI lists the model,
+    LMArena lists each setting of it)."""
+    return _norm(re.sub(r"\s*\([^)]*\)\s*$", "", str(name)))
+
+
 def _num(v):
     try:
         return float(v)
@@ -270,22 +276,39 @@ def _pick(row, *keys):
     return next((row[k] for k in keys if row.get(k) not in (None, "")), None)
 
 
+ARENA_FILTER = "https://datasets-server.huggingface.co/filter"
+ARENA_TOPICS = ("coding", "math", "creative_writing", "hard_prompts", "expert", "instruction_following",
+                "multi_turn", "longer_query")   # the topics the compare tool can show (languages are left out)
+
+
+def _arena_query(cfg, where):
+    """Every row of the 'latest' split that matches one condition, 100 at a time."""
+    rows, off = [], 0
+    while True:
+        d = get_json(ARENA_FILTER, params={"dataset": ARENA_DATASET, "config": cfg, "split": "latest",
+                                           "where": where, "offset": off, "length": 100})
+        batch = [r.get("row") or {} for r in d.get("rows") or []]
+        rows += batch
+        off += len(batch)
+        if not batch or off >= int(d.get("num_rows_total") or 0) or off >= 2000:
+            return rows
+
+
 def _arena_rows():
-    """All rows of the leaderboard's 'latest' split, from the first config that answers."""
+    """The overall leaderboard plus the topics we show, from the first config that answers. Asked topic by topic,
+    so no topic is cut off by a row limit (19 Dec fix: a 3,000-row cap had dropped maths and the rest)."""
     last = None
     for cfg in ARENA_CONFIGS:
         try:
-            rows, off = [], 0
-            while True:
-                d = get_json(ARENA_ROWS, params={"dataset": ARENA_DATASET, "config": cfg, "split": "latest",
-                                                 "offset": off, "length": 100})
-                batch = [r.get("row") or {} for r in d.get("rows") or []]
-                rows += batch
-                off += len(batch)
-                if not batch or off >= int(d.get("num_rows_total") or 0) or off >= 3000:
-                    break
-            if rows:
-                return cfg, rows
+            rows = _arena_query(cfg, "\"category\"='overall'")
+            if not rows:
+                continue
+            for t in ARENA_TOPICS:
+                try:
+                    rows += _arena_query(cfg, f"\"category\"='{t}'")
+                except Exception as e:      # one missing topic is not a failure
+                    print(f"ai: topic {t} skipped ({e})")
+            return cfg, rows
         except Exception as e:  # try the next config
             last = e
     raise RuntimeError(f"LMArena leaderboard did not answer ({last})")
@@ -367,7 +390,7 @@ def fetch_releases():
         org = get("Organization")
         if not get("Notability criteria") and not any(k in org.lower() for k in MAJOR_LABS):
             continue
-        link = get("Link").split(",")[0].strip()
+        link = re.split(r"[\s,]+", get("Link").strip())[0] if get("Link") else ""
         out.append({"name": get("Model"), "org": org.split(",")[0].strip(), "date": d.isoformat(),
                     "link": link if link.startswith("https://") else "", "access": get("Model accessibility")})
     out = [o for o in out if o["name"]]
@@ -393,11 +416,15 @@ def fetch_ai():
             rel = fetch_releases()
         except Exception as e:
             print(f"ai: releases FAILED ({e}); " + ("keeping the last list" if rel else "none to show"))
-    by_name = {_norm(i["name"]): i for i in (rel or {}).get("items", [])}
+    by_name = {}
+    for i in (rel or {}).get("items", []):
+        by_name.setdefault(_base(i["name"]), i)
     for m in arena["models"]:
-        hit = by_name.get(_norm(m["name"]))
-        if hit:   # Epoch AI writes the lab's own spelling of the name ("GPT-6 Astra"), so it is shown when known
-            m["released"], m["link"], m["label"] = hit["date"], hit["link"], hit["name"]
+        hit = by_name.get(_base(m["name"]))
+        if hit:
+            m["released"], m["link"] = hit["date"], hit["link"]
+            if m["name"] == m["name"].lower():   # a code-style name ("gpt-6-astra"): show the lab's own spelling
+                m["label"] = hit["name"]
     return {"arena": arena, "releases": rel or {"items": []}, "items": arena["models"]}
 
 
