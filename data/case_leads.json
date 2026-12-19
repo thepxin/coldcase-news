@@ -749,7 +749,7 @@
   ]
  },
  "2026-12-16-metop-sg-b1-launch-on-ariane-6": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "past_due": true,
   "cc": "CC-0186",
   "sources": [
@@ -758,28 +758,28 @@
     "tier": "A",
     "title": "Time to wake up MetOp-SG-B1 weather satellite",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/time-to-wake-up-metop-sg-b1-weather-satellite",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "MetOp-SG-B1 weather satellite arrives at Europe’s Spaceport",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-weather-satellite-arrives-at-europe-s-spaceport",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "Live mitverfolgen: Start von MetOp-SG-B1 mit der Ariane 6",
     "url": "https://www.esa.int/de/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "Ariane 6 overview",
     "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/launch-vehicles/ariane-6-overview",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
    }
   ]
  },

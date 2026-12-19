@@ -14,16 +14,6 @@
  "cases/git.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
- "cases/megaman.md": {
-  "checked": "2026-12-17T08:49:20Z",
-  "first_seen": "2026-12-17T05:41:51Z",
-  "hash": "04ed7222b61a54e0",
-  "reasons": [
-   "Too much would change (14 lines reworded): the then/now lines are not supported. then: On December 16, 2026, Capcom announced on PlayStation Blog that Mega Man: Dual Override will release on April 23, 2027 ([PlayStation](https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/)). | now: Pre-orders opened on December 16, 2026, with a Standard Edition at $39.99 and a Deluxe Edition at $49.99, according to the post ([PlayStation](https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/)). | The source excerpt never names Capcom, so attributing the release date announcement to Capcom is not stated (original_claim, opening paragraph, 'according to Capcom' lines, timeline, details). | The post is said to be by David Poole, a social media specialist at Capcom; the source states no author or job title. | Capcom is said to describe the new details as the start of its Road to 40th Anniversary; the source does not name Capcom as the speaker. | Capcom is said to have presented the Mega Man Anniversary Special and premiered the History of Mega Man video; the source only says 'we'. | Mega Man's 39th anniversary is attributed to Capcom; the source does not name Capcom.."
-  ],
-  "rules": 7,
-  "status": "held"
- },
  "cases/samnvidia.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
@@ -834,6 +824,14 @@
   "hash": "76221744a654043c",
   "kind": "closed",
   "published": "2026-12-19T02:47:18Z",
+  "status": "published"
+ },
+ "published/2026-12-19-megaman.md": {
+  "article": "content/posts/2026-12-19-mega-man-dual-override-release-date-pre-orders.md",
+  "first_seen": "2026-12-17T05:41:51Z",
+  "hash": "acf0ce314ea1180f",
+  "kind": "open",
+  "published": "2026-12-19T05:46:15Z",
   "status": "published"
  },
  "ready/antitrust.md": {

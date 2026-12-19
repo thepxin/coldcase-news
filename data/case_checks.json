@@ -210,7 +210,7 @@
  },
  "2026-12-16-metop-sg-b1-launch-on-ariane-6": {
   "checked": "2026-12-19",
-  "result": "no new coverage in approved feeds"
+  "result": "new coverage found; waiting for the editor"
  },
  "_queue": [
   "2026-11-08-anthropic-claude-personal-finance-launch-read-only",
