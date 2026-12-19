@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-19T15:00:00Z",
+   "outlet": "Engadget",
+   "title": "How much would it cost to replace an out-of-warranty iPhone battery?",
+   "url": "https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/"
+  },
+  {
+   "date": "2026-12-19T15:00:00Z",
+   "outlet": "The Verge",
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+  },
+  {
    "date": "2026-12-19T14:50:00Z",
    "outlet": "Tom's Hardware",
    "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
@@ -20,12 +32,6 @@
   },
   {
    "date": "2026-12-19T14:30:00Z",
-   "outlet": "Engadget",
-   "title": "How to record your screen (with audio) on your iPad",
-   "url": "https://www.engadget.com/2345209/how-to-record-screen-with-audio-ipad/"
-  },
-  {
-   "date": "2026-12-19T14:30:00Z",
    "outlet": "Tom's Hardware",
    "title": "NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation",
    "url": "https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months"
@@ -41,14 +47,8 @@
    "outlet": "The Verge",
    "title": "Of course AI can’t make GTA VI",
    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
-  },
-  {
-   "date": "2026-12-19T14:00:00Z",
-   "outlet": "The Verge",
-   "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-   "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
   }
  ],
  "status": "ok",
- "updated": "2026-12-19T14:57:49Z"
+ "updated": "2026-12-19T15:18:14Z"
 }

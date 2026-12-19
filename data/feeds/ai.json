@@ -1,16 +1,20 @@
 {
  "arena": {
   "categories": [
-   "instruction_following",
-   "longer_query"
+   "coding",
+   "expert",
+   "math",
+   "multi_turn"
   ],
   "config": "text_style_control",
   "license": "CC BY 4.0",
   "models": [
    {
     "cats": {
-     "instruction_following": 2,
-     "longer_query": 3
+     "coding": 1,
+     "expert": 1,
+     "math": 1,
+     "multi_turn": 1
     },
     "hi": 1560.7,
     "license": "Proprietary",
@@ -27,8 +31,10 @@
    },
    {
     "cats": {
-     "instruction_following": 1,
-     "longer_query": 1
+     "coding": 3,
+     "expert": 2,
+     "math": 4,
+     "multi_turn": 3
     },
     "hi": 1533.6,
     "license": "Proprietary",
@@ -45,8 +51,10 @@
    },
    {
     "cats": {
-     "instruction_following": 3,
-     "longer_query": 2
+     "coding": 2,
+     "expert": 5,
+     "math": 2,
+     "multi_turn": 2
     },
     "hi": 1527.2,
     "license": "Proprietary",
@@ -63,8 +71,10 @@
    },
    {
     "cats": {
-     "instruction_following": 4,
-     "longer_query": 4
+     "coding": 4,
+     "expert": 4,
+     "math": 5,
+     "multi_turn": 5
     },
     "hi": 1519.9,
     "license": "Proprietary",
@@ -81,8 +91,10 @@
    },
    {
     "cats": {
-     "instruction_following": 12,
-     "longer_query": 12
+     "coding": 5,
+     "expert": 16,
+     "math": 14,
+     "multi_turn": 4
     },
     "hi": 1518.4,
     "license": "Proprietary",
@@ -99,8 +111,10 @@
    },
    {
     "cats": {
-     "instruction_following": 9,
-     "longer_query": 8
+     "coding": 26,
+     "expert": 19,
+     "math": 8,
+     "multi_turn": 26
     },
     "hi": 1513.6,
     "license": "Proprietary",
@@ -117,8 +131,10 @@
    },
    {
     "cats": {
-     "instruction_following": 7,
-     "longer_query": 5
+     "coding": 7,
+     "expert": 6,
+     "math": 7,
+     "multi_turn": 6
     },
     "hi": 1508.1,
     "license": "Proprietary",
@@ -133,8 +149,10 @@
    },
    {
     "cats": {
-     "instruction_following": 5,
-     "longer_query": 7
+     "coding": 14,
+     "expert": 3,
+     "math": 13,
+     "multi_turn": 13
     },
     "hi": 1509.0,
     "license": "Proprietary",
@@ -151,8 +169,10 @@
    },
    {
     "cats": {
-     "instruction_following": 6,
-     "longer_query": 6
+     "coding": 10,
+     "expert": 7,
+     "math": 10,
+     "multi_turn": 8
     },
     "hi": 1506.2,
     "license": "Proprietary",
@@ -167,8 +187,10 @@
    },
    {
     "cats": {
-     "instruction_following": 8,
-     "longer_query": 10
+     "coding": 6,
+     "expert": 10,
+     "math": 20,
+     "multi_turn": 7
     },
     "hi": 1505.0,
     "license": "Proprietary",
@@ -183,8 +205,10 @@
    },
    {
     "cats": {
-     "instruction_following": 10,
-     "longer_query": 14
+     "coding": 24,
+     "expert": 14,
+     "math": 3,
+     "multi_turn": 36
     },
     "hi": 1505.9,
     "license": "Proprietary",
@@ -199,8 +223,10 @@
    },
    {
     "cats": {
-     "instruction_following": 22,
-     "longer_query": 24
+     "coding": 21,
+     "expert": 26,
+     "math": 28,
+     "multi_turn": 18
     },
     "hi": 1501.9,
     "license": "Proprietary",
@@ -215,8 +241,10 @@
    },
    {
     "cats": {
-     "instruction_following": 11,
-     "longer_query": 9
+     "coding": 11,
+     "expert": 11,
+     "math": 17,
+     "multi_turn": 12
     },
     "hi": 1499.6,
     "license": "Proprietary",
@@ -231,8 +259,10 @@
    },
    {
     "cats": {
-     "instruction_following": 17,
-     "longer_query": 13
+     "coding": 28,
+     "expert": 20,
+     "math": 11,
+     "multi_turn": 14
     },
     "hi": 1499.7,
     "license": "Proprietary",
@@ -247,8 +277,10 @@
    },
    {
     "cats": {
-     "instruction_following": 25,
-     "longer_query": 16
+     "coding": 9,
+     "expert": 12,
+     "math": 18,
+     "multi_turn": 10
     },
     "hi": 1505.1,
     "license": "Proprietary",
@@ -263,8 +295,10 @@
    },
    {
     "cats": {
-     "instruction_following": 14,
-     "longer_query": 11
+     "coding": 54,
+     "expert": 9,
+     "math": 9,
+     "multi_turn": 32
     },
     "hi": 1500.8,
     "license": "Proprietary",
@@ -281,8 +315,10 @@
    },
    {
     "cats": {
-     "instruction_following": 16,
-     "longer_query": 15
+     "coding": 12,
+     "expert": 13,
+     "math": 35,
+     "multi_turn": 9
     },
     "hi": 1497.8,
     "license": "Proprietary",
@@ -297,8 +333,10 @@
    },
    {
     "cats": {
-     "instruction_following": 33,
-     "longer_query": 35
+     "coding": 15,
+     "expert": 49,
+     "math": 38,
+     "multi_turn": 11
     },
     "hi": 1499.0,
     "license": "Proprietary",
@@ -313,8 +351,10 @@
    },
    {
     "cats": {
-     "instruction_following": 38,
-     "longer_query": 50
+     "coding": 22,
+     "expert": 46,
+     "math": 30,
+     "multi_turn": 17
     },
     "hi": 1495.6,
     "license": "Proprietary",
@@ -329,8 +369,10 @@
    },
    {
     "cats": {
-     "instruction_following": 21,
-     "longer_query": 20
+     "coding": 40,
+     "expert": 27,
+     "math": 21,
+     "multi_turn": 28
     },
     "hi": 1494.9,
     "license": "Proprietary",
@@ -345,8 +387,10 @@
    },
    {
     "cats": {
-     "instruction_following": 52,
-     "longer_query": 60
+     "coding": 30,
+     "expert": 68,
+     "math": 67,
+     "multi_turn": 21
     },
     "hi": 1495.7,
     "license": "Proprietary",
@@ -361,8 +405,10 @@
    },
    {
     "cats": {
-     "instruction_following": 13,
-     "longer_query": 19
+     "coding": 27,
+     "expert": 8,
+     "math": 6,
+     "multi_turn": 33
     },
     "hi": 1493.2,
     "license": "Proprietary",
@@ -377,8 +423,10 @@
    },
    {
     "cats": {
-     "instruction_following": 15,
-     "longer_query": 21
+     "coding": 33,
+     "expert": 17,
+     "math": 12,
+     "multi_turn": 34
     },
     "hi": 1493.4,
     "license": "Proprietary",
@@ -393,8 +441,10 @@
    },
    {
     "cats": {
-     "instruction_following": 19,
-     "longer_query": 18
+     "coding": 18,
+     "expert": 18,
+     "math": 16,
+     "multi_turn": 15
     },
     "hi": 1492.0,
     "license": "Kimi K3 license",
@@ -409,8 +459,10 @@
    },
    {
     "cats": {
-     "instruction_following": 27,
-     "longer_query": 23
+     "coding": 42,
+     "expert": 39,
+     "math": 36,
+     "multi_turn": 19
     },
     "hi": 1489.9,
     "license": "Proprietary",
@@ -425,8 +477,10 @@
    },
    {
     "cats": {
-     "instruction_following": 41,
-     "longer_query": 33
+     "coding": 50,
+     "expert": 59,
+     "math": 52,
+     "multi_turn": 20
     },
     "hi": 1489.6,
     "license": "Proprietary",
@@ -441,8 +495,10 @@
    },
    {
     "cats": {
-     "instruction_following": 20,
-     "longer_query": 26
+     "coding": 25,
+     "expert": 15,
+     "math": 29,
+     "multi_turn": 27
     },
     "hi": 1489.5,
     "license": "Proprietary",
@@ -457,8 +513,10 @@
    },
    {
     "cats": {
-     "instruction_following": 23,
-     "longer_query": 32
+     "coding": 20,
+     "expert": 25,
+     "math": 19,
+     "multi_turn": 45
     },
     "hi": 1490.9,
     "license": "Kimi K3.1 Pro License",
@@ -475,8 +533,10 @@
    },
    {
     "cats": {
-     "instruction_following": 26,
-     "longer_query": 22
+     "coding": 35,
+     "expert": 31,
+     "math": 22,
+     "multi_turn": 23
     },
     "hi": 1488.6,
     "license": "Proprietary",
@@ -491,8 +551,10 @@
    },
    {
     "cats": {
-     "instruction_following": 39,
-     "longer_query": 44
+     "coding": 48,
+     "expert": 53,
+     "math": 26,
+     "multi_turn": 29
     },
     "hi": 1486.9,
     "license": "Proprietary",
@@ -507,8 +569,10 @@
    },
    {
     "cats": {
-     "instruction_following": 29,
-     "longer_query": 36
+     "coding": 38,
+     "expert": 21,
+     "math": 24,
+     "multi_turn": 37
     },
     "hi": 1486.6,
     "license": "MIT",
@@ -523,8 +587,10 @@
    },
    {
     "cats": {
-     "instruction_following": 18,
-     "longer_query": 17
+     "coding": 23,
+     "expert": 22,
+     "math": 32,
+     "multi_turn": 16
     },
     "hi": 1485.9,
     "license": "Proprietary",
@@ -539,8 +605,10 @@
    },
    {
     "cats": {
-     "instruction_following": 28,
-     "longer_query": 41
+     "coding": 13,
+     "expert": 24,
+     "math": 23,
+     "multi_turn": 30
     },
     "hi": 1487.3,
     "license": "Proprietary",
@@ -557,8 +625,10 @@
    },
    {
     "cats": {
-     "instruction_following": 32,
-     "longer_query": 38
+     "coding": 45,
+     "expert": 35,
+     "math": 34,
+     "multi_turn": 31
     },
     "hi": 1485.1,
     "license": "Proprietary",
@@ -573,8 +643,10 @@
    },
    {
     "cats": {
-     "instruction_following": 40,
-     "longer_query": 27
+     "coding": 17,
+     "expert": 23,
+     "math": 42,
+     "multi_turn": 84
     },
     "hi": 1489.5,
     "license": "MIT",
@@ -591,8 +663,10 @@
    },
    {
     "cats": {
-     "instruction_following": 50,
-     "longer_query": 46
+     "coding": 71,
+     "expert": 65,
+     "math": 27,
+     "multi_turn": 47
     },
     "hi": 1482.4,
     "license": "Proprietary",
@@ -607,8 +681,10 @@
    },
    {
     "cats": {
-     "instruction_following": 37,
-     "longer_query": 34
+     "coding": 8,
+     "expert": 28,
+     "math": 40,
+     "multi_turn": 41
     },
     "hi": 1482.7,
     "license": "Proprietary",
@@ -623,8 +699,10 @@
    },
    {
     "cats": {
-     "instruction_following": 34,
-     "longer_query": 39
+     "coding": 69,
+     "expert": 36,
+     "math": 25,
+     "multi_turn": 38
     },
     "hi": 1480.0,
     "license": "Proprietary",
@@ -639,8 +717,10 @@
    },
    {
     "cats": {
-     "instruction_following": 48,
-     "longer_query": 51
+     "coding": 74,
+     "expert": 74,
+     "math": 41,
+     "multi_turn": 51
     },
     "hi": 1480.3,
     "license": "Proprietary",
@@ -655,8 +735,10 @@
    },
    {
     "cats": {
-     "instruction_following": 60,
-     "longer_query": 59
+     "coding": 16,
+     "expert": 71,
+     "math": 80,
+     "multi_turn": 43
     },
     "hi": 1482.6,
     "license": "Proprietary",
@@ -677,8 +759,10 @@
  "items": [
   {
    "cats": {
-    "instruction_following": 2,
-    "longer_query": 3
+    "coding": 1,
+    "expert": 1,
+    "math": 1,
+    "multi_turn": 1
    },
    "hi": 1560.7,
    "license": "Proprietary",
@@ -695,8 +779,10 @@
   },
   {
    "cats": {
-    "instruction_following": 1,
-    "longer_query": 1
+    "coding": 3,
+    "expert": 2,
+    "math": 4,
+    "multi_turn": 3
    },
    "hi": 1533.6,
    "license": "Proprietary",
@@ -713,8 +799,10 @@
   },
   {
    "cats": {
-    "instruction_following": 3,
-    "longer_query": 2
+    "coding": 2,
+    "expert": 5,
+    "math": 2,
+    "multi_turn": 2
    },
    "hi": 1527.2,
    "license": "Proprietary",
@@ -731,8 +819,10 @@
   },
   {
    "cats": {
-    "instruction_following": 4,
-    "longer_query": 4
+    "coding": 4,
+    "expert": 4,
+    "math": 5,
+    "multi_turn": 5
    },
    "hi": 1519.9,
    "license": "Proprietary",
@@ -749,8 +839,10 @@
   },
   {
    "cats": {
-    "instruction_following": 12,
-    "longer_query": 12
+    "coding": 5,
+    "expert": 16,
+    "math": 14,
+    "multi_turn": 4
    },
    "hi": 1518.4,
    "license": "Proprietary",
@@ -767,8 +859,10 @@
   },
   {
    "cats": {
-    "instruction_following": 9,
-    "longer_query": 8
+    "coding": 26,
+    "expert": 19,
+    "math": 8,
+    "multi_turn": 26
    },
    "hi": 1513.6,
    "license": "Proprietary",
@@ -785,8 +879,10 @@
   },
   {
    "cats": {
-    "instruction_following": 7,
-    "longer_query": 5
+    "coding": 7,
+    "expert": 6,
+    "math": 7,
+    "multi_turn": 6
    },
    "hi": 1508.1,
    "license": "Proprietary",
@@ -801,8 +897,10 @@
   },
   {
    "cats": {
-    "instruction_following": 5,
-    "longer_query": 7
+    "coding": 14,
+    "expert": 3,
+    "math": 13,
+    "multi_turn": 13
    },
    "hi": 1509.0,
    "license": "Proprietary",
@@ -819,8 +917,10 @@
   },
   {
    "cats": {
-    "instruction_following": 6,
-    "longer_query": 6
+    "coding": 10,
+    "expert": 7,
+    "math": 10,
+    "multi_turn": 8
    },
    "hi": 1506.2,
    "license": "Proprietary",
@@ -835,8 +935,10 @@
   },
   {
    "cats": {
-    "instruction_following": 8,
-    "longer_query": 10
+    "coding": 6,
+    "expert": 10,
+    "math": 20,
+    "multi_turn": 7
    },
    "hi": 1505.0,
    "license": "Proprietary",
@@ -851,8 +953,10 @@
   },
   {
    "cats": {
-    "instruction_following": 10,
-    "longer_query": 14
+    "coding": 24,
+    "expert": 14,
+    "math": 3,
+    "multi_turn": 36
    },
    "hi": 1505.9,
    "license": "Proprietary",
@@ -867,8 +971,10 @@
   },
   {
    "cats": {
-    "instruction_following": 22,
-    "longer_query": 24
+    "coding": 21,
+    "expert": 26,
+    "math": 28,
+    "multi_turn": 18
    },
    "hi": 1501.9,
    "license": "Proprietary",
@@ -883,8 +989,10 @@
   },
   {
    "cats": {
-    "instruction_following": 11,
-    "longer_query": 9
+    "coding": 11,
+    "expert": 11,
+    "math": 17,
+    "multi_turn": 12
    },
    "hi": 1499.6,
    "license": "Proprietary",
@@ -899,8 +1007,10 @@
   },
   {
    "cats": {
-    "instruction_following": 17,
-    "longer_query": 13
+    "coding": 28,
+    "expert": 20,
+    "math": 11,
+    "multi_turn": 14
    },
    "hi": 1499.7,
    "license": "Proprietary",
@@ -915,8 +1025,10 @@
   },
   {
    "cats": {
-    "instruction_following": 25,
-    "longer_query": 16
+    "coding": 9,
+    "expert": 12,
+    "math": 18,
+    "multi_turn": 10
    },
    "hi": 1505.1,
    "license": "Proprietary",
@@ -931,8 +1043,10 @@
   },
   {
    "cats": {
-    "instruction_following": 14,
-    "longer_query": 11
+    "coding": 54,
+    "expert": 9,
+    "math": 9,
+    "multi_turn": 32
    },
    "hi": 1500.8,
    "license": "Proprietary",
@@ -949,8 +1063,10 @@
   },
   {
    "cats": {
-    "instruction_following": 16,
-    "longer_query": 15
+    "coding": 12,
+    "expert": 13,
+    "math": 35,
+    "multi_turn": 9
    },
    "hi": 1497.8,
    "license": "Proprietary",
@@ -965,8 +1081,10 @@
   },
   {
    "cats": {
-    "instruction_following": 33,
-    "longer_query": 35
+    "coding": 15,
+    "expert": 49,
+    "math": 38,
+    "multi_turn": 11
    },
    "hi": 1499.0,
    "license": "Proprietary",
@@ -981,8 +1099,10 @@
   },
   {
    "cats": {
-    "instruction_following": 38,
-    "longer_query": 50
+    "coding": 22,
+    "expert": 46,
+    "math": 30,
+    "multi_turn": 17
    },
    "hi": 1495.6,
    "license": "Proprietary",
@@ -997,8 +1117,10 @@
   },
   {
    "cats": {
-    "instruction_following": 21,
-    "longer_query": 20
+    "coding": 40,
+    "expert": 27,
+    "math": 21,
+    "multi_turn": 28
    },
    "hi": 1494.9,
    "license": "Proprietary",
@@ -1013,8 +1135,10 @@
   },
   {
    "cats": {
-    "instruction_following": 52,
-    "longer_query": 60
+    "coding": 30,
+    "expert": 68,
+    "math": 67,
+    "multi_turn": 21
    },
    "hi": 1495.7,
    "license": "Proprietary",
@@ -1029,8 +1153,10 @@
   },
   {
    "cats": {
-    "instruction_following": 13,
-    "longer_query": 19
+    "coding": 27,
+    "expert": 8,
+    "math": 6,
+    "multi_turn": 33
    },
    "hi": 1493.2,
    "license": "Proprietary",
@@ -1045,8 +1171,10 @@
   },
   {
    "cats": {
-    "instruction_following": 15,
-    "longer_query": 21
+    "coding": 33,
+    "expert": 17,
+    "math": 12,
+    "multi_turn": 34
    },
    "hi": 1493.4,
    "license": "Proprietary",
@@ -1061,8 +1189,10 @@
   },
   {
    "cats": {
-    "instruction_following": 19,
-    "longer_query": 18
+    "coding": 18,
+    "expert": 18,
+    "math": 16,
+    "multi_turn": 15
    },
    "hi": 1492.0,
    "license": "Kimi K3 license",
@@ -1077,8 +1207,10 @@
   },
   {
    "cats": {
-    "instruction_following": 27,
-    "longer_query": 23
+    "coding": 42,
+    "expert": 39,
+    "math": 36,
+    "multi_turn": 19
    },
    "hi": 1489.9,
    "license": "Proprietary",
@@ -1093,8 +1225,10 @@
   },
   {
    "cats": {
-    "instruction_following": 41,
-    "longer_query": 33
+    "coding": 50,
+    "expert": 59,
+    "math": 52,
+    "multi_turn": 20
    },
    "hi": 1489.6,
    "license": "Proprietary",
@@ -1109,8 +1243,10 @@
   },
   {
    "cats": {
-    "instruction_following": 20,
-    "longer_query": 26
+    "coding": 25,
+    "expert": 15,
+    "math": 29,
+    "multi_turn": 27
    },
    "hi": 1489.5,
    "license": "Proprietary",
@@ -1125,8 +1261,10 @@
   },
   {
    "cats": {
-    "instruction_following": 23,
-    "longer_query": 32
+    "coding": 20,
+    "expert": 25,
+    "math": 19,
+    "multi_turn": 45
    },
    "hi": 1490.9,
    "license": "Kimi K3.1 Pro License",
@@ -1143,8 +1281,10 @@
   },
   {
    "cats": {
-    "instruction_following": 26,
-    "longer_query": 22
+    "coding": 35,
+    "expert": 31,
+    "math": 22,
+    "multi_turn": 23
    },
    "hi": 1488.6,
    "license": "Proprietary",
@@ -1159,8 +1299,10 @@
   },
   {
    "cats": {
-    "instruction_following": 39,
-    "longer_query": 44
+    "coding": 48,
+    "expert": 53,
+    "math": 26,
+    "multi_turn": 29
    },
    "hi": 1486.9,
    "license": "Proprietary",
@@ -1175,8 +1317,10 @@
   },
   {
    "cats": {
-    "instruction_following": 29,
-    "longer_query": 36
+    "coding": 38,
+    "expert": 21,
+    "math": 24,
+    "multi_turn": 37
    },
    "hi": 1486.6,
    "license": "MIT",
@@ -1191,8 +1335,10 @@
   },
   {
    "cats": {
-    "instruction_following": 18,
-    "longer_query": 17
+    "coding": 23,
+    "expert": 22,
+    "math": 32,
+    "multi_turn": 16
    },
    "hi": 1485.9,
    "license": "Proprietary",
@@ -1207,8 +1353,10 @@
   },
   {
    "cats": {
-    "instruction_following": 28,
-    "longer_query": 41
+    "coding": 13,
+    "expert": 24,
+    "math": 23,
+    "multi_turn": 30
    },
    "hi": 1487.3,
    "license": "Proprietary",
@@ -1225,8 +1373,10 @@
   },
   {
    "cats": {
-    "instruction_following": 32,
-    "longer_query": 38
+    "coding": 45,
+    "expert": 35,
+    "math": 34,
+    "multi_turn": 31
    },
    "hi": 1485.1,
    "license": "Proprietary",
@@ -1241,8 +1391,10 @@
   },
   {
    "cats": {
-    "instruction_following": 40,
-    "longer_query": 27
+    "coding": 17,
+    "expert": 23,
+    "math": 42,
+    "multi_turn": 84
    },
    "hi": 1489.5,
    "license": "MIT",
@@ -1259,8 +1411,10 @@
   },
   {
    "cats": {
-    "instruction_following": 50,
-    "longer_query": 46
+    "coding": 71,
+    "expert": 65,
+    "math": 27,
+    "multi_turn": 47
    },
    "hi": 1482.4,
    "license": "Proprietary",
@@ -1275,8 +1429,10 @@
   },
   {
    "cats": {
-    "instruction_following": 37,
-    "longer_query": 34
+    "coding": 8,
+    "expert": 28,
+    "math": 40,
+    "multi_turn": 41
    },
    "hi": 1482.7,
    "license": "Proprietary",
@@ -1291,8 +1447,10 @@
   },
   {
    "cats": {
-    "instruction_following": 34,
-    "longer_query": 39
+    "coding": 69,
+    "expert": 36,
+    "math": 25,
+    "multi_turn": 38
    },
    "hi": 1480.0,
    "license": "Proprietary",
@@ -1307,8 +1465,10 @@
   },
   {
    "cats": {
-    "instruction_following": 48,
-    "longer_query": 51
+    "coding": 74,
+    "expert": 74,
+    "math": 41,
+    "multi_turn": 51
    },
    "hi": 1480.3,
    "license": "Proprietary",
@@ -1323,8 +1483,10 @@
   },
   {
    "cats": {
-    "instruction_following": 60,
-    "longer_query": 59
+    "coding": 16,
+    "expert": 71,
+    "math": 80,
+    "multi_turn": 43
    },
    "hi": 1482.6,
    "license": "Proprietary",
@@ -1627,5 +1789,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-19T15:00:59Z"
+ "updated": "2026-12-19T15:20:24Z"
 }
