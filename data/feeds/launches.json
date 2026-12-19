@@ -10,6 +10,15 @@
    "status": "Go"
   },
   {
+   "mission": "Metop-SG B1",
+   "net": "2026-12-20T00:36:00Z",
+   "pad": "Guiana Space Centre, French Guiana",
+   "precision": "Minute",
+   "provider": "Arianespace",
+   "rocket": "Ariane 62",
+   "status": "Go"
+  },
+  {
    "mission": "Starlink Group 15-21",
    "net": "2026-12-20T20:45:00Z",
    "pad": "Vandenberg SFB, CA, USA",
@@ -44,19 +53,10 @@
    "provider": "ExPace",
    "rocket": "Kuaizhou 11",
    "status": "Go"
-  },
-  {
-   "mission": "LOXSAT 1",
-   "net": "2026-12-22T01:45:00Z",
-   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "precision": "Minute",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-18T18:18:02Z"
+ "updated": "2026-12-19T00:18:03Z"
 }
