@@ -5,11 +5,11 @@
  "cases/applehome.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
- "cases/bullsih.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
- },
  "cases/git.md": {
   "first_seen": "2026-12-18T19:13:36Z"
+ },
+ "cases/microsoft-hybrid-cryptography-end-of-2027.md": {
+  "first_seen": "2026-12-19T11:42:01Z"
  },
  "cases/samnvidia.md": {
   "first_seen": "2026-12-18T19:13:36Z"
@@ -831,6 +831,14 @@
   "published": "2026-12-19T08:39:23Z",
   "status": "published"
  },
+ "published/2026-12-19-bullsih.md": {
+  "article": "content/posts/2026-12-19-bullish-equiniti-acquisition-completion.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "717cc6ffcc868f33",
+  "kind": "open",
+  "published": "2026-12-19T11:44:46Z",
+  "status": "published"
+ },
  "published/2026-12-19-megaman.md": {
   "article": "content/posts/2026-12-19-mega-man-dual-override-release-date-pre-orders.md",
   "first_seen": "2026-12-17T05:41:51Z",
@@ -838,6 +846,9 @@
   "kind": "open",
   "published": "2026-12-19T05:46:15Z",
   "status": "published"
+ },
+ "ready/anthropic-blocks-pretraining-research-next-opus.md": {
+  "first_seen": "2026-12-19T11:42:01Z"
  },
  "ready/antitrust.md": {
   "first_seen": "2026-12-18T19:13:36Z"
@@ -853,6 +864,9 @@
  },
  "ready/klarna.md": {
   "first_seen": "2026-12-17T02:43:41Z"
+ },
+ "ready/openai-gpt-live-1-2-default-chatgpt-voice-model.md": {
+  "first_seen": "2026-12-19T11:42:01Z"
  },
  "ready/rtw.md": {
   "first_seen": "2026-12-17T05:41:51Z"
