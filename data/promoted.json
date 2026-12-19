@@ -1612,13 +1612,15 @@
   "youtube_reel": "https://youtu.be/stgPgzY-zBg"
  },
  "2026-12-19-microsoft-hybrid-cryptography-target-accelerated": {
-  "at": "2026-12-19T14:48:14Z",
+  "at": "2026-12-19T14:49:32Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4zqvds6q32t",
+  "facebook": "1483312327249023",
+  "facebook_reel": "1483312327249023",
   "telegram": "212",
   "youtube_reel": "https://youtu.be/3fLddii7MRU"
  },
  "_last_post": {
-  "facebook": "2026-12-19T11:48:55Z",
+  "facebook": "2026-12-19T14:49:32Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
