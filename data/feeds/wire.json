@@ -1,22 +1,40 @@
 {
  "items": [
   {
+   "date": "2026-12-19T02:45:00Z",
+   "outlet": "TechCrunch",
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+  },
+  {
+   "date": "2026-12-19T02:45:00Z",
+   "outlet": "TechCrunch",
+   "title": "Cybersecurity leaders are not alright",
+   "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+  },
+  {
+   "date": "2026-12-19T02:24:49Z",
+   "outlet": "Engadget",
+   "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+   "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
+  },
+  {
+   "date": "2026-12-19T01:54:37Z",
+   "outlet": "9to5Mac",
+   "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
+   "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/"
+  },
+  {
+   "date": "2026-12-19T01:42:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+   "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+  },
+  {
    "date": "2026-12-18T23:47:42Z",
    "outlet": "The Verge",
    "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
-  },
-  {
-   "date": "2026-12-18T23:43:27Z",
-   "outlet": "TechCrunch",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-  },
-  {
-   "date": "2026-12-18T23:43:27Z",
-   "outlet": "TechCrunch",
-   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
   },
   {
    "date": "2026-12-18T23:41:56Z",
@@ -29,26 +47,8 @@
    "outlet": "9to5Google",
    "title": "How to enable the Gemini app’s deeper Google Messages integration on Android",
    "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
-  },
-  {
-   "date": "2026-12-18T23:36:58Z",
-   "outlet": "Engadget",
-   "title": "6 tech gifts for the dad who has everything",
-   "url": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/"
-  },
-  {
-   "date": "2026-12-18T23:23:02Z",
-   "outlet": "Ars Technica",
-   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
-  },
-  {
-   "date": "2026-12-18T23:22:21Z",
-   "outlet": "NASA",
-   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-19T00:18:02Z"
+ "updated": "2026-12-19T03:17:55Z"
 }
