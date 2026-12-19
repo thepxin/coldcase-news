@@ -62,6 +62,17 @@ jobs:
           git pull --quiet origin main || true
           python scripts/promote.py
 
+      - name: Post today's AI comparison (Bluesky and Telegram, once a day)
+        if: always()
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PROMOTE_MODE: ${{ inputs.mode || 'post' }}
+        run: |
+          python scripts/promote_ai.py || echo "ai-post: skipped this time"
+
       - name: Save the sharing log
         if: always()
         run: |
@@ -69,6 +80,7 @@ jobs:
           git config user.name "FollowUp Editorial Bot"
           git config user.email "bot@coldcasetech.com"
           git add data/promoted.json
+          [ -f data/promoted_ai.json ] && git add data/promoted_ai.json
           if git diff --staged --quiet; then exit 0; fi
           git commit -m "chore(promote): record social posts"
           for attempt in 1 2 3; do
