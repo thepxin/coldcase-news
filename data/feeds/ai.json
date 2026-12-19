@@ -1,9 +1,10 @@
 {
  "arena": {
   "categories": [
-   "coding",
+   "creative_writing",
    "expert",
-   "math",
+   "hard_prompts",
+   "instruction_following",
    "multi_turn"
   ],
   "config": "text_style_control",
@@ -11,9 +12,10 @@
   "models": [
    {
     "cats": {
-     "coding": 1,
+     "creative_writing": 2,
      "expert": 1,
-     "math": 1,
+     "hard_prompts": 1,
+     "instruction_following": 2,
      "multi_turn": 1
     },
     "hi": 1560.7,
@@ -31,9 +33,10 @@
    },
    {
     "cats": {
-     "coding": 3,
+     "creative_writing": 1,
      "expert": 2,
-     "math": 4,
+     "hard_prompts": 2,
+     "instruction_following": 1,
      "multi_turn": 3
     },
     "hi": 1533.6,
@@ -51,9 +54,10 @@
    },
    {
     "cats": {
-     "coding": 2,
+     "creative_writing": 3,
      "expert": 5,
-     "math": 2,
+     "hard_prompts": 3,
+     "instruction_following": 3,
      "multi_turn": 2
     },
     "hi": 1527.2,
@@ -71,9 +75,10 @@
    },
    {
     "cats": {
-     "coding": 4,
+     "creative_writing": 6,
      "expert": 4,
-     "math": 5,
+     "hard_prompts": 4,
+     "instruction_following": 4,
      "multi_turn": 5
     },
     "hi": 1519.9,
@@ -91,9 +96,10 @@
    },
    {
     "cats": {
-     "coding": 5,
+     "creative_writing": 15,
      "expert": 16,
-     "math": 14,
+     "hard_prompts": 5,
+     "instruction_following": 12,
      "multi_turn": 4
     },
     "hi": 1518.4,
@@ -111,14 +117,15 @@
    },
    {
     "cats": {
-     "coding": 26,
+     "creative_writing": 4,
      "expert": 19,
-     "math": 8,
+     "hard_prompts": 11,
+     "instruction_following": 9,
      "multi_turn": 26
     },
     "hi": 1513.6,
     "license": "Proprietary",
-    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2 \n\nhttps://x.com/claudeai/status/2119867114450268322",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
     "lo": 1499.5,
     "name": "Claude Fable 5.2 (Max)",
     "open": false,
@@ -131,9 +138,10 @@
    },
    {
     "cats": {
-     "coding": 7,
+     "creative_writing": 7,
      "expert": 6,
-     "math": 7,
+     "hard_prompts": 7,
+     "instruction_following": 7,
      "multi_turn": 6
     },
     "hi": 1508.1,
@@ -149,29 +157,29 @@
    },
    {
     "cats": {
-     "coding": 14,
+     "creative_writing": 5,
      "expert": 3,
-     "math": 13,
+     "hard_prompts": 8,
+     "instruction_following": 5,
      "multi_turn": 13
     },
     "hi": 1509.0,
     "license": "Proprietary",
-    "link": "https://www.anthropic.com/claude-opus-5-5",
     "lo": 1498.5,
     "name": "Claude Opus 5.5 (High)",
     "open": false,
     "org": "Anthropic",
     "rank": 8,
-    "released": "2026-09-22",
     "score": 1503.7,
     "slug": "claude-opus-5-5-high",
     "votes": 24236
    },
    {
     "cats": {
-     "coding": 10,
+     "creative_writing": 9,
      "expert": 7,
-     "math": 10,
+     "hard_prompts": 6,
+     "instruction_following": 6,
      "multi_turn": 8
     },
     "hi": 1506.2,
@@ -187,9 +195,10 @@
    },
    {
     "cats": {
-     "coding": 6,
+     "creative_writing": 13,
      "expert": 10,
-     "math": 20,
+     "hard_prompts": 10,
+     "instruction_following": 8,
      "multi_turn": 7
     },
     "hi": 1505.0,
@@ -205,9 +214,10 @@
    },
    {
     "cats": {
-     "coding": 24,
+     "creative_writing": 11,
      "expert": 14,
-     "math": 3,
+     "hard_prompts": 12,
+     "instruction_following": 10,
      "multi_turn": 36
     },
     "hi": 1505.9,
@@ -223,9 +233,10 @@
    },
    {
     "cats": {
-     "coding": 21,
+     "creative_writing": 20,
      "expert": 26,
-     "math": 28,
+     "hard_prompts": 16,
+     "instruction_following": 22,
      "multi_turn": 18
     },
     "hi": 1501.9,
@@ -241,9 +252,10 @@
    },
    {
     "cats": {
-     "coding": 11,
+     "creative_writing": 19,
      "expert": 11,
-     "math": 17,
+     "hard_prompts": 9,
+     "instruction_following": 11,
      "multi_turn": 12
     },
     "hi": 1499.6,
@@ -259,9 +271,10 @@
    },
    {
     "cats": {
-     "coding": 28,
+     "creative_writing": 12,
      "expert": 20,
-     "math": 11,
+     "hard_prompts": 14,
+     "instruction_following": 17,
      "multi_turn": 14
     },
     "hi": 1499.7,
@@ -277,9 +290,10 @@
    },
    {
     "cats": {
-     "coding": 9,
+     "creative_writing": 10,
      "expert": 12,
-     "math": 18,
+     "hard_prompts": 20,
+     "instruction_following": 25,
      "multi_turn": 10
     },
     "hi": 1505.1,
@@ -295,9 +309,10 @@
    },
    {
     "cats": {
-     "coding": 54,
+     "creative_writing": 8,
      "expert": 9,
-     "math": 9,
+     "hard_prompts": 18,
+     "instruction_following": 14,
      "multi_turn": 32
     },
     "hi": 1500.8,
@@ -315,9 +330,10 @@
    },
    {
     "cats": {
-     "coding": 12,
+     "creative_writing": 17,
      "expert": 13,
-     "math": 35,
+     "hard_prompts": 13,
+     "instruction_following": 16,
      "multi_turn": 9
     },
     "hi": 1497.8,
@@ -333,9 +349,10 @@
    },
    {
     "cats": {
-     "coding": 15,
+     "creative_writing": 56,
      "expert": 49,
-     "math": 38,
+     "hard_prompts": 19,
+     "instruction_following": 33,
      "multi_turn": 11
     },
     "hi": 1499.0,
@@ -351,9 +368,10 @@
    },
    {
     "cats": {
-     "coding": 22,
+     "creative_writing": 63,
      "expert": 46,
-     "math": 30,
+     "hard_prompts": 23,
+     "instruction_following": 38,
      "multi_turn": 17
     },
     "hi": 1495.6,
@@ -369,9 +387,10 @@
    },
    {
     "cats": {
-     "coding": 40,
+     "creative_writing": 14,
      "expert": 27,
-     "math": 21,
+     "hard_prompts": 25,
+     "instruction_following": 21,
      "multi_turn": 28
     },
     "hi": 1494.9,
@@ -387,9 +406,10 @@
    },
    {
     "cats": {
-     "coding": 30,
+     "creative_writing": 29,
      "expert": 68,
-     "math": 67,
+     "hard_prompts": 29,
+     "instruction_following": 52,
      "multi_turn": 21
     },
     "hi": 1495.7,
@@ -405,9 +425,10 @@
    },
    {
     "cats": {
-     "coding": 27,
+     "creative_writing": 23,
      "expert": 8,
-     "math": 6,
+     "hard_prompts": 17,
+     "instruction_following": 13,
      "multi_turn": 33
     },
     "hi": 1493.2,
@@ -423,9 +444,10 @@
    },
    {
     "cats": {
-     "coding": 33,
+     "creative_writing": 22,
      "expert": 17,
-     "math": 12,
+     "hard_prompts": 22,
+     "instruction_following": 15,
      "multi_turn": 34
     },
     "hi": 1493.4,
@@ -441,9 +463,10 @@
    },
    {
     "cats": {
-     "coding": 18,
+     "creative_writing": 30,
      "expert": 18,
-     "math": 16,
+     "hard_prompts": 15,
+     "instruction_following": 19,
      "multi_turn": 15
     },
     "hi": 1492.0,
@@ -459,9 +482,10 @@
    },
    {
     "cats": {
-     "coding": 42,
+     "creative_writing": 18,
      "expert": 39,
-     "math": 36,
+     "hard_prompts": 27,
+     "instruction_following": 27,
      "multi_turn": 19
     },
     "hi": 1489.9,
@@ -477,9 +501,10 @@
    },
    {
     "cats": {
-     "coding": 50,
+     "creative_writing": 16,
      "expert": 59,
-     "math": 52,
+     "hard_prompts": 36,
+     "instruction_following": 41,
      "multi_turn": 20
     },
     "hi": 1489.6,
@@ -495,9 +520,10 @@
    },
    {
     "cats": {
-     "coding": 25,
+     "creative_writing": 24,
      "expert": 15,
-     "math": 29,
+     "hard_prompts": 24,
+     "instruction_following": 20,
      "multi_turn": 27
     },
     "hi": 1489.5,
@@ -513,9 +539,10 @@
    },
    {
     "cats": {
-     "coding": 20,
+     "creative_writing": 37,
      "expert": 25,
-     "math": 19,
+     "hard_prompts": 31,
+     "instruction_following": 23,
      "multi_turn": 45
     },
     "hi": 1490.9,
@@ -533,9 +560,10 @@
    },
    {
     "cats": {
-     "coding": 35,
+     "creative_writing": 21,
      "expert": 31,
-     "math": 22,
+     "hard_prompts": 26,
+     "instruction_following": 26,
      "multi_turn": 23
     },
     "hi": 1488.6,
@@ -551,9 +579,10 @@
    },
    {
     "cats": {
-     "coding": 48,
+     "creative_writing": 25,
      "expert": 53,
-     "math": 26,
+     "hard_prompts": 38,
+     "instruction_following": 39,
      "multi_turn": 29
     },
     "hi": 1486.9,
@@ -569,9 +598,10 @@
    },
    {
     "cats": {
-     "coding": 38,
+     "creative_writing": 42,
      "expert": 21,
-     "math": 24,
+     "hard_prompts": 28,
+     "instruction_following": 29,
      "multi_turn": 37
     },
     "hi": 1486.6,
@@ -587,9 +617,10 @@
    },
    {
     "cats": {
-     "coding": 23,
+     "creative_writing": 26,
      "expert": 22,
-     "math": 32,
+     "hard_prompts": 21,
+     "instruction_following": 18,
      "multi_turn": 16
     },
     "hi": 1485.9,
@@ -605,9 +636,10 @@
    },
    {
     "cats": {
-     "coding": 13,
+     "creative_writing": 50,
      "expert": 24,
-     "math": 23,
+     "hard_prompts": 30,
+     "instruction_following": 28,
      "multi_turn": 30
     },
     "hi": 1487.3,
@@ -625,9 +657,10 @@
    },
    {
     "cats": {
-     "coding": 45,
+     "creative_writing": 46,
      "expert": 35,
-     "math": 34,
+     "hard_prompts": 37,
+     "instruction_following": 32,
      "multi_turn": 31
     },
     "hi": 1485.1,
@@ -643,29 +676,29 @@
    },
    {
     "cats": {
-     "coding": 17,
+     "creative_writing": 47,
      "expert": 23,
-     "math": 42,
+     "hard_prompts": 34,
+     "instruction_following": 40,
      "multi_turn": 84
     },
     "hi": 1489.5,
     "license": "MIT",
-    "link": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf \n\nhttps://mimo.xiaomi.com/mimo-v2-6",
     "lo": 1470.5,
     "name": "MiMo-V2.6-Pro",
     "open": true,
     "org": "Xiaomi",
     "rank": 35,
-    "released": "2026-09-22",
     "score": 1480.0,
     "slug": "mimo-v2-6-pro",
     "votes": 4024
    },
    {
     "cats": {
-     "coding": 71,
+     "creative_writing": 31,
      "expert": 65,
-     "math": 27,
+     "hard_prompts": 48,
+     "instruction_following": 50,
      "multi_turn": 47
     },
     "hi": 1482.4,
@@ -681,9 +714,10 @@
    },
    {
     "cats": {
-     "coding": 8,
+     "creative_writing": 40,
      "expert": 28,
-     "math": 40,
+     "hard_prompts": 33,
+     "instruction_following": 37,
      "multi_turn": 41
     },
     "hi": 1482.7,
@@ -699,9 +733,10 @@
    },
    {
     "cats": {
-     "coding": 69,
+     "creative_writing": 53,
      "expert": 36,
-     "math": 25,
+     "hard_prompts": 41,
+     "instruction_following": 34,
      "multi_turn": 38
     },
     "hi": 1480.0,
@@ -717,9 +752,10 @@
    },
    {
     "cats": {
-     "coding": 74,
+     "creative_writing": 27,
      "expert": 74,
-     "math": 41,
+     "hard_prompts": 50,
+     "instruction_following": 48,
      "multi_turn": 51
     },
     "hi": 1480.3,
@@ -735,9 +771,10 @@
    },
    {
     "cats": {
-     "coding": 16,
+     "creative_writing": 86,
      "expert": 71,
-     "math": 80,
+     "hard_prompts": 43,
+     "instruction_following": 60,
      "multi_turn": 43
     },
     "hi": 1482.6,
@@ -759,9 +796,10 @@
  "items": [
   {
    "cats": {
-    "coding": 1,
+    "creative_writing": 2,
     "expert": 1,
-    "math": 1,
+    "hard_prompts": 1,
+    "instruction_following": 2,
     "multi_turn": 1
    },
    "hi": 1560.7,
@@ -779,9 +817,10 @@
   },
   {
    "cats": {
-    "coding": 3,
+    "creative_writing": 1,
     "expert": 2,
-    "math": 4,
+    "hard_prompts": 2,
+    "instruction_following": 1,
     "multi_turn": 3
    },
    "hi": 1533.6,
@@ -799,9 +838,10 @@
   },
   {
    "cats": {
-    "coding": 2,
+    "creative_writing": 3,
     "expert": 5,
-    "math": 2,
+    "hard_prompts": 3,
+    "instruction_following": 3,
     "multi_turn": 2
    },
    "hi": 1527.2,
@@ -819,9 +859,10 @@
   },
   {
    "cats": {
-    "coding": 4,
+    "creative_writing": 6,
     "expert": 4,
-    "math": 5,
+    "hard_prompts": 4,
+    "instruction_following": 4,
     "multi_turn": 5
    },
    "hi": 1519.9,
@@ -839,9 +880,10 @@
   },
   {
    "cats": {
-    "coding": 5,
+    "creative_writing": 15,
     "expert": 16,
-    "math": 14,
+    "hard_prompts": 5,
+    "instruction_following": 12,
     "multi_turn": 4
    },
    "hi": 1518.4,
@@ -859,14 +901,15 @@
   },
   {
    "cats": {
-    "coding": 26,
+    "creative_writing": 4,
     "expert": 19,
-    "math": 8,
+    "hard_prompts": 11,
+    "instruction_following": 9,
     "multi_turn": 26
    },
    "hi": 1513.6,
    "license": "Proprietary",
-   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2 \n\nhttps://x.com/claudeai/status/2119867114450268322",
+   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
    "lo": 1499.5,
    "name": "Claude Fable 5.2 (Max)",
    "open": false,
@@ -879,9 +922,10 @@
   },
   {
    "cats": {
-    "coding": 7,
+    "creative_writing": 7,
     "expert": 6,
-    "math": 7,
+    "hard_prompts": 7,
+    "instruction_following": 7,
     "multi_turn": 6
    },
    "hi": 1508.1,
@@ -897,29 +941,29 @@
   },
   {
    "cats": {
-    "coding": 14,
+    "creative_writing": 5,
     "expert": 3,
-    "math": 13,
+    "hard_prompts": 8,
+    "instruction_following": 5,
     "multi_turn": 13
    },
    "hi": 1509.0,
    "license": "Proprietary",
-   "link": "https://www.anthropic.com/claude-opus-5-5",
    "lo": 1498.5,
    "name": "Claude Opus 5.5 (High)",
    "open": false,
    "org": "Anthropic",
    "rank": 8,
-   "released": "2026-09-22",
    "score": 1503.7,
    "slug": "claude-opus-5-5-high",
    "votes": 24236
   },
   {
    "cats": {
-    "coding": 10,
+    "creative_writing": 9,
     "expert": 7,
-    "math": 10,
+    "hard_prompts": 6,
+    "instruction_following": 6,
     "multi_turn": 8
    },
    "hi": 1506.2,
@@ -935,9 +979,10 @@
   },
   {
    "cats": {
-    "coding": 6,
+    "creative_writing": 13,
     "expert": 10,
-    "math": 20,
+    "hard_prompts": 10,
+    "instruction_following": 8,
     "multi_turn": 7
    },
    "hi": 1505.0,
@@ -953,9 +998,10 @@
   },
   {
    "cats": {
-    "coding": 24,
+    "creative_writing": 11,
     "expert": 14,
-    "math": 3,
+    "hard_prompts": 12,
+    "instruction_following": 10,
     "multi_turn": 36
    },
    "hi": 1505.9,
@@ -971,9 +1017,10 @@
   },
   {
    "cats": {
-    "coding": 21,
+    "creative_writing": 20,
     "expert": 26,
-    "math": 28,
+    "hard_prompts": 16,
+    "instruction_following": 22,
     "multi_turn": 18
    },
    "hi": 1501.9,
@@ -989,9 +1036,10 @@
   },
   {
    "cats": {
-    "coding": 11,
+    "creative_writing": 19,
     "expert": 11,
-    "math": 17,
+    "hard_prompts": 9,
+    "instruction_following": 11,
     "multi_turn": 12
    },
    "hi": 1499.6,
@@ -1007,9 +1055,10 @@
   },
   {
    "cats": {
-    "coding": 28,
+    "creative_writing": 12,
     "expert": 20,
-    "math": 11,
+    "hard_prompts": 14,
+    "instruction_following": 17,
     "multi_turn": 14
    },
    "hi": 1499.7,
@@ -1025,9 +1074,10 @@
   },
   {
    "cats": {
-    "coding": 9,
+    "creative_writing": 10,
     "expert": 12,
-    "math": 18,
+    "hard_prompts": 20,
+    "instruction_following": 25,
     "multi_turn": 10
    },
    "hi": 1505.1,
@@ -1043,9 +1093,10 @@
   },
   {
    "cats": {
-    "coding": 54,
+    "creative_writing": 8,
     "expert": 9,
-    "math": 9,
+    "hard_prompts": 18,
+    "instruction_following": 14,
     "multi_turn": 32
    },
    "hi": 1500.8,
@@ -1063,9 +1114,10 @@
   },
   {
    "cats": {
-    "coding": 12,
+    "creative_writing": 17,
     "expert": 13,
-    "math": 35,
+    "hard_prompts": 13,
+    "instruction_following": 16,
     "multi_turn": 9
    },
    "hi": 1497.8,
@@ -1081,9 +1133,10 @@
   },
   {
    "cats": {
-    "coding": 15,
+    "creative_writing": 56,
     "expert": 49,
-    "math": 38,
+    "hard_prompts": 19,
+    "instruction_following": 33,
     "multi_turn": 11
    },
    "hi": 1499.0,
@@ -1099,9 +1152,10 @@
   },
   {
    "cats": {
-    "coding": 22,
+    "creative_writing": 63,
     "expert": 46,
-    "math": 30,
+    "hard_prompts": 23,
+    "instruction_following": 38,
     "multi_turn": 17
    },
    "hi": 1495.6,
@@ -1117,9 +1171,10 @@
   },
   {
    "cats": {
-    "coding": 40,
+    "creative_writing": 14,
     "expert": 27,
-    "math": 21,
+    "hard_prompts": 25,
+    "instruction_following": 21,
     "multi_turn": 28
    },
    "hi": 1494.9,
@@ -1135,9 +1190,10 @@
   },
   {
    "cats": {
-    "coding": 30,
+    "creative_writing": 29,
     "expert": 68,
-    "math": 67,
+    "hard_prompts": 29,
+    "instruction_following": 52,
     "multi_turn": 21
    },
    "hi": 1495.7,
@@ -1153,9 +1209,10 @@
   },
   {
    "cats": {
-    "coding": 27,
+    "creative_writing": 23,
     "expert": 8,
-    "math": 6,
+    "hard_prompts": 17,
+    "instruction_following": 13,
     "multi_turn": 33
    },
    "hi": 1493.2,
@@ -1171,9 +1228,10 @@
   },
   {
    "cats": {
-    "coding": 33,
+    "creative_writing": 22,
     "expert": 17,
-    "math": 12,
+    "hard_prompts": 22,
+    "instruction_following": 15,
     "multi_turn": 34
    },
    "hi": 1493.4,
@@ -1189,9 +1247,10 @@
   },
   {
    "cats": {
-    "coding": 18,
+    "creative_writing": 30,
     "expert": 18,
-    "math": 16,
+    "hard_prompts": 15,
+    "instruction_following": 19,
     "multi_turn": 15
    },
    "hi": 1492.0,
@@ -1207,9 +1266,10 @@
   },
   {
    "cats": {
-    "coding": 42,
+    "creative_writing": 18,
     "expert": 39,
-    "math": 36,
+    "hard_prompts": 27,
+    "instruction_following": 27,
     "multi_turn": 19
    },
    "hi": 1489.9,
@@ -1225,9 +1285,10 @@
   },
   {
    "cats": {
-    "coding": 50,
+    "creative_writing": 16,
     "expert": 59,
-    "math": 52,
+    "hard_prompts": 36,
+    "instruction_following": 41,
     "multi_turn": 20
    },
    "hi": 1489.6,
@@ -1243,9 +1304,10 @@
   },
   {
    "cats": {
-    "coding": 25,
+    "creative_writing": 24,
     "expert": 15,
-    "math": 29,
+    "hard_prompts": 24,
+    "instruction_following": 20,
     "multi_turn": 27
    },
    "hi": 1489.5,
@@ -1261,9 +1323,10 @@
   },
   {
    "cats": {
-    "coding": 20,
+    "creative_writing": 37,
     "expert": 25,
-    "math": 19,
+    "hard_prompts": 31,
+    "instruction_following": 23,
     "multi_turn": 45
    },
    "hi": 1490.9,
@@ -1281,9 +1344,10 @@
   },
   {
    "cats": {
-    "coding": 35,
+    "creative_writing": 21,
     "expert": 31,
-    "math": 22,
+    "hard_prompts": 26,
+    "instruction_following": 26,
     "multi_turn": 23
    },
    "hi": 1488.6,
@@ -1299,9 +1363,10 @@
   },
   {
    "cats": {
-    "coding": 48,
+    "creative_writing": 25,
     "expert": 53,
-    "math": 26,
+    "hard_prompts": 38,
+    "instruction_following": 39,
     "multi_turn": 29
    },
    "hi": 1486.9,
@@ -1317,9 +1382,10 @@
   },
   {
    "cats": {
-    "coding": 38,
+    "creative_writing": 42,
     "expert": 21,
-    "math": 24,
+    "hard_prompts": 28,
+    "instruction_following": 29,
     "multi_turn": 37
    },
    "hi": 1486.6,
@@ -1335,9 +1401,10 @@
   },
   {
    "cats": {
-    "coding": 23,
+    "creative_writing": 26,
     "expert": 22,
-    "math": 32,
+    "hard_prompts": 21,
+    "instruction_following": 18,
     "multi_turn": 16
    },
    "hi": 1485.9,
@@ -1353,9 +1420,10 @@
   },
   {
    "cats": {
-    "coding": 13,
+    "creative_writing": 50,
     "expert": 24,
-    "math": 23,
+    "hard_prompts": 30,
+    "instruction_following": 28,
     "multi_turn": 30
    },
    "hi": 1487.3,
@@ -1373,9 +1441,10 @@
   },
   {
    "cats": {
-    "coding": 45,
+    "creative_writing": 46,
     "expert": 35,
-    "math": 34,
+    "hard_prompts": 37,
+    "instruction_following": 32,
     "multi_turn": 31
    },
    "hi": 1485.1,
@@ -1391,29 +1460,29 @@
   },
   {
    "cats": {
-    "coding": 17,
+    "creative_writing": 47,
     "expert": 23,
-    "math": 42,
+    "hard_prompts": 34,
+    "instruction_following": 40,
     "multi_turn": 84
    },
    "hi": 1489.5,
    "license": "MIT",
-   "link": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf \n\nhttps://mimo.xiaomi.com/mimo-v2-6",
    "lo": 1470.5,
    "name": "MiMo-V2.6-Pro",
    "open": true,
    "org": "Xiaomi",
    "rank": 35,
-   "released": "2026-09-22",
    "score": 1480.0,
    "slug": "mimo-v2-6-pro",
    "votes": 4024
   },
   {
    "cats": {
-    "coding": 71,
+    "creative_writing": 31,
     "expert": 65,
-    "math": 27,
+    "hard_prompts": 48,
+    "instruction_following": 50,
     "multi_turn": 47
    },
    "hi": 1482.4,
@@ -1429,9 +1498,10 @@
   },
   {
    "cats": {
-    "coding": 8,
+    "creative_writing": 40,
     "expert": 28,
-    "math": 40,
+    "hard_prompts": 33,
+    "instruction_following": 37,
     "multi_turn": 41
    },
    "hi": 1482.7,
@@ -1447,9 +1517,10 @@
   },
   {
    "cats": {
-    "coding": 69,
+    "creative_writing": 53,
     "expert": 36,
-    "math": 25,
+    "hard_prompts": 41,
+    "instruction_following": 34,
     "multi_turn": 38
    },
    "hi": 1480.0,
@@ -1465,9 +1536,10 @@
   },
   {
    "cats": {
-    "coding": 74,
+    "creative_writing": 27,
     "expert": 74,
-    "math": 41,
+    "hard_prompts": 50,
+    "instruction_following": 48,
     "multi_turn": 51
    },
    "hi": 1480.3,
@@ -1483,9 +1555,10 @@
   },
   {
    "cats": {
-    "coding": 16,
+    "creative_writing": 86,
     "expert": 71,
-    "math": 80,
+    "hard_prompts": 43,
+    "instruction_following": 60,
     "multi_turn": 43
    },
    "hi": 1482.6,
@@ -1501,19 +1574,33 @@
   }
  ],
  "releases": {
-  "fetched": "2026-12-18T19:44:48Z",
+  "fetched": "2026-12-19T18:19:36Z",
   "items": [
+   {
+    "access": "Open weights (unrestricted)",
+    "date": "2026-12-18",
+    "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "org": "Meta AI"
+   },
+   {
+    "access": "Open weights (unrestricted)",
+    "date": "2026-12-18",
+    "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5 INT4",
+    "org": "Meta AI"
+   },
    {
     "access": "Open weights (restricted use)",
     "date": "2026-12-17",
-    "link": "https://mistral.ai/news/mistral-5/\nhttps://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "link": "https://mistral.ai/news/mistral-5/",
     "name": "Mistral 5 Flash Preview",
     "org": "Mistral AI"
    },
    {
     "access": "Open weights (restricted use)",
     "date": "2026-12-17",
-    "link": "https://mistral.ai/news/mistral-5/\nhttps://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "link": "https://mistral.ai/news/mistral-5/",
     "name": "Mistral 5 Nano Preview",
     "org": "Mistral AI"
    },
@@ -1553,6 +1640,13 @@
     "org": "Z.ai (Zhipu AI)"
    },
    {
+    "access": "Open weights (unrestricted)",
+    "date": "2026-11-20",
+    "link": "https://thinkingmachines.ai/news/inkling-2-mini/",
+    "name": "Inkling 2 Mini",
+    "org": "Thinking Machines"
+   },
+   {
     "access": "API access",
     "date": "2026-11-18",
     "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
@@ -1562,7 +1656,7 @@
    {
     "access": "API access",
     "date": "2026-11-17",
-    "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/ \n\nhttps://developers.openai.com/api/docs/models/gpt-6.2-astra",
+    "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
     "name": "GPT-6.2 Astra",
     "org": "OpenAI"
    },
@@ -1597,7 +1691,7 @@
    {
     "access": "API access",
     "date": "2026-11-09",
-    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2 \n\nhttps://x.com/claudeai/status/2119867114450268322",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
     "name": "Claude Fable 5.2",
     "org": "Anthropic"
    },
@@ -1611,28 +1705,28 @@
    {
     "access": "Limited access",
     "date": "2026-11-09",
-    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2 \n\nhttps://x.com/claudeai/status/2119867114450268322",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
     "name": "Claude Mythos 5.2",
     "org": "Anthropic"
    },
    {
     "access": "Open weights (unrestricted)",
     "date": "2026-11-05",
-    "link": "https://thinkingmachines.ai/news/inkling-2-small/ \n\nhttps://venturebeat.com/technology/thinking-machines-launches-inkling-2-small-with-near-frontier-performance-on-enterprise-benchmarks",
+    "link": "https://thinkingmachines.ai/news/inkling-2-small/",
     "name": "Inkling 2 Small",
     "org": "Thinking Machines"
    },
    {
     "access": "Open weights (unrestricted)",
     "date": "2026-11-04",
-    "link": "https://www.ricursive.com/ripple\n\nhttps://huggingface.co/ricursiveAI/Ripple-65B-Preview",
+    "link": "https://www.ricursive.com/ripple",
     "name": "Ripple-65B Preview",
     "org": "Ricursive Intelligence"
    },
    {
     "access": "Open weights (restricted use)",
     "date": "2026-11-04",
-    "link": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/\nhttps://hy.tencent.ai/Hy4_system_card.pdf",
+    "link": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
     "name": "Tencent Hy4",
     "org": "Tencent"
    },
@@ -1667,14 +1761,14 @@
    {
     "access": "Open weights (unrestricted)",
     "date": "2026-10-17",
-    "link": "https://api-docs.deepseek.com/news/news261017\n\nhttps://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "link": "https://api-docs.deepseek.com/news/news261017",
     "name": "DeepSeek V4.1 Flash 1017",
     "org": "DeepSeek"
    },
    {
     "access": "Open weights (restricted use)",
     "date": "2026-10-15",
-    "link": "https://research.meta.ai/blog/muse-spark-open\nhttps://dev.meta.ai/docs/muse-spark-open",
+    "link": "https://research.meta.ai/blog/muse-spark-open",
     "name": "Muse Spark Open",
     "org": "Meta AI"
    },
@@ -1709,7 +1803,7 @@
    {
     "access": "API access",
     "date": "2026-10-12",
-    "link": "https://research.meta.ai/blog/muse-wonder\n\nhttps://research.meta.ai/static/muse-wonder-model-card",
+    "link": "https://research.meta.ai/blog/muse-wonder",
     "name": "Muse Wonder Full",
     "org": "Meta AI"
    },
@@ -1723,21 +1817,21 @@
    {
     "access": "Open weights (restricted use)",
     "date": "2026-10-06",
-    "link": "https://mistral.ai/news/mistral-large-4/\n\nhttps://mistral.ai/news/mistral-large-4-oss/ \n\nhttps://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/blob/main/assets/technical_report.pdf",
+    "link": "https://mistral.ai/news/mistral-large-4/",
     "name": "Mistral Large 4",
     "org": "Mistral AI"
    },
    {
     "access": "API access",
     "date": "2026-10-06",
-    "link": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1 \n\nhttps://deepmind.google/models/model-cards/nano-banana-2-1/",
+    "link": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1",
     "name": "Gemini 3.6 Flash Image (Nano Banana 2.1)",
     "org": "Google DeepMind"
    },
    {
     "access": "Open weights (unrestricted)",
     "date": "2026-10-05",
-    "link": "https://reflection.ai/blog/introducing-beam\n\nhttps://reflection.ai/blog/beam-is-available",
+    "link": "https://reflection.ai/blog/introducing-beam",
     "name": "Beam 1.0",
     "org": "Reflection"
    },
@@ -1761,27 +1855,6 @@
     "link": "https://www.anthropic.com/claude-sonnet-5-5",
     "name": "Claude Sonnet 5.5",
     "org": "Anthropic"
-   },
-   {
-    "access": "",
-    "date": "2026-09-23",
-    "link": "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-Technical-Report.pdf \n\nhttps://research.nvidia.com/labs/nemotron/Nemotron-3.5-Bolt-E4B-4GB/",
-    "name": "Nemotron 3.5 Bolt E4B",
-    "org": "Nvidia"
-   },
-   {
-    "access": "Open weights (unrestricted)",
-    "date": "2026-09-22",
-    "link": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf \n\nhttps://mimo.xiaomi.com/mimo-v2-6",
-    "name": "MiMo-V2.6 Pro",
-    "org": "Xiaomi Corp"
-   },
-   {
-    "access": "API access",
-    "date": "2026-09-22",
-    "link": "https://www.anthropic.com/claude-opus-5-5",
-    "name": "Claude Opus 5.5",
-    "org": "Anthropic"
    }
   ],
   "license": "CC BY 4.0",
@@ -1789,5 +1862,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-19T15:20:24Z"
+ "updated": "2026-12-19T18:19:36Z"
 }
