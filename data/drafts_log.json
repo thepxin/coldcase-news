@@ -8,11 +8,15 @@
  "cases/git.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
- "cases/microsoft-hybrid-cryptography-end-of-2027.md": {
-  "first_seen": "2026-12-19T11:42:01Z"
- },
  "cases/samnvidia.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
+  "checked": "2026-12-19T14:38:45Z",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "de75cc3d70de4a61",
+  "reasons": [
+   "No approved source or newsroom could be read (price tables alone do not count)."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -845,6 +849,14 @@
   "hash": "acf0ce314ea1180f",
   "kind": "open",
   "published": "2026-12-19T05:46:15Z",
+  "status": "published"
+ },
+ "published/2026-12-19-microsoft-hybrid-cryptography-end-of-2027.md": {
+  "article": "content/posts/2026-12-19-microsoft-hybrid-cryptography-target-accelerated.md",
+  "first_seen": "2026-12-19T11:42:01Z",
+  "hash": "347359a54c22b0fc",
+  "kind": "open",
+  "published": "2026-12-19T14:44:13Z",
   "status": "published"
  },
  "ready/anthropic-blocks-pretraining-research-next-opus.md": {

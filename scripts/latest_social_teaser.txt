@@ -1,30 +1,32 @@
 ================================================================
-Bullish expects to complete its $4.2 billion Equiniti acquisition on January 6, 2027
+Microsoft sets end of 2027 target for hybrid cryptography in critical products, from 2029
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (257/280):
-Bullish expects to complete its $4.2 billion Equiniti acquisition on January 6, 2027. All required regulatory approvals have been received.
+X (232/280):
+Microsoft moved its hybrid cryptography target for critical products up to the end of 2027. The earlier goal was 2029.
 
-Open case: due January 6, 2027. We check every day.
+Open case: due end of 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-19-bullish-equiniti-acquisition-completion/
+Every line sourced: https://coldcasetech.com/posts/2026-12-19-microsoft-hybrid-cryptography-target-accelerated/
 
-#Bullish #Equiniti
+#Microsoft #Crypto
 
 INSTAGRAM (post this caption with the image from the share kit):
-Bullish expects to complete its $4.2 billion Equiniti acquisition on January 6, 2027. All required regulatory approvals have been received.
+Microsoft moved its hybrid cryptography target for critical products up to the end of 2027. The earlier goal was 2029.
 
-Open case: due January 6, 2027. We check every day.
+Microsoft now targets the end of 2027, not 2029, to move critical products and services to hybrid cryptography, and joined a Linux Foundation alliance.
+
+Open case: due end of 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #bullish #equiniti #crypto #technews #tech
+#coldcasetech #microsoft #crypto #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: Bullish's December 17, 2026 release says the parties have received all regulatory approvals required to close the Equiniti deal.
-2. The clock: Bullish expects to complete the $4.2 billion acquisition on January 6, 2027. Will the closing take place on that date?
-3. Fact: the release describes Equiniti as a leading global transfer agent and provider of mission-critical shareholder services.
+1. Microsoft says it accelerated its target to transition critical products and services to hybrid cryptography to the end of 2027, announced December 18.
+2. The earlier target was 2029. Microsoft has promised an update on its plan and roadmap in late January 2027.
+3. Microsoft also joined the Post-Quantum Cryptography Alliance. Will the update arrive in late January 2027?
