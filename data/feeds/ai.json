@@ -1,710 +1,708 @@
 {
  "arena": {
   "categories": [
+   "creative_writing",
    "expert",
-   "hard_prompts",
-   "math"
+   "instruction_following"
   ],
-  "config": "text_style_control",
+  "config": "text",
   "license": "CC BY 4.0",
   "models": [
    {
     "cats": {
+     "creative_writing": 3,
      "expert": 1,
-     "hard_prompts": 1,
-     "math": 1
+     "instruction_following": 2
     },
-    "hi": 1560.7,
+    "hi": 1556.3,
     "license": "Proprietary",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "lo": 1538.6,
+    "lo": 1534.2,
     "name": "GPT-6.3 Astra (Max)",
     "open": false,
     "org": "OpenAI",
     "rank": 1,
     "released": "2026-12-11",
-    "score": 1549.6,
+    "score": 1545.2,
     "slug": "gpt-6-3-astra-max",
     "votes": 4143
    },
    {
     "cats": {
+     "creative_writing": 1,
      "expert": 2,
-     "hard_prompts": 2,
-     "math": 4
+     "instruction_following": 1
     },
-    "hi": 1533.6,
+    "hi": 1543.9,
     "license": "Proprietary",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-    "lo": 1520.4,
+    "lo": 1530.8,
     "name": "Gemini 4 Carbon (High)",
     "open": false,
     "org": "Google",
     "rank": 2,
     "released": "2026-11-10",
-    "score": 1527.0,
+    "score": 1537.4,
     "slug": "gemini-4-carbon-high",
     "votes": 12069
    },
    {
     "cats": {
+     "creative_writing": 2,
      "expert": 5,
-     "hard_prompts": 3,
-     "math": 2
+     "instruction_following": 3
     },
-    "hi": 1527.2,
+    "hi": 1535.4,
     "license": "Proprietary",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-    "lo": 1518.1,
+    "lo": 1526.4,
     "name": "Gemini 4 Argon (High)",
     "open": false,
     "org": "Google",
     "rank": 3,
     "released": "2026-10-13",
-    "score": 1522.7,
+    "score": 1530.9,
     "slug": "gemini-4-argon-high",
     "votes": 44564
    },
    {
     "cats": {
-     "expert": 4,
-     "hard_prompts": 4,
-     "math": 5
+     "creative_writing": 4,
+     "expert": 3,
+     "instruction_following": 4
     },
-    "hi": 1519.9,
+    "hi": 1529.8,
     "license": "Proprietary",
     "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
-    "lo": 1507.2,
+    "lo": 1517.2,
     "name": "Gemini 4 Neon (xHigh)",
     "open": false,
     "org": "Google",
     "rank": 4,
     "released": "2026-11-18",
-    "score": 1513.5,
+    "score": 1523.5,
     "slug": "gemini-4-neon-xhigh",
     "votes": 13829
    },
    {
     "cats": {
-     "expert": 16,
-     "hard_prompts": 5,
-     "math": 14
+     "creative_writing": 5,
+     "expert": 4,
+     "instruction_following": 5
     },
-    "hi": 1518.4,
+    "hi": 1516.0,
     "license": "Proprietary",
-    "link": "https://research.meta.ai/blog/muse-wonder",
-    "lo": 1508.0,
-    "name": "Muse Wonder (Max)",
-    "open": false,
-    "org": "Meta",
-    "rank": 5,
-    "released": "2026-10-12",
-    "score": 1513.2,
-    "slug": "muse-wonder-max",
-    "votes": 24740
-   },
-   {
-    "cats": {
-     "expert": 19,
-     "hard_prompts": 11,
-     "math": 8
-    },
-    "hi": 1513.6,
-    "license": "Proprietary",
-    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "lo": 1499.5,
-    "name": "Claude Fable 5.2 (Max)",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 6,
-    "released": "2026-11-09",
-    "score": 1506.6,
-    "slug": "claude-fable-5-2-max",
-    "votes": 10305
-   },
-   {
-    "cats": {
-     "expert": 6,
-     "hard_prompts": 7,
-     "math": 7
-    },
-    "hi": 1508.1,
-    "license": "Proprietary",
-    "lo": 1499.7,
-    "name": "Claude Fable 5 (High)",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 7,
-    "score": 1503.9,
-    "slug": "claude-fable-5-high",
-    "votes": 45001
-   },
-   {
-    "cats": {
-     "expert": 3,
-     "hard_prompts": 8,
-     "math": 13
-    },
-    "hi": 1509.0,
-    "license": "Proprietary",
-    "lo": 1498.5,
+    "lo": 1505.5,
     "name": "Claude Opus 5.5 (High)",
     "open": false,
     "org": "Anthropic",
-    "rank": 8,
-    "score": 1503.7,
+    "rank": 5,
+    "score": 1510.8,
     "slug": "claude-opus-5-5-high",
     "votes": 24236
    },
    {
     "cats": {
-     "expert": 7,
-     "hard_prompts": 6,
-     "math": 10
-    },
-    "hi": 1506.2,
-    "license": "Proprietary",
-    "lo": 1499.6,
-    "name": "Claude Opus 4.6 (High)",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 9,
-    "score": 1502.9,
-    "slug": "claude-opus-4-6-high",
-    "votes": 83742
-   },
-   {
-    "cats": {
+     "creative_writing": 7,
      "expert": 10,
-     "hard_prompts": 10,
-     "math": 20
+     "instruction_following": 7
     },
-    "hi": 1505.0,
+    "hi": 1515.7,
     "license": "Proprietary",
-    "lo": 1497.5,
-    "name": "Claude Opus 4.7 (High)",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 10,
-    "score": 1501.3,
-    "slug": "claude-opus-4-7-high",
-    "votes": 63760
-   },
-   {
-    "cats": {
-     "expert": 14,
-     "hard_prompts": 12,
-     "math": 3
-    },
-    "hi": 1505.9,
-    "license": "Proprietary",
-    "lo": 1495.9,
+    "lo": 1505.7,
     "name": "Claude Fable 5.1 (Max)",
     "open": false,
     "org": "Anthropic",
-    "rank": 11,
-    "score": 1500.9,
+    "rank": 6,
+    "score": 1510.7,
     "slug": "claude-fable-5-1-max",
     "votes": 27156
    },
    {
     "cats": {
-     "expert": 26,
-     "hard_prompts": 16,
-     "math": 28
+     "creative_writing": 13,
+     "expert": 7,
+     "instruction_following": 8
     },
-    "hi": 1501.9,
+    "hi": 1511.0,
     "license": "Proprietary",
-    "lo": 1492.9,
-    "name": "Muse Spark 1.3 (Max)",
-    "open": false,
-    "org": "Meta",
-    "rank": 12,
-    "score": 1497.4,
-    "slug": "muse-spark-1-3-max",
-    "votes": 38714
-   },
-   {
-    "cats": {
-     "expert": 11,
-     "hard_prompts": 9,
-     "math": 17
-    },
-    "hi": 1499.6,
-    "license": "Proprietary",
-    "lo": 1493.2,
-    "name": "Claude Opus 4.6",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 13,
-    "score": 1496.4,
-    "slug": "claude-opus-4-6",
-    "votes": 88547
-   },
-   {
-    "cats": {
-     "expert": 20,
-     "hard_prompts": 14,
-     "math": 11
-    },
-    "hi": 1499.7,
-    "license": "Proprietary",
-    "lo": 1492.4,
-    "name": "Gemini 3.8 Flash (High)",
-    "open": false,
-    "org": "Google",
-    "rank": 14,
-    "score": 1496.0,
-    "slug": "gemini-3-8-flash-high",
-    "votes": 108650
-   },
-   {
-    "cats": {
-     "expert": 12,
-     "hard_prompts": 20,
-     "math": 18
-    },
-    "hi": 1505.1,
-    "license": "Proprietary",
-    "lo": 1486.0,
-    "name": "Gemini Helium (xHigh)",
-    "open": false,
-    "org": "Google",
-    "rank": 15,
-    "score": 1495.5,
-    "slug": "gemini-helium-xhigh",
-    "votes": 5582
-   },
-   {
-    "cats": {
-     "expert": 9,
-     "hard_prompts": 18,
-     "math": 9
-    },
-    "hi": 1500.8,
-    "license": "Proprietary",
-    "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
-    "lo": 1488.2,
-    "name": "Gemini 4 Hydrogen (xHigh)",
-    "open": false,
-    "org": "Google",
-    "rank": 16,
-    "released": "2026-11-12",
-    "score": 1494.5,
-    "slug": "gemini-4-hydrogen-xhigh",
-    "votes": 12936
-   },
-   {
-    "cats": {
-     "expert": 13,
-     "hard_prompts": 13,
-     "math": 35
-    },
-    "hi": 1497.8,
-    "license": "Proprietary",
-    "lo": 1490.2,
-    "name": "Claude Opus 4.7",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 17,
-    "score": 1494.0,
-    "slug": "claude-opus-4-7",
-    "votes": 64820
-   },
-   {
-    "cats": {
-     "expert": 49,
-     "hard_prompts": 19,
-     "math": 38
-    },
-    "hi": 1499.0,
-    "license": "Proprietary",
-    "lo": 1488.9,
-    "name": "Muse Spark 1.2 (xHigh)",
-    "open": false,
-    "org": "Meta",
-    "rank": 18,
-    "score": 1493.9,
-    "slug": "muse-spark-1-2-xhigh",
-    "votes": 24527
-   },
-   {
-    "cats": {
-     "expert": 46,
-     "hard_prompts": 23,
-     "math": 30
-    },
-    "hi": 1495.6,
-    "license": "Proprietary",
-    "lo": 1487.3,
-    "name": "Muse Spark 1.1",
-    "open": false,
-    "org": "Meta",
-    "rank": 19,
-    "score": 1491.5,
-    "slug": "muse-spark-1-1",
-    "votes": 45060
-   },
-   {
-    "cats": {
-     "expert": 27,
-     "hard_prompts": 25,
-     "math": 21
-    },
-    "hi": 1494.9,
-    "license": "Proprietary",
-    "lo": 1485.5,
-    "name": "Gemini 3.7 Flash (High)",
-    "open": false,
-    "org": "Google",
-    "rank": 20,
-    "score": 1490.2,
-    "slug": "gemini-3-7-flash-high",
-    "votes": 32829
-   },
-   {
-    "cats": {
-     "expert": 68,
-     "hard_prompts": 29,
-     "math": 67
-    },
-    "hi": 1495.7,
-    "license": "Proprietary",
-    "lo": 1484.2,
-    "name": "Muse Spark",
-    "open": false,
-    "org": "Meta",
-    "rank": 21,
-    "score": 1490.0,
-    "slug": "muse-spark",
-    "votes": 13921
-   },
-   {
-    "cats": {
-     "expert": 8,
-     "hard_prompts": 17,
-     "math": 6
-    },
-    "hi": 1493.2,
-    "license": "Proprietary",
-    "lo": 1486.0,
-    "name": "Claude Opus 5 (High)",
-    "open": false,
-    "org": "Anthropic",
-    "rank": 22,
-    "score": 1489.6,
-    "slug": "claude-opus-5-high",
-    "votes": 72828
-   },
-   {
-    "cats": {
-     "expert": 17,
-     "hard_prompts": 22,
-     "math": 12
-    },
-    "hi": 1493.4,
-    "license": "Proprietary",
-    "lo": 1484.0,
+    "lo": 1501.6,
     "name": "Claude Opus 5 (Max)",
     "open": false,
     "org": "Anthropic",
-    "rank": 23,
-    "score": 1488.7,
+    "rank": 7,
+    "score": 1506.3,
     "slug": "claude-opus-5-max",
     "votes": 35311
    },
    {
     "cats": {
-     "expert": 18,
-     "hard_prompts": 15,
-     "math": 16
+     "creative_writing": 6,
+     "expert": 8,
+     "instruction_following": 10
     },
-    "hi": 1492.0,
-    "license": "Kimi K3 license",
-    "lo": 1484.0,
-    "name": "Kimi K3 (Max)",
-    "open": true,
-    "org": "Moonshot AI",
-    "rank": 24,
-    "score": 1488.0,
-    "slug": "kimi-k3-max",
-    "votes": 51763
-   },
-   {
-    "cats": {
-     "expert": 39,
-     "hard_prompts": 27,
-     "math": 36
-    },
-    "hi": 1489.9,
+    "hi": 1512.3,
     "license": "Proprietary",
-    "lo": 1484.0,
-    "name": "Gemini 3.1 Pro Preview",
+    "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+    "lo": 1499.7,
+    "name": "Gemini 4 Hydrogen (xHigh)",
     "open": false,
     "org": "Google",
-    "rank": 25,
-    "score": 1487.0,
-    "slug": "gemini-3-1-pro-preview",
-    "votes": 131202
+    "rank": 8,
+    "released": "2026-11-12",
+    "score": 1506.0,
+    "slug": "gemini-4-hydrogen-xhigh",
+    "votes": 12936
    },
    {
     "cats": {
-     "expert": 59,
-     "hard_prompts": 36,
-     "math": 52
+     "creative_writing": 17,
+     "expert": 19,
+     "instruction_following": 16
     },
-    "hi": 1489.6,
+    "hi": 1510.0,
     "license": "Proprietary",
-    "lo": 1482.0,
-    "name": "Gemini 3 Pro",
+    "link": "https://research.meta.ai/blog/muse-wonder",
+    "lo": 1499.6,
+    "name": "Muse Wonder (Max)",
+    "open": false,
+    "org": "Meta",
+    "rank": 9,
+    "released": "2026-10-12",
+    "score": 1504.8,
+    "slug": "muse-wonder-max",
+    "votes": 24740
+   },
+   {
+    "cats": {
+     "creative_writing": 8,
+     "expert": 9,
+     "instruction_following": 14
+    },
+    "hi": 1512.3,
+    "license": "Proprietary",
+    "lo": 1493.2,
+    "name": "Gemini Helium (xHigh)",
     "open": false,
     "org": "Google",
-    "rank": 26,
-    "score": 1485.8,
-    "slug": "gemini-3-pro",
-    "votes": 41723
+    "rank": 10,
+    "score": 1502.8,
+    "slug": "gemini-helium-xhigh",
+    "votes": 5582
    },
    {
     "cats": {
-     "expert": 15,
-     "hard_prompts": 24,
-     "math": 29
+     "creative_writing": 14,
+     "expert": 6,
+     "instruction_following": 9
     },
-    "hi": 1489.5,
+    "hi": 1505.8,
     "license": "Proprietary",
-    "lo": 1481.0,
-    "name": "GPT-5.6 Sol (xHigh)",
-    "open": false,
-    "org": "OpenAI",
-    "rank": 27,
-    "score": 1485.3,
-    "slug": "gpt-5-6-sol-xhigh",
-    "votes": 43480
-   },
-   {
-    "cats": {
-     "expert": 25,
-     "hard_prompts": 31,
-     "math": 19
-    },
-    "hi": 1490.9,
-    "license": "Kimi K3.1 Pro License",
-    "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "lo": 1478.1,
-    "name": "Kimi K3.1 Pro (Max)",
-    "open": true,
-    "org": "Moonshot AI",
-    "rank": 28,
-    "released": "2026-10-23",
-    "score": 1484.5,
-    "slug": "kimi-k3-1-pro-max",
-    "votes": 13832
-   },
-   {
-    "cats": {
-     "expert": 31,
-     "hard_prompts": 26,
-     "math": 22
-    },
-    "hi": 1488.6,
-    "license": "Proprietary",
-    "lo": 1480.3,
-    "name": "Qwen3.8-Max",
-    "open": false,
-    "org": "Alibaba",
-    "rank": 29,
-    "score": 1484.4,
-    "slug": "qwen3-8-max",
-    "votes": 48751
-   },
-   {
-    "cats": {
-     "expert": 53,
-     "hard_prompts": 38,
-     "math": 26
-    },
-    "hi": 1486.9,
-    "license": "Proprietary",
-    "lo": 1478.0,
-    "name": "Gemini 3.6 Flash (High)",
-    "open": false,
-    "org": "Google",
-    "rank": 30,
-    "score": 1482.4,
-    "slug": "gemini-3-6-flash-high",
-    "votes": 35024
-   },
-   {
-    "cats": {
-     "expert": 21,
-     "hard_prompts": 28,
-     "math": 24
-    },
-    "hi": 1486.6,
-    "license": "MIT",
-    "lo": 1478.0,
-    "name": "GLM-5.3 (Max)",
-    "open": true,
-    "org": "Z.ai",
-    "rank": 31,
-    "score": 1482.3,
-    "slug": "glm-5-3-max",
-    "votes": 42595
-   },
-   {
-    "cats": {
-     "expert": 22,
-     "hard_prompts": 21,
-     "math": 32
-    },
-    "hi": 1485.9,
-    "license": "Proprietary",
-    "lo": 1478.1,
-    "name": "Claude Opus 4.8 (High)",
+    "lo": 1498.5,
+    "name": "Claude Opus 5 (High)",
     "open": false,
     "org": "Anthropic",
-    "rank": 32,
-    "score": 1482.0,
-    "slug": "claude-opus-4-8-high",
-    "votes": 62624
+    "rank": 11,
+    "score": 1502.1,
+    "slug": "claude-opus-5-high",
+    "votes": 72828
    },
    {
     "cats": {
-     "expert": 24,
-     "hard_prompts": 30,
-     "math": 23
+     "creative_writing": 10,
+     "expert": 11,
+     "instruction_following": 6
     },
-    "hi": 1487.3,
+    "hi": 1504.8,
     "license": "Proprietary",
-    "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
-    "lo": 1476.4,
-    "name": "GPT-6.1 Sol (Max)",
+    "lo": 1498.4,
+    "name": "Claude Opus 4.6 (High)",
     "open": false,
-    "org": "OpenAI",
-    "rank": 33,
-    "released": "2026-09-29",
-    "score": 1481.8,
-    "slug": "gpt-6-1-sol-max",
-    "votes": 21387
+    "org": "Anthropic",
+    "rank": 12,
+    "score": 1501.6,
+    "slug": "claude-opus-4-6-high",
+    "votes": 83742
    },
    {
     "cats": {
-     "expert": 35,
-     "hard_prompts": 37,
-     "math": 34
+     "creative_writing": 11,
+     "expert": 15,
+     "instruction_following": 15
     },
-    "hi": 1485.1,
+    "hi": 1502.8,
     "license": "Proprietary",
-    "lo": 1477.6,
-    "name": "GPT-5.5 (High)",
+    "lo": 1495.5,
+    "name": "Gemini 3.8 Flash (High)",
     "open": false,
-    "org": "OpenAI",
-    "rank": 34,
-    "score": 1481.3,
-    "slug": "gpt-5-5-high",
-    "votes": 67730
+    "org": "Google",
+    "rank": 13,
+    "score": 1499.1,
+    "slug": "gemini-3-8-flash-high",
+    "votes": 108650
    },
    {
     "cats": {
-     "expert": 23,
-     "hard_prompts": 34,
-     "math": 42
+     "creative_writing": 19,
+     "expert": 13,
+     "instruction_following": 11
     },
-    "hi": 1489.5,
+    "hi": 1499.8,
+    "license": "Proprietary",
+    "lo": 1493.5,
+    "name": "Claude Opus 4.6",
+    "open": false,
+    "org": "Anthropic",
+    "rank": 14,
+    "score": 1496.7,
+    "slug": "claude-opus-4-6",
+    "votes": 88547
+   },
+   {
+    "cats": {
+     "creative_writing": 23,
+     "expert": 27,
+     "instruction_following": 26
+    },
+    "hi": 1496.9,
+    "license": "Proprietary",
+    "lo": 1487.9,
+    "name": "Muse Spark 1.3 (Max)",
+    "open": false,
+    "org": "Meta",
+    "rank": 15,
+    "score": 1492.4,
+    "slug": "muse-spark-1-3-max",
+    "votes": 38714
+   },
+   {
+    "cats": {
+     "creative_writing": 25,
+     "expert": 12,
+     "instruction_following": 17
+    },
+    "hi": 1501.2,
     "license": "MIT",
-    "lo": 1470.5,
+    "lo": 1482.3,
     "name": "MiMo-V2.6-Pro",
     "open": true,
     "org": "Xiaomi",
-    "rank": 35,
-    "score": 1480.0,
+    "rank": 16,
+    "score": 1491.7,
     "slug": "mimo-v2-6-pro",
     "votes": 4024
    },
    {
     "cats": {
-     "expert": 65,
-     "hard_prompts": 48,
-     "math": 27
+     "creative_writing": 12,
+     "expert": 14,
+     "instruction_following": 12
     },
-    "hi": 1482.4,
+    "hi": 1495.7,
     "license": "Proprietary",
-    "lo": 1474.5,
+    "lo": 1487.4,
+    "name": "Claude Fable 5 (High)",
+    "open": false,
+    "org": "Anthropic",
+    "rank": 17,
+    "score": 1491.6,
+    "slug": "claude-fable-5-high",
+    "votes": 45001
+   },
+   {
+    "cats": {
+     "creative_writing": 15,
+     "expert": 18,
+     "instruction_following": 13
+    },
+    "hi": 1493.7,
+    "license": "Proprietary",
+    "lo": 1486.2,
+    "name": "Claude Opus 4.7 (High)",
+    "open": false,
+    "org": "Anthropic",
+    "rank": 18,
+    "score": 1489.9,
+    "slug": "claude-opus-4-7-high",
+    "votes": 63760
+   },
+   {
+    "cats": {
+     "creative_writing": 16,
+     "expert": 21,
+     "instruction_following": 22
+    },
+    "hi": 1494.4,
+    "license": "Proprietary",
+    "lo": 1485.0,
+    "name": "Gemini 3.7 Flash (High)",
+    "open": false,
+    "org": "Google",
+    "rank": 19,
+    "score": 1489.7,
+    "slug": "gemini-3-7-flash-high",
+    "votes": 32829
+   },
+   {
+    "cats": {
+     "creative_writing": 18,
+     "expert": 25,
+     "instruction_following": 20
+    },
+    "hi": 1490.5,
+    "license": "Proprietary",
+    "lo": 1482.1,
+    "name": "Qwen3.8-Max",
+    "open": false,
+    "org": "Alibaba",
+    "rank": 20,
+    "score": 1486.3,
+    "slug": "qwen3-8-max",
+    "votes": 48751
+   },
+   {
+    "cats": {
+     "creative_writing": 47,
+     "expert": 51,
+     "instruction_following": 41
+    },
+    "hi": 1489.6,
+    "license": "Proprietary",
+    "lo": 1479.5,
+    "name": "Muse Spark 1.2 (xHigh)",
+    "open": false,
+    "org": "Meta",
+    "rank": 21,
+    "score": 1484.5,
+    "slug": "muse-spark-1-2-xhigh",
+    "votes": 24527
+   },
+   {
+    "cats": {
+     "creative_writing": 22,
+     "expert": 17,
+     "instruction_following": 18
+    },
+    "hi": 1487.1,
+    "license": "Proprietary",
+    "lo": 1479.6,
+    "name": "Claude Opus 4.7",
+    "open": false,
+    "org": "Anthropic",
+    "rank": 22,
+    "score": 1483.3,
+    "slug": "claude-opus-4-7",
+    "votes": 64820
+   },
+   {
+    "cats": {
+     "creative_writing": 26,
+     "expert": 38,
+     "instruction_following": 39
+    },
+    "hi": 1486.9,
+    "license": "Proprietary",
+    "lo": 1479.1,
     "name": "Gemini 3.5 Flash (High)",
     "open": false,
     "org": "Google",
-    "rank": 36,
-    "score": 1478.4,
+    "rank": 23,
+    "score": 1483.0,
     "slug": "gemini-3-5-flash-high",
     "votes": 47111
    },
    {
     "cats": {
-     "expert": 28,
-     "hard_prompts": 33,
-     "math": 40
+     "creative_writing": 9,
+     "expert": 30,
+     "instruction_following": 19
     },
-    "hi": 1482.7,
+    "hi": 1488.0,
     "license": "Proprietary",
-    "lo": 1472.7,
-    "name": "GPT-6 Astra (Max)",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "lo": 1473.9,
+    "name": "Claude Fable 5.2 (Max)",
     "open": false,
-    "org": "OpenAI",
-    "rank": 37,
-    "score": 1477.7,
-    "slug": "gpt-6-astra-max",
-    "votes": 26407
+    "org": "Anthropic",
+    "rank": 24,
+    "released": "2026-11-09",
+    "score": 1480.9,
+    "slug": "claude-fable-5-2-max",
+    "votes": 10305
    },
    {
     "cats": {
-     "expert": 36,
-     "hard_prompts": 41,
-     "math": 25
+     "creative_writing": 20,
+     "expert": 52,
+     "instruction_following": 42
     },
-    "hi": 1480.0,
+    "hi": 1483.1,
     "license": "Proprietary",
-    "lo": 1472.6,
-    "name": "GPT-5.5",
+    "lo": 1477.3,
+    "name": "Gemini 3.1 Pro Preview",
     "open": false,
-    "org": "OpenAI",
-    "rank": 38,
-    "score": 1476.3,
-    "slug": "gpt-5-5",
-    "votes": 69326
+    "org": "Google",
+    "rank": 25,
+    "score": 1480.2,
+    "slug": "gemini-3-1-pro-preview",
+    "votes": 131202
    },
    {
     "cats": {
-     "expert": 74,
-     "hard_prompts": 50,
-     "math": 41
+     "creative_writing": 21,
+     "expert": 64,
+     "instruction_following": 49
     },
-    "hi": 1480.3,
+    "hi": 1483.5,
     "license": "Proprietary",
-    "lo": 1472.0,
+    "lo": 1476.0,
+    "name": "Gemini 3 Pro",
+    "open": false,
+    "org": "Google",
+    "rank": 26,
+    "score": 1479.8,
+    "slug": "gemini-3-pro",
+    "votes": 41723
+   },
+   {
+    "cats": {
+     "creative_writing": 60,
+     "expert": 60,
+     "instruction_following": 51
+    },
+    "hi": 1483.6,
+    "license": "Proprietary",
+    "lo": 1475.3,
+    "name": "Muse Spark 1.1",
+    "open": false,
+    "org": "Meta",
+    "rank": 27,
+    "score": 1479.4,
+    "slug": "muse-spark-1-1",
+    "votes": 45060
+   },
+   {
+    "cats": {
+     "creative_writing": 28,
+     "expert": 44,
+     "instruction_following": 38
+    },
+    "hi": 1483.7,
+    "license": "Proprietary",
+    "lo": 1474.8,
+    "name": "Gemini 3.6 Flash (High)",
+    "open": false,
+    "org": "Google",
+    "rank": 28,
+    "score": 1479.3,
+    "slug": "gemini-3-6-flash-high",
+    "votes": 35024
+   },
+   {
+    "cats": {
+     "creative_writing": 24,
+     "expert": 50,
+     "instruction_following": 43
+    },
+    "hi": 1482.1,
+    "license": "Proprietary",
+    "lo": 1473.8,
     "name": "Gemini 3.5 Flash (Medium)",
     "open": false,
     "org": "Google",
-    "rank": 39,
-    "score": 1476.2,
+    "rank": 29,
+    "score": 1477.9,
     "slug": "gemini-3-5-flash-medium",
     "votes": 45876
    },
    {
     "cats": {
-     "expert": 71,
-     "hard_prompts": 43,
-     "math": 80
+     "creative_writing": 32,
+     "expert": 16,
+     "instruction_following": 25
     },
-    "hi": 1482.6,
+    "hi": 1480.4,
+    "license": "MIT",
+    "lo": 1471.8,
+    "name": "GLM-5.3 (Max)",
+    "open": true,
+    "org": "Z.ai",
+    "rank": 30,
+    "score": 1476.1,
+    "slug": "glm-5-3-max",
+    "votes": 42595
+   },
+   {
+    "cats": {
+     "creative_writing": 33,
+     "expert": 20,
+     "instruction_following": 21
+    },
+    "hi": 1479.1,
+    "license": "Kimi K3 license",
+    "lo": 1471.2,
+    "name": "Kimi K3 (Max)",
+    "open": true,
+    "org": "Moonshot AI",
+    "rank": 31,
+    "score": 1475.2,
+    "slug": "kimi-k3-max",
+    "votes": 51763
+   },
+   {
+    "cats": {
+     "creative_writing": 31,
+     "expert": 87,
+     "instruction_following": 66
+    },
+    "hi": 1480.7,
     "license": "Proprietary",
-    "lo": 1469.6,
-    "name": "Muse Ember 1.0 (Max)",
+    "lo": 1469.2,
+    "name": "Muse Spark",
     "open": false,
     "org": "Meta",
+    "rank": 32,
+    "score": 1475.0,
+    "slug": "muse-spark",
+    "votes": 13921
+   },
+   {
+    "cats": {
+     "creative_writing": 41,
+     "expert": 47,
+     "instruction_following": 47
+    },
+    "hi": 1484.3,
+    "license": "Proprietary",
+    "lo": 1464.8,
+    "name": "Qwen3.7-Max-Preview",
+    "open": false,
+    "org": "Alibaba",
+    "rank": 33,
+    "score": 1474.6,
+    "slug": "qwen3-7-max-preview",
+    "votes": 3876
+   },
+   {
+    "cats": {
+     "creative_writing": 27,
+     "expert": 45,
+     "instruction_following": 37
+    },
+    "hi": 1476.1,
+    "license": "Proprietary",
+    "lo": 1466.3,
+    "name": "Qwen3.5-Max-Preview",
+    "open": false,
+    "org": "Alibaba",
+    "rank": 34,
+    "score": 1471.2,
+    "slug": "qwen3-5-max-preview",
+    "votes": 22300
+   },
+   {
+    "cats": {
+     "creative_writing": 37,
+     "expert": 28,
+     "instruction_following": 27
+    },
+    "hi": 1474.9,
+    "license": "Proprietary",
+    "lo": 1467.5,
+    "name": "GPT-5.5 (High)",
+    "open": false,
+    "org": "OpenAI",
+    "rank": 35,
+    "score": 1471.2,
+    "slug": "gpt-5-5-high",
+    "votes": 67730
+   },
+   {
+    "cats": {
+     "creative_writing": 29,
+     "expert": 24,
+     "instruction_following": 23
+    },
+    "hi": 1474.8,
+    "license": "Proprietary",
+    "link": "https://www.anthropic.com/claude-sonnet-5-5",
+    "lo": 1464.4,
+    "name": "Claude Sonnet 5.5 (xHigh)",
+    "open": false,
+    "org": "Anthropic",
+    "rank": 36,
+    "released": "2026-09-28",
+    "score": 1469.6,
+    "slug": "claude-sonnet-5-5-xhigh",
+    "votes": 22883
+   },
+   {
+    "cats": {
+     "creative_writing": 30,
+     "expert": 46,
+     "instruction_following": 40
+    },
+    "hi": 1473.4,
+    "license": "MIT",
+    "lo": 1465.3,
+    "name": "GLM-5.2 (Max)",
+    "open": true,
+    "org": "Z.ai",
+    "rank": 37,
+    "score": 1469.4,
+    "slug": "glm-5-2-max",
+    "votes": 53603
+   },
+   {
+    "cats": {
+     "creative_writing": 46,
+     "expert": 23,
+     "instruction_following": 29
+    },
+    "hi": 1473.4,
+    "license": "MIT",
+    "lo": 1465.4,
+    "name": "GLM-5.3-Flash",
+    "open": true,
+    "org": "Z.ai",
+    "rank": 38,
+    "score": 1469.4,
+    "slug": "glm-5-3-flash",
+    "votes": 72155
+   },
+   {
+    "cats": {
+     "creative_writing": 58,
+     "expert": 29,
+     "instruction_following": 36
+    },
+    "hi": 1472.7,
+    "license": "Proprietary",
+    "lo": 1465.2,
+    "name": "GPT-5.4 (High)",
+    "open": false,
+    "org": "OpenAI",
+    "rank": 39,
+    "score": 1469.0,
+    "slug": "gpt-5-4-high",
+    "votes": 63657
+   },
+   {
+    "cats": {
+     "creative_writing": 52,
+     "expert": 42,
+     "instruction_following": 45
+    },
+    "hi": 1472.2,
+    "license": "Proprietary",
+    "lo": 1463.1,
+    "name": "ERNIE 5.1",
+    "open": false,
+    "org": "Baidu",
     "rank": 40,
-    "score": 1476.1,
-    "slug": "muse-ember-1-0-max",
-    "votes": 13308
+    "score": 1467.6,
+    "slug": "ernie-5-1",
+    "votes": 38791
    }
   ],
   "published": "2026-12-18",
@@ -714,701 +712,699 @@
  "items": [
   {
    "cats": {
+    "creative_writing": 3,
     "expert": 1,
-    "hard_prompts": 1,
-    "math": 1
+    "instruction_following": 2
    },
-   "hi": 1560.7,
+   "hi": 1556.3,
    "license": "Proprietary",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "lo": 1538.6,
+   "lo": 1534.2,
    "name": "GPT-6.3 Astra (Max)",
    "open": false,
    "org": "OpenAI",
    "rank": 1,
    "released": "2026-12-11",
-   "score": 1549.6,
+   "score": 1545.2,
    "slug": "gpt-6-3-astra-max",
    "votes": 4143
   },
   {
    "cats": {
+    "creative_writing": 1,
     "expert": 2,
-    "hard_prompts": 2,
-    "math": 4
+    "instruction_following": 1
    },
-   "hi": 1533.6,
+   "hi": 1543.9,
    "license": "Proprietary",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-   "lo": 1520.4,
+   "lo": 1530.8,
    "name": "Gemini 4 Carbon (High)",
    "open": false,
    "org": "Google",
    "rank": 2,
    "released": "2026-11-10",
-   "score": 1527.0,
+   "score": 1537.4,
    "slug": "gemini-4-carbon-high",
    "votes": 12069
   },
   {
    "cats": {
+    "creative_writing": 2,
     "expert": 5,
-    "hard_prompts": 3,
-    "math": 2
+    "instruction_following": 3
    },
-   "hi": 1527.2,
+   "hi": 1535.4,
    "license": "Proprietary",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
-   "lo": 1518.1,
+   "lo": 1526.4,
    "name": "Gemini 4 Argon (High)",
    "open": false,
    "org": "Google",
    "rank": 3,
    "released": "2026-10-13",
-   "score": 1522.7,
+   "score": 1530.9,
    "slug": "gemini-4-argon-high",
    "votes": 44564
   },
   {
    "cats": {
-    "expert": 4,
-    "hard_prompts": 4,
-    "math": 5
+    "creative_writing": 4,
+    "expert": 3,
+    "instruction_following": 4
    },
-   "hi": 1519.9,
+   "hi": 1529.8,
    "license": "Proprietary",
    "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
-   "lo": 1507.2,
+   "lo": 1517.2,
    "name": "Gemini 4 Neon (xHigh)",
    "open": false,
    "org": "Google",
    "rank": 4,
    "released": "2026-11-18",
-   "score": 1513.5,
+   "score": 1523.5,
    "slug": "gemini-4-neon-xhigh",
    "votes": 13829
   },
   {
    "cats": {
-    "expert": 16,
-    "hard_prompts": 5,
-    "math": 14
+    "creative_writing": 5,
+    "expert": 4,
+    "instruction_following": 5
    },
-   "hi": 1518.4,
+   "hi": 1516.0,
    "license": "Proprietary",
-   "link": "https://research.meta.ai/blog/muse-wonder",
-   "lo": 1508.0,
-   "name": "Muse Wonder (Max)",
-   "open": false,
-   "org": "Meta",
-   "rank": 5,
-   "released": "2026-10-12",
-   "score": 1513.2,
-   "slug": "muse-wonder-max",
-   "votes": 24740
-  },
-  {
-   "cats": {
-    "expert": 19,
-    "hard_prompts": 11,
-    "math": 8
-   },
-   "hi": 1513.6,
-   "license": "Proprietary",
-   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-   "lo": 1499.5,
-   "name": "Claude Fable 5.2 (Max)",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 6,
-   "released": "2026-11-09",
-   "score": 1506.6,
-   "slug": "claude-fable-5-2-max",
-   "votes": 10305
-  },
-  {
-   "cats": {
-    "expert": 6,
-    "hard_prompts": 7,
-    "math": 7
-   },
-   "hi": 1508.1,
-   "license": "Proprietary",
-   "lo": 1499.7,
-   "name": "Claude Fable 5 (High)",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 7,
-   "score": 1503.9,
-   "slug": "claude-fable-5-high",
-   "votes": 45001
-  },
-  {
-   "cats": {
-    "expert": 3,
-    "hard_prompts": 8,
-    "math": 13
-   },
-   "hi": 1509.0,
-   "license": "Proprietary",
-   "lo": 1498.5,
+   "lo": 1505.5,
    "name": "Claude Opus 5.5 (High)",
    "open": false,
    "org": "Anthropic",
-   "rank": 8,
-   "score": 1503.7,
+   "rank": 5,
+   "score": 1510.8,
    "slug": "claude-opus-5-5-high",
    "votes": 24236
   },
   {
    "cats": {
-    "expert": 7,
-    "hard_prompts": 6,
-    "math": 10
-   },
-   "hi": 1506.2,
-   "license": "Proprietary",
-   "lo": 1499.6,
-   "name": "Claude Opus 4.6 (High)",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 9,
-   "score": 1502.9,
-   "slug": "claude-opus-4-6-high",
-   "votes": 83742
-  },
-  {
-   "cats": {
+    "creative_writing": 7,
     "expert": 10,
-    "hard_prompts": 10,
-    "math": 20
+    "instruction_following": 7
    },
-   "hi": 1505.0,
+   "hi": 1515.7,
    "license": "Proprietary",
-   "lo": 1497.5,
-   "name": "Claude Opus 4.7 (High)",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 10,
-   "score": 1501.3,
-   "slug": "claude-opus-4-7-high",
-   "votes": 63760
-  },
-  {
-   "cats": {
-    "expert": 14,
-    "hard_prompts": 12,
-    "math": 3
-   },
-   "hi": 1505.9,
-   "license": "Proprietary",
-   "lo": 1495.9,
+   "lo": 1505.7,
    "name": "Claude Fable 5.1 (Max)",
    "open": false,
    "org": "Anthropic",
-   "rank": 11,
-   "score": 1500.9,
+   "rank": 6,
+   "score": 1510.7,
    "slug": "claude-fable-5-1-max",
    "votes": 27156
   },
   {
    "cats": {
-    "expert": 26,
-    "hard_prompts": 16,
-    "math": 28
+    "creative_writing": 13,
+    "expert": 7,
+    "instruction_following": 8
    },
-   "hi": 1501.9,
+   "hi": 1511.0,
    "license": "Proprietary",
-   "lo": 1492.9,
-   "name": "Muse Spark 1.3 (Max)",
-   "open": false,
-   "org": "Meta",
-   "rank": 12,
-   "score": 1497.4,
-   "slug": "muse-spark-1-3-max",
-   "votes": 38714
-  },
-  {
-   "cats": {
-    "expert": 11,
-    "hard_prompts": 9,
-    "math": 17
-   },
-   "hi": 1499.6,
-   "license": "Proprietary",
-   "lo": 1493.2,
-   "name": "Claude Opus 4.6",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 13,
-   "score": 1496.4,
-   "slug": "claude-opus-4-6",
-   "votes": 88547
-  },
-  {
-   "cats": {
-    "expert": 20,
-    "hard_prompts": 14,
-    "math": 11
-   },
-   "hi": 1499.7,
-   "license": "Proprietary",
-   "lo": 1492.4,
-   "name": "Gemini 3.8 Flash (High)",
-   "open": false,
-   "org": "Google",
-   "rank": 14,
-   "score": 1496.0,
-   "slug": "gemini-3-8-flash-high",
-   "votes": 108650
-  },
-  {
-   "cats": {
-    "expert": 12,
-    "hard_prompts": 20,
-    "math": 18
-   },
-   "hi": 1505.1,
-   "license": "Proprietary",
-   "lo": 1486.0,
-   "name": "Gemini Helium (xHigh)",
-   "open": false,
-   "org": "Google",
-   "rank": 15,
-   "score": 1495.5,
-   "slug": "gemini-helium-xhigh",
-   "votes": 5582
-  },
-  {
-   "cats": {
-    "expert": 9,
-    "hard_prompts": 18,
-    "math": 9
-   },
-   "hi": 1500.8,
-   "license": "Proprietary",
-   "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
-   "lo": 1488.2,
-   "name": "Gemini 4 Hydrogen (xHigh)",
-   "open": false,
-   "org": "Google",
-   "rank": 16,
-   "released": "2026-11-12",
-   "score": 1494.5,
-   "slug": "gemini-4-hydrogen-xhigh",
-   "votes": 12936
-  },
-  {
-   "cats": {
-    "expert": 13,
-    "hard_prompts": 13,
-    "math": 35
-   },
-   "hi": 1497.8,
-   "license": "Proprietary",
-   "lo": 1490.2,
-   "name": "Claude Opus 4.7",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 17,
-   "score": 1494.0,
-   "slug": "claude-opus-4-7",
-   "votes": 64820
-  },
-  {
-   "cats": {
-    "expert": 49,
-    "hard_prompts": 19,
-    "math": 38
-   },
-   "hi": 1499.0,
-   "license": "Proprietary",
-   "lo": 1488.9,
-   "name": "Muse Spark 1.2 (xHigh)",
-   "open": false,
-   "org": "Meta",
-   "rank": 18,
-   "score": 1493.9,
-   "slug": "muse-spark-1-2-xhigh",
-   "votes": 24527
-  },
-  {
-   "cats": {
-    "expert": 46,
-    "hard_prompts": 23,
-    "math": 30
-   },
-   "hi": 1495.6,
-   "license": "Proprietary",
-   "lo": 1487.3,
-   "name": "Muse Spark 1.1",
-   "open": false,
-   "org": "Meta",
-   "rank": 19,
-   "score": 1491.5,
-   "slug": "muse-spark-1-1",
-   "votes": 45060
-  },
-  {
-   "cats": {
-    "expert": 27,
-    "hard_prompts": 25,
-    "math": 21
-   },
-   "hi": 1494.9,
-   "license": "Proprietary",
-   "lo": 1485.5,
-   "name": "Gemini 3.7 Flash (High)",
-   "open": false,
-   "org": "Google",
-   "rank": 20,
-   "score": 1490.2,
-   "slug": "gemini-3-7-flash-high",
-   "votes": 32829
-  },
-  {
-   "cats": {
-    "expert": 68,
-    "hard_prompts": 29,
-    "math": 67
-   },
-   "hi": 1495.7,
-   "license": "Proprietary",
-   "lo": 1484.2,
-   "name": "Muse Spark",
-   "open": false,
-   "org": "Meta",
-   "rank": 21,
-   "score": 1490.0,
-   "slug": "muse-spark",
-   "votes": 13921
-  },
-  {
-   "cats": {
-    "expert": 8,
-    "hard_prompts": 17,
-    "math": 6
-   },
-   "hi": 1493.2,
-   "license": "Proprietary",
-   "lo": 1486.0,
-   "name": "Claude Opus 5 (High)",
-   "open": false,
-   "org": "Anthropic",
-   "rank": 22,
-   "score": 1489.6,
-   "slug": "claude-opus-5-high",
-   "votes": 72828
-  },
-  {
-   "cats": {
-    "expert": 17,
-    "hard_prompts": 22,
-    "math": 12
-   },
-   "hi": 1493.4,
-   "license": "Proprietary",
-   "lo": 1484.0,
+   "lo": 1501.6,
    "name": "Claude Opus 5 (Max)",
    "open": false,
    "org": "Anthropic",
-   "rank": 23,
-   "score": 1488.7,
+   "rank": 7,
+   "score": 1506.3,
    "slug": "claude-opus-5-max",
    "votes": 35311
   },
   {
    "cats": {
-    "expert": 18,
-    "hard_prompts": 15,
-    "math": 16
+    "creative_writing": 6,
+    "expert": 8,
+    "instruction_following": 10
    },
-   "hi": 1492.0,
-   "license": "Kimi K3 license",
-   "lo": 1484.0,
-   "name": "Kimi K3 (Max)",
-   "open": true,
-   "org": "Moonshot AI",
-   "rank": 24,
-   "score": 1488.0,
-   "slug": "kimi-k3-max",
-   "votes": 51763
-  },
-  {
-   "cats": {
-    "expert": 39,
-    "hard_prompts": 27,
-    "math": 36
-   },
-   "hi": 1489.9,
+   "hi": 1512.3,
    "license": "Proprietary",
-   "lo": 1484.0,
-   "name": "Gemini 3.1 Pro Preview",
+   "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+   "lo": 1499.7,
+   "name": "Gemini 4 Hydrogen (xHigh)",
    "open": false,
    "org": "Google",
-   "rank": 25,
-   "score": 1487.0,
-   "slug": "gemini-3-1-pro-preview",
-   "votes": 131202
+   "rank": 8,
+   "released": "2026-11-12",
+   "score": 1506.0,
+   "slug": "gemini-4-hydrogen-xhigh",
+   "votes": 12936
   },
   {
    "cats": {
-    "expert": 59,
-    "hard_prompts": 36,
-    "math": 52
+    "creative_writing": 17,
+    "expert": 19,
+    "instruction_following": 16
    },
-   "hi": 1489.6,
+   "hi": 1510.0,
    "license": "Proprietary",
-   "lo": 1482.0,
-   "name": "Gemini 3 Pro",
+   "link": "https://research.meta.ai/blog/muse-wonder",
+   "lo": 1499.6,
+   "name": "Muse Wonder (Max)",
+   "open": false,
+   "org": "Meta",
+   "rank": 9,
+   "released": "2026-10-12",
+   "score": 1504.8,
+   "slug": "muse-wonder-max",
+   "votes": 24740
+  },
+  {
+   "cats": {
+    "creative_writing": 8,
+    "expert": 9,
+    "instruction_following": 14
+   },
+   "hi": 1512.3,
+   "license": "Proprietary",
+   "lo": 1493.2,
+   "name": "Gemini Helium (xHigh)",
    "open": false,
    "org": "Google",
-   "rank": 26,
-   "score": 1485.8,
-   "slug": "gemini-3-pro",
-   "votes": 41723
+   "rank": 10,
+   "score": 1502.8,
+   "slug": "gemini-helium-xhigh",
+   "votes": 5582
   },
   {
    "cats": {
-    "expert": 15,
-    "hard_prompts": 24,
-    "math": 29
+    "creative_writing": 14,
+    "expert": 6,
+    "instruction_following": 9
    },
-   "hi": 1489.5,
+   "hi": 1505.8,
    "license": "Proprietary",
-   "lo": 1481.0,
-   "name": "GPT-5.6 Sol (xHigh)",
-   "open": false,
-   "org": "OpenAI",
-   "rank": 27,
-   "score": 1485.3,
-   "slug": "gpt-5-6-sol-xhigh",
-   "votes": 43480
-  },
-  {
-   "cats": {
-    "expert": 25,
-    "hard_prompts": 31,
-    "math": 19
-   },
-   "hi": 1490.9,
-   "license": "Kimi K3.1 Pro License",
-   "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-   "lo": 1478.1,
-   "name": "Kimi K3.1 Pro (Max)",
-   "open": true,
-   "org": "Moonshot AI",
-   "rank": 28,
-   "released": "2026-10-23",
-   "score": 1484.5,
-   "slug": "kimi-k3-1-pro-max",
-   "votes": 13832
-  },
-  {
-   "cats": {
-    "expert": 31,
-    "hard_prompts": 26,
-    "math": 22
-   },
-   "hi": 1488.6,
-   "license": "Proprietary",
-   "lo": 1480.3,
-   "name": "Qwen3.8-Max",
-   "open": false,
-   "org": "Alibaba",
-   "rank": 29,
-   "score": 1484.4,
-   "slug": "qwen3-8-max",
-   "votes": 48751
-  },
-  {
-   "cats": {
-    "expert": 53,
-    "hard_prompts": 38,
-    "math": 26
-   },
-   "hi": 1486.9,
-   "license": "Proprietary",
-   "lo": 1478.0,
-   "name": "Gemini 3.6 Flash (High)",
-   "open": false,
-   "org": "Google",
-   "rank": 30,
-   "score": 1482.4,
-   "slug": "gemini-3-6-flash-high",
-   "votes": 35024
-  },
-  {
-   "cats": {
-    "expert": 21,
-    "hard_prompts": 28,
-    "math": 24
-   },
-   "hi": 1486.6,
-   "license": "MIT",
-   "lo": 1478.0,
-   "name": "GLM-5.3 (Max)",
-   "open": true,
-   "org": "Z.ai",
-   "rank": 31,
-   "score": 1482.3,
-   "slug": "glm-5-3-max",
-   "votes": 42595
-  },
-  {
-   "cats": {
-    "expert": 22,
-    "hard_prompts": 21,
-    "math": 32
-   },
-   "hi": 1485.9,
-   "license": "Proprietary",
-   "lo": 1478.1,
-   "name": "Claude Opus 4.8 (High)",
+   "lo": 1498.5,
+   "name": "Claude Opus 5 (High)",
    "open": false,
    "org": "Anthropic",
-   "rank": 32,
-   "score": 1482.0,
-   "slug": "claude-opus-4-8-high",
-   "votes": 62624
+   "rank": 11,
+   "score": 1502.1,
+   "slug": "claude-opus-5-high",
+   "votes": 72828
   },
   {
    "cats": {
-    "expert": 24,
-    "hard_prompts": 30,
-    "math": 23
+    "creative_writing": 10,
+    "expert": 11,
+    "instruction_following": 6
    },
-   "hi": 1487.3,
+   "hi": 1504.8,
    "license": "Proprietary",
-   "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
-   "lo": 1476.4,
-   "name": "GPT-6.1 Sol (Max)",
+   "lo": 1498.4,
+   "name": "Claude Opus 4.6 (High)",
    "open": false,
-   "org": "OpenAI",
-   "rank": 33,
-   "released": "2026-09-29",
-   "score": 1481.8,
-   "slug": "gpt-6-1-sol-max",
-   "votes": 21387
+   "org": "Anthropic",
+   "rank": 12,
+   "score": 1501.6,
+   "slug": "claude-opus-4-6-high",
+   "votes": 83742
   },
   {
    "cats": {
-    "expert": 35,
-    "hard_prompts": 37,
-    "math": 34
+    "creative_writing": 11,
+    "expert": 15,
+    "instruction_following": 15
    },
-   "hi": 1485.1,
+   "hi": 1502.8,
    "license": "Proprietary",
-   "lo": 1477.6,
-   "name": "GPT-5.5 (High)",
+   "lo": 1495.5,
+   "name": "Gemini 3.8 Flash (High)",
    "open": false,
-   "org": "OpenAI",
-   "rank": 34,
-   "score": 1481.3,
-   "slug": "gpt-5-5-high",
-   "votes": 67730
+   "org": "Google",
+   "rank": 13,
+   "score": 1499.1,
+   "slug": "gemini-3-8-flash-high",
+   "votes": 108650
   },
   {
    "cats": {
-    "expert": 23,
-    "hard_prompts": 34,
-    "math": 42
+    "creative_writing": 19,
+    "expert": 13,
+    "instruction_following": 11
    },
-   "hi": 1489.5,
+   "hi": 1499.8,
+   "license": "Proprietary",
+   "lo": 1493.5,
+   "name": "Claude Opus 4.6",
+   "open": false,
+   "org": "Anthropic",
+   "rank": 14,
+   "score": 1496.7,
+   "slug": "claude-opus-4-6",
+   "votes": 88547
+  },
+  {
+   "cats": {
+    "creative_writing": 23,
+    "expert": 27,
+    "instruction_following": 26
+   },
+   "hi": 1496.9,
+   "license": "Proprietary",
+   "lo": 1487.9,
+   "name": "Muse Spark 1.3 (Max)",
+   "open": false,
+   "org": "Meta",
+   "rank": 15,
+   "score": 1492.4,
+   "slug": "muse-spark-1-3-max",
+   "votes": 38714
+  },
+  {
+   "cats": {
+    "creative_writing": 25,
+    "expert": 12,
+    "instruction_following": 17
+   },
+   "hi": 1501.2,
    "license": "MIT",
-   "lo": 1470.5,
+   "lo": 1482.3,
    "name": "MiMo-V2.6-Pro",
    "open": true,
    "org": "Xiaomi",
-   "rank": 35,
-   "score": 1480.0,
+   "rank": 16,
+   "score": 1491.7,
    "slug": "mimo-v2-6-pro",
    "votes": 4024
   },
   {
    "cats": {
-    "expert": 65,
-    "hard_prompts": 48,
-    "math": 27
+    "creative_writing": 12,
+    "expert": 14,
+    "instruction_following": 12
    },
-   "hi": 1482.4,
+   "hi": 1495.7,
    "license": "Proprietary",
-   "lo": 1474.5,
+   "lo": 1487.4,
+   "name": "Claude Fable 5 (High)",
+   "open": false,
+   "org": "Anthropic",
+   "rank": 17,
+   "score": 1491.6,
+   "slug": "claude-fable-5-high",
+   "votes": 45001
+  },
+  {
+   "cats": {
+    "creative_writing": 15,
+    "expert": 18,
+    "instruction_following": 13
+   },
+   "hi": 1493.7,
+   "license": "Proprietary",
+   "lo": 1486.2,
+   "name": "Claude Opus 4.7 (High)",
+   "open": false,
+   "org": "Anthropic",
+   "rank": 18,
+   "score": 1489.9,
+   "slug": "claude-opus-4-7-high",
+   "votes": 63760
+  },
+  {
+   "cats": {
+    "creative_writing": 16,
+    "expert": 21,
+    "instruction_following": 22
+   },
+   "hi": 1494.4,
+   "license": "Proprietary",
+   "lo": 1485.0,
+   "name": "Gemini 3.7 Flash (High)",
+   "open": false,
+   "org": "Google",
+   "rank": 19,
+   "score": 1489.7,
+   "slug": "gemini-3-7-flash-high",
+   "votes": 32829
+  },
+  {
+   "cats": {
+    "creative_writing": 18,
+    "expert": 25,
+    "instruction_following": 20
+   },
+   "hi": 1490.5,
+   "license": "Proprietary",
+   "lo": 1482.1,
+   "name": "Qwen3.8-Max",
+   "open": false,
+   "org": "Alibaba",
+   "rank": 20,
+   "score": 1486.3,
+   "slug": "qwen3-8-max",
+   "votes": 48751
+  },
+  {
+   "cats": {
+    "creative_writing": 47,
+    "expert": 51,
+    "instruction_following": 41
+   },
+   "hi": 1489.6,
+   "license": "Proprietary",
+   "lo": 1479.5,
+   "name": "Muse Spark 1.2 (xHigh)",
+   "open": false,
+   "org": "Meta",
+   "rank": 21,
+   "score": 1484.5,
+   "slug": "muse-spark-1-2-xhigh",
+   "votes": 24527
+  },
+  {
+   "cats": {
+    "creative_writing": 22,
+    "expert": 17,
+    "instruction_following": 18
+   },
+   "hi": 1487.1,
+   "license": "Proprietary",
+   "lo": 1479.6,
+   "name": "Claude Opus 4.7",
+   "open": false,
+   "org": "Anthropic",
+   "rank": 22,
+   "score": 1483.3,
+   "slug": "claude-opus-4-7",
+   "votes": 64820
+  },
+  {
+   "cats": {
+    "creative_writing": 26,
+    "expert": 38,
+    "instruction_following": 39
+   },
+   "hi": 1486.9,
+   "license": "Proprietary",
+   "lo": 1479.1,
    "name": "Gemini 3.5 Flash (High)",
    "open": false,
    "org": "Google",
-   "rank": 36,
-   "score": 1478.4,
+   "rank": 23,
+   "score": 1483.0,
    "slug": "gemini-3-5-flash-high",
    "votes": 47111
   },
   {
    "cats": {
-    "expert": 28,
-    "hard_prompts": 33,
-    "math": 40
+    "creative_writing": 9,
+    "expert": 30,
+    "instruction_following": 19
    },
-   "hi": 1482.7,
+   "hi": 1488.0,
    "license": "Proprietary",
-   "lo": 1472.7,
-   "name": "GPT-6 Astra (Max)",
+   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "lo": 1473.9,
+   "name": "Claude Fable 5.2 (Max)",
    "open": false,
-   "org": "OpenAI",
-   "rank": 37,
-   "score": 1477.7,
-   "slug": "gpt-6-astra-max",
-   "votes": 26407
+   "org": "Anthropic",
+   "rank": 24,
+   "released": "2026-11-09",
+   "score": 1480.9,
+   "slug": "claude-fable-5-2-max",
+   "votes": 10305
   },
   {
    "cats": {
-    "expert": 36,
-    "hard_prompts": 41,
-    "math": 25
+    "creative_writing": 20,
+    "expert": 52,
+    "instruction_following": 42
    },
-   "hi": 1480.0,
+   "hi": 1483.1,
    "license": "Proprietary",
-   "lo": 1472.6,
-   "name": "GPT-5.5",
+   "lo": 1477.3,
+   "name": "Gemini 3.1 Pro Preview",
    "open": false,
-   "org": "OpenAI",
-   "rank": 38,
-   "score": 1476.3,
-   "slug": "gpt-5-5",
-   "votes": 69326
+   "org": "Google",
+   "rank": 25,
+   "score": 1480.2,
+   "slug": "gemini-3-1-pro-preview",
+   "votes": 131202
   },
   {
    "cats": {
-    "expert": 74,
-    "hard_prompts": 50,
-    "math": 41
+    "creative_writing": 21,
+    "expert": 64,
+    "instruction_following": 49
    },
-   "hi": 1480.3,
+   "hi": 1483.5,
    "license": "Proprietary",
-   "lo": 1472.0,
+   "lo": 1476.0,
+   "name": "Gemini 3 Pro",
+   "open": false,
+   "org": "Google",
+   "rank": 26,
+   "score": 1479.8,
+   "slug": "gemini-3-pro",
+   "votes": 41723
+  },
+  {
+   "cats": {
+    "creative_writing": 60,
+    "expert": 60,
+    "instruction_following": 51
+   },
+   "hi": 1483.6,
+   "license": "Proprietary",
+   "lo": 1475.3,
+   "name": "Muse Spark 1.1",
+   "open": false,
+   "org": "Meta",
+   "rank": 27,
+   "score": 1479.4,
+   "slug": "muse-spark-1-1",
+   "votes": 45060
+  },
+  {
+   "cats": {
+    "creative_writing": 28,
+    "expert": 44,
+    "instruction_following": 38
+   },
+   "hi": 1483.7,
+   "license": "Proprietary",
+   "lo": 1474.8,
+   "name": "Gemini 3.6 Flash (High)",
+   "open": false,
+   "org": "Google",
+   "rank": 28,
+   "score": 1479.3,
+   "slug": "gemini-3-6-flash-high",
+   "votes": 35024
+  },
+  {
+   "cats": {
+    "creative_writing": 24,
+    "expert": 50,
+    "instruction_following": 43
+   },
+   "hi": 1482.1,
+   "license": "Proprietary",
+   "lo": 1473.8,
    "name": "Gemini 3.5 Flash (Medium)",
    "open": false,
    "org": "Google",
-   "rank": 39,
-   "score": 1476.2,
+   "rank": 29,
+   "score": 1477.9,
    "slug": "gemini-3-5-flash-medium",
    "votes": 45876
   },
   {
    "cats": {
-    "expert": 71,
-    "hard_prompts": 43,
-    "math": 80
+    "creative_writing": 32,
+    "expert": 16,
+    "instruction_following": 25
    },
-   "hi": 1482.6,
+   "hi": 1480.4,
+   "license": "MIT",
+   "lo": 1471.8,
+   "name": "GLM-5.3 (Max)",
+   "open": true,
+   "org": "Z.ai",
+   "rank": 30,
+   "score": 1476.1,
+   "slug": "glm-5-3-max",
+   "votes": 42595
+  },
+  {
+   "cats": {
+    "creative_writing": 33,
+    "expert": 20,
+    "instruction_following": 21
+   },
+   "hi": 1479.1,
+   "license": "Kimi K3 license",
+   "lo": 1471.2,
+   "name": "Kimi K3 (Max)",
+   "open": true,
+   "org": "Moonshot AI",
+   "rank": 31,
+   "score": 1475.2,
+   "slug": "kimi-k3-max",
+   "votes": 51763
+  },
+  {
+   "cats": {
+    "creative_writing": 31,
+    "expert": 87,
+    "instruction_following": 66
+   },
+   "hi": 1480.7,
    "license": "Proprietary",
-   "lo": 1469.6,
-   "name": "Muse Ember 1.0 (Max)",
+   "lo": 1469.2,
+   "name": "Muse Spark",
    "open": false,
    "org": "Meta",
+   "rank": 32,
+   "score": 1475.0,
+   "slug": "muse-spark",
+   "votes": 13921
+  },
+  {
+   "cats": {
+    "creative_writing": 41,
+    "expert": 47,
+    "instruction_following": 47
+   },
+   "hi": 1484.3,
+   "license": "Proprietary",
+   "lo": 1464.8,
+   "name": "Qwen3.7-Max-Preview",
+   "open": false,
+   "org": "Alibaba",
+   "rank": 33,
+   "score": 1474.6,
+   "slug": "qwen3-7-max-preview",
+   "votes": 3876
+  },
+  {
+   "cats": {
+    "creative_writing": 27,
+    "expert": 45,
+    "instruction_following": 37
+   },
+   "hi": 1476.1,
+   "license": "Proprietary",
+   "lo": 1466.3,
+   "name": "Qwen3.5-Max-Preview",
+   "open": false,
+   "org": "Alibaba",
+   "rank": 34,
+   "score": 1471.2,
+   "slug": "qwen3-5-max-preview",
+   "votes": 22300
+  },
+  {
+   "cats": {
+    "creative_writing": 37,
+    "expert": 28,
+    "instruction_following": 27
+   },
+   "hi": 1474.9,
+   "license": "Proprietary",
+   "lo": 1467.5,
+   "name": "GPT-5.5 (High)",
+   "open": false,
+   "org": "OpenAI",
+   "rank": 35,
+   "score": 1471.2,
+   "slug": "gpt-5-5-high",
+   "votes": 67730
+  },
+  {
+   "cats": {
+    "creative_writing": 29,
+    "expert": 24,
+    "instruction_following": 23
+   },
+   "hi": 1474.8,
+   "license": "Proprietary",
+   "link": "https://www.anthropic.com/claude-sonnet-5-5",
+   "lo": 1464.4,
+   "name": "Claude Sonnet 5.5 (xHigh)",
+   "open": false,
+   "org": "Anthropic",
+   "rank": 36,
+   "released": "2026-09-28",
+   "score": 1469.6,
+   "slug": "claude-sonnet-5-5-xhigh",
+   "votes": 22883
+  },
+  {
+   "cats": {
+    "creative_writing": 30,
+    "expert": 46,
+    "instruction_following": 40
+   },
+   "hi": 1473.4,
+   "license": "MIT",
+   "lo": 1465.3,
+   "name": "GLM-5.2 (Max)",
+   "open": true,
+   "org": "Z.ai",
+   "rank": 37,
+   "score": 1469.4,
+   "slug": "glm-5-2-max",
+   "votes": 53603
+  },
+  {
+   "cats": {
+    "creative_writing": 46,
+    "expert": 23,
+    "instruction_following": 29
+   },
+   "hi": 1473.4,
+   "license": "MIT",
+   "lo": 1465.4,
+   "name": "GLM-5.3-Flash",
+   "open": true,
+   "org": "Z.ai",
+   "rank": 38,
+   "score": 1469.4,
+   "slug": "glm-5-3-flash",
+   "votes": 72155
+  },
+  {
+   "cats": {
+    "creative_writing": 58,
+    "expert": 29,
+    "instruction_following": 36
+   },
+   "hi": 1472.7,
+   "license": "Proprietary",
+   "lo": 1465.2,
+   "name": "GPT-5.4 (High)",
+   "open": false,
+   "org": "OpenAI",
+   "rank": 39,
+   "score": 1469.0,
+   "slug": "gpt-5-4-high",
+   "votes": 63657
+  },
+  {
+   "cats": {
+    "creative_writing": 52,
+    "expert": 42,
+    "instruction_following": 45
+   },
+   "hi": 1472.2,
+   "license": "Proprietary",
+   "lo": 1463.1,
+   "name": "ERNIE 5.1",
+   "open": false,
+   "org": "Baidu",
    "rank": 40,
-   "score": 1476.1,
-   "slug": "muse-ember-1-0-max",
-   "votes": 13308
+   "score": 1467.6,
+   "slug": "ernie-5-1",
+   "votes": 38791
   }
  ],
  "releases": {
@@ -1700,5 +1696,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-19T21:21:03Z"
+ "updated": "2026-12-19T23:54:17Z"
 }
