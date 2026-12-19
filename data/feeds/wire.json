@@ -1,16 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-12-19T18:45:00Z",
+   "date": "2026-12-19T21:00:00Z",
    "outlet": "Engadget",
-   "title": "These Android apps can stop video playback when you accidentally fall asleep",
-   "url": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/"
+   "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+   "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/"
   },
   {
-   "date": "2026-12-19T18:30:00Z",
+   "date": "2026-12-19T20:55:20Z",
+   "outlet": "9to5Mac",
+   "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+   "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/"
+  },
+  {
+   "date": "2026-12-19T20:43:28Z",
+   "outlet": "TechCrunch",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  {
+   "date": "2026-12-19T20:30:00Z",
    "outlet": "Engadget",
-   "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
-   "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/"
+   "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+   "url": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/"
+  },
+  {
+   "date": "2026-12-19T20:30:00Z",
+   "outlet": "9to5Mac",
+   "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+   "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/"
+  },
+  {
+   "date": "2026-12-19T20:05:57Z",
+   "outlet": "TechCrunch",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
   },
   {
    "date": "2026-12-19T18:28:08Z",
@@ -20,35 +44,11 @@
   },
   {
    "date": "2026-12-19T18:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-   "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/"
-  },
-  {
-   "date": "2026-12-19T18:00:00Z",
    "outlet": "The Verge",
    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
    "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
-  },
-  {
-   "date": "2026-12-19T17:55:45Z",
-   "outlet": "9to5Mac",
-   "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/"
-  },
-  {
-   "date": "2026-12-19T17:23:18Z",
-   "outlet": "TechCrunch",
-   "title": "The best gadgets to make traveling easier this holiday season",
-   "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
-  },
-  {
-   "date": "2026-12-19T17:10:19Z",
-   "outlet": "Electrek",
-   "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
-   "url": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-19T19:05:41Z"
+ "updated": "2026-12-19T21:17:56Z"
 }
