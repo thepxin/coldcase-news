@@ -5,9 +5,6 @@
  "cases/applehome.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
- "cases/boing.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
- },
  "cases/bullsih.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
@@ -824,6 +821,14 @@
   "hash": "76221744a654043c",
   "kind": "closed",
   "published": "2026-12-19T02:47:18Z",
+  "status": "published"
+ },
+ "published/2026-12-19-boing.md": {
+  "article": "content/posts/2026-12-19-boeing-starliner-1-uncrewed-launch-target.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "b84db9a283ec6add",
+  "kind": "open",
+  "published": "2026-12-19T08:39:23Z",
   "status": "published"
  },
  "published/2026-12-19-megaman.md": {
