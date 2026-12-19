@@ -1581,12 +1581,20 @@
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4wcamxwsh2e",
   "telegram": "203"
  },
+ "2026-12-19-apple-health-app-redesign-arrives": {
+  "at": "2026-12-19T02:51:00Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4yisgokhz2c",
+  "facebook": "4369129349884516",
+  "facebook_reel": "4369129349884516",
+  "telegram": "207",
+  "youtube_reel": "https://youtu.be/SWkQpyWyhtM"
+ },
  "_last_post": {
-  "facebook": "2026-12-18T19:16:47Z",
+  "facebook": "2026-12-19T02:50:58Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-17": 4
+  "2026-12-19": 1
  },
  "_reels": {
   "2026-12-02": {
