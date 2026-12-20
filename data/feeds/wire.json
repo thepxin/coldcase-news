@@ -1,16 +1,16 @@
 {
  "items": [
   {
-   "date": "2026-12-20T00:00:00Z",
+   "date": "2026-12-20T01:30:00Z",
    "outlet": "Engadget",
-   "title": "You can turn your old DVD player into a media center using Raspberry Pi",
-   "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/"
+   "title": "What do the different lines mean on Google Maps?",
+   "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/"
   },
   {
-   "date": "2026-12-19T23:30:00Z",
+   "date": "2026-12-20T01:00:00Z",
    "outlet": "Engadget",
-   "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
-   "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/"
+   "title": "What does it mean when your Roku player has a red light?",
+   "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/"
   },
   {
    "date": "2026-12-19T22:11:01Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-20T00:17:59Z"
+ "updated": "2026-12-20T03:17:56Z"
 }

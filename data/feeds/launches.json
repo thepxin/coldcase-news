@@ -2,9 +2,9 @@
  "items": [
   {
    "mission": "Starlink Group 15-21",
-   "net": "2026-12-20T20:45:00Z",
+   "net": "2026-12-20T20:59:29Z",
    "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-19T23:51:11Z"
+ "updated": "2026-12-20T03:17:57Z"
 }
