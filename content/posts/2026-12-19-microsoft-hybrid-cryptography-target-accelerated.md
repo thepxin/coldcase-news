@@ -33,6 +33,9 @@ social:
   tags: ["Microsoft"]
   replies: ["Microsoft says it accelerated its target to transition critical products and services to hybrid cryptography to the end of 2027, announced December 18.", "The earlier target was 2029. Microsoft has promised an update on its plan and roadmap in late January 2027.", "Microsoft also joined the Post-Quantum Cryptography Alliance. Will the update arrive in late January 2027?"]
   reel: ["Microsoft accelerates hybrid cryptography target to end of 2027", "Target moved up from 2029; update promised in late January 2027", "Microsoft joined the Post-Quantum Cryptography Alliance on the same day"]
+snapshots:
+  - date: "2026-12-20"
+    url: "https://web.archive.org/web/20261219081356/https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
   alt: "Microsoft sets end of 2027 target for hybrid cryptography in critical products, from 2029"

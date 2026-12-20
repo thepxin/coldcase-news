@@ -1,7 +1,4 @@
 {
- "cases/Terra.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
- },
  "cases/applehome.md": {
   "first_seen": "2026-12-18T19:13:36Z"
  },
@@ -857,6 +854,14 @@
   "hash": "347359a54c22b0fc",
   "kind": "open",
   "published": "2026-12-19T14:44:13Z",
+  "status": "published"
+ },
+ "published/2026-12-20-Terra.md": {
+  "article": "content/posts/2026-12-20-terra-satellite-stops-science-data-collection.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "05e8512cd6d6b726",
+  "kind": "closed",
+  "published": "2026-12-20T02:50:31Z",
   "status": "published"
  },
  "ready/anthropic-blocks-pretraining-research-next-opus.md": {

@@ -1,32 +1,30 @@
 ================================================================
-Microsoft sets end of 2027 target for hybrid cryptography in critical products, from 2029
+Terra satellite stopped collecting science data on December 1, as announced in November
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (232/280):
-Microsoft moved its hybrid cryptography target for critical products up to the end of 2027. The earlier goal was 2029.
+X (210/280):
+Terra stopped collecting science data on December 1, as announced in November. The satellite was designed for a six-year mission.
 
-Open case: due end of 2027. We check every day.
+Verdict: Delivered.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-19-microsoft-hybrid-cryptography-target-accelerated/
+Every line sourced: https://coldcasetech.com/posts/2026-12-20-terra-satellite-stops-science-data-collection/
 
-#Microsoft #Crypto
+#Terra #Space
 
 INSTAGRAM (post this caption with the image from the share kit):
-Microsoft moved its hybrid cryptography target for critical products up to the end of 2027. The earlier goal was 2029.
+Terra stopped collecting science data on December 1, as announced in November. The satellite was designed for a six-year mission.
 
-Microsoft now targets the end of 2027, not 2029, to move critical products and services to hybrid cryptography, and joined a Linux Foundation alliance.
-
-Open case: due end of 2027. We check every day.
+Verdict: Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #microsoft #crypto #technews #tech
+#coldcasetech #terra #space #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Microsoft says it accelerated its target to transition critical products and services to hybrid cryptography to the end of 2027, announced December 18.
-2. The earlier target was 2029. Microsoft has promised an update on its plan and roadmap in late January 2027.
-3. Microsoft also joined the Post-Quantum Cryptography Alliance. Will the update arrive in late January 2027?
+1. The agency announced on November 17, 2026 that Terra would stop collecting science data on December 1.
+2. Verdict: Delivered. The Earth Observatory reported on December 17, 2026 that Terra stopped collecting science data on December 1.
+3. Terra was designed for a six-year mission and operated for more than four times that. Will its data records stay free and available to the public?

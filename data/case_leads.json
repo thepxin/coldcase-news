@@ -84,7 +84,7 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
@@ -110,10 +110,10 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "TechCrunch",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
     "date": "2026-12-17"
    },
    {
@@ -126,7 +126,7 @@
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -152,16 +152,16 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "9to5Mac",
+    "outlet": "Tom's Hardware",
     "tier": "B",
-    "title": "Four Apple Watch AI apps to try, including ChatGPT and Claude",
-    "url": "https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/",
-    "date": "2026-12-18"
+    "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks — thankfully, Dune 20K is actually a free 7.7GB ZIP download with no diskettes required",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
+    "date": "2026-12-19"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,7 +170,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
    }
   ]
  },
@@ -210,7 +210,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -224,7 +224,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -243,13 +243,6 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-    "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-    "date": "2026-12-18"
-   },
-   {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "ChatGPT for Apple Watch lets you call or message your Dot",
@@ -259,7 +252,7 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -294,7 +287,7 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -406,7 +399,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -546,7 +539,7 @@
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
@@ -588,29 +581,22 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
    {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple begins Mac mini final assembly in Houston",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-    "date": "2026-12-15"
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Plexamp adds Apple Music-style pins to CarPlay",
+    "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+    "date": "2026-12-16"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
     "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "LG's 45-inch Tandem OLED pumps peak brightness to 1700 nits — UltraGear 45GX950C boasts 5K2K resolution and an AI-powered assistant",
-    "url": "https://www.tomshardware.com/monitors/gaming-monitors/lgs-45-inch-tandem-oled-pumps-peak-brightness-to-1700-nits-ultragear-45gx950c-boasts-5k2k-resolution-and-an-ai-powered-assistant",
     "date": "2026-12-17"
    },
    {
@@ -621,16 +607,23 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "Engadget",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "How to adjust the onscreen keyboard on your iPad",
-    "url": "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
-    "date": "2026-12-18"
+    "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
+    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
+    "date": "2026-12-19"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -644,7 +637,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -728,7 +721,7 @@
   ]
  },
  "2026-11-19-aawireless-nexus-nano-adapters-december-8": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": false,
   "cc": "CC-0082",
   "sources": [
@@ -784,7 +777,7 @@
   ]
  },
  "2026-11-01-xbox-new-games-november-2-to-6": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "past_due": true,
   "cc": "CC-0026",
   "sources": [
