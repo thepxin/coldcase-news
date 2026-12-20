@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-20T11:59:15Z",
+   "outlet": "The Verge",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
+  {
+   "date": "2026-12-20T11:50:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
+  },
+  {
+   "date": "2026-12-20T11:30:00Z",
+   "outlet": "Wired",
+   "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+   "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
+  },
+  {
+   "date": "2026-12-20T11:06:00Z",
+   "outlet": "Wired",
+   "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+   "url": "https://www.wired.com/story/best-coffee-subscription/"
+  },
+  {
+   "date": "2026-12-20T11:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks"
+  },
+  {
    "date": "2026-12-20T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -17,38 +47,8 @@
    "outlet": "Electrek",
    "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
    "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/"
-  },
-  {
-   "date": "2026-12-20T01:30:00Z",
-   "outlet": "Engadget",
-   "title": "What do the different lines mean on Google Maps?",
-   "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/"
-  },
-  {
-   "date": "2026-12-20T01:00:00Z",
-   "outlet": "Engadget",
-   "title": "What does it mean when your Roku player has a red light?",
-   "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/"
-  },
-  {
-   "date": "2026-12-19T22:11:01Z",
-   "outlet": "9to5Mac",
-   "title": "Apple says its Siri team is building the ‘next generation of agents’",
-   "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/"
-  },
-  {
-   "date": "2026-12-19T21:46:30Z",
-   "outlet": "Ars Technica",
-   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
-  },
-  {
-   "date": "2026-12-19T21:26:42Z",
-   "outlet": "TechCrunch",
-   "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-20T06:17:57Z"
+ "updated": "2026-12-20T12:03:28Z"
 }
