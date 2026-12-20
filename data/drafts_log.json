@@ -892,6 +892,14 @@
   "published": "2026-12-20T08:45:02Z",
   "status": "published"
  },
+ "published/2026-12-20-russia.md": {
+  "article": "content/posts/2026-12-20-anthropic-openai-meta-disrupt-deceptive-recruitment-rus.md",
+  "first_seen": "2026-12-17T02:43:41Z",
+  "hash": "279d107fed723e70",
+  "kind": "report",
+  "published": "2026-12-20T14:45:22Z",
+  "status": "published"
+ },
  "ready/anthropic-blocks-pretraining-research-next-opus.md": {
   "first_seen": "2026-12-19T11:42:01Z"
  },
@@ -915,9 +923,6 @@
  },
  "ready/rtw.md": {
   "first_seen": "2026-12-17T05:41:51Z"
- },
- "ready/russia.md": {
-  "first_seen": "2026-12-17T02:43:41Z"
  },
  "ready/securities-exchange-commission-rescinds-regulation-nms-rules.md": {
   "first_seen": "2026-12-20T08:41:56Z"

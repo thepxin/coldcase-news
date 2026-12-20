@@ -1,26 +1,28 @@
 ================================================================
-Klarna to pay $16 million to settle Federal Trade Commission buyer protection allegations
+Anthropic, OpenAI and Meta disrupt deceptive recruitment operation for Russia's war in Ukraine
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (207/280):
-Klarna will pay $16 million to settle Federal Trade Commission claims that it falsely promised buyer protection and full refunds.
+X (200/280):
+Anthropic, OpenAI and Meta disrupted a deceptive recruitment operation for Russia's war in Ukraine. Claude was used as its back office.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-20-klarna-settles-ftc-buyer-protection-allegations/
+Every line sourced: https://coldcasetech.com/posts/2026-12-20-anthropic-openai-meta-disrupt-deceptive-recruitment-rus/
 
-#Klarna #FederalTradeCommission
+#Anthropic #OpenAI
 
 INSTAGRAM (post this caption with the image from the share kit):
-Klarna will pay $16 million to settle Federal Trade Commission claims that it falsely promised buyer protection and full refunds.
+Anthropic, OpenAI and Meta disrupted a deceptive recruitment operation for Russia's war in Ukraine. Claude was used as its back office.
+
+Anthropic reports that it, OpenAI and Meta disrupted an operation that used their services to deceptively recruit foreign nationals for Russia's war.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #klarna #federaltradecommission #privacy #technews #tech
+#coldcasetech #anthropic #openai #meta #russia #privacy #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Klarna will pay $16 million to settle Federal Trade Commission allegations over its buyer protection claims.
-2. The Commission announced the settlement on December 15, 2026, and the stipulated final order takes force of law once a District Court judge approves and signs it.
-3. The complaint alleged that thousands of consumers were unable to get refunds through Klarna. Will the court approve the order?
+1. Receipt: Anthropic reported on December 15, 2026 that it, OpenAI and Meta each disrupted activity linked to a deceptive recruitment effort for Russia's war against Ukraine.
+2. This is a report with no dated promise to check. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow.
+3. One stated fact: at least 12 accounts were used in the operation. Which platforms will share detection indicators first?
