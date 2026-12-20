@@ -876,6 +876,14 @@
   "published": "2026-12-20T05:48:10Z",
   "status": "published"
  },
+ "published/2026-12-20-klarna.md": {
+  "article": "content/posts/2026-12-20-klarna-settles-ftc-buyer-protection-allegations.md",
+  "first_seen": "2026-12-17T02:43:41Z",
+  "hash": "434386250fca4c9b",
+  "kind": "report",
+  "published": "2026-12-20T11:45:36Z",
+  "status": "published"
+ },
  "published/2026-12-20-nasa-dragonfly-titan-launch-july-2028.md": {
   "article": "content/posts/2026-12-20-nasa-dragonfly-titan-launch-schedule.md",
   "first_seen": "2026-12-20T08:41:56Z",
@@ -901,9 +909,6 @@
  },
  "ready/google.md": {
   "first_seen": "2026-12-18T19:13:36Z"
- },
- "ready/klarna.md": {
-  "first_seen": "2026-12-17T02:43:41Z"
  },
  "ready/openai-gpt-live-1-2-default-chatgpt-voice-model.md": {
   "first_seen": "2026-12-19T11:42:01Z"
