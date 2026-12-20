@@ -1623,6 +1623,11 @@
   "telegram": "212",
   "youtube_reel": "https://youtu.be/3fLddii7MRU"
  },
+ "2026-12-20-anthropic-openai-meta-disrupt-deceptive-recruitment-rus": {
+  "at": "2026-12-20T14:48:42Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n54bf4pmqs2l",
+  "telegram": "218"
+ },
  "2026-12-20-github-copilot-model-deprecations-kimi-k3-delayed": {
   "at": "2026-12-20T08:49:01Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n53dfqz7g32t",
@@ -1637,8 +1642,10 @@
   "telegram": "217"
  },
  "2026-12-20-nasa-dragonfly-titan-launch-schedule": {
-  "at": "2026-12-20T08:49:04Z",
+  "at": "2026-12-20T14:48:56Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n53nbgcfrl2a",
+  "facebook": "1172186912339767",
+  "facebook_reel": "1172186912339767",
   "telegram": "216",
   "youtube_reel": "https://youtu.be/qub2TEy8rkU"
  },
@@ -1651,7 +1658,7 @@
   "youtube_reel": "https://youtu.be/cFLNdA5g4oQ"
  },
  "_last_post": {
-  "facebook": "2026-12-20T08:49:01Z",
+  "facebook": "2026-12-20T14:48:56Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
