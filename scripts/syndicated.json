@@ -1153,5 +1153,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/microsoft-sets-end-of-2027-target-for-hybrid-cryptography-in-critical-products-from-2029-1cc9",
   "done": true
+ },
+ "content/posts/2026-12-20-terra-satellite-stops-science-data-collection.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/terra-satellite-stopped-collecting-science-data-on-december-1-as-announced-in-november-2lm7",
+  "done": true
  }
 }
