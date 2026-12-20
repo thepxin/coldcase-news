@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-20T12:10:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Unofficial GTA 6 Linux port clears 30 FPS",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable"
+  },
+  {
+   "date": "2026-12-20T12:05:36Z",
+   "outlet": "Ars Technica",
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+  },
+  {
+   "date": "2026-12-20T12:00:00Z",
+   "outlet": "Wired",
+   "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+   "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/"
+  },
+  {
    "date": "2026-12-20T11:59:15Z",
    "outlet": "The Verge",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -19,18 +37,6 @@
    "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
   },
   {
-   "date": "2026-12-20T11:06:00Z",
-   "outlet": "Wired",
-   "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
-   "url": "https://www.wired.com/story/best-coffee-subscription/"
-  },
-  {
-   "date": "2026-12-20T11:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks"
-  },
-  {
    "date": "2026-12-20T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
@@ -41,14 +47,8 @@
    "outlet": "Electrek",
    "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
    "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/"
-  },
-  {
-   "date": "2026-12-20T03:47:11Z",
-   "outlet": "Electrek",
-   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-   "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-20T12:03:28Z"
+ "updated": "2026-12-20T12:17:58Z"
 }
