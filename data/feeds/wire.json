@@ -1,16 +1,16 @@
 {
  "items": [
   {
+   "date": "2026-12-20T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "You can turn your old DVD player into a media center using Raspberry Pi",
+   "url": "https://www.engadget.com/2345330/turn-old-dvd-player-into-media-center-using-raspberry-pi/"
+  },
+  {
    "date": "2026-12-19T23:30:00Z",
    "outlet": "Engadget",
    "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
    "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/"
-  },
-  {
-   "date": "2026-12-19T23:00:00Z",
-   "outlet": "Engadget",
-   "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
-   "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/"
   },
   {
    "date": "2026-12-19T22:11:01Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-19T23:51:10Z"
+ "updated": "2026-12-20T00:17:59Z"
 }
