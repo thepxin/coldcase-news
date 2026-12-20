@@ -1,11 +1,21 @@
 {
  "arena": {
-  "categories": [],
+  "categories": [
+   "creative_writing",
+   "instruction_following",
+   "longer_query",
+   "math"
+  ],
   "config": "text_style_control",
   "license": "CC BY 4.0",
   "models": [
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 2,
+     "instruction_following": 2,
+     "longer_query": 3,
+     "math": 1
+    },
     "hi": 1560.7,
     "license": "Proprietary",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -20,7 +30,12 @@
     "votes": 4143
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 1,
+     "instruction_following": 1,
+     "longer_query": 1,
+     "math": 4
+    },
     "hi": 1533.6,
     "license": "Proprietary",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
@@ -35,7 +50,12 @@
     "votes": 12069
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 3,
+     "instruction_following": 3,
+     "longer_query": 2,
+     "math": 2
+    },
     "hi": 1527.2,
     "license": "Proprietary",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -50,7 +70,12 @@
     "votes": 44564
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 6,
+     "instruction_following": 4,
+     "longer_query": 4,
+     "math": 5
+    },
     "hi": 1519.9,
     "license": "Proprietary",
     "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
@@ -65,7 +90,12 @@
     "votes": 13829
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 15,
+     "instruction_following": 12,
+     "longer_query": 12,
+     "math": 14
+    },
     "hi": 1518.4,
     "license": "Proprietary",
     "link": "https://research.meta.ai/blog/muse-wonder",
@@ -80,7 +110,12 @@
     "votes": 24740
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 4,
+     "instruction_following": 9,
+     "longer_query": 8,
+     "math": 8
+    },
     "hi": 1513.6,
     "license": "Proprietary",
     "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -95,7 +130,12 @@
     "votes": 10305
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 7,
+     "instruction_following": 7,
+     "longer_query": 5,
+     "math": 7
+    },
     "hi": 1508.1,
     "license": "Proprietary",
     "lo": 1499.7,
@@ -108,7 +148,12 @@
     "votes": 45001
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 5,
+     "instruction_following": 5,
+     "longer_query": 7,
+     "math": 13
+    },
     "hi": 1509.0,
     "license": "Proprietary",
     "lo": 1498.5,
@@ -121,7 +166,12 @@
     "votes": 24236
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 9,
+     "instruction_following": 6,
+     "longer_query": 6,
+     "math": 10
+    },
     "hi": 1506.2,
     "license": "Proprietary",
     "lo": 1499.6,
@@ -134,7 +184,12 @@
     "votes": 83742
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 13,
+     "instruction_following": 8,
+     "longer_query": 10,
+     "math": 20
+    },
     "hi": 1505.0,
     "license": "Proprietary",
     "lo": 1497.5,
@@ -147,7 +202,12 @@
     "votes": 63760
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 11,
+     "instruction_following": 10,
+     "longer_query": 14,
+     "math": 3
+    },
     "hi": 1505.9,
     "license": "Proprietary",
     "lo": 1495.9,
@@ -160,7 +220,12 @@
     "votes": 27156
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 20,
+     "instruction_following": 22,
+     "longer_query": 24,
+     "math": 28
+    },
     "hi": 1501.9,
     "license": "Proprietary",
     "lo": 1492.9,
@@ -173,7 +238,12 @@
     "votes": 38714
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 19,
+     "instruction_following": 11,
+     "longer_query": 9,
+     "math": 17
+    },
     "hi": 1499.6,
     "license": "Proprietary",
     "lo": 1493.2,
@@ -186,7 +256,12 @@
     "votes": 88547
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 12,
+     "instruction_following": 17,
+     "longer_query": 13,
+     "math": 11
+    },
     "hi": 1499.7,
     "license": "Proprietary",
     "lo": 1492.4,
@@ -199,7 +274,12 @@
     "votes": 108650
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 10,
+     "instruction_following": 25,
+     "longer_query": 16,
+     "math": 18
+    },
     "hi": 1505.1,
     "license": "Proprietary",
     "lo": 1486.0,
@@ -212,7 +292,12 @@
     "votes": 5582
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 8,
+     "instruction_following": 14,
+     "longer_query": 11,
+     "math": 9
+    },
     "hi": 1500.8,
     "license": "Proprietary",
     "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
@@ -227,7 +312,12 @@
     "votes": 12936
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 17,
+     "instruction_following": 16,
+     "longer_query": 15,
+     "math": 35
+    },
     "hi": 1497.8,
     "license": "Proprietary",
     "lo": 1490.2,
@@ -240,7 +330,12 @@
     "votes": 64820
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 56,
+     "instruction_following": 33,
+     "longer_query": 35,
+     "math": 38
+    },
     "hi": 1499.0,
     "license": "Proprietary",
     "lo": 1488.9,
@@ -253,7 +348,12 @@
     "votes": 24527
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 63,
+     "instruction_following": 38,
+     "longer_query": 50,
+     "math": 30
+    },
     "hi": 1495.6,
     "license": "Proprietary",
     "lo": 1487.3,
@@ -266,7 +366,12 @@
     "votes": 45060
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 14,
+     "instruction_following": 21,
+     "longer_query": 20,
+     "math": 21
+    },
     "hi": 1494.9,
     "license": "Proprietary",
     "lo": 1485.5,
@@ -279,7 +384,12 @@
     "votes": 32829
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 29,
+     "instruction_following": 52,
+     "longer_query": 60,
+     "math": 67
+    },
     "hi": 1495.7,
     "license": "Proprietary",
     "lo": 1484.2,
@@ -292,7 +402,12 @@
     "votes": 13921
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 23,
+     "instruction_following": 13,
+     "longer_query": 19,
+     "math": 6
+    },
     "hi": 1493.2,
     "license": "Proprietary",
     "lo": 1486.0,
@@ -305,7 +420,12 @@
     "votes": 72828
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 22,
+     "instruction_following": 15,
+     "longer_query": 21,
+     "math": 12
+    },
     "hi": 1493.4,
     "license": "Proprietary",
     "lo": 1484.0,
@@ -318,7 +438,12 @@
     "votes": 35311
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 30,
+     "instruction_following": 19,
+     "longer_query": 18,
+     "math": 16
+    },
     "hi": 1492.0,
     "license": "Kimi K3 license",
     "lo": 1484.0,
@@ -331,7 +456,12 @@
     "votes": 51763
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 18,
+     "instruction_following": 27,
+     "longer_query": 23,
+     "math": 36
+    },
     "hi": 1489.9,
     "license": "Proprietary",
     "lo": 1484.0,
@@ -344,7 +474,12 @@
     "votes": 131202
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 16,
+     "instruction_following": 41,
+     "longer_query": 33,
+     "math": 52
+    },
     "hi": 1489.6,
     "license": "Proprietary",
     "lo": 1482.0,
@@ -357,7 +492,12 @@
     "votes": 41723
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 24,
+     "instruction_following": 20,
+     "longer_query": 26,
+     "math": 29
+    },
     "hi": 1489.5,
     "license": "Proprietary",
     "lo": 1481.0,
@@ -370,7 +510,12 @@
     "votes": 43480
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 37,
+     "instruction_following": 23,
+     "longer_query": 32,
+     "math": 19
+    },
     "hi": 1490.9,
     "license": "Kimi K3.1 Pro License",
     "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -385,7 +530,12 @@
     "votes": 13832
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 21,
+     "instruction_following": 26,
+     "longer_query": 22,
+     "math": 22
+    },
     "hi": 1488.6,
     "license": "Proprietary",
     "lo": 1480.3,
@@ -398,7 +548,12 @@
     "votes": 48751
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 25,
+     "instruction_following": 39,
+     "longer_query": 44,
+     "math": 26
+    },
     "hi": 1486.9,
     "license": "Proprietary",
     "lo": 1478.0,
@@ -411,7 +566,12 @@
     "votes": 35024
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 42,
+     "instruction_following": 29,
+     "longer_query": 36,
+     "math": 24
+    },
     "hi": 1486.6,
     "license": "MIT",
     "lo": 1478.0,
@@ -424,7 +584,12 @@
     "votes": 42595
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 26,
+     "instruction_following": 18,
+     "longer_query": 17,
+     "math": 32
+    },
     "hi": 1485.9,
     "license": "Proprietary",
     "lo": 1478.1,
@@ -437,7 +602,12 @@
     "votes": 62624
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 50,
+     "instruction_following": 28,
+     "longer_query": 41,
+     "math": 23
+    },
     "hi": 1487.3,
     "license": "Proprietary",
     "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
@@ -452,7 +622,12 @@
     "votes": 21387
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 46,
+     "instruction_following": 32,
+     "longer_query": 38,
+     "math": 34
+    },
     "hi": 1485.1,
     "license": "Proprietary",
     "lo": 1477.6,
@@ -465,7 +640,12 @@
     "votes": 67730
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 47,
+     "instruction_following": 40,
+     "longer_query": 27,
+     "math": 42
+    },
     "hi": 1489.5,
     "license": "MIT",
     "lo": 1470.5,
@@ -478,7 +658,12 @@
     "votes": 4024
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 31,
+     "instruction_following": 50,
+     "longer_query": 46,
+     "math": 27
+    },
     "hi": 1482.4,
     "license": "Proprietary",
     "lo": 1474.5,
@@ -491,7 +676,12 @@
     "votes": 47111
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 40,
+     "instruction_following": 37,
+     "longer_query": 34,
+     "math": 40
+    },
     "hi": 1482.7,
     "license": "Proprietary",
     "lo": 1472.7,
@@ -504,7 +694,12 @@
     "votes": 26407
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 53,
+     "instruction_following": 34,
+     "longer_query": 39,
+     "math": 25
+    },
     "hi": 1480.0,
     "license": "Proprietary",
     "lo": 1472.6,
@@ -517,7 +712,12 @@
     "votes": 69326
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 27,
+     "instruction_following": 48,
+     "longer_query": 51,
+     "math": 41
+    },
     "hi": 1480.3,
     "license": "Proprietary",
     "lo": 1472.0,
@@ -530,7 +730,12 @@
     "votes": 45876
    },
    {
-    "cats": {},
+    "cats": {
+     "creative_writing": 86,
+     "instruction_following": 60,
+     "longer_query": 59,
+     "math": 80
+    },
     "hi": 1482.6,
     "license": "Proprietary",
     "lo": 1469.6,
@@ -549,7 +754,12 @@
  },
  "items": [
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 2,
+    "instruction_following": 2,
+    "longer_query": 3,
+    "math": 1
+   },
    "hi": 1560.7,
    "license": "Proprietary",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -564,7 +774,12 @@
    "votes": 4143
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 1,
+    "instruction_following": 1,
+    "longer_query": 1,
+    "math": 4
+   },
    "hi": 1533.6,
    "license": "Proprietary",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
@@ -579,7 +794,12 @@
    "votes": 12069
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 3,
+    "instruction_following": 3,
+    "longer_query": 2,
+    "math": 2
+   },
    "hi": 1527.2,
    "license": "Proprietary",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -594,7 +814,12 @@
    "votes": 44564
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 6,
+    "instruction_following": 4,
+    "longer_query": 4,
+    "math": 5
+   },
    "hi": 1519.9,
    "license": "Proprietary",
    "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
@@ -609,7 +834,12 @@
    "votes": 13829
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 15,
+    "instruction_following": 12,
+    "longer_query": 12,
+    "math": 14
+   },
    "hi": 1518.4,
    "license": "Proprietary",
    "link": "https://research.meta.ai/blog/muse-wonder",
@@ -624,7 +854,12 @@
    "votes": 24740
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 4,
+    "instruction_following": 9,
+    "longer_query": 8,
+    "math": 8
+   },
    "hi": 1513.6,
    "license": "Proprietary",
    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -639,7 +874,12 @@
    "votes": 10305
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 7,
+    "instruction_following": 7,
+    "longer_query": 5,
+    "math": 7
+   },
    "hi": 1508.1,
    "license": "Proprietary",
    "lo": 1499.7,
@@ -652,7 +892,12 @@
    "votes": 45001
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 5,
+    "instruction_following": 5,
+    "longer_query": 7,
+    "math": 13
+   },
    "hi": 1509.0,
    "license": "Proprietary",
    "lo": 1498.5,
@@ -665,7 +910,12 @@
    "votes": 24236
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 9,
+    "instruction_following": 6,
+    "longer_query": 6,
+    "math": 10
+   },
    "hi": 1506.2,
    "license": "Proprietary",
    "lo": 1499.6,
@@ -678,7 +928,12 @@
    "votes": 83742
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 13,
+    "instruction_following": 8,
+    "longer_query": 10,
+    "math": 20
+   },
    "hi": 1505.0,
    "license": "Proprietary",
    "lo": 1497.5,
@@ -691,7 +946,12 @@
    "votes": 63760
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 11,
+    "instruction_following": 10,
+    "longer_query": 14,
+    "math": 3
+   },
    "hi": 1505.9,
    "license": "Proprietary",
    "lo": 1495.9,
@@ -704,7 +964,12 @@
    "votes": 27156
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 20,
+    "instruction_following": 22,
+    "longer_query": 24,
+    "math": 28
+   },
    "hi": 1501.9,
    "license": "Proprietary",
    "lo": 1492.9,
@@ -717,7 +982,12 @@
    "votes": 38714
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 19,
+    "instruction_following": 11,
+    "longer_query": 9,
+    "math": 17
+   },
    "hi": 1499.6,
    "license": "Proprietary",
    "lo": 1493.2,
@@ -730,7 +1000,12 @@
    "votes": 88547
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 12,
+    "instruction_following": 17,
+    "longer_query": 13,
+    "math": 11
+   },
    "hi": 1499.7,
    "license": "Proprietary",
    "lo": 1492.4,
@@ -743,7 +1018,12 @@
    "votes": 108650
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 10,
+    "instruction_following": 25,
+    "longer_query": 16,
+    "math": 18
+   },
    "hi": 1505.1,
    "license": "Proprietary",
    "lo": 1486.0,
@@ -756,7 +1036,12 @@
    "votes": 5582
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 8,
+    "instruction_following": 14,
+    "longer_query": 11,
+    "math": 9
+   },
    "hi": 1500.8,
    "license": "Proprietary",
    "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
@@ -771,7 +1056,12 @@
    "votes": 12936
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 17,
+    "instruction_following": 16,
+    "longer_query": 15,
+    "math": 35
+   },
    "hi": 1497.8,
    "license": "Proprietary",
    "lo": 1490.2,
@@ -784,7 +1074,12 @@
    "votes": 64820
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 56,
+    "instruction_following": 33,
+    "longer_query": 35,
+    "math": 38
+   },
    "hi": 1499.0,
    "license": "Proprietary",
    "lo": 1488.9,
@@ -797,7 +1092,12 @@
    "votes": 24527
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 63,
+    "instruction_following": 38,
+    "longer_query": 50,
+    "math": 30
+   },
    "hi": 1495.6,
    "license": "Proprietary",
    "lo": 1487.3,
@@ -810,7 +1110,12 @@
    "votes": 45060
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 14,
+    "instruction_following": 21,
+    "longer_query": 20,
+    "math": 21
+   },
    "hi": 1494.9,
    "license": "Proprietary",
    "lo": 1485.5,
@@ -823,7 +1128,12 @@
    "votes": 32829
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 29,
+    "instruction_following": 52,
+    "longer_query": 60,
+    "math": 67
+   },
    "hi": 1495.7,
    "license": "Proprietary",
    "lo": 1484.2,
@@ -836,7 +1146,12 @@
    "votes": 13921
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 23,
+    "instruction_following": 13,
+    "longer_query": 19,
+    "math": 6
+   },
    "hi": 1493.2,
    "license": "Proprietary",
    "lo": 1486.0,
@@ -849,7 +1164,12 @@
    "votes": 72828
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 22,
+    "instruction_following": 15,
+    "longer_query": 21,
+    "math": 12
+   },
    "hi": 1493.4,
    "license": "Proprietary",
    "lo": 1484.0,
@@ -862,7 +1182,12 @@
    "votes": 35311
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 30,
+    "instruction_following": 19,
+    "longer_query": 18,
+    "math": 16
+   },
    "hi": 1492.0,
    "license": "Kimi K3 license",
    "lo": 1484.0,
@@ -875,7 +1200,12 @@
    "votes": 51763
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 18,
+    "instruction_following": 27,
+    "longer_query": 23,
+    "math": 36
+   },
    "hi": 1489.9,
    "license": "Proprietary",
    "lo": 1484.0,
@@ -888,7 +1218,12 @@
    "votes": 131202
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 16,
+    "instruction_following": 41,
+    "longer_query": 33,
+    "math": 52
+   },
    "hi": 1489.6,
    "license": "Proprietary",
    "lo": 1482.0,
@@ -901,7 +1236,12 @@
    "votes": 41723
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 24,
+    "instruction_following": 20,
+    "longer_query": 26,
+    "math": 29
+   },
    "hi": 1489.5,
    "license": "Proprietary",
    "lo": 1481.0,
@@ -914,7 +1254,12 @@
    "votes": 43480
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 37,
+    "instruction_following": 23,
+    "longer_query": 32,
+    "math": 19
+   },
    "hi": 1490.9,
    "license": "Kimi K3.1 Pro License",
    "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -929,7 +1274,12 @@
    "votes": 13832
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 21,
+    "instruction_following": 26,
+    "longer_query": 22,
+    "math": 22
+   },
    "hi": 1488.6,
    "license": "Proprietary",
    "lo": 1480.3,
@@ -942,7 +1292,12 @@
    "votes": 48751
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 25,
+    "instruction_following": 39,
+    "longer_query": 44,
+    "math": 26
+   },
    "hi": 1486.9,
    "license": "Proprietary",
    "lo": 1478.0,
@@ -955,7 +1310,12 @@
    "votes": 35024
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 42,
+    "instruction_following": 29,
+    "longer_query": 36,
+    "math": 24
+   },
    "hi": 1486.6,
    "license": "MIT",
    "lo": 1478.0,
@@ -968,7 +1328,12 @@
    "votes": 42595
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 26,
+    "instruction_following": 18,
+    "longer_query": 17,
+    "math": 32
+   },
    "hi": 1485.9,
    "license": "Proprietary",
    "lo": 1478.1,
@@ -981,7 +1346,12 @@
    "votes": 62624
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 50,
+    "instruction_following": 28,
+    "longer_query": 41,
+    "math": 23
+   },
    "hi": 1487.3,
    "license": "Proprietary",
    "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
@@ -996,7 +1366,12 @@
    "votes": 21387
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 46,
+    "instruction_following": 32,
+    "longer_query": 38,
+    "math": 34
+   },
    "hi": 1485.1,
    "license": "Proprietary",
    "lo": 1477.6,
@@ -1009,7 +1384,12 @@
    "votes": 67730
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 47,
+    "instruction_following": 40,
+    "longer_query": 27,
+    "math": 42
+   },
    "hi": 1489.5,
    "license": "MIT",
    "lo": 1470.5,
@@ -1022,7 +1402,12 @@
    "votes": 4024
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 31,
+    "instruction_following": 50,
+    "longer_query": 46,
+    "math": 27
+   },
    "hi": 1482.4,
    "license": "Proprietary",
    "lo": 1474.5,
@@ -1035,7 +1420,12 @@
    "votes": 47111
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 40,
+    "instruction_following": 37,
+    "longer_query": 34,
+    "math": 40
+   },
    "hi": 1482.7,
    "license": "Proprietary",
    "lo": 1472.7,
@@ -1048,7 +1438,12 @@
    "votes": 26407
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 53,
+    "instruction_following": 34,
+    "longer_query": 39,
+    "math": 25
+   },
    "hi": 1480.0,
    "license": "Proprietary",
    "lo": 1472.6,
@@ -1061,7 +1456,12 @@
    "votes": 69326
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 27,
+    "instruction_following": 48,
+    "longer_query": 51,
+    "math": 41
+   },
    "hi": 1480.3,
    "license": "Proprietary",
    "lo": 1472.0,
@@ -1074,7 +1474,12 @@
    "votes": 45876
   },
   {
-   "cats": {},
+   "cats": {
+    "creative_writing": 86,
+    "instruction_following": 60,
+    "longer_query": 59,
+    "math": 80
+   },
    "hi": 1482.6,
    "license": "Proprietary",
    "lo": 1469.6,
@@ -1376,5 +1781,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-20T06:22:02Z"
+ "updated": "2026-12-20T09:20:37Z"
 }
