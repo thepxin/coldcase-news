@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-20T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+  },
+  {
    "date": "2026-12-20T04:52:19Z",
    "outlet": "Electrek",
    "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
-  },
-  {
-   "date": "2026-12-19T20:55:20Z",
-   "outlet": "9to5Mac",
-   "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
-   "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-20T04:52:33Z"
+ "updated": "2026-12-20T06:17:57Z"
 }
