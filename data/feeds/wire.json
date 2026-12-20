@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-20T12:10:00Z",
+   "date": "2026-12-20T15:10:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Unofficial GTA 6 Linux port clears 30 FPS",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable"
+   "title": "Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus"
   },
   {
-   "date": "2026-12-20T12:05:36Z",
-   "outlet": "Ars Technica",
-   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
-   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+   "date": "2026-12-20T15:00:00Z",
+   "outlet": "Engadget",
+   "title": "Here's what the Parallel Port on older PCs was used for",
+   "url": "https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/"
   },
   {
-   "date": "2026-12-20T12:00:00Z",
-   "outlet": "Wired",
-   "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
-   "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/"
-  },
-  {
-   "date": "2026-12-20T11:59:15Z",
-   "outlet": "The Verge",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-  },
-  {
-   "date": "2026-12-20T11:50:00Z",
+   "date": "2026-12-20T14:50:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Grist report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
+   "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
+   "url": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry"
   },
   {
-   "date": "2026-12-20T11:30:00Z",
-   "outlet": "Wired",
-   "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
-   "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
+   "date": "2026-12-20T14:45:00Z",
+   "outlet": "Engadget",
+   "title": "Are Uber drivers allowed to have cameras in their cars, and can they legally record you?",
+   "url": "https://www.engadget.com/2343086/uber-drivers-cameras-in-cars-recording-laws/"
   },
   {
-   "date": "2026-12-20T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
-  },
-  {
-   "date": "2026-12-20T04:52:19Z",
+   "date": "2026-12-20T14:04:23Z",
    "outlet": "Electrek",
-   "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
-   "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/"
+   "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
+   "url": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/"
+  },
+  {
+   "date": "2026-12-20T13:30:00Z",
+   "outlet": "The Register",
+   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+   "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840"
+  },
+  {
+   "date": "2026-12-20T13:00:00Z",
+   "outlet": "The Verge",
+   "title": "The US is supercharging car dependency",
+   "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit"
+  },
+  {
+   "date": "2026-12-20T12:59:06Z",
+   "outlet": "Electrek",
+   "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
+   "url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-20T12:17:58Z"
+ "updated": "2026-12-20T15:18:01Z"
 }
