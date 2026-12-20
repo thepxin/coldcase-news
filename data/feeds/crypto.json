@@ -1,26 +1,26 @@
 {
  "items": [
   {
-   "change_24h": -1.19,
-   "inr": 4307044,
+   "change_24h": -1.17,
+   "inr": 4304848,
    "symbol": "BTC",
-   "usd": 46658
+   "usd": 46634
   },
   {
-   "change_24h": -0.67,
-   "inr": 142818,
+   "change_24h": -0.5,
+   "inr": 142960,
    "symbol": "ETH",
-   "usd": 1547.15
+   "usd": 1548.69
   },
   {
    "change_24h": -0.16,
-   "inr": 5545.59,
+   "inr": 5545.46,
    "symbol": "SOL",
-   "usd": 60.08
+   "usd": 60.07
   }
  ],
  "source": "CoinGecko",
  "source_url": "https://www.coingecko.com/",
  "status": "ok",
- "updated": "2026-12-20T21:18:00Z"
+ "updated": "2026-12-20T21:30:49Z"
 }
