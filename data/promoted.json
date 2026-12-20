@@ -1624,10 +1624,18 @@
   "youtube_reel": "https://youtu.be/3fLddii7MRU"
  },
  "2026-12-20-github-copilot-model-deprecations-kimi-k3-delayed": {
-  "at": "2026-12-20T05:52:11Z",
+  "at": "2026-12-20T08:49:01Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n53dfqz7g32t",
+  "facebook": "1735647794934351",
+  "facebook_reel": "1735647794934351",
   "telegram": "215",
   "youtube_reel": "https://youtu.be/OOJTajWmIiY"
+ },
+ "2026-12-20-nasa-dragonfly-titan-launch-schedule": {
+  "at": "2026-12-20T08:49:04Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n53nbgcfrl2a",
+  "telegram": "216",
+  "youtube_reel": "https://youtu.be/qub2TEy8rkU"
  },
  "2026-12-20-terra-satellite-stops-science-data-collection": {
   "at": "2026-12-20T02:55:18Z",
@@ -1638,11 +1646,11 @@
   "youtube_reel": "https://youtu.be/cFLNdA5g4oQ"
  },
  "_last_post": {
-  "facebook": "2026-12-20T02:55:16Z",
+  "facebook": "2026-12-20T08:49:01Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-20": 2
+  "2026-12-20": 3
  },
  "_reels": {
   "2026-12-02": {
