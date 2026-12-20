@@ -2,7 +2,9 @@
  "arena": {
   "categories": [
    "coding",
+   "creative_writing",
    "expert",
+   "hard_prompts",
    "instruction_following",
    "longer_query",
    "math",
@@ -14,7 +16,9 @@
    {
     "cats": {
      "coding": 1,
+     "creative_writing": 2,
      "expert": 1,
+     "hard_prompts": 1,
      "instruction_following": 2,
      "longer_query": 3,
      "math": 1,
@@ -36,7 +40,9 @@
    {
     "cats": {
      "coding": 3,
+     "creative_writing": 1,
      "expert": 2,
+     "hard_prompts": 2,
      "instruction_following": 1,
      "longer_query": 1,
      "math": 4,
@@ -58,7 +64,9 @@
    {
     "cats": {
      "coding": 2,
+     "creative_writing": 3,
      "expert": 5,
+     "hard_prompts": 3,
      "instruction_following": 3,
      "longer_query": 2,
      "math": 2,
@@ -80,7 +88,9 @@
    {
     "cats": {
      "coding": 4,
+     "creative_writing": 6,
      "expert": 4,
+     "hard_prompts": 4,
      "instruction_following": 4,
      "longer_query": 4,
      "math": 5,
@@ -102,7 +112,9 @@
    {
     "cats": {
      "coding": 5,
+     "creative_writing": 15,
      "expert": 16,
+     "hard_prompts": 5,
      "instruction_following": 12,
      "longer_query": 12,
      "math": 14,
@@ -124,7 +136,9 @@
    {
     "cats": {
      "coding": 26,
+     "creative_writing": 4,
      "expert": 19,
+     "hard_prompts": 11,
      "instruction_following": 9,
      "longer_query": 8,
      "math": 8,
@@ -146,7 +160,9 @@
    {
     "cats": {
      "coding": 7,
+     "creative_writing": 7,
      "expert": 6,
+     "hard_prompts": 7,
      "instruction_following": 7,
      "longer_query": 5,
      "math": 7,
@@ -166,7 +182,9 @@
    {
     "cats": {
      "coding": 14,
+     "creative_writing": 5,
      "expert": 3,
+     "hard_prompts": 8,
      "instruction_following": 5,
      "longer_query": 7,
      "math": 13,
@@ -186,7 +204,9 @@
    {
     "cats": {
      "coding": 10,
+     "creative_writing": 9,
      "expert": 7,
+     "hard_prompts": 6,
      "instruction_following": 6,
      "longer_query": 6,
      "math": 10,
@@ -206,7 +226,9 @@
    {
     "cats": {
      "coding": 6,
+     "creative_writing": 13,
      "expert": 10,
+     "hard_prompts": 10,
      "instruction_following": 8,
      "longer_query": 10,
      "math": 20,
@@ -226,7 +248,9 @@
    {
     "cats": {
      "coding": 24,
+     "creative_writing": 11,
      "expert": 14,
+     "hard_prompts": 12,
      "instruction_following": 10,
      "longer_query": 14,
      "math": 3,
@@ -246,7 +270,9 @@
    {
     "cats": {
      "coding": 21,
+     "creative_writing": 20,
      "expert": 26,
+     "hard_prompts": 16,
      "instruction_following": 22,
      "longer_query": 24,
      "math": 28,
@@ -266,7 +292,9 @@
    {
     "cats": {
      "coding": 11,
+     "creative_writing": 19,
      "expert": 11,
+     "hard_prompts": 9,
      "instruction_following": 11,
      "longer_query": 9,
      "math": 17,
@@ -286,7 +314,9 @@
    {
     "cats": {
      "coding": 28,
+     "creative_writing": 12,
      "expert": 20,
+     "hard_prompts": 14,
      "instruction_following": 17,
      "longer_query": 13,
      "math": 11,
@@ -306,7 +336,9 @@
    {
     "cats": {
      "coding": 9,
+     "creative_writing": 10,
      "expert": 12,
+     "hard_prompts": 20,
      "instruction_following": 25,
      "longer_query": 16,
      "math": 18,
@@ -326,7 +358,9 @@
    {
     "cats": {
      "coding": 54,
+     "creative_writing": 8,
      "expert": 9,
+     "hard_prompts": 18,
      "instruction_following": 14,
      "longer_query": 11,
      "math": 9,
@@ -348,7 +382,9 @@
    {
     "cats": {
      "coding": 12,
+     "creative_writing": 17,
      "expert": 13,
+     "hard_prompts": 13,
      "instruction_following": 16,
      "longer_query": 15,
      "math": 35,
@@ -368,7 +404,9 @@
    {
     "cats": {
      "coding": 15,
+     "creative_writing": 56,
      "expert": 49,
+     "hard_prompts": 19,
      "instruction_following": 33,
      "longer_query": 35,
      "math": 38,
@@ -388,7 +426,9 @@
    {
     "cats": {
      "coding": 22,
+     "creative_writing": 63,
      "expert": 46,
+     "hard_prompts": 23,
      "instruction_following": 38,
      "longer_query": 50,
      "math": 30,
@@ -408,7 +448,9 @@
    {
     "cats": {
      "coding": 40,
+     "creative_writing": 14,
      "expert": 27,
+     "hard_prompts": 25,
      "instruction_following": 21,
      "longer_query": 20,
      "math": 21,
@@ -428,7 +470,9 @@
    {
     "cats": {
      "coding": 30,
+     "creative_writing": 29,
      "expert": 68,
+     "hard_prompts": 29,
      "instruction_following": 52,
      "longer_query": 60,
      "math": 67,
@@ -448,7 +492,9 @@
    {
     "cats": {
      "coding": 27,
+     "creative_writing": 23,
      "expert": 8,
+     "hard_prompts": 17,
      "instruction_following": 13,
      "longer_query": 19,
      "math": 6,
@@ -468,7 +514,9 @@
    {
     "cats": {
      "coding": 33,
+     "creative_writing": 22,
      "expert": 17,
+     "hard_prompts": 22,
      "instruction_following": 15,
      "longer_query": 21,
      "math": 12,
@@ -488,7 +536,9 @@
    {
     "cats": {
      "coding": 18,
+     "creative_writing": 30,
      "expert": 18,
+     "hard_prompts": 15,
      "instruction_following": 19,
      "longer_query": 18,
      "math": 16,
@@ -508,7 +558,9 @@
    {
     "cats": {
      "coding": 42,
+     "creative_writing": 18,
      "expert": 39,
+     "hard_prompts": 27,
      "instruction_following": 27,
      "longer_query": 23,
      "math": 36,
@@ -528,7 +580,9 @@
    {
     "cats": {
      "coding": 50,
+     "creative_writing": 16,
      "expert": 59,
+     "hard_prompts": 36,
      "instruction_following": 41,
      "longer_query": 33,
      "math": 52,
@@ -548,7 +602,9 @@
    {
     "cats": {
      "coding": 25,
+     "creative_writing": 24,
      "expert": 15,
+     "hard_prompts": 24,
      "instruction_following": 20,
      "longer_query": 26,
      "math": 29,
@@ -568,7 +624,9 @@
    {
     "cats": {
      "coding": 20,
+     "creative_writing": 37,
      "expert": 25,
+     "hard_prompts": 31,
      "instruction_following": 23,
      "longer_query": 32,
      "math": 19,
@@ -590,7 +648,9 @@
    {
     "cats": {
      "coding": 35,
+     "creative_writing": 21,
      "expert": 31,
+     "hard_prompts": 26,
      "instruction_following": 26,
      "longer_query": 22,
      "math": 22,
@@ -610,7 +670,9 @@
    {
     "cats": {
      "coding": 48,
+     "creative_writing": 25,
      "expert": 53,
+     "hard_prompts": 38,
      "instruction_following": 39,
      "longer_query": 44,
      "math": 26,
@@ -630,7 +692,9 @@
    {
     "cats": {
      "coding": 38,
+     "creative_writing": 42,
      "expert": 21,
+     "hard_prompts": 28,
      "instruction_following": 29,
      "longer_query": 36,
      "math": 24,
@@ -650,7 +714,9 @@
    {
     "cats": {
      "coding": 23,
+     "creative_writing": 26,
      "expert": 22,
+     "hard_prompts": 21,
      "instruction_following": 18,
      "longer_query": 17,
      "math": 32,
@@ -670,7 +736,9 @@
    {
     "cats": {
      "coding": 13,
+     "creative_writing": 50,
      "expert": 24,
+     "hard_prompts": 30,
      "instruction_following": 28,
      "longer_query": 41,
      "math": 23,
@@ -692,7 +760,9 @@
    {
     "cats": {
      "coding": 45,
+     "creative_writing": 46,
      "expert": 35,
+     "hard_prompts": 37,
      "instruction_following": 32,
      "longer_query": 38,
      "math": 34,
@@ -712,7 +782,9 @@
    {
     "cats": {
      "coding": 17,
+     "creative_writing": 47,
      "expert": 23,
+     "hard_prompts": 34,
      "instruction_following": 40,
      "longer_query": 27,
      "math": 42,
@@ -732,7 +804,9 @@
    {
     "cats": {
      "coding": 71,
+     "creative_writing": 31,
      "expert": 65,
+     "hard_prompts": 48,
      "instruction_following": 50,
      "longer_query": 46,
      "math": 27,
@@ -752,7 +826,9 @@
    {
     "cats": {
      "coding": 8,
+     "creative_writing": 40,
      "expert": 28,
+     "hard_prompts": 33,
      "instruction_following": 37,
      "longer_query": 34,
      "math": 40,
@@ -772,7 +848,9 @@
    {
     "cats": {
      "coding": 69,
+     "creative_writing": 53,
      "expert": 36,
+     "hard_prompts": 41,
      "instruction_following": 34,
      "longer_query": 39,
      "math": 25,
@@ -792,7 +870,9 @@
    {
     "cats": {
      "coding": 74,
+     "creative_writing": 27,
      "expert": 74,
+     "hard_prompts": 50,
      "instruction_following": 48,
      "longer_query": 51,
      "math": 41,
@@ -812,7 +892,9 @@
    {
     "cats": {
      "coding": 16,
+     "creative_writing": 86,
      "expert": 71,
+     "hard_prompts": 43,
      "instruction_following": 60,
      "longer_query": 59,
      "math": 80,
@@ -838,7 +920,9 @@
   {
    "cats": {
     "coding": 1,
+    "creative_writing": 2,
     "expert": 1,
+    "hard_prompts": 1,
     "instruction_following": 2,
     "longer_query": 3,
     "math": 1,
@@ -860,7 +944,9 @@
   {
    "cats": {
     "coding": 3,
+    "creative_writing": 1,
     "expert": 2,
+    "hard_prompts": 2,
     "instruction_following": 1,
     "longer_query": 1,
     "math": 4,
@@ -882,7 +968,9 @@
   {
    "cats": {
     "coding": 2,
+    "creative_writing": 3,
     "expert": 5,
+    "hard_prompts": 3,
     "instruction_following": 3,
     "longer_query": 2,
     "math": 2,
@@ -904,7 +992,9 @@
   {
    "cats": {
     "coding": 4,
+    "creative_writing": 6,
     "expert": 4,
+    "hard_prompts": 4,
     "instruction_following": 4,
     "longer_query": 4,
     "math": 5,
@@ -926,7 +1016,9 @@
   {
    "cats": {
     "coding": 5,
+    "creative_writing": 15,
     "expert": 16,
+    "hard_prompts": 5,
     "instruction_following": 12,
     "longer_query": 12,
     "math": 14,
@@ -948,7 +1040,9 @@
   {
    "cats": {
     "coding": 26,
+    "creative_writing": 4,
     "expert": 19,
+    "hard_prompts": 11,
     "instruction_following": 9,
     "longer_query": 8,
     "math": 8,
@@ -970,7 +1064,9 @@
   {
    "cats": {
     "coding": 7,
+    "creative_writing": 7,
     "expert": 6,
+    "hard_prompts": 7,
     "instruction_following": 7,
     "longer_query": 5,
     "math": 7,
@@ -990,7 +1086,9 @@
   {
    "cats": {
     "coding": 14,
+    "creative_writing": 5,
     "expert": 3,
+    "hard_prompts": 8,
     "instruction_following": 5,
     "longer_query": 7,
     "math": 13,
@@ -1010,7 +1108,9 @@
   {
    "cats": {
     "coding": 10,
+    "creative_writing": 9,
     "expert": 7,
+    "hard_prompts": 6,
     "instruction_following": 6,
     "longer_query": 6,
     "math": 10,
@@ -1030,7 +1130,9 @@
   {
    "cats": {
     "coding": 6,
+    "creative_writing": 13,
     "expert": 10,
+    "hard_prompts": 10,
     "instruction_following": 8,
     "longer_query": 10,
     "math": 20,
@@ -1050,7 +1152,9 @@
   {
    "cats": {
     "coding": 24,
+    "creative_writing": 11,
     "expert": 14,
+    "hard_prompts": 12,
     "instruction_following": 10,
     "longer_query": 14,
     "math": 3,
@@ -1070,7 +1174,9 @@
   {
    "cats": {
     "coding": 21,
+    "creative_writing": 20,
     "expert": 26,
+    "hard_prompts": 16,
     "instruction_following": 22,
     "longer_query": 24,
     "math": 28,
@@ -1090,7 +1196,9 @@
   {
    "cats": {
     "coding": 11,
+    "creative_writing": 19,
     "expert": 11,
+    "hard_prompts": 9,
     "instruction_following": 11,
     "longer_query": 9,
     "math": 17,
@@ -1110,7 +1218,9 @@
   {
    "cats": {
     "coding": 28,
+    "creative_writing": 12,
     "expert": 20,
+    "hard_prompts": 14,
     "instruction_following": 17,
     "longer_query": 13,
     "math": 11,
@@ -1130,7 +1240,9 @@
   {
    "cats": {
     "coding": 9,
+    "creative_writing": 10,
     "expert": 12,
+    "hard_prompts": 20,
     "instruction_following": 25,
     "longer_query": 16,
     "math": 18,
@@ -1150,7 +1262,9 @@
   {
    "cats": {
     "coding": 54,
+    "creative_writing": 8,
     "expert": 9,
+    "hard_prompts": 18,
     "instruction_following": 14,
     "longer_query": 11,
     "math": 9,
@@ -1172,7 +1286,9 @@
   {
    "cats": {
     "coding": 12,
+    "creative_writing": 17,
     "expert": 13,
+    "hard_prompts": 13,
     "instruction_following": 16,
     "longer_query": 15,
     "math": 35,
@@ -1192,7 +1308,9 @@
   {
    "cats": {
     "coding": 15,
+    "creative_writing": 56,
     "expert": 49,
+    "hard_prompts": 19,
     "instruction_following": 33,
     "longer_query": 35,
     "math": 38,
@@ -1212,7 +1330,9 @@
   {
    "cats": {
     "coding": 22,
+    "creative_writing": 63,
     "expert": 46,
+    "hard_prompts": 23,
     "instruction_following": 38,
     "longer_query": 50,
     "math": 30,
@@ -1232,7 +1352,9 @@
   {
    "cats": {
     "coding": 40,
+    "creative_writing": 14,
     "expert": 27,
+    "hard_prompts": 25,
     "instruction_following": 21,
     "longer_query": 20,
     "math": 21,
@@ -1252,7 +1374,9 @@
   {
    "cats": {
     "coding": 30,
+    "creative_writing": 29,
     "expert": 68,
+    "hard_prompts": 29,
     "instruction_following": 52,
     "longer_query": 60,
     "math": 67,
@@ -1272,7 +1396,9 @@
   {
    "cats": {
     "coding": 27,
+    "creative_writing": 23,
     "expert": 8,
+    "hard_prompts": 17,
     "instruction_following": 13,
     "longer_query": 19,
     "math": 6,
@@ -1292,7 +1418,9 @@
   {
    "cats": {
     "coding": 33,
+    "creative_writing": 22,
     "expert": 17,
+    "hard_prompts": 22,
     "instruction_following": 15,
     "longer_query": 21,
     "math": 12,
@@ -1312,7 +1440,9 @@
   {
    "cats": {
     "coding": 18,
+    "creative_writing": 30,
     "expert": 18,
+    "hard_prompts": 15,
     "instruction_following": 19,
     "longer_query": 18,
     "math": 16,
@@ -1332,7 +1462,9 @@
   {
    "cats": {
     "coding": 42,
+    "creative_writing": 18,
     "expert": 39,
+    "hard_prompts": 27,
     "instruction_following": 27,
     "longer_query": 23,
     "math": 36,
@@ -1352,7 +1484,9 @@
   {
    "cats": {
     "coding": 50,
+    "creative_writing": 16,
     "expert": 59,
+    "hard_prompts": 36,
     "instruction_following": 41,
     "longer_query": 33,
     "math": 52,
@@ -1372,7 +1506,9 @@
   {
    "cats": {
     "coding": 25,
+    "creative_writing": 24,
     "expert": 15,
+    "hard_prompts": 24,
     "instruction_following": 20,
     "longer_query": 26,
     "math": 29,
@@ -1392,7 +1528,9 @@
   {
    "cats": {
     "coding": 20,
+    "creative_writing": 37,
     "expert": 25,
+    "hard_prompts": 31,
     "instruction_following": 23,
     "longer_query": 32,
     "math": 19,
@@ -1414,7 +1552,9 @@
   {
    "cats": {
     "coding": 35,
+    "creative_writing": 21,
     "expert": 31,
+    "hard_prompts": 26,
     "instruction_following": 26,
     "longer_query": 22,
     "math": 22,
@@ -1434,7 +1574,9 @@
   {
    "cats": {
     "coding": 48,
+    "creative_writing": 25,
     "expert": 53,
+    "hard_prompts": 38,
     "instruction_following": 39,
     "longer_query": 44,
     "math": 26,
@@ -1454,7 +1596,9 @@
   {
    "cats": {
     "coding": 38,
+    "creative_writing": 42,
     "expert": 21,
+    "hard_prompts": 28,
     "instruction_following": 29,
     "longer_query": 36,
     "math": 24,
@@ -1474,7 +1618,9 @@
   {
    "cats": {
     "coding": 23,
+    "creative_writing": 26,
     "expert": 22,
+    "hard_prompts": 21,
     "instruction_following": 18,
     "longer_query": 17,
     "math": 32,
@@ -1494,7 +1640,9 @@
   {
    "cats": {
     "coding": 13,
+    "creative_writing": 50,
     "expert": 24,
+    "hard_prompts": 30,
     "instruction_following": 28,
     "longer_query": 41,
     "math": 23,
@@ -1516,7 +1664,9 @@
   {
    "cats": {
     "coding": 45,
+    "creative_writing": 46,
     "expert": 35,
+    "hard_prompts": 37,
     "instruction_following": 32,
     "longer_query": 38,
     "math": 34,
@@ -1536,7 +1686,9 @@
   {
    "cats": {
     "coding": 17,
+    "creative_writing": 47,
     "expert": 23,
+    "hard_prompts": 34,
     "instruction_following": 40,
     "longer_query": 27,
     "math": 42,
@@ -1556,7 +1708,9 @@
   {
    "cats": {
     "coding": 71,
+    "creative_writing": 31,
     "expert": 65,
+    "hard_prompts": 48,
     "instruction_following": 50,
     "longer_query": 46,
     "math": 27,
@@ -1576,7 +1730,9 @@
   {
    "cats": {
     "coding": 8,
+    "creative_writing": 40,
     "expert": 28,
+    "hard_prompts": 33,
     "instruction_following": 37,
     "longer_query": 34,
     "math": 40,
@@ -1596,7 +1752,9 @@
   {
    "cats": {
     "coding": 69,
+    "creative_writing": 53,
     "expert": 36,
+    "hard_prompts": 41,
     "instruction_following": 34,
     "longer_query": 39,
     "math": 25,
@@ -1616,7 +1774,9 @@
   {
    "cats": {
     "coding": 74,
+    "creative_writing": 27,
     "expert": 74,
+    "hard_prompts": 50,
     "instruction_following": 48,
     "longer_query": 51,
     "math": 41,
@@ -1636,7 +1796,9 @@
   {
    "cats": {
     "coding": 16,
+    "creative_writing": 86,
     "expert": 71,
+    "hard_prompts": 43,
     "instruction_following": 60,
     "longer_query": 59,
     "math": 80,
@@ -1943,5 +2105,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-20T15:20:39Z"
+ "updated": "2026-12-20T17:15:28Z"
 }

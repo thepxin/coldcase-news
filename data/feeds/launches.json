@@ -1,19 +1,10 @@
 {
  "items": [
   {
-   "mission": "Starlink Group 15-21",
-   "net": "2026-12-20T20:59:29Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Second",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Starlink Group 31-3 (Starship Flight 16)",
-   "net": "2026-12-20T21:00:00Z",
+   "net": "2026-12-20T21:01:29Z",
    "pad": "SpaceX Starbase, TX, USA",
-   "precision": "Minute",
+   "precision": "Second",
    "provider": "SpaceX",
    "rocket": "Starship",
    "status": "Go"
@@ -53,10 +44,19 @@
    "provider": "Rocket Lab",
    "rocket": "Electron",
    "status": "Go"
+  },
+  {
+   "mission": "IRIDE 1",
+   "net": "2026-12-23T09:44:25Z",
+   "pad": "Guiana Space Centre, French Guiana",
+   "precision": "Second",
+   "provider": "Avio S.p.A",
+   "rocket": "Vega-C",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-20T03:17:57Z"
+ "updated": "2026-12-20T17:15:08Z"
 }
