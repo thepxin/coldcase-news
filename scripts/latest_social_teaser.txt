@@ -1,32 +1,25 @@
 ================================================================
-GitHub Copilot model deprecations land on December 14, except Kimi K3, now due December 18
+NASA Dragonfly rotorcraft is scheduled to launch to Titan in July 2028, the agency states
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (210/280):
-GitHub deprecated five Copilot models on December 14, 2026. Kimi K3 missed that date and moves to December 18, 2026.
+X (245/280):
+NASA states that its Dragonfly rotorcraft for Saturn's moon Titan is scheduled to launch in July 2028 and reach Titan in late 2034.
 
-Verdict: Partially Delivered.
+Open case: due July 2028. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-20-github-copilot-model-deprecations-kimi-k3-delayed/
+Every line sourced: https://coldcasetech.com/posts/2026-12-20-nasa-dragonfly-titan-launch-schedule/
 
-#GitHub #Copilot
+#NASA #NASADragonfly
 
 INSTAGRAM (post this caption with the image from the share kit):
-GitHub deprecated five Copilot models on December 14, 2026. Kimi K3 missed that date and moves to December 18, 2026.
+NASA states that its Dragonfly rotorcraft for Saturn's moon Titan is scheduled to launch in July 2028 and reach Titan in late 2034.
 
-GitHub deprecated Claude Fable 5, Gemini 3.8 Flash, Grok 4.6 and other Copilot models on December 14, with Kimi K3 moved to December 18.
-
-Verdict: Partially Delivered.
+Open case: due July 2028. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #github #copilot #kimik3 #ai #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. GitHub announced on November 13, 2026 that six Copilot models would be deprecated on December 14, 2026. Five were deprecated on that date.
-2. The clock: GitHub scheduled Kimi K3 for deprecation on December 18, 2026, after the promised December 14, 2026 date. Verdict: Partially Delivered.
-3. GitHub says suggested alternatives are enabled by default for Copilot Business and Copilot Enterprise unless an administrator has turned that off. What changes for your team?
+#coldcasetech #nasa #nasadragonfly #titan #space #technews #tech

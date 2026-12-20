@@ -876,6 +876,14 @@
   "published": "2026-12-20T05:48:10Z",
   "status": "published"
  },
+ "published/2026-12-20-nasa-dragonfly-titan-launch-july-2028.md": {
+  "article": "content/posts/2026-12-20-nasa-dragonfly-titan-launch-schedule.md",
+  "first_seen": "2026-12-20T08:41:56Z",
+  "hash": "676f076b0ab871e6",
+  "kind": "open",
+  "published": "2026-12-20T08:45:02Z",
+  "status": "published"
+ },
  "ready/anthropic-blocks-pretraining-research-next-opus.md": {
   "first_seen": "2026-12-19T11:42:01Z"
  },
@@ -887,6 +895,9 @@
  },
  "ready/ftc.md": {
   "first_seen": "2026-12-18T19:13:36Z"
+ },
+ "ready/google-gemini-helium-launch-pricing.md": {
+  "first_seen": "2026-12-20T08:41:56Z"
  },
  "ready/google.md": {
   "first_seen": "2026-12-18T19:13:36Z"
@@ -902,5 +913,8 @@
  },
  "ready/russia.md": {
   "first_seen": "2026-12-17T02:43:41Z"
+ },
+ "ready/securities-exchange-commission-rescinds-regulation-nms-rules.md": {
+  "first_seen": "2026-12-20T08:41:56Z"
  }
 }
