@@ -1,9 +1,13 @@
 {
  "cases/applehome.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
- },
- "cases/git.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
+  "checked": "2026-12-20T05:44:43Z",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "da4b896d26438f7d",
+  "reasons": [
+   "Verdict not supported by the sources."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "cases/samnvidia.md": {
   "checked": "2026-12-19T14:38:45Z",
@@ -862,6 +866,14 @@
   "hash": "05e8512cd6d6b726",
   "kind": "closed",
   "published": "2026-12-20T02:50:31Z",
+  "status": "published"
+ },
+ "published/2026-12-20-git.md": {
+  "article": "content/posts/2026-12-20-github-copilot-model-deprecations-kimi-k3-delayed.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "780673ea2dbc4e38",
+  "kind": "closed",
+  "published": "2026-12-20T05:48:10Z",
   "status": "published"
  },
  "ready/anthropic-blocks-pretraining-research-next-opus.md": {

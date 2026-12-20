@@ -1,30 +1,32 @@
 ================================================================
-Terra satellite stopped collecting science data on December 1, as announced in November
+GitHub Copilot model deprecations land on December 14, except Kimi K3, now due December 18
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
 X (210/280):
-Terra stopped collecting science data on December 1, as announced in November. The satellite was designed for a six-year mission.
+GitHub deprecated five Copilot models on December 14, 2026. Kimi K3 missed that date and moves to December 18, 2026.
 
-Verdict: Delivered.
+Verdict: Partially Delivered.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-20-terra-satellite-stops-science-data-collection/
+Every line sourced: https://coldcasetech.com/posts/2026-12-20-github-copilot-model-deprecations-kimi-k3-delayed/
 
-#Terra #Space
+#GitHub #Copilot
 
 INSTAGRAM (post this caption with the image from the share kit):
-Terra stopped collecting science data on December 1, as announced in November. The satellite was designed for a six-year mission.
+GitHub deprecated five Copilot models on December 14, 2026. Kimi K3 missed that date and moves to December 18, 2026.
 
-Verdict: Delivered.
+GitHub deprecated Claude Fable 5, Gemini 3.8 Flash, Grok 4.6 and other Copilot models on December 14, with Kimi K3 moved to December 18.
+
+Verdict: Partially Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #terra #space #technews #tech
+#coldcasetech #github #copilot #kimik3 #ai #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The agency announced on November 17, 2026 that Terra would stop collecting science data on December 1.
-2. Verdict: Delivered. The Earth Observatory reported on December 17, 2026 that Terra stopped collecting science data on December 1.
-3. Terra was designed for a six-year mission and operated for more than four times that. Will its data records stay free and available to the public?
+1. GitHub announced on November 13, 2026 that six Copilot models would be deprecated on December 14, 2026. Five were deprecated on that date.
+2. The clock: GitHub scheduled Kimi K3 for deprecation on December 18, 2026, after the promised December 14, 2026 date. Verdict: Partially Delivered.
+3. GitHub says suggested alternatives are enabled by default for Copilot Business and Copilot Enterprise unless an administrator has turned that off. What changes for your team?
