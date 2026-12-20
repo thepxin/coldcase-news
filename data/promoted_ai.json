@@ -4,9 +4,15 @@
    "pair": "gemini-4-neon-xhigh-vs-muse-wonder-max",
    "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n4ze5btfy22r",
    "telegram": "210"
+  },
+  "2026-12-20": {
+   "pair": "claude-opus-5-5-high-vs-claude-fable-5-1-max",
+   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n52zjmurwv22",
+   "telegram": "214"
   }
  },
  "last": {
-  "gemini-4-neon-xhigh-vs-muse-wonder-max": "2026-12-19"
+  "gemini-4-neon-xhigh-vs-muse-wonder-max": "2026-12-19",
+  "claude-opus-5-5-high-vs-claude-fable-5-1-max": "2026-12-20"
  }
 }

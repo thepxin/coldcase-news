@@ -1623,12 +1623,20 @@
   "telegram": "212",
   "youtube_reel": "https://youtu.be/3fLddii7MRU"
  },
+ "2026-12-20-terra-satellite-stops-science-data-collection": {
+  "at": "2026-12-20T02:55:18Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n52zj3bwy52o",
+  "facebook": "29744728958528206",
+  "facebook_reel": "29744728958528206",
+  "telegram": "213",
+  "youtube_reel": "https://youtu.be/cFLNdA5g4oQ"
+ },
  "_last_post": {
-  "facebook": "2026-12-19T23:30:51Z",
+  "facebook": "2026-12-20T02:55:16Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-19": 5
+  "2026-12-20": 1
  },
  "_reels": {
   "2026-12-02": {
