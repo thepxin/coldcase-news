@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-20T04:52:19Z",
+   "outlet": "Electrek",
+   "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "url": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/"
+  },
+  {
+   "date": "2026-12-20T03:47:11Z",
+   "outlet": "Electrek",
+   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+   "url": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/"
+  },
+  {
    "date": "2026-12-20T01:30:00Z",
    "outlet": "Engadget",
    "title": "What do the different lines mean on Google Maps?",
@@ -35,20 +47,8 @@
    "outlet": "9to5Mac",
    "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
    "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/"
-  },
-  {
-   "date": "2026-12-19T20:43:28Z",
-   "outlet": "TechCrunch",
-   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-  },
-  {
-   "date": "2026-12-19T18:28:08Z",
-   "outlet": "Electrek",
-   "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-   "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-20T03:17:56Z"
+ "updated": "2026-12-20T04:52:33Z"
 }
