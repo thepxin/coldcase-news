@@ -1,28 +1,28 @@
 ================================================================
-Federal Trade Commission sets March 17, 2027 deadline for accessiBe refund claims
+Google to pay $1 billion in record children's privacy settlement over Gemini defaults
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (186/280):
-The deadline for accessiBe refund claims is March 17, 2027. Eligible businesses have until then to apply.
+X (141/280):
+Google will pay a record $1 billion over Gemini defaults for children under 13.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-21-ftc-accessibe-refund-claims-deadline/
+Every line sourced: https://coldcasetech.com/posts/2026-12-21-google-record-children-privacy-settlement-gemini/
 
-#accessiBe #FederalTradeCommission
+#Google #Gemini
 
 INSTAGRAM (post this caption with the image from the share kit):
-The deadline for accessiBe refund claims is March 17, 2027. Eligible businesses have until then to apply.
+Google will pay a record $1 billion over Gemini defaults for children under 13.
 
-The Federal Trade Commission is notifying 8,960 businesses of refunds from its $1 million accessiBe settlement, with claims due March 17, 2027.
+Google will pay a $1 billion penalty, the largest ever for a children's privacy rule violation, over Gemini being on by default for children.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #accessibe #federaltradecommission #privacy #technews #tech
+#coldcasetech #google #gemini #privacy #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The Federal Trade Commission announced on December 17, 2026 that it is notifying 8,960 businesses by email about possible compensation from the accessiBe settlement.
-2. The deadline for filing a claim is March 17, 2027, and all claims will be reviewed before eligibility is determined.
-3. accessiBe was ordered to pay $1 million for refunds to businesses that purchased accessWidget licenses. How many businesses will file a claim?
+1. Receipt: the Federal Trade Commission announced on December 16, 2026 that Google will pay a record $1 billion settlement over Gemini defaults for children.
+2. The clock: the Commission states the penalty is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule.
+3. Fact: the order requires parental controls that allow parents to turn Gemini on and off. How will those controls work in practice?

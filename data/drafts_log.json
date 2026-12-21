@@ -924,6 +924,14 @@
   "published": "2026-12-21T11:45:08Z",
   "status": "published"
  },
+ "published/2026-12-21-google.md": {
+  "article": "content/posts/2026-12-21-google-record-children-privacy-settlement-gemini.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "c74397580e80e883",
+  "kind": "report",
+  "published": "2026-12-21T14:44:05Z",
+  "status": "published"
+ },
  "published/2026-12-21-rtw.md": {
   "article": "content/posts/2026-12-21-rtw-investments-settles-masimo-stake-charges.md",
   "first_seen": "2026-12-17T05:41:51Z",
@@ -937,9 +945,6 @@
  },
  "ready/google-gemini-helium-launch-pricing.md": {
   "first_seen": "2026-12-20T08:41:56Z"
- },
- "ready/google.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
  },
  "ready/openai-gpt-live-1-2-default-chatgpt-voice-model.md": {
   "first_seen": "2026-12-19T11:42:01Z"
