@@ -1,10 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-12-21T00:00:00Z",
+   "date": "2026-12-21T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+   "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser"
+  },
+  {
+   "date": "2026-12-21T02:03:04Z",
+   "outlet": "The Verge",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+  },
+  {
+   "date": "2026-12-21T01:42:29Z",
+   "outlet": "Electrek",
+   "title": "EV sales are SURGING in Canada, up nearly 50% through Q3",
+   "url": "https://electrek.co/2026/12/20/ev-sales-are-surging-in-canada-up-nearly-50-through-q3/"
+  },
+  {
+   "date": "2026-12-21T01:30:00Z",
    "outlet": "Engadget",
-   "title": "How to back up your Android phone files to a USB flash drive",
-   "url": "https://www.engadget.com/2345233/how-to-back-up-android-phone-files-usb-flash-drive/"
+   "title": "5 important Microsoft 365 security settings you should set up",
+   "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/"
+  },
+  {
+   "date": "2026-12-21T01:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+  },
+  {
+   "date": "2026-12-21T01:00:00Z",
+   "outlet": "Engadget",
+   "title": "This website sells Apple products you can't buy from Apple itself",
+   "url": "https://www.engadget.com/2345214/apple-unsold-products/"
   },
   {
    "date": "2026-12-20T23:45:00Z",
@@ -17,38 +47,8 @@
    "outlet": "9to5Mac",
    "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
    "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/"
-  },
-  {
-   "date": "2026-12-20T23:30:52Z",
-   "outlet": "Electrek",
-   "title": "Survey Sunday: what are YOU hoping to unwrap this holiday season?",
-   "url": "https://electrek.co/2026/12/20/survey-sunday-what-are-you-hoping-to-unwrap-this-holiday-season/"
-  },
-  {
-   "date": "2026-12-20T23:30:00Z",
-   "outlet": "Engadget",
-   "title": "Which automakers are planning to use CarPlay Ultra?",
-   "url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/"
-  },
-  {
-   "date": "2026-12-20T21:55:00Z",
-   "outlet": "9to5Google",
-   "title": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
-   "url": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/"
-  },
-  {
-   "date": "2026-12-20T21:48:42Z",
-   "outlet": "TechCrunch",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
-  },
-  {
-   "date": "2026-12-20T21:40:12Z",
-   "outlet": "9to5Mac",
-   "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
-   "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T00:18:03Z"
+ "updated": "2026-12-21T03:17:55Z"
 }

@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "SatNet LEO Group",
-   "net": "2026-12-21T00:40:00Z",
-   "pad": "Wenchang Space Launch Site, China",
-   "precision": "Hour",
-   "provider": "CASC (China)",
-   "rocket": "Long March 8A",
-   "status": "Go"
-  },
-  {
    "mission": "Unknown Payload",
    "net": "2026-12-21T18:35:00Z",
    "pad": "Jiuquan Satellite Launch Center, China",
@@ -38,7 +29,7 @@
   },
   {
    "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-22T01:45:00Z",
+   "net": "2026-12-23T01:45:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "precision": "Minute",
    "provider": "Rocket Lab",
@@ -53,10 +44,19 @@
    "provider": "Avio S.p.A",
    "rocket": "Vega-C",
    "status": "Go"
+  },
+  {
+   "mission": "Starlink Group 15-21",
+   "net": "2026-12-23T20:02:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-21T00:18:04Z"
+ "updated": "2026-12-21T03:17:55Z"
 }
