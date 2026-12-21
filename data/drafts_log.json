@@ -900,6 +900,14 @@
   "published": "2026-12-20T14:45:22Z",
   "status": "published"
  },
+ "published/2026-12-21-antitrust.md": {
+  "article": "content/posts/2026-12-21-reverse-acquihires-premerger-filings-antitrust-agencies.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "5abfa522766b5722",
+  "kind": "report",
+  "published": "2026-12-21T05:45:16Z",
+  "status": "published"
+ },
  "published/2026-12-21-rtw.md": {
   "article": "content/posts/2026-12-21-rtw-investments-settles-masimo-stake-charges.md",
   "first_seen": "2026-12-17T05:41:51Z",
@@ -910,9 +918,6 @@
  },
  "ready/anthropic-blocks-pretraining-research-next-opus.md": {
   "first_seen": "2026-12-19T11:42:01Z"
- },
- "ready/antitrust.md": {
-  "first_seen": "2026-12-18T19:13:36Z"
  },
  "ready/block.md": {
   "first_seen": "2026-12-18T19:13:36Z"
