@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-21T12:05:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
-   "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc"
+   "date": "2026-12-21T15:00:00Z",
+   "outlet": "The Verge",
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
   },
   {
-   "date": "2026-12-21T12:00:51Z",
+   "date": "2026-12-21T14:52:36Z",
+   "outlet": "TechCrunch",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+  },
+  {
+   "date": "2026-12-21T14:45:00Z",
+   "outlet": "Engadget",
+   "title": "The cost of flat-screen TVs in 1998 vs. 2026",
+   "url": "https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost/"
+  },
+  {
+   "date": "2026-12-21T14:41:07Z",
    "outlet": "Ars Technica",
-   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+   "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
   },
   {
-   "date": "2026-12-21T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-  },
-  {
-   "date": "2026-12-21T12:00:00Z",
-   "outlet": "Wired",
-   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
-  },
-  {
-   "date": "2026-12-21T11:55:00Z",
+   "date": "2026-12-21T14:40:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately",
-   "url": "https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler"
+   "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs — a forum user found the looping bug in a test ",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
   },
   {
-   "date": "2026-12-21T11:53:59Z",
-   "outlet": "The Verge",
-   "title": "We’re getting a Halo movie and Warcraft TV series",
-   "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"
+   "date": "2026-12-21T14:34:10Z",
+   "outlet": "TechCrunch",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
   },
   {
-   "date": "2026-12-21T11:45:00Z",
-   "outlet": "Wired",
-   "title": "Best Smart Chess Boards (2026): Chessnut, Millennium, and More",
-   "url": "https://www.wired.com/story/best-smart-chess-boards/"
+   "date": "2026-12-21T14:30:13Z",
+   "outlet": "9to5Mac",
+   "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
+   "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/"
   },
   {
-   "date": "2026-12-21T11:30:00Z",
-   "outlet": "9to5Google",
-   "title": "Spotify upgrades ‘local’ audio files to work on other devices, like YouTube Music",
-   "url": "https://9to5google.com/2026/12/21/spotify-local-audio-files-upgrade/"
+   "date": "2026-12-21T14:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Micron says it holds zero strategic agreements with Chinese firms — company says China expected to account for less than 10% of 2027 revenue",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T12:18:16Z"
+ "updated": "2026-12-21T15:00:32Z"
 }
