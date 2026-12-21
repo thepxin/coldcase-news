@@ -1,19 +1,11 @@
 {
  "arena": {
-  "categories": [
-   "creative_writing",
-   "instruction_following",
-   "multi_turn"
-  ],
+  "categories": [],
   "config": "text_style_control",
   "license": "CC BY 4.0",
   "models": [
    {
-    "cats": {
-     "creative_writing": 2,
-     "instruction_following": 2,
-     "multi_turn": 1
-    },
+    "cats": {},
     "hi": 1560.7,
     "license": "Proprietary",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -28,11 +20,7 @@
     "votes": 4143
    },
    {
-    "cats": {
-     "creative_writing": 1,
-     "instruction_following": 1,
-     "multi_turn": 3
-    },
+    "cats": {},
     "hi": 1533.6,
     "license": "Proprietary",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
@@ -47,11 +35,7 @@
     "votes": 12069
    },
    {
-    "cats": {
-     "creative_writing": 3,
-     "instruction_following": 3,
-     "multi_turn": 2
-    },
+    "cats": {},
     "hi": 1527.2,
     "license": "Proprietary",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -66,11 +50,7 @@
     "votes": 44564
    },
    {
-    "cats": {
-     "creative_writing": 6,
-     "instruction_following": 4,
-     "multi_turn": 5
-    },
+    "cats": {},
     "hi": 1519.9,
     "license": "Proprietary",
     "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
@@ -85,11 +65,7 @@
     "votes": 13829
    },
    {
-    "cats": {
-     "creative_writing": 15,
-     "instruction_following": 12,
-     "multi_turn": 4
-    },
+    "cats": {},
     "hi": 1518.4,
     "license": "Proprietary",
     "link": "https://research.meta.ai/blog/muse-wonder",
@@ -104,11 +80,7 @@
     "votes": 24740
    },
    {
-    "cats": {
-     "creative_writing": 4,
-     "instruction_following": 9,
-     "multi_turn": 26
-    },
+    "cats": {},
     "hi": 1513.6,
     "license": "Proprietary",
     "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -123,11 +95,7 @@
     "votes": 10305
    },
    {
-    "cats": {
-     "creative_writing": 7,
-     "instruction_following": 7,
-     "multi_turn": 6
-    },
+    "cats": {},
     "hi": 1508.1,
     "license": "Proprietary",
     "lo": 1499.7,
@@ -140,11 +108,7 @@
     "votes": 45001
    },
    {
-    "cats": {
-     "creative_writing": 5,
-     "instruction_following": 5,
-     "multi_turn": 13
-    },
+    "cats": {},
     "hi": 1509.0,
     "license": "Proprietary",
     "lo": 1498.5,
@@ -157,11 +121,7 @@
     "votes": 24236
    },
    {
-    "cats": {
-     "creative_writing": 9,
-     "instruction_following": 6,
-     "multi_turn": 8
-    },
+    "cats": {},
     "hi": 1506.2,
     "license": "Proprietary",
     "lo": 1499.6,
@@ -174,11 +134,7 @@
     "votes": 83742
    },
    {
-    "cats": {
-     "creative_writing": 13,
-     "instruction_following": 8,
-     "multi_turn": 7
-    },
+    "cats": {},
     "hi": 1505.0,
     "license": "Proprietary",
     "lo": 1497.5,
@@ -191,11 +147,7 @@
     "votes": 63760
    },
    {
-    "cats": {
-     "creative_writing": 11,
-     "instruction_following": 10,
-     "multi_turn": 36
-    },
+    "cats": {},
     "hi": 1505.9,
     "license": "Proprietary",
     "lo": 1495.9,
@@ -208,11 +160,7 @@
     "votes": 27156
    },
    {
-    "cats": {
-     "creative_writing": 20,
-     "instruction_following": 22,
-     "multi_turn": 18
-    },
+    "cats": {},
     "hi": 1501.9,
     "license": "Proprietary",
     "lo": 1492.9,
@@ -225,11 +173,7 @@
     "votes": 38714
    },
    {
-    "cats": {
-     "creative_writing": 19,
-     "instruction_following": 11,
-     "multi_turn": 12
-    },
+    "cats": {},
     "hi": 1499.6,
     "license": "Proprietary",
     "lo": 1493.2,
@@ -242,11 +186,7 @@
     "votes": 88547
    },
    {
-    "cats": {
-     "creative_writing": 12,
-     "instruction_following": 17,
-     "multi_turn": 14
-    },
+    "cats": {},
     "hi": 1499.7,
     "license": "Proprietary",
     "lo": 1492.4,
@@ -259,11 +199,7 @@
     "votes": 108650
    },
    {
-    "cats": {
-     "creative_writing": 10,
-     "instruction_following": 25,
-     "multi_turn": 10
-    },
+    "cats": {},
     "hi": 1505.1,
     "license": "Proprietary",
     "lo": 1486.0,
@@ -276,11 +212,7 @@
     "votes": 5582
    },
    {
-    "cats": {
-     "creative_writing": 8,
-     "instruction_following": 14,
-     "multi_turn": 32
-    },
+    "cats": {},
     "hi": 1500.8,
     "license": "Proprietary",
     "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
@@ -295,11 +227,7 @@
     "votes": 12936
    },
    {
-    "cats": {
-     "creative_writing": 17,
-     "instruction_following": 16,
-     "multi_turn": 9
-    },
+    "cats": {},
     "hi": 1497.8,
     "license": "Proprietary",
     "lo": 1490.2,
@@ -312,11 +240,7 @@
     "votes": 64820
    },
    {
-    "cats": {
-     "creative_writing": 56,
-     "instruction_following": 33,
-     "multi_turn": 11
-    },
+    "cats": {},
     "hi": 1499.0,
     "license": "Proprietary",
     "lo": 1488.9,
@@ -329,11 +253,7 @@
     "votes": 24527
    },
    {
-    "cats": {
-     "creative_writing": 63,
-     "instruction_following": 38,
-     "multi_turn": 17
-    },
+    "cats": {},
     "hi": 1495.6,
     "license": "Proprietary",
     "lo": 1487.3,
@@ -346,11 +266,7 @@
     "votes": 45060
    },
    {
-    "cats": {
-     "creative_writing": 14,
-     "instruction_following": 21,
-     "multi_turn": 28
-    },
+    "cats": {},
     "hi": 1494.9,
     "license": "Proprietary",
     "lo": 1485.5,
@@ -363,11 +279,7 @@
     "votes": 32829
    },
    {
-    "cats": {
-     "creative_writing": 29,
-     "instruction_following": 52,
-     "multi_turn": 21
-    },
+    "cats": {},
     "hi": 1495.7,
     "license": "Proprietary",
     "lo": 1484.2,
@@ -380,11 +292,7 @@
     "votes": 13921
    },
    {
-    "cats": {
-     "creative_writing": 23,
-     "instruction_following": 13,
-     "multi_turn": 33
-    },
+    "cats": {},
     "hi": 1493.2,
     "license": "Proprietary",
     "lo": 1486.0,
@@ -397,11 +305,7 @@
     "votes": 72828
    },
    {
-    "cats": {
-     "creative_writing": 22,
-     "instruction_following": 15,
-     "multi_turn": 34
-    },
+    "cats": {},
     "hi": 1493.4,
     "license": "Proprietary",
     "lo": 1484.0,
@@ -414,11 +318,7 @@
     "votes": 35311
    },
    {
-    "cats": {
-     "creative_writing": 30,
-     "instruction_following": 19,
-     "multi_turn": 15
-    },
+    "cats": {},
     "hi": 1492.0,
     "license": "Kimi K3 license",
     "lo": 1484.0,
@@ -431,11 +331,7 @@
     "votes": 51763
    },
    {
-    "cats": {
-     "creative_writing": 18,
-     "instruction_following": 27,
-     "multi_turn": 19
-    },
+    "cats": {},
     "hi": 1489.9,
     "license": "Proprietary",
     "lo": 1484.0,
@@ -448,11 +344,7 @@
     "votes": 131202
    },
    {
-    "cats": {
-     "creative_writing": 16,
-     "instruction_following": 41,
-     "multi_turn": 20
-    },
+    "cats": {},
     "hi": 1489.6,
     "license": "Proprietary",
     "lo": 1482.0,
@@ -465,11 +357,7 @@
     "votes": 41723
    },
    {
-    "cats": {
-     "creative_writing": 24,
-     "instruction_following": 20,
-     "multi_turn": 27
-    },
+    "cats": {},
     "hi": 1489.5,
     "license": "Proprietary",
     "lo": 1481.0,
@@ -482,11 +370,7 @@
     "votes": 43480
    },
    {
-    "cats": {
-     "creative_writing": 37,
-     "instruction_following": 23,
-     "multi_turn": 45
-    },
+    "cats": {},
     "hi": 1490.9,
     "license": "Kimi K3.1 Pro License",
     "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -501,11 +385,7 @@
     "votes": 13832
    },
    {
-    "cats": {
-     "creative_writing": 21,
-     "instruction_following": 26,
-     "multi_turn": 23
-    },
+    "cats": {},
     "hi": 1488.6,
     "license": "Proprietary",
     "lo": 1480.3,
@@ -518,11 +398,7 @@
     "votes": 48751
    },
    {
-    "cats": {
-     "creative_writing": 25,
-     "instruction_following": 39,
-     "multi_turn": 29
-    },
+    "cats": {},
     "hi": 1486.9,
     "license": "Proprietary",
     "lo": 1478.0,
@@ -535,11 +411,7 @@
     "votes": 35024
    },
    {
-    "cats": {
-     "creative_writing": 42,
-     "instruction_following": 29,
-     "multi_turn": 37
-    },
+    "cats": {},
     "hi": 1486.6,
     "license": "MIT",
     "lo": 1478.0,
@@ -552,11 +424,7 @@
     "votes": 42595
    },
    {
-    "cats": {
-     "creative_writing": 26,
-     "instruction_following": 18,
-     "multi_turn": 16
-    },
+    "cats": {},
     "hi": 1485.9,
     "license": "Proprietary",
     "lo": 1478.1,
@@ -569,11 +437,7 @@
     "votes": 62624
    },
    {
-    "cats": {
-     "creative_writing": 50,
-     "instruction_following": 28,
-     "multi_turn": 30
-    },
+    "cats": {},
     "hi": 1487.3,
     "license": "Proprietary",
     "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
@@ -588,11 +452,7 @@
     "votes": 21387
    },
    {
-    "cats": {
-     "creative_writing": 46,
-     "instruction_following": 32,
-     "multi_turn": 31
-    },
+    "cats": {},
     "hi": 1485.1,
     "license": "Proprietary",
     "lo": 1477.6,
@@ -605,11 +465,7 @@
     "votes": 67730
    },
    {
-    "cats": {
-     "creative_writing": 47,
-     "instruction_following": 40,
-     "multi_turn": 84
-    },
+    "cats": {},
     "hi": 1489.5,
     "license": "MIT",
     "lo": 1470.5,
@@ -622,11 +478,7 @@
     "votes": 4024
    },
    {
-    "cats": {
-     "creative_writing": 31,
-     "instruction_following": 50,
-     "multi_turn": 47
-    },
+    "cats": {},
     "hi": 1482.4,
     "license": "Proprietary",
     "lo": 1474.5,
@@ -639,11 +491,7 @@
     "votes": 47111
    },
    {
-    "cats": {
-     "creative_writing": 40,
-     "instruction_following": 37,
-     "multi_turn": 41
-    },
+    "cats": {},
     "hi": 1482.7,
     "license": "Proprietary",
     "lo": 1472.7,
@@ -656,11 +504,7 @@
     "votes": 26407
    },
    {
-    "cats": {
-     "creative_writing": 53,
-     "instruction_following": 34,
-     "multi_turn": 38
-    },
+    "cats": {},
     "hi": 1480.0,
     "license": "Proprietary",
     "lo": 1472.6,
@@ -673,11 +517,7 @@
     "votes": 69326
    },
    {
-    "cats": {
-     "creative_writing": 27,
-     "instruction_following": 48,
-     "multi_turn": 51
-    },
+    "cats": {},
     "hi": 1480.3,
     "license": "Proprietary",
     "lo": 1472.0,
@@ -690,11 +530,7 @@
     "votes": 45876
    },
    {
-    "cats": {
-     "creative_writing": 86,
-     "instruction_following": 60,
-     "multi_turn": 43
-    },
+    "cats": {},
     "hi": 1482.6,
     "license": "Proprietary",
     "lo": 1469.6,
@@ -713,11 +549,7 @@
  },
  "items": [
   {
-   "cats": {
-    "creative_writing": 2,
-    "instruction_following": 2,
-    "multi_turn": 1
-   },
+   "cats": {},
    "hi": 1560.7,
    "license": "Proprietary",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -732,11 +564,7 @@
    "votes": 4143
   },
   {
-   "cats": {
-    "creative_writing": 1,
-    "instruction_following": 1,
-    "multi_turn": 3
-   },
+   "cats": {},
    "hi": 1533.6,
    "license": "Proprietary",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
@@ -751,11 +579,7 @@
    "votes": 12069
   },
   {
-   "cats": {
-    "creative_writing": 3,
-    "instruction_following": 3,
-    "multi_turn": 2
-   },
+   "cats": {},
    "hi": 1527.2,
    "license": "Proprietary",
    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
@@ -770,11 +594,7 @@
    "votes": 44564
   },
   {
-   "cats": {
-    "creative_writing": 6,
-    "instruction_following": 4,
-    "multi_turn": 5
-   },
+   "cats": {},
    "hi": 1519.9,
    "license": "Proprietary",
    "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
@@ -789,11 +609,7 @@
    "votes": 13829
   },
   {
-   "cats": {
-    "creative_writing": 15,
-    "instruction_following": 12,
-    "multi_turn": 4
-   },
+   "cats": {},
    "hi": 1518.4,
    "license": "Proprietary",
    "link": "https://research.meta.ai/blog/muse-wonder",
@@ -808,11 +624,7 @@
    "votes": 24740
   },
   {
-   "cats": {
-    "creative_writing": 4,
-    "instruction_following": 9,
-    "multi_turn": 26
-   },
+   "cats": {},
    "hi": 1513.6,
    "license": "Proprietary",
    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
@@ -827,11 +639,7 @@
    "votes": 10305
   },
   {
-   "cats": {
-    "creative_writing": 7,
-    "instruction_following": 7,
-    "multi_turn": 6
-   },
+   "cats": {},
    "hi": 1508.1,
    "license": "Proprietary",
    "lo": 1499.7,
@@ -844,11 +652,7 @@
    "votes": 45001
   },
   {
-   "cats": {
-    "creative_writing": 5,
-    "instruction_following": 5,
-    "multi_turn": 13
-   },
+   "cats": {},
    "hi": 1509.0,
    "license": "Proprietary",
    "lo": 1498.5,
@@ -861,11 +665,7 @@
    "votes": 24236
   },
   {
-   "cats": {
-    "creative_writing": 9,
-    "instruction_following": 6,
-    "multi_turn": 8
-   },
+   "cats": {},
    "hi": 1506.2,
    "license": "Proprietary",
    "lo": 1499.6,
@@ -878,11 +678,7 @@
    "votes": 83742
   },
   {
-   "cats": {
-    "creative_writing": 13,
-    "instruction_following": 8,
-    "multi_turn": 7
-   },
+   "cats": {},
    "hi": 1505.0,
    "license": "Proprietary",
    "lo": 1497.5,
@@ -895,11 +691,7 @@
    "votes": 63760
   },
   {
-   "cats": {
-    "creative_writing": 11,
-    "instruction_following": 10,
-    "multi_turn": 36
-   },
+   "cats": {},
    "hi": 1505.9,
    "license": "Proprietary",
    "lo": 1495.9,
@@ -912,11 +704,7 @@
    "votes": 27156
   },
   {
-   "cats": {
-    "creative_writing": 20,
-    "instruction_following": 22,
-    "multi_turn": 18
-   },
+   "cats": {},
    "hi": 1501.9,
    "license": "Proprietary",
    "lo": 1492.9,
@@ -929,11 +717,7 @@
    "votes": 38714
   },
   {
-   "cats": {
-    "creative_writing": 19,
-    "instruction_following": 11,
-    "multi_turn": 12
-   },
+   "cats": {},
    "hi": 1499.6,
    "license": "Proprietary",
    "lo": 1493.2,
@@ -946,11 +730,7 @@
    "votes": 88547
   },
   {
-   "cats": {
-    "creative_writing": 12,
-    "instruction_following": 17,
-    "multi_turn": 14
-   },
+   "cats": {},
    "hi": 1499.7,
    "license": "Proprietary",
    "lo": 1492.4,
@@ -963,11 +743,7 @@
    "votes": 108650
   },
   {
-   "cats": {
-    "creative_writing": 10,
-    "instruction_following": 25,
-    "multi_turn": 10
-   },
+   "cats": {},
    "hi": 1505.1,
    "license": "Proprietary",
    "lo": 1486.0,
@@ -980,11 +756,7 @@
    "votes": 5582
   },
   {
-   "cats": {
-    "creative_writing": 8,
-    "instruction_following": 14,
-    "multi_turn": 32
-   },
+   "cats": {},
    "hi": 1500.8,
    "license": "Proprietary",
    "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
@@ -999,11 +771,7 @@
    "votes": 12936
   },
   {
-   "cats": {
-    "creative_writing": 17,
-    "instruction_following": 16,
-    "multi_turn": 9
-   },
+   "cats": {},
    "hi": 1497.8,
    "license": "Proprietary",
    "lo": 1490.2,
@@ -1016,11 +784,7 @@
    "votes": 64820
   },
   {
-   "cats": {
-    "creative_writing": 56,
-    "instruction_following": 33,
-    "multi_turn": 11
-   },
+   "cats": {},
    "hi": 1499.0,
    "license": "Proprietary",
    "lo": 1488.9,
@@ -1033,11 +797,7 @@
    "votes": 24527
   },
   {
-   "cats": {
-    "creative_writing": 63,
-    "instruction_following": 38,
-    "multi_turn": 17
-   },
+   "cats": {},
    "hi": 1495.6,
    "license": "Proprietary",
    "lo": 1487.3,
@@ -1050,11 +810,7 @@
    "votes": 45060
   },
   {
-   "cats": {
-    "creative_writing": 14,
-    "instruction_following": 21,
-    "multi_turn": 28
-   },
+   "cats": {},
    "hi": 1494.9,
    "license": "Proprietary",
    "lo": 1485.5,
@@ -1067,11 +823,7 @@
    "votes": 32829
   },
   {
-   "cats": {
-    "creative_writing": 29,
-    "instruction_following": 52,
-    "multi_turn": 21
-   },
+   "cats": {},
    "hi": 1495.7,
    "license": "Proprietary",
    "lo": 1484.2,
@@ -1084,11 +836,7 @@
    "votes": 13921
   },
   {
-   "cats": {
-    "creative_writing": 23,
-    "instruction_following": 13,
-    "multi_turn": 33
-   },
+   "cats": {},
    "hi": 1493.2,
    "license": "Proprietary",
    "lo": 1486.0,
@@ -1101,11 +849,7 @@
    "votes": 72828
   },
   {
-   "cats": {
-    "creative_writing": 22,
-    "instruction_following": 15,
-    "multi_turn": 34
-   },
+   "cats": {},
    "hi": 1493.4,
    "license": "Proprietary",
    "lo": 1484.0,
@@ -1118,11 +862,7 @@
    "votes": 35311
   },
   {
-   "cats": {
-    "creative_writing": 30,
-    "instruction_following": 19,
-    "multi_turn": 15
-   },
+   "cats": {},
    "hi": 1492.0,
    "license": "Kimi K3 license",
    "lo": 1484.0,
@@ -1135,11 +875,7 @@
    "votes": 51763
   },
   {
-   "cats": {
-    "creative_writing": 18,
-    "instruction_following": 27,
-    "multi_turn": 19
-   },
+   "cats": {},
    "hi": 1489.9,
    "license": "Proprietary",
    "lo": 1484.0,
@@ -1152,11 +888,7 @@
    "votes": 131202
   },
   {
-   "cats": {
-    "creative_writing": 16,
-    "instruction_following": 41,
-    "multi_turn": 20
-   },
+   "cats": {},
    "hi": 1489.6,
    "license": "Proprietary",
    "lo": 1482.0,
@@ -1169,11 +901,7 @@
    "votes": 41723
   },
   {
-   "cats": {
-    "creative_writing": 24,
-    "instruction_following": 20,
-    "multi_turn": 27
-   },
+   "cats": {},
    "hi": 1489.5,
    "license": "Proprietary",
    "lo": 1481.0,
@@ -1186,11 +914,7 @@
    "votes": 43480
   },
   {
-   "cats": {
-    "creative_writing": 37,
-    "instruction_following": 23,
-    "multi_turn": 45
-   },
+   "cats": {},
    "hi": 1490.9,
    "license": "Kimi K3.1 Pro License",
    "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
@@ -1205,11 +929,7 @@
    "votes": 13832
   },
   {
-   "cats": {
-    "creative_writing": 21,
-    "instruction_following": 26,
-    "multi_turn": 23
-   },
+   "cats": {},
    "hi": 1488.6,
    "license": "Proprietary",
    "lo": 1480.3,
@@ -1222,11 +942,7 @@
    "votes": 48751
   },
   {
-   "cats": {
-    "creative_writing": 25,
-    "instruction_following": 39,
-    "multi_turn": 29
-   },
+   "cats": {},
    "hi": 1486.9,
    "license": "Proprietary",
    "lo": 1478.0,
@@ -1239,11 +955,7 @@
    "votes": 35024
   },
   {
-   "cats": {
-    "creative_writing": 42,
-    "instruction_following": 29,
-    "multi_turn": 37
-   },
+   "cats": {},
    "hi": 1486.6,
    "license": "MIT",
    "lo": 1478.0,
@@ -1256,11 +968,7 @@
    "votes": 42595
   },
   {
-   "cats": {
-    "creative_writing": 26,
-    "instruction_following": 18,
-    "multi_turn": 16
-   },
+   "cats": {},
    "hi": 1485.9,
    "license": "Proprietary",
    "lo": 1478.1,
@@ -1273,11 +981,7 @@
    "votes": 62624
   },
   {
-   "cats": {
-    "creative_writing": 50,
-    "instruction_following": 28,
-    "multi_turn": 30
-   },
+   "cats": {},
    "hi": 1487.3,
    "license": "Proprietary",
    "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
@@ -1292,11 +996,7 @@
    "votes": 21387
   },
   {
-   "cats": {
-    "creative_writing": 46,
-    "instruction_following": 32,
-    "multi_turn": 31
-   },
+   "cats": {},
    "hi": 1485.1,
    "license": "Proprietary",
    "lo": 1477.6,
@@ -1309,11 +1009,7 @@
    "votes": 67730
   },
   {
-   "cats": {
-    "creative_writing": 47,
-    "instruction_following": 40,
-    "multi_turn": 84
-   },
+   "cats": {},
    "hi": 1489.5,
    "license": "MIT",
    "lo": 1470.5,
@@ -1326,11 +1022,7 @@
    "votes": 4024
   },
   {
-   "cats": {
-    "creative_writing": 31,
-    "instruction_following": 50,
-    "multi_turn": 47
-   },
+   "cats": {},
    "hi": 1482.4,
    "license": "Proprietary",
    "lo": 1474.5,
@@ -1343,11 +1035,7 @@
    "votes": 47111
   },
   {
-   "cats": {
-    "creative_writing": 40,
-    "instruction_following": 37,
-    "multi_turn": 41
-   },
+   "cats": {},
    "hi": 1482.7,
    "license": "Proprietary",
    "lo": 1472.7,
@@ -1360,11 +1048,7 @@
    "votes": 26407
   },
   {
-   "cats": {
-    "creative_writing": 53,
-    "instruction_following": 34,
-    "multi_turn": 38
-   },
+   "cats": {},
    "hi": 1480.0,
    "license": "Proprietary",
    "lo": 1472.6,
@@ -1377,11 +1061,7 @@
    "votes": 69326
   },
   {
-   "cats": {
-    "creative_writing": 27,
-    "instruction_following": 48,
-    "multi_turn": 51
-   },
+   "cats": {},
    "hi": 1480.3,
    "license": "Proprietary",
    "lo": 1472.0,
@@ -1394,11 +1074,7 @@
    "votes": 45876
   },
   {
-   "cats": {
-    "creative_writing": 86,
-    "instruction_following": 60,
-    "multi_turn": 43
-   },
+   "cats": {},
    "hi": 1482.6,
    "license": "Proprietary",
    "lo": 1469.6,
@@ -1700,5 +1376,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-21T15:20:40Z"
+ "updated": "2026-12-21T18:23:02Z"
 }

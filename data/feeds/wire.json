@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-21T15:10:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims ",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
-  },
-  {
-   "date": "2026-12-21T15:06:01Z",
+   "date": "2026-12-21T18:14:50Z",
    "outlet": "Electrek",
-   "title": "Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther",
-   "url": "https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/"
+   "title": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
+   "url": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/"
   },
   {
-   "date": "2026-12-21T15:00:28Z",
-   "outlet": "PlayStation (Sony)",
-   "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
-   "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
-  },
-  {
-   "date": "2026-12-21T15:00:02Z",
-   "outlet": "IEEE Spectrum",
-   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
-   "url": "https://spectrum.ieee.org/chinese-memory-industry"
-  },
-  {
-   "date": "2026-12-21T15:00:00Z",
-   "outlet": "The Verge",
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
-  },
-  {
-   "date": "2026-12-21T14:52:36Z",
+   "date": "2026-12-21T18:13:37Z",
    "outlet": "TechCrunch",
-   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
   },
   {
-   "date": "2026-12-21T14:45:00Z",
+   "date": "2026-12-21T18:11:26Z",
+   "outlet": "Wired",
+   "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance.",
+   "url": "https://www.wired.com/story/young-republicans-booed-jd-vance-and-cheered-on-a-new-young-rival-at-kirkapalooza/"
+  },
+  {
+   "date": "2026-12-21T18:05:35Z",
+   "outlet": "TechCrunch",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+  },
+  {
+   "date": "2026-12-21T18:05:00Z",
+   "outlet": "9to5Google",
+   "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
+   "url": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/"
+  },
+  {
+   "date": "2026-12-21T18:05:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+   "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/"
+  },
+  {
+   "date": "2026-12-21T18:03:05Z",
+   "outlet": "9to5Mac",
+   "title": "Proton built a translator around privacy, but Apple still has one big advantage",
+   "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/"
+  },
+  {
+   "date": "2026-12-21T17:45:00Z",
    "outlet": "Engadget",
-   "title": "The cost of flat-screen TVs in 1998 vs. 2026",
-   "url": "https://www.engadget.com/2345596/flat-screen-tv-1998-vs-2026-how-much-cost/"
-  },
-  {
-   "date": "2026-12-21T14:41:07Z",
-   "outlet": "Ars Technica",
-   "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
-   "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
+   "title": "5 ways your AirPods changed with iOS 27",
+   "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T15:18:01Z"
+ "updated": "2026-12-21T18:18:20Z"
 }
