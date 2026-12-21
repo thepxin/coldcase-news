@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-21T08:35:00Z",
+   "outlet": "The Register",
+   "title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
+   "url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193"
+  },
+  {
    "date": "2026-12-21T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
@@ -41,14 +47,8 @@
    "outlet": "Engadget",
    "title": "This website sells Apple products you can't buy from Apple itself",
    "url": "https://www.engadget.com/2345214/apple-unsold-products/"
-  },
-  {
-   "date": "2026-12-20T23:45:00Z",
-   "outlet": "9to5Google",
-   "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
-   "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T06:17:57Z"
+ "updated": "2026-12-21T09:18:05Z"
 }
