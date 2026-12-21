@@ -237,7 +237,7 @@ def fetch_support():
 # Only what the page shows is kept. Nothing is estimated: a model with no matching release row simply shows "—".
 ARENA_ROWS = "https://datasets-server.huggingface.co/rows"
 ARENA_DATASET = "lmarena-ai/leaderboard-dataset"
-ARENA_CONFIGS = ("text_style_control", "text")     # first one that answers
+ARENA_CONFIGS = ("text_style_control",)     # one view only, so ranks never switch; on failure the last good data stays
 ARENA_KEEP = 40                                     # top models kept for the compare tool
 EPOCH_CSV = "https://epoch.ai/data/all_ai_models.csv"
 RELEASES_DAYS = 365   # a year, so the top models can find their release date; the page shows the newest 8
