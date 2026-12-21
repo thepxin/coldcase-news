@@ -6,7 +6,6 @@
    "expert",
    "hard_prompts",
    "instruction_following",
-   "longer_query",
    "math",
    "multi_turn"
   ],
@@ -20,7 +19,6 @@
      "expert": 1,
      "hard_prompts": 1,
      "instruction_following": 2,
-     "longer_query": 3,
      "math": 1,
      "multi_turn": 1
     },
@@ -44,7 +42,6 @@
      "expert": 2,
      "hard_prompts": 2,
      "instruction_following": 1,
-     "longer_query": 1,
      "math": 4,
      "multi_turn": 3
     },
@@ -68,7 +65,6 @@
      "expert": 5,
      "hard_prompts": 3,
      "instruction_following": 3,
-     "longer_query": 2,
      "math": 2,
      "multi_turn": 2
     },
@@ -92,7 +88,6 @@
      "expert": 4,
      "hard_prompts": 4,
      "instruction_following": 4,
-     "longer_query": 4,
      "math": 5,
      "multi_turn": 5
     },
@@ -116,7 +111,6 @@
      "expert": 16,
      "hard_prompts": 5,
      "instruction_following": 12,
-     "longer_query": 12,
      "math": 14,
      "multi_turn": 4
     },
@@ -140,7 +134,6 @@
      "expert": 19,
      "hard_prompts": 11,
      "instruction_following": 9,
-     "longer_query": 8,
      "math": 8,
      "multi_turn": 26
     },
@@ -164,7 +157,6 @@
      "expert": 6,
      "hard_prompts": 7,
      "instruction_following": 7,
-     "longer_query": 5,
      "math": 7,
      "multi_turn": 6
     },
@@ -186,7 +178,6 @@
      "expert": 3,
      "hard_prompts": 8,
      "instruction_following": 5,
-     "longer_query": 7,
      "math": 13,
      "multi_turn": 13
     },
@@ -208,7 +199,6 @@
      "expert": 7,
      "hard_prompts": 6,
      "instruction_following": 6,
-     "longer_query": 6,
      "math": 10,
      "multi_turn": 8
     },
@@ -230,7 +220,6 @@
      "expert": 10,
      "hard_prompts": 10,
      "instruction_following": 8,
-     "longer_query": 10,
      "math": 20,
      "multi_turn": 7
     },
@@ -252,7 +241,6 @@
      "expert": 14,
      "hard_prompts": 12,
      "instruction_following": 10,
-     "longer_query": 14,
      "math": 3,
      "multi_turn": 36
     },
@@ -274,7 +262,6 @@
      "expert": 26,
      "hard_prompts": 16,
      "instruction_following": 22,
-     "longer_query": 24,
      "math": 28,
      "multi_turn": 18
     },
@@ -296,7 +283,6 @@
      "expert": 11,
      "hard_prompts": 9,
      "instruction_following": 11,
-     "longer_query": 9,
      "math": 17,
      "multi_turn": 12
     },
@@ -318,7 +304,6 @@
      "expert": 20,
      "hard_prompts": 14,
      "instruction_following": 17,
-     "longer_query": 13,
      "math": 11,
      "multi_turn": 14
     },
@@ -340,7 +325,6 @@
      "expert": 12,
      "hard_prompts": 20,
      "instruction_following": 25,
-     "longer_query": 16,
      "math": 18,
      "multi_turn": 10
     },
@@ -362,7 +346,6 @@
      "expert": 9,
      "hard_prompts": 18,
      "instruction_following": 14,
-     "longer_query": 11,
      "math": 9,
      "multi_turn": 32
     },
@@ -386,7 +369,6 @@
      "expert": 13,
      "hard_prompts": 13,
      "instruction_following": 16,
-     "longer_query": 15,
      "math": 35,
      "multi_turn": 9
     },
@@ -408,7 +390,6 @@
      "expert": 49,
      "hard_prompts": 19,
      "instruction_following": 33,
-     "longer_query": 35,
      "math": 38,
      "multi_turn": 11
     },
@@ -430,7 +411,6 @@
      "expert": 46,
      "hard_prompts": 23,
      "instruction_following": 38,
-     "longer_query": 50,
      "math": 30,
      "multi_turn": 17
     },
@@ -452,7 +432,6 @@
      "expert": 27,
      "hard_prompts": 25,
      "instruction_following": 21,
-     "longer_query": 20,
      "math": 21,
      "multi_turn": 28
     },
@@ -474,7 +453,6 @@
      "expert": 68,
      "hard_prompts": 29,
      "instruction_following": 52,
-     "longer_query": 60,
      "math": 67,
      "multi_turn": 21
     },
@@ -496,7 +474,6 @@
      "expert": 8,
      "hard_prompts": 17,
      "instruction_following": 13,
-     "longer_query": 19,
      "math": 6,
      "multi_turn": 33
     },
@@ -518,7 +495,6 @@
      "expert": 17,
      "hard_prompts": 22,
      "instruction_following": 15,
-     "longer_query": 21,
      "math": 12,
      "multi_turn": 34
     },
@@ -540,7 +516,6 @@
      "expert": 18,
      "hard_prompts": 15,
      "instruction_following": 19,
-     "longer_query": 18,
      "math": 16,
      "multi_turn": 15
     },
@@ -562,7 +537,6 @@
      "expert": 39,
      "hard_prompts": 27,
      "instruction_following": 27,
-     "longer_query": 23,
      "math": 36,
      "multi_turn": 19
     },
@@ -584,7 +558,6 @@
      "expert": 59,
      "hard_prompts": 36,
      "instruction_following": 41,
-     "longer_query": 33,
      "math": 52,
      "multi_turn": 20
     },
@@ -606,7 +579,6 @@
      "expert": 15,
      "hard_prompts": 24,
      "instruction_following": 20,
-     "longer_query": 26,
      "math": 29,
      "multi_turn": 27
     },
@@ -628,7 +600,6 @@
      "expert": 25,
      "hard_prompts": 31,
      "instruction_following": 23,
-     "longer_query": 32,
      "math": 19,
      "multi_turn": 45
     },
@@ -652,7 +623,6 @@
      "expert": 31,
      "hard_prompts": 26,
      "instruction_following": 26,
-     "longer_query": 22,
      "math": 22,
      "multi_turn": 23
     },
@@ -674,7 +644,6 @@
      "expert": 53,
      "hard_prompts": 38,
      "instruction_following": 39,
-     "longer_query": 44,
      "math": 26,
      "multi_turn": 29
     },
@@ -696,7 +665,6 @@
      "expert": 21,
      "hard_prompts": 28,
      "instruction_following": 29,
-     "longer_query": 36,
      "math": 24,
      "multi_turn": 37
     },
@@ -718,7 +686,6 @@
      "expert": 22,
      "hard_prompts": 21,
      "instruction_following": 18,
-     "longer_query": 17,
      "math": 32,
      "multi_turn": 16
     },
@@ -740,7 +707,6 @@
      "expert": 24,
      "hard_prompts": 30,
      "instruction_following": 28,
-     "longer_query": 41,
      "math": 23,
      "multi_turn": 30
     },
@@ -764,7 +730,6 @@
      "expert": 35,
      "hard_prompts": 37,
      "instruction_following": 32,
-     "longer_query": 38,
      "math": 34,
      "multi_turn": 31
     },
@@ -786,7 +751,6 @@
      "expert": 23,
      "hard_prompts": 34,
      "instruction_following": 40,
-     "longer_query": 27,
      "math": 42,
      "multi_turn": 84
     },
@@ -808,7 +772,6 @@
      "expert": 65,
      "hard_prompts": 48,
      "instruction_following": 50,
-     "longer_query": 46,
      "math": 27,
      "multi_turn": 47
     },
@@ -830,7 +793,6 @@
      "expert": 28,
      "hard_prompts": 33,
      "instruction_following": 37,
-     "longer_query": 34,
      "math": 40,
      "multi_turn": 41
     },
@@ -852,7 +814,6 @@
      "expert": 36,
      "hard_prompts": 41,
      "instruction_following": 34,
-     "longer_query": 39,
      "math": 25,
      "multi_turn": 38
     },
@@ -874,7 +835,6 @@
      "expert": 74,
      "hard_prompts": 50,
      "instruction_following": 48,
-     "longer_query": 51,
      "math": 41,
      "multi_turn": 51
     },
@@ -896,7 +856,6 @@
      "expert": 71,
      "hard_prompts": 43,
      "instruction_following": 60,
-     "longer_query": 59,
      "math": 80,
      "multi_turn": 43
     },
@@ -924,7 +883,6 @@
     "expert": 1,
     "hard_prompts": 1,
     "instruction_following": 2,
-    "longer_query": 3,
     "math": 1,
     "multi_turn": 1
    },
@@ -948,7 +906,6 @@
     "expert": 2,
     "hard_prompts": 2,
     "instruction_following": 1,
-    "longer_query": 1,
     "math": 4,
     "multi_turn": 3
    },
@@ -972,7 +929,6 @@
     "expert": 5,
     "hard_prompts": 3,
     "instruction_following": 3,
-    "longer_query": 2,
     "math": 2,
     "multi_turn": 2
    },
@@ -996,7 +952,6 @@
     "expert": 4,
     "hard_prompts": 4,
     "instruction_following": 4,
-    "longer_query": 4,
     "math": 5,
     "multi_turn": 5
    },
@@ -1020,7 +975,6 @@
     "expert": 16,
     "hard_prompts": 5,
     "instruction_following": 12,
-    "longer_query": 12,
     "math": 14,
     "multi_turn": 4
    },
@@ -1044,7 +998,6 @@
     "expert": 19,
     "hard_prompts": 11,
     "instruction_following": 9,
-    "longer_query": 8,
     "math": 8,
     "multi_turn": 26
    },
@@ -1068,7 +1021,6 @@
     "expert": 6,
     "hard_prompts": 7,
     "instruction_following": 7,
-    "longer_query": 5,
     "math": 7,
     "multi_turn": 6
    },
@@ -1090,7 +1042,6 @@
     "expert": 3,
     "hard_prompts": 8,
     "instruction_following": 5,
-    "longer_query": 7,
     "math": 13,
     "multi_turn": 13
    },
@@ -1112,7 +1063,6 @@
     "expert": 7,
     "hard_prompts": 6,
     "instruction_following": 6,
-    "longer_query": 6,
     "math": 10,
     "multi_turn": 8
    },
@@ -1134,7 +1084,6 @@
     "expert": 10,
     "hard_prompts": 10,
     "instruction_following": 8,
-    "longer_query": 10,
     "math": 20,
     "multi_turn": 7
    },
@@ -1156,7 +1105,6 @@
     "expert": 14,
     "hard_prompts": 12,
     "instruction_following": 10,
-    "longer_query": 14,
     "math": 3,
     "multi_turn": 36
    },
@@ -1178,7 +1126,6 @@
     "expert": 26,
     "hard_prompts": 16,
     "instruction_following": 22,
-    "longer_query": 24,
     "math": 28,
     "multi_turn": 18
    },
@@ -1200,7 +1147,6 @@
     "expert": 11,
     "hard_prompts": 9,
     "instruction_following": 11,
-    "longer_query": 9,
     "math": 17,
     "multi_turn": 12
    },
@@ -1222,7 +1168,6 @@
     "expert": 20,
     "hard_prompts": 14,
     "instruction_following": 17,
-    "longer_query": 13,
     "math": 11,
     "multi_turn": 14
    },
@@ -1244,7 +1189,6 @@
     "expert": 12,
     "hard_prompts": 20,
     "instruction_following": 25,
-    "longer_query": 16,
     "math": 18,
     "multi_turn": 10
    },
@@ -1266,7 +1210,6 @@
     "expert": 9,
     "hard_prompts": 18,
     "instruction_following": 14,
-    "longer_query": 11,
     "math": 9,
     "multi_turn": 32
    },
@@ -1290,7 +1233,6 @@
     "expert": 13,
     "hard_prompts": 13,
     "instruction_following": 16,
-    "longer_query": 15,
     "math": 35,
     "multi_turn": 9
    },
@@ -1312,7 +1254,6 @@
     "expert": 49,
     "hard_prompts": 19,
     "instruction_following": 33,
-    "longer_query": 35,
     "math": 38,
     "multi_turn": 11
    },
@@ -1334,7 +1275,6 @@
     "expert": 46,
     "hard_prompts": 23,
     "instruction_following": 38,
-    "longer_query": 50,
     "math": 30,
     "multi_turn": 17
    },
@@ -1356,7 +1296,6 @@
     "expert": 27,
     "hard_prompts": 25,
     "instruction_following": 21,
-    "longer_query": 20,
     "math": 21,
     "multi_turn": 28
    },
@@ -1378,7 +1317,6 @@
     "expert": 68,
     "hard_prompts": 29,
     "instruction_following": 52,
-    "longer_query": 60,
     "math": 67,
     "multi_turn": 21
    },
@@ -1400,7 +1338,6 @@
     "expert": 8,
     "hard_prompts": 17,
     "instruction_following": 13,
-    "longer_query": 19,
     "math": 6,
     "multi_turn": 33
    },
@@ -1422,7 +1359,6 @@
     "expert": 17,
     "hard_prompts": 22,
     "instruction_following": 15,
-    "longer_query": 21,
     "math": 12,
     "multi_turn": 34
    },
@@ -1444,7 +1380,6 @@
     "expert": 18,
     "hard_prompts": 15,
     "instruction_following": 19,
-    "longer_query": 18,
     "math": 16,
     "multi_turn": 15
    },
@@ -1466,7 +1401,6 @@
     "expert": 39,
     "hard_prompts": 27,
     "instruction_following": 27,
-    "longer_query": 23,
     "math": 36,
     "multi_turn": 19
    },
@@ -1488,7 +1422,6 @@
     "expert": 59,
     "hard_prompts": 36,
     "instruction_following": 41,
-    "longer_query": 33,
     "math": 52,
     "multi_turn": 20
    },
@@ -1510,7 +1443,6 @@
     "expert": 15,
     "hard_prompts": 24,
     "instruction_following": 20,
-    "longer_query": 26,
     "math": 29,
     "multi_turn": 27
    },
@@ -1532,7 +1464,6 @@
     "expert": 25,
     "hard_prompts": 31,
     "instruction_following": 23,
-    "longer_query": 32,
     "math": 19,
     "multi_turn": 45
    },
@@ -1556,7 +1487,6 @@
     "expert": 31,
     "hard_prompts": 26,
     "instruction_following": 26,
-    "longer_query": 22,
     "math": 22,
     "multi_turn": 23
    },
@@ -1578,7 +1508,6 @@
     "expert": 53,
     "hard_prompts": 38,
     "instruction_following": 39,
-    "longer_query": 44,
     "math": 26,
     "multi_turn": 29
    },
@@ -1600,7 +1529,6 @@
     "expert": 21,
     "hard_prompts": 28,
     "instruction_following": 29,
-    "longer_query": 36,
     "math": 24,
     "multi_turn": 37
    },
@@ -1622,7 +1550,6 @@
     "expert": 22,
     "hard_prompts": 21,
     "instruction_following": 18,
-    "longer_query": 17,
     "math": 32,
     "multi_turn": 16
    },
@@ -1644,7 +1571,6 @@
     "expert": 24,
     "hard_prompts": 30,
     "instruction_following": 28,
-    "longer_query": 41,
     "math": 23,
     "multi_turn": 30
    },
@@ -1668,7 +1594,6 @@
     "expert": 35,
     "hard_prompts": 37,
     "instruction_following": 32,
-    "longer_query": 38,
     "math": 34,
     "multi_turn": 31
    },
@@ -1690,7 +1615,6 @@
     "expert": 23,
     "hard_prompts": 34,
     "instruction_following": 40,
-    "longer_query": 27,
     "math": 42,
     "multi_turn": 84
    },
@@ -1712,7 +1636,6 @@
     "expert": 65,
     "hard_prompts": 48,
     "instruction_following": 50,
-    "longer_query": 46,
     "math": 27,
     "multi_turn": 47
    },
@@ -1734,7 +1657,6 @@
     "expert": 28,
     "hard_prompts": 33,
     "instruction_following": 37,
-    "longer_query": 34,
     "math": 40,
     "multi_turn": 41
    },
@@ -1756,7 +1678,6 @@
     "expert": 36,
     "hard_prompts": 41,
     "instruction_following": 34,
-    "longer_query": 39,
     "math": 25,
     "multi_turn": 38
    },
@@ -1778,7 +1699,6 @@
     "expert": 74,
     "hard_prompts": 50,
     "instruction_following": 48,
-    "longer_query": 51,
     "math": 41,
     "multi_turn": 51
    },
@@ -1800,7 +1720,6 @@
     "expert": 71,
     "hard_prompts": 43,
     "instruction_following": 60,
-    "longer_query": 59,
     "math": 80,
     "multi_turn": 43
    },
@@ -2105,5 +2024,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-20T17:15:28Z"
+ "updated": "2026-12-21T00:18:39Z"
 }
