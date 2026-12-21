@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-21T18:14:50Z",
-   "outlet": "Electrek",
-   "title": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
-   "url": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/"
-  },
-  {
-   "date": "2026-12-21T18:13:37Z",
-   "outlet": "TechCrunch",
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-  },
-  {
-   "date": "2026-12-21T18:11:26Z",
-   "outlet": "Wired",
-   "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance.",
-   "url": "https://www.wired.com/story/young-republicans-booed-jd-vance-and-cheered-on-a-new-young-rival-at-kirkapalooza/"
-  },
-  {
-   "date": "2026-12-21T18:05:35Z",
-   "outlet": "TechCrunch",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-  },
-  {
-   "date": "2026-12-21T18:05:00Z",
-   "outlet": "9to5Google",
-   "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
-   "url": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/"
-  },
-  {
-   "date": "2026-12-21T18:05:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
-   "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/"
-  },
-  {
-   "date": "2026-12-21T18:03:05Z",
+   "date": "2026-12-21T21:11:27Z",
    "outlet": "9to5Mac",
-   "title": "Proton built a translator around privacy, but Apple still has one big advantage",
-   "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/"
+   "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
+   "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/"
   },
   {
-   "date": "2026-12-21T17:45:00Z",
+   "date": "2026-12-21T21:08:03Z",
+   "outlet": "Ars Technica",
+   "title": "When AI can outthink us, what still makes humans special?",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
+  },
+  {
+   "date": "2026-12-21T21:05:40Z",
+   "outlet": "9to5Mac",
+   "title": "This interactive 3D recreation lets you walk through Apple’s first two offices",
+   "url": "https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices/"
+  },
+  {
+   "date": "2026-12-21T21:05:16Z",
+   "outlet": "NASA",
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+  },
+  {
+   "date": "2026-12-21T21:00:00Z",
    "outlet": "Engadget",
-   "title": "5 ways your AirPods changed with iOS 27",
-   "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/"
+   "title": "How the RAM crisis is destroying budget-friendly tech",
+   "url": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/"
+  },
+  {
+   "date": "2026-12-21T20:50:41Z",
+   "outlet": "The Verge",
+   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+   "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+  },
+  {
+   "date": "2026-12-21T20:29:59Z",
+   "outlet": "Ars Technica",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+  },
+  {
+   "date": "2026-12-21T20:28:21Z",
+   "outlet": "NASA",
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T18:18:20Z"
+ "updated": "2026-12-21T21:17:58Z"
 }
