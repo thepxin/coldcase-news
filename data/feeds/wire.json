@@ -7,6 +7,12 @@
    "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser"
   },
   {
+   "date": "2026-12-21T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+  },
+  {
    "date": "2026-12-21T02:03:04Z",
    "outlet": "The Verge",
    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -41,14 +47,8 @@
    "outlet": "9to5Google",
    "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
    "url": "https://9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report/"
-  },
-  {
-   "date": "2026-12-20T23:40:00Z",
-   "outlet": "9to5Mac",
-   "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
-   "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T03:17:55Z"
+ "updated": "2026-12-21T06:17:57Z"
 }
