@@ -1,0 +1,71 @@
+{{- /* "Compare this model" (21 Dec 2026): on an AI article whose title or products name a model on the people's
+       leaderboard, a short box that sends the reader to that model's comparisons and the vote.
+       Why: launch-day readers (the GPT-6.3 Astra spike of 18 Dec) want "is it better than what I use?" next.
+       Matching: the model name without its "(Max)"-style setting, as a whole name ("Claude Fable 5" never matches
+       "Claude Fable 5.2"). Checks the title and the products list only (what the article is about, not passing mentions).
+       Not shown on risky stories (lawsuits, breaches, regulators, allegations...): a "which would you use?" vote reads
+       as flippant there. Numbers come only from data/feeds/ai.json, with its publish date. Context: the page. */ -}}
+{{- $p := . -}}
+{{- $ai := partial "ai/feed.html" . -}}
+{{- $arena := $ai.arena | default dict -}}
+{{- $models := $arena.models | default slice -}}
+{{- $risky := or (partial "affiliate/risky.html" $p) (findRE `(?i)\b(alleg\w*|accus\w*|deaths?|died|suicide|lawsuit)\b` $p.Title) -}}
+{{- if and $models (not $risky) -}}
+  {{- $hay := printf " %s | %s " $p.Title (delimit ($p.Params.products | default slice) " | ") -}}
+  {{- /* longest names first, one model per name; strike out each match so a shorter name can't match inside it */ -}}
+  {{- $byLen := slice }}{{ $seen := slice -}}
+  {{- range $models -}}
+    {{- $n := replaceRE `\s*\([^)]*\)\s*$` "" (partial "ai/name.html" .) -}}
+    {{- if not (in $seen (lower $n)) }}{{ $seen = $seen | append (lower $n) }}{{ $byLen = $byLen | append (dict "n" $n "m" . "len" (len $n)) }}{{ end -}}
+  {{- end -}}
+  {{- $hits := slice -}}
+  {{- range sort $byLen "len" "desc" -}}
+    {{- $q := replaceRE `([.+*?()\[\]{}|^$\\])` `\$1` .n -}}
+    {{- $re := printf `(?i)(^|[^\w.])%s($|[^\w.]|\.(\s|$))` $q -}}
+    {{- if findRE $re $hay 1 }}{{ $hits = $hits | append .m }}{{ $hay = replaceRE $re "$1 ~ $2" $hay }}{{ end -}}
+  {{- end -}}
+  {{- with $hits -}}
+  {{- $hits = sort $hits "rank" -}}
+  {{- $m := index $hits 0 -}}
+  {{- $top := first 6 $models }}{{ $inTop := gt (len (where $top "slug" $m.slug)) 0 -}}
+  {{- $total := len $models -}}
+  {{- $nm := replaceRE `\s*\([^)]*\)\s*$` "" (partial "ai/name.html" $m) -}}
+  {{- /* a comparison page exists for two top-six models; any other pair opens the compare tool already set */ -}}
+  {{- $link := dict -}}
+  {{- range $models }}{{ $link = merge $link (dict .slug (dict "m" . "top" (gt (len (where $top "slug" .slug)) 0))) }}{{ end -}}
+  {{- $pairURL := "" -}}
+  {{- /* rivals: in the top six, its three closest rivals by score; otherwise the models just above and below it, and #1 */ -}}
+  {{- $rivals := slice -}}
+  {{- if gt (len $hits) 1 }}{{ $rivals = $rivals | append (index $hits 1) }}{{ end -}}
+  {{- if $inTop -}}
+    {{- $c := slice }}{{ range $top }}{{ if ne .slug $m.slug }}{{ $c = $c | append (dict "x" . "gap" (math.Abs (sub .score $m.score))) }}{{ end }}{{ end -}}
+    {{- range sort $c "gap" }}{{ if not (in (apply $rivals "index" "." "slug") .x.slug) }}{{ $rivals = $rivals | append .x }}{{ end }}{{ end -}}
+  {{- else -}}
+    {{- $i := 0 }}{{ range $j, $x := $models }}{{ if eq $x.slug $m.slug }}{{ $i = $j }}{{ end }}{{ end -}}
+    {{- $near := slice (index $models 0) -}}
+    {{- if gt $i 0 }}{{ $near = $near | append (index $models (sub $i 1)) }}{{ end -}}
+    {{- if lt (add $i 1) $total }}{{ $near = $near | append (index $models (add $i 1)) }}{{ end -}}
+    {{- range $near }}{{ if and (ne .slug $m.slug) (not (in (apply $rivals "index" "." "slug") .slug)) }}{{ $rivals = $rivals | append . }}{{ end }}{{ end -}}
+  {{- end -}}
+  {{- $rivals = first 3 $rivals -}}
+  {{- $pub := "" }}{{ with $arena.published }}{{ $pub = (time.AsTime .).Format "2 Jan 2006" }}{{ end -}}
+<aside class="ai-box" aria-labelledby="ai-box-h">
+  <p class="ai-box-k">Compare this model <span>· people's leaderboard</span></p>
+  <h2 id="ai-box-h">How does {{ $nm }} stack up?</h2>
+  <p class="ai-box-rank"><b>#{{ $m.rank }}</b> of {{ $total }} on LMArena, where real people rate answers from anonymous models{{ with $pub }} (published {{ . }}){{ end }}.</p>
+  <ul class="ai-box-list">
+    {{- range $i, $r := $rivals }}
+    {{- $tie := or (eq $r.rank $m.rank) (and $m.lo $m.hi $r.lo $r.hi (le $m.lo $r.hi) (le $r.lo $m.hi)) -}}
+    {{- $a := cond (lt $m.rank $r.rank) $m $r }}{{ $b := cond (lt $m.rank $r.rank) $r $m -}}
+    {{- $both := and (index $link $m.slug).top (index $link $r.slug).top -}}
+    {{- $url := cond $both (printf "ai/%s-vs-%s/" $a.slug $b.slug | relURL) (printf "%s?a=%s&b=%s#compare" ("ai/" | relURL) $m.slug $r.slug) -}}
+    {{- if eq $i 0 }}{{ $pairURL = $url }}{{ end }}
+    <li><a href="{{ $url }}"><span class="ai-box-vs">vs {{ replaceRE `\s*\([^)]*\)\s*$` "" (partial "ai/name.html" $r) }}</span>
+      <span class="ai-box-st">#{{ $r.rank }} · {{ if $tie }}too close to call{{ else if lt $m.rank $r.rank }}{{ $nm }} ahead{{ else }}{{ replaceRE `\s*\([^)]*\)\s*$` "" (partial "ai/name.html" $r) }} ahead{{ end }}</span></a></li>
+    {{- end }}
+  </ul>
+  <p class="ai-box-go"><a class="ai-box-btn" href="{{ $pairURL }}">Vote: which would you use?</a>
+    <a class="ai-box-all" href="{{ "ai/" | relURL }}">All {{ $total }} models</a></p>
+</aside>
+  {{- end -}}
+{{- end -}}

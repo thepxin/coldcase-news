@@ -119,6 +119,7 @@
     {{- else }}{{ .Content }}{{ end }}
   </div>
   {{- end }}
+  {{- if in (.Params.tags | default slice) "AI" }}{{ partial "ai/compare_box.html" . }}{{ end }}
 
   {{- if $isCase }}
   {{- partial "tracked_in.html" . }}

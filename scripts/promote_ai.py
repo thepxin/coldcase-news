@@ -14,7 +14,7 @@ import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import requests
 
@@ -94,6 +94,35 @@ def reader_line(a, b):
     rs = {k: v for k, v in ((t.get("reasons") or {}).get(win["slug"]) or {}).items() if k}
     why = f" (top reason: {REASONS.get(max(rs, key=rs.get), '')})" if rs else ""
     return f"Our readers so far: {pc}% pick {short(win)}{why}, {total} votes."
+
+
+def fresh_models(models, hours=48):
+    """Slugs of models named in the title or products of an AI article published in the last `hours`
+    (21 Dec 2026: on a launch day, post that model's comparison first). Same whole-name rule as the site's box."""
+    import glob
+    import yaml
+    cut = datetime.now(timezone.utc).timestamp() - hours * 3600
+    names = {}
+    for m in models:
+        names.setdefault(short(m).lower(), m["slug"])
+    found = set()
+    for f in glob.glob(os.path.join(ROOT, "content", "posts", "*.md")):
+        try:
+            fm = yaml.safe_load(open(f, encoding="utf-8").read().split("---")[1]) or {}
+            when = datetime.fromisoformat(str(fm.get("date", "")).replace("Z", "+00:00"))
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+        except Exception:
+            continue
+        if when.timestamp() < cut or "AI" not in (fm.get("tags") or []) or fm.get("draft"):
+            continue
+        hay = " %s | %s " % (fm.get("title", ""), " | ".join(fm.get("products") or []))
+        for n in sorted(names, key=len, reverse=True):
+            rx = r"(?i)(^|[^\w.])%s($|[^\w.]|\.(\s|$))" % re.escape(n)
+            if re.search(rx, hay):
+                found.add(names[n])
+                hay = re.sub(rx, r"\1 ~ \2", hay)
+    return found
 
 
 def page_card(url):
@@ -199,7 +228,14 @@ def main():
         print("ai-post: Bluesky and Telegram are not connected; nothing to do.")
         return 0
     gap = lambda ab: abs(ab[0]["score"] - ab[1]["score"])
-    cand = sorted(pairs(models), key=lambda ab: (log["last"].get(f"{ab[0]['slug']}-vs-{ab[1]['slug']}", ""), gap(ab)))
+    hot = fresh_models(models)
+    recent = lambda ab: log["last"].get(f"{ab[0]['slug']}-vs-{ab[1]['slug']}", "")
+    # a model in a fresh AI article goes first, unless its pair already went out in the last 3 days
+    soon = (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%d")
+    boost = lambda ab: 0 if (ab[0]["slug"] in hot or ab[1]["slug"] in hot) and recent(ab) < soon else 1
+    cand = sorted(pairs(models), key=lambda ab: (boost(ab), recent(ab), gap(ab)))
+    if hot:
+        print(f"ai-post: fresh article names {', '.join(sorted(hot))}")
     a, b = cand[0]
     path = f"{a['slug']}-vs-{b['slug']}"
     url = f"{SITE}/ai/{path}/"
