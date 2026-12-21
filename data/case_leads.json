@@ -84,7 +84,7 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
@@ -112,21 +112,21 @@
    {
     "outlet": "Electrek",
     "tier": "B",
-    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
-    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
     "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
     "url": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
     "date": "2026-12-18"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
+    "url": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
+    "date": "2026-12-20"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -161,7 +161,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,7 +170,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
    }
   ]
  },
@@ -210,7 +210,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -224,7 +224,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -252,7 +252,7 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -278,6 +278,13 @@
     "date": "2026-12-18"
    },
    {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
+   {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
     "title": "Next Week on XBOX: New Games for December 21 to 25",
@@ -287,7 +294,7 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -310,6 +317,13 @@
     "tier": "A",
     "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
     "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
     "date": "2026-12-18"
    },
    {
@@ -399,7 +413,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -581,7 +595,7 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
@@ -623,7 +637,7 @@
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -637,7 +651,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -777,7 +791,7 @@
   ]
  },
  "2026-11-01-xbox-new-games-november-2-to-6": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "past_due": true,
   "cc": "CC-0026",
   "sources": [
@@ -815,6 +829,41 @@
     "title": "Three more Verge-approved deals",
     "url": "https://www.theverge.com/rss/index.xml",
     "date": "2026-12-18"
+   }
+  ]
+ },
+ "2026-11-06-tesla-cybertruck-production-wind-down-mid-2027": {
+  "date": "2026-12-21",
+  "past_due": false,
+  "cc": "CC-0043",
+  "sources": [
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Tesla flirts with Airstream on an electric RV, but don’t hold your breath",
+    "url": "https://electrek.co/2026/12/08/tesla-airstream-electric-rv-robovan-musk/",
+    "date": "2026-12-08"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+    "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/",
+    "date": "2026-12-10"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+    "date": "2026-12-14"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+    "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+    "date": "2026-12-20"
    }
   ]
  }
