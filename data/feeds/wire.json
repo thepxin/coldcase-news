@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-21T15:10:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims ",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
+  },
+  {
+   "date": "2026-12-21T15:06:01Z",
+   "outlet": "Electrek",
+   "title": "Toyota’s larger electric SUV went 268 miles on a charge, but these EVs went farther",
+   "url": "https://electrek.co/2026/12/21/toyotas-larger-electric-suv-268-miles-on-a-charge-these-evs-went-farther/"
+  },
+  {
+   "date": "2026-12-21T15:00:28Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+   "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
+  },
+  {
+   "date": "2026-12-21T15:00:02Z",
+   "outlet": "IEEE Spectrum",
+   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+   "url": "https://spectrum.ieee.org/chinese-memory-industry"
+  },
+  {
    "date": "2026-12-21T15:00:00Z",
    "outlet": "The Verge",
    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -23,32 +47,8 @@
    "outlet": "Ars Technica",
    "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
    "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/"
-  },
-  {
-   "date": "2026-12-21T14:40:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs — a forum user found the looping bug in a test ",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
-  },
-  {
-   "date": "2026-12-21T14:34:10Z",
-   "outlet": "TechCrunch",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
-  },
-  {
-   "date": "2026-12-21T14:30:13Z",
-   "outlet": "9to5Mac",
-   "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
-   "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/"
-  },
-  {
-   "date": "2026-12-21T14:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Micron says it holds zero strategic agreements with Chinese firms — company says China expected to account for less than 10% of 2027 revenue",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue"
   }
  ],
  "status": "ok",
- "updated": "2026-12-21T15:00:32Z"
+ "updated": "2026-12-21T15:18:01Z"
 }
