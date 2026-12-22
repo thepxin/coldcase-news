@@ -1,28 +1,21 @@
 ================================================================
-Google rolls out Gemini Helium at $1.50 per million input tokens and $7.50 per million output
+Securities and Exchange Commission rescinds Regulation NMS Rules 611 and 610(e)
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (219/280):
-Google has introduced Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens. The model offers a 1 million-token context window.
+X (229/280):
+The Securities and Exchange Commission adopted amendments rescinding Regulation NMS Rules 611 and 610(e) on trade-throughs and locking and crossing quotations.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-22-google-gemini-helium-launch-pricing-context/
+Every line sourced: https://coldcasetech.com/posts/2026-12-22-securities-exchange-commission-rescinds-equity-trading-/
 
-#Google #Gemini
+#Securities #Regulation
 
 INSTAGRAM (post this caption with the image from the share kit):
-Google has introduced Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens. The model offers a 1 million-token context window.
-
-Google introduced Gemini Helium, a model for high-volume workloads priced at $1.50 per million input tokens, rolling out in the Gemini app and Gemini API.
+The Securities and Exchange Commission adopted amendments rescinding Regulation NMS Rules 611 and 610(e) on trade-throughs and locking and crossing quotations.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #google #gemini #geminihelium #ai #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Google introduced Gemini Helium on December 18, 2026, and the company describes it as a model for high-volume workloads and parallel subagents.
-2. Google states Helium scores 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh, up from 50 for Gemini Hydrogen.
-3. Helium is rolling out in the Gemini API and Google AI Studio. Which workloads will benefit most from its lower output token use?
+#coldcasetech #securities #regulation #nms #exchangecommission #privacy #technews #tech

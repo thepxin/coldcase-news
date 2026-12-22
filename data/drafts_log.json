@@ -964,7 +964,12 @@
   "published": "2026-12-22T05:48:03Z",
   "status": "published"
  },
- "ready/securities-exchange-commission-rescinds-regulation-nms-rules.md": {
-  "first_seen": "2026-12-20T08:41:56Z"
+ "published/2026-12-22-securities-exchange-commission-rescinds-regulation-nms-rules.md": {
+  "article": "content/posts/2026-12-22-securities-exchange-commission-rescinds-equity-trading-.md",
+  "first_seen": "2026-12-20T08:41:56Z",
+  "hash": "62a8f6cf6acad755",
+  "kind": "report",
+  "published": "2026-12-22T11:44:47Z",
+  "status": "published"
  }
 }
