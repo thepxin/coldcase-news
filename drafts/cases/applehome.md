@@ -1,11 +1,13 @@
-# Apple Home Collection, promised for December, goes on sale December 16 with LG accessories
+# Apple Home Collection is on sale, with the Floodlight Cam due in the United Kingdom in early 2027
 type: closed
-verdict: Delivered
-then: On October 13, 2026, Apple announced that Apple Home Collection would be available starting in December, with select accessories available starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
-now: On December 16, 2026, Apple announced that select Apple Home Collection accessories, including the LG Video Doorbell, Indoor Cam and Smart Deadbolt Lock, are available for purchase starting that day ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)).
-summary: Apple put select Apple Home Collection accessories, including LG cameras and a lock, on sale December 16, after promising availability starting in December.
+verdict: Partially Delivered
+then: On October 13, 2026, Apple announced that availability for all Apple Home Collection products would begin in December, with select accessories available starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
+now: On December 16, 2026, Apple put select Apple Home Collection accessories on sale, with the LG Floodlight Cam available in the United Kingdom starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)).
+summary: Apple put select Apple Home Collection accessories on sale on December 16, with the LG Floodlight Cam to reach the United Kingdom starting early 2027.
 
-Select Apple Home Collection accessories went on sale on December 16, 2026, at Apple Store locations, on the Apple Store online and in the Apple Store app in select regions, Apple announced ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)). In its October 13, 2026 announcement, the company had stated that the collection would be available starting in December, with select accessories available starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
+Select Apple Home Collection accessories went on sale on December 16, 2026, at Apple Store locations, on the Apple Store online and in the Apple Store app in select regions, Apple announced ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)). In its October 13, 2026 announcement, the company had stated that availability for all products would begin in December, with select accessories available starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
+
+The October announcement listed the LG Floodlight Cam for the United States, Canada and the United Kingdom ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)). The December announcement lists it for the United States and Canada, with availability in the United Kingdom starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)).
 
 The accessories now on sale include the LG Video Doorbell, Indoor Cam, Outdoor Cam, Floodlight Cam, Smart Deadbolt Lock, Smart Thermostat and Temperature Sensor ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)). The collection was designed in collaboration with LG Electronics and Schneider Electric, according to Apple ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)).
 
@@ -15,14 +17,14 @@ In the December listing, the LG Video Doorbell Wired starts at $249.95 in the Un
 
 | Item | Promised | Delivered | Source |
 |---|---|---|---|
-| Availability | Starting in December | On sale December 16 | [Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), [Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/) |
+| Availability | All products from December, select accessories from early 2027 | Select accessories on sale December 16 | [Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), [Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/) |
 | LG Video Doorbell Wired | From $249.95 in the United States | From $249.95 in the United States | [Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), [Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/) |
 | LG Smart Deadbolt Lock | From $349.95, United States and Canada | From $349.95, United States and Canada | [Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), [Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/) |
-| LG Floodlight Cam | From $399.95, including the United Kingdom | From $399.95, United Kingdom from early 2027 | [Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), [Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/) |
+| LG Floodlight Cam | From $399.95, in the United States, Canada and the United Kingdom | From $399.95, in the United States and Canada, with the United Kingdom from early 2027 | [Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/), [Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/) |
 
 ## Timeline
 
-- **2026-10-13**: Apple announced Apple Home Collection, with availability starting in December ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
+- **2026-10-13**: Apple announced Apple Home Collection, with availability beginning in December ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
 - **2026-12-16**: Apple announced that select Apple Home Collection accessories are available for purchase ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)).
 
 ## Details (as Reported)
@@ -34,5 +36,4 @@ In the December listing, the LG Video Doorbell Wired starts at $249.95 in the Un
 
 ## What Is Not Yet Confirmed
 
-- Apple states that availability of the LG Floodlight Cam in the United Kingdom starts early 2027 ([Apple](https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/)).
-- In October, the company stated that select accessories would be available starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
+In October, Apple stated that select accessories would be available starting early 2027 ([Apple](https://www.apple.com/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/)).
