@@ -1,0 +1,14 @@
+{{- /* An old comparison whose model has left the leaderboard (content/ai/_content.gotmpl): send the visitor on to the
+       compare tool instead of "page not found". A complete small page of its own; not listed, not in search. */ -}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This comparison has moved | {{ site.Title }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ "ai/" | absURL }}">
+  <meta http-equiv="refresh" content="0; url={{ "ai/" | relURL }}">
+</head>
+<body><p>One of these models has left the leaderboard. <a href="{{ "ai/" | relURL }}">Compare today's models</a>.</p></body>
+</html>

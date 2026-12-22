@@ -60,11 +60,13 @@ def load_cases(posts_dir=POSTS):
     return out
 
 
-def update_candidates(cases, now=None, recent_days=180, limit=40):
+def update_candidates(cases, now=None, recent_days=180, limit=40, min_recent=15):
     """Which cases the update desk looks at, most urgent first:
     1. open cases whose due date has passed, 2. other open cases (soonest due first),
     3. closed cases and reports with activity in the last `recent_days` days (newest first). Hardware and performance
-       stories run for months (firmware fixes, driver updates, price cuts, recalls), so they are followed for 6 months."""
+       stories run for months (firmware fixes, driver updates, price cuts, recalls), so they are followed for 6 months.
+    EVERY open case is looked at (the site says "checked every day"); `limit` only bounds the rest, which always keep at
+    least `min_recent` places. (22 Dec 2026: a flat limit of 40 had silently left out 15 of 55 open cases.)"""
     now = now or datetime.now(timezone.utc)
     open_cases = [c for c in cases if c.get("status") == "open"]
     due = lambda c: _day(c.get("due_by")) or now + timedelta(days=3650)
@@ -72,7 +74,8 @@ def update_candidates(cases, now=None, recent_days=180, limit=40):
     upcoming = sorted([c for c in open_cases if due(c) > now], key=due)
     recent = sorted([c for c in cases if c.get("status") != "open" and last_activity(c)
                      and (now - last_activity(c)).days <= recent_days], key=last_activity, reverse=True)
-    return (past_due + upcoming + recent)[:limit]
+    first = past_due + upcoming
+    return first + recent[:max(min_recent, limit - len(first))]
 
 
 def _q(v):

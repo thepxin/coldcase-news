@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -281,12 +282,60 @@ ARENA_TOPICS = ("coding", "math", "creative_writing", "hard_prompts", "expert", 
                 "multi_turn", "longer_query")   # the topics the compare tool can show (languages are left out)
 
 
-def _arena_query(cfg, where):
+ARENA_WAITS = (2, 5, 10, 20)      # seconds before asking again when the data server is busy (it often is)
+ARENA_BUDGET = 240                # seconds in all: after this, no more second tries (the job itself has 10 minutes)
+ARENA_HOLD_DAYS = 4               # how long a complete older leaderboard may stand in for an incomplete new one
+# Every comparison page that has existed (the top six change). fetch_ai keeps the list in ai.json ("pages") from here on,
+# so a link we posted or a search engine saved never turns into "page not found".
+ARENA_PAGES_SEED = (
+    "gpt-6-3-astra-max-vs-gemini-4-carbon-high",
+    "gpt-6-3-astra-max-vs-gemini-4-argon-high",
+    "gpt-6-3-astra-max-vs-muse-wonder-max",
+    "gpt-6-3-astra-max-vs-gemini-4-neon-xhigh",
+    "gpt-6-3-astra-max-vs-claude-fable-5-2-max",
+    "gemini-4-carbon-high-vs-gemini-4-argon-high",
+    "gemini-4-carbon-high-vs-muse-wonder-max",
+    "gemini-4-carbon-high-vs-gemini-4-neon-xhigh",
+    "gemini-4-carbon-high-vs-claude-fable-5-2-max",
+    "gemini-4-argon-high-vs-muse-wonder-max",
+    "gemini-4-argon-high-vs-gemini-4-neon-xhigh",
+    "gemini-4-argon-high-vs-claude-fable-5-2-max",
+    "muse-wonder-max-vs-gemini-4-neon-xhigh",
+    "muse-wonder-max-vs-claude-fable-5-2-max",
+    "gemini-4-neon-xhigh-vs-claude-fable-5-2-max",
+    "gemini-4-neon-xhigh-vs-muse-wonder-max",
+    "gpt-6-3-astra-max-vs-claude-opus-5-5-high",
+    "gpt-6-3-astra-max-vs-claude-fable-5-1-max",
+    "gemini-4-carbon-high-vs-claude-opus-5-5-high",
+    "gemini-4-carbon-high-vs-claude-fable-5-1-max",
+    "gemini-4-argon-high-vs-claude-opus-5-5-high",
+    "gemini-4-argon-high-vs-claude-fable-5-1-max",
+    "gemini-4-neon-xhigh-vs-claude-opus-5-5-high",
+    "gemini-4-neon-xhigh-vs-claude-fable-5-1-max",
+    "claude-opus-5-5-high-vs-claude-fable-5-1-max")
+ARENA_PAGES_MAX = 150
+
+
+def _arena_get(params, deadline):
+    """One request, with patient second tries. 22 Dec 2026: without them, a busy server dropped topics at random, so
+    rows on the compare page came and went from one refresh to the next."""
+    if time.monotonic() > deadline:
+        raise RuntimeError("no time left in this run")
+    for wait in ARENA_WAITS + (None,):
+        try:
+            return get_json(ARENA_FILTER, params=params)
+        except Exception:
+            if wait is None or time.monotonic() + wait > deadline:
+                raise
+            time.sleep(wait)
+
+
+def _arena_query(cfg, where, deadline):
     """Every row of the 'latest' split that matches one condition, 100 at a time."""
     rows, off = [], 0
     while True:
-        d = get_json(ARENA_FILTER, params={"dataset": ARENA_DATASET, "config": cfg, "split": "latest",
-                                           "where": where, "offset": off, "length": 100})
+        d = _arena_get({"dataset": ARENA_DATASET, "config": cfg, "split": "latest",
+                        "where": where, "offset": off, "length": 100}, deadline)
         batch = [r.get("row") or {} for r in d.get("rows") or []]
         rows += batch
         off += len(batch)
@@ -297,15 +346,15 @@ def _arena_query(cfg, where):
 def _arena_rows():
     """The overall leaderboard plus the topics we show, from the first config that answers. Asked topic by topic,
     so no topic is cut off by a row limit (19 Dec fix: a 3,000-row cap had dropped maths and the rest)."""
-    last = None
+    last, deadline = None, time.monotonic() + ARENA_BUDGET
     for cfg in ARENA_CONFIGS:
         try:
-            rows = _arena_query(cfg, "\"category\"='overall'")
+            rows = _arena_query(cfg, "\"category\"='overall'", deadline)
             if not rows:
                 continue
             for t in ARENA_TOPICS:
                 try:
-                    rows += _arena_query(cfg, f"\"category\"='{t}'")
+                    rows += _arena_query(cfg, f"\"category\"='{t}'", deadline)
                 except Exception as e:      # one missing topic is not a failure
                     print(f"ai: topic {t} skipped ({e})")
             return cfg, rows
@@ -401,10 +450,51 @@ def fetch_releases():
             "license": "CC BY 4.0", "fetched": iso(now_utc())}
 
 
+def complete_arena(new, old):
+    """A topic that still did not answer must not vanish from the site. Same leaderboard date: take the missing topic's
+    ranks from the last good copy. A newer leaderboard with topics missing: keep the last complete one (with its own
+    date) for up to ARENA_HOLD_DAYS, so ranks from two different days are never mixed."""
+    had = set((old or {}).get("categories") or [])
+    missing = sorted((had & set(ARENA_TOPICS)) - set(new["categories"]))
+    if not missing or old.get("config") != new["config"]:
+        return new
+    if old.get("published") == new["published"]:
+        before = {m["slug"]: m.get("cats") or {} for m in old.get("models") or []}
+        for m in new["models"]:
+            for t in missing:
+                if t in before.get(m["slug"], {}):
+                    m["cats"][t] = before[m["slug"]][t]
+        new["categories"] = sorted(set(new["categories"]) | set(missing))
+        print(f"ai: {', '.join(missing)} did not answer; kept from the last copy of the same leaderboard")
+        return new
+    try:
+        gap = (datetime.strptime(new["published"], "%Y-%m-%d") - datetime.strptime(old["published"], "%Y-%m-%d")).days
+    except (KeyError, TypeError, ValueError):
+        return new
+    if 0 < gap <= ARENA_HOLD_DAYS and len(had) > len(new["categories"]):
+        print(f"ai: the {new['published']} leaderboard came without {', '.join(missing)}; "
+              f"keeping the complete one of {old['published']} until the next run")
+        return old
+    return new
+
+
+def remember_pages(arena, pages):
+    """The comparison pages to keep: every pair that has had one, oldest first, plus today's top six."""
+    out = list(dict.fromkeys(list(pages or ARENA_PAGES_SEED)))
+    top = [m["slug"] for m in arena["models"][:6]]
+    for i, a in enumerate(top):
+        for b in top[i + 1:]:
+            p = f"{a}-vs-{b}"
+            if p in out:
+                out.remove(p)
+            out.append(p)     # today's pairs go last, so the size limit drops the longest-gone ones first
+    return out[-ARENA_PAGES_MAX:]
+
+
 def fetch_ai():
     """The AI model watch feed: the leaderboard (every run) plus new releases (about once a day)."""
     old = load("ai") or {}
-    arena = fetch_arena()
+    arena = complete_arena(fetch_arena(), old.get("arena") if old.get("status") == "ok" else None)
     rel = old.get("releases") if old.get("status") == "ok" and (old.get("releases") or {}).get("items") else None
     try:
         fresh = bool(rel) and (now_utc() - datetime.strptime(rel["fetched"], "%Y-%m-%dT%H:%M:%SZ").replace(
@@ -425,7 +515,8 @@ def fetch_ai():
             m["released"], m["link"] = hit["date"], hit["link"]
             if m["name"] == m["name"].lower():   # a code-style name ("gpt-6-astra"): show the lab's own spelling
                 m["label"] = hit["name"]
-    return {"arena": arena, "releases": rel or {"items": []}, "items": arena["models"]}
+    return {"arena": arena, "releases": rel or {"items": []}, "items": arena["models"],
+            "pages": remember_pages(arena, old.get("pages"))}
 
 
 # ---------------------------------------------------------------- writing

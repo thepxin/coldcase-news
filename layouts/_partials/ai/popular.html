@@ -1,6 +1,6 @@
 {{- /* The comparisons that have their own page */ -}}
 {{- $here := .RelPermalink -}}
-{{- $ps := where site.RegularPages "Section" "ai" -}}
+{{- $ps := where (where site.RegularPages "Section" "ai") "Params.current" true -}}
 {{- with $ps }}
 <section class="so-sec ai-pop" aria-labelledby="ai-pop-h">
   <h2 class="so-h" id="ai-pop-h">Popular comparisons <span>the top six, two at a time</span></h2>

@@ -1,16 +1,44 @@
 {{- /* One page per pair of the six models at the top of the people's leaderboard (15 pages), so each comparison has a
-       link that can be shared and found in search. They are made from data/feeds/ai.json and change with it. */ -}}
-{{- with index hugo.Data "feeds" }}{{ with index . "ai" }}{{ if eq .status "ok" }}{{ with .arena }}
+       link that can be shared and found in search. They are made from data/feeds/ai.json and change with it.
+       22 Dec 2026: pages that existed before are kept too ("pages" in ai.json). The top six change, and without this a
+       link we had already posted turned into "page not found". An older pair works as usual while both models are still
+       on the leaderboard; after that its address leads to the compare tool. Older pairs are not listed on the site, and
+       when the same two models have a page in today's order, search engines are pointed to that one. */ -}}
+{{- with index hugo.Data "feeds" }}{{ with index . "ai" }}{{ if eq .status "ok" }}{{ $feed := . }}{{ with .arena }}
 {{- $top := first 6 .models }}{{ $when := time.AsTime .published }}
+{{- $by := dict }}{{ range .models }}{{ $by = merge $by (dict .slug .) }}{{ end }}
+{{- $made := dict }}
+{{- $jobs := slice }}
 {{- range $i, $a := $top }}{{ range $j, $b := $top }}{{ if lt $i $j }}
-{{- $na := $a.label | default $a.name }}{{ $nb := $b.label | default $b.name }}
+{{- $p := printf "%s-vs-%s" $a.slug $b.slug }}{{ $made = merge $made (dict $p true) }}
+{{- $jobs = $jobs | append (dict "p" $p "a" $a "b" $b "current" true "canon" "") }}
+{{- end }}{{ end }}{{ end }}
+{{- $kept := $feed.pages | default slice }}
+{{- range $p := $kept }}{{ if not (index $made $p) }}
+  {{- $made = merge $made (dict $p true) }}
+  {{- $s := split $p "-vs-" }}{{ $a := index $by (index $s 0) }}{{ $b := index $by (index $s 1) }}
+  {{- if and $a $b }}
+    {{- $rev := printf "%s-vs-%s" $b.slug $a.slug }}
+    {{- $canon := "" }}{{ if and (gt $a.rank $b.rank) (or (index $made $rev) (in $kept $rev)) }}{{ $canon = printf "%sai/%s/" (strings.TrimSuffix "/" $.Site.BaseURL | printf "%s/") $rev }}{{ end }}
+    {{- $jobs = $jobs | append (dict "p" $p "a" $a "b" $b "current" false "canon" $canon) }}
+  {{- else }}
+    {{- $.AddPage (dict "kind" "page" "path" $p "title" "This comparison has moved" "layout" "ai_moved"
+        "dates" (dict "date" $when "lastmod" $when) "build" (dict "list" "never" "render" "always")
+        "sitemap" (dict "disable" true) "params" (dict "current" false "robotsNoIndex" true)) }}
+  {{- end }}
+{{- end }}{{ end }}
+{{- range $jobs }}
+{{- $na := .a.label | default .a.name }}{{ $nb := .b.label | default .b.name }}
+{{- $params := dict "a" .a.slug "b" .b.slug "current" .current "hideMeta" true "ShowToc" false
+      "description" (printf "%s vs %s: which is ahead on the people's leaderboard, in coding and maths, open or closed, when each came out, and which one readers pick. In plain words." $na $nb) }}
+{{- with .canon }}{{ $params = merge $params (dict "canonicalURL" .) }}{{ end }}
 {{- $.AddPage (dict
     "kind" "page"
-    "path" (printf "%s-vs-%s" $a.slug $b.slug)
+    "path" .p
     "title" (printf "%s vs %s" $na $nb)
     "dates" (dict "date" $when "lastmod" $when)
+    "sitemap" (dict "disable" (ne .canon ""))
     "summary" (printf "%s vs %s: which is ahead on the people's leaderboard, in coding and maths, open or closed, when each came out, and which one readers pick." $na $nb)
-    "params" (dict "a" $a.slug "b" $b.slug "hideMeta" true "ShowToc" false
-      "description" (printf "%s vs %s: which is ahead on the people's leaderboard, in coding and maths, open or closed, when each came out, and which one readers pick. In plain words." $na $nb))) }}
-{{- end }}{{ end }}{{ end }}
+    "params" $params) }}
+{{- end }}
 {{- end }}{{ end }}{{ end }}{{ end -}}
