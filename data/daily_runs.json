@@ -6,12 +6,13 @@
   "backlog": "done"
  },
  "ai_day": "2026-12-22",
- "ai_calls": 12,
+ "ai_calls": 14,
  "gemini_day": "2026-12-22",
  "gemini_calls": 0,
- "tech_published": 4,
+ "tech_published": 5,
  "tech_fields": [
   "ai",
-  "policy and privacy"
+  "policy and privacy",
+  "space"
  ]
 }

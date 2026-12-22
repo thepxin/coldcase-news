@@ -10,7 +10,9 @@
   "status": "held"
  },
  "cases/asml-match-act-immersion-capacity-2027.md": {
-  "first_seen": "2026-12-22T12:57:31Z"
+  "first_seen": "2026-12-22T12:57:31Z",
+  "waits": 1,
+  "waits_hash": "4a71113d12543ad8"
  },
  "cases/metop-sg-b1-launch-rescheduled-december-23.md": {
   "checked": "2026-12-22T13:00:57Z",
@@ -22,9 +24,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/nasa-griffin-1-early-2027-voyager-moon-contract.md": {
-  "first_seen": "2026-12-22T12:57:31Z"
- },
  "cases/samnvidia.md": {
   "checked": "2026-12-19T14:38:45Z",
   "first_seen": "2026-12-18T19:13:36Z",
@@ -33,7 +32,9 @@
    "No approved source or newsroom could be read (price tables alone do not count)."
   ],
   "rules": 7,
-  "status": "held"
+  "status": "held",
+  "waits": 1,
+  "waits_hash": "b3acd9630e9a747b"
  },
  "cases/sap-pigment-acquisition-first-half-2027.md": {
   "first_seen": "2026-12-22T12:57:31Z"
@@ -973,6 +974,14 @@
   "hash": "e75afde0fd6cf81a",
   "kind": "report",
   "published": "2026-12-22T08:45:44Z",
+  "status": "published"
+ },
+ "published/2026-12-22-nasa-griffin-1-early-2027-voyager-moon-contract.md": {
+  "article": "content/posts/2026-12-22-voyager-griffin-1-moon-mission-launch.md",
+  "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "632222973188dd83",
+  "kind": "open",
+  "published": "2026-12-22T14:49:38Z",
   "status": "published"
  },
  "published/2026-12-22-openai-gpt-live-1-2-default-chatgpt-voice-model.md": {
