@@ -1703,8 +1703,15 @@
   "facebook_reel": "1593505025871082",
   "telegram": "226"
  },
+ "2026-12-22-openai-gpt-live-default-voice-model-video": {
+  "at": "2026-12-22T05:52:14Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5aedfiwox2t",
+  "facebook": "1179937031477332",
+  "facebook_reel": "1179937031477332",
+  "telegram": "227"
+ },
  "_last_post": {
-  "facebook": "2026-12-22T02:51:49Z",
+  "facebook": "2026-12-22T05:52:14Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
