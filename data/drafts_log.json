@@ -948,11 +948,16 @@
   "published": "2026-12-22T02:47:51Z",
   "status": "published"
  },
+ "published/2026-12-22-openai-gpt-live-1-2-default-chatgpt-voice-model.md": {
+  "article": "content/posts/2026-12-22-openai-gpt-live-default-voice-model-video.md",
+  "first_seen": "2026-12-19T11:42:01Z",
+  "hash": "f9089818fa33dd61",
+  "kind": "report",
+  "published": "2026-12-22T05:48:03Z",
+  "status": "published"
+ },
  "ready/google-gemini-helium-launch-pricing.md": {
   "first_seen": "2026-12-20T08:41:56Z"
- },
- "ready/openai-gpt-live-1-2-default-chatgpt-voice-model.md": {
-  "first_seen": "2026-12-19T11:42:01Z"
  },
  "ready/securities-exchange-commission-rescinds-regulation-nms-rules.md": {
   "first_seen": "2026-12-20T08:41:56Z"

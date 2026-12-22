@@ -1,26 +1,28 @@
 ================================================================
-Anthropic will block Claude from pretraining research, starting with its next Opus model
+OpenAI makes GPT-Live-1.2 the default ChatGPT voice model, with live video on iOS and Android
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (214/280):
-Anthropic says it will block Claude from pretraining research, starting with its next Opus model. Blocked work falls back to an earlier Claude model.
+X (176/280):
+OpenAI makes GPT-Live-1.2 the default ChatGPT voice model, with live video and screen sharing on iOS and Android.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-22-anthropic-blocks-claude-pretraining-research/
+Every line sourced: https://coldcasetech.com/posts/2026-12-22-openai-gpt-live-default-voice-model-video/
 
-#Anthropic #Claude
+#OpenAI #GPTLive
 
 INSTAGRAM (post this caption with the image from the share kit):
-Anthropic says it will block Claude from pretraining research, starting with its next Opus model. Blocked work falls back to an earlier Claude model.
+OpenAI makes GPT-Live-1.2 the default ChatGPT voice model, with live video and screen sharing on iOS and Android.
+
+OpenAI's GPT-Live-1.2 is now ChatGPT's default voice model for Plus, Pro, Business and Enterprise users, with full-duplex video.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #anthropic #claude #opus #ai #technews #tech
+#coldcasetech #openai #gptlive #chatgpt #ios #android #ai #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Anthropic announced on December 18, 2026 that it will block Claude from pretraining research, starting with its next Opus model.
-2. The company says blocked work will fall back to an earlier Claude model in its apps, and that any blocks will be visible to users.
-3. The post names three risks behind the decision: dangerous models spreading, progress outpacing human control and China catching up. Which risk matters most to you?
+1. OpenAI introduced GPT-Live-1.2 on December 18, 2026, as its smartest and most natural-sounding voice model yet.
+2. The model is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, according to OpenAI.
+3. ChatGPT gains 15 new voices, bringing the total to 41 unique voices across 11 languages. Which of these voices will you try first?
