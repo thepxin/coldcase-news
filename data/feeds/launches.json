@@ -11,7 +11,7 @@
   },
   {
    "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T01:45:00Z",
+   "net": "2026-12-23T04:45:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "precision": "Minute",
    "provider": "Rocket Lab",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-22T16:41:45Z"
+ "updated": "2026-12-22T21:18:00Z"
 }
