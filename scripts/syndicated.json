@@ -1208,5 +1208,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/anthropic-will-block-claude-from-pretraining-research-starting-with-its-next-opus-model-p1e",
   "done": true
+ },
+ "content/posts/2026-12-22-openai-gpt-live-default-voice-model-video.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/openai-makes-gpt-live-12-the-default-chatgpt-voice-model-with-live-video-on-ios-and-android-3k46",
+  "done": true
  }
 }
