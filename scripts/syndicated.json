@@ -1203,5 +1203,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/rtw-investments-settles-securities-and-exchange-commission-charges-over-its-masimo-stake-1a6a",
   "done": true
+ },
+ "content/posts/2026-12-22-anthropic-blocks-claude-pretraining-research.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/anthropic-will-block-claude-from-pretraining-research-starting-with-its-next-opus-model-p1e",
+  "done": true
  }
 }
