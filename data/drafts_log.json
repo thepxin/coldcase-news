@@ -9,6 +9,22 @@
   "rules": 7,
   "status": "held"
  },
+ "cases/asml-match-act-immersion-capacity-2027.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
+ "cases/metop-sg-b1-launch-rescheduled-december-23.md": {
+  "checked": "2026-12-22T13:00:57Z",
+  "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "73325ef227fc7944",
+  "reasons": [
+   "The site could not fix these lines: due_text gives the year 2026 for the launch; the source states no year for the 23 December launch, and its reference to MetOp-SG-A1 launching in August 2025 points to December 2025."
+  ],
+  "rules": 7,
+  "status": "held"
+ },
+ "cases/nasa-griffin-1-early-2027-voyager-moon-contract.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
  "cases/samnvidia.md": {
   "checked": "2026-12-19T14:38:45Z",
   "first_seen": "2026-12-18T19:13:36Z",
@@ -18,6 +34,9 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "cases/sap-pigment-acquisition-first-half-2027.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -971,5 +990,23 @@
   "kind": "report",
   "published": "2026-12-22T11:44:47Z",
   "status": "published"
+ },
+ "ready/anthropic-model-8-waiting-period-results.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
+ "ready/apple-ios-27-3-1-targeted-attack-fix.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
+ "ready/att-fcc-consent-decree-75-million-data-breach.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
+ "ready/nasa-space-station-cooling-loop-b-shutdown.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
+ "ready/openai-gpt-6-2-cyber-daybreak-red.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
+ },
+ "ready/shinyhunters-indictment-breachforums-unsealed.md": {
+  "first_seen": "2026-12-22T12:57:31Z"
  }
 }
