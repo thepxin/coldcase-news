@@ -1724,12 +1724,18 @@
   "facebook_reel": "1041532902335796",
   "telegram": "229"
  },
+ "2026-12-22-voyager-griffin-1-moon-mission-launch": {
+  "at": "2026-12-22T14:54:13Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5bcmro7ki2a",
+  "telegram": "230",
+  "youtube_reel": "https://youtu.be/wxh9VgkyE8U"
+ },
  "_last_post": {
   "facebook": "2026-12-22T13:02:14Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-20": 3
+  "2026-12-22": 1
  },
  "_reels": {
   "2026-12-02": {
