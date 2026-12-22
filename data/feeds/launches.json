@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Kosmos (EKS 7/Tundra 7?)",
-   "net": "2026-12-22T21:00:00Z",
-   "pad": "Plesetsk Cosmodrome, Russia",
-   "precision": "Day",
-   "provider": "Russian Space Forces",
-   "rocket": "Soyuz 2.1b/Fregat",
-   "status": "Go"
-  },
-  {
    "mission": "LOX'd & Loaded (LOXSAT 1)",
    "net": "2026-12-23T04:45:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -53,10 +44,19 @@
    "provider": "CASC (China)",
    "rocket": "Long March 4B",
    "status": "Go"
+  },
+  {
+   "mission": "Geely Constellation Group 07?",
+   "net": "2026-12-27T00:50:00Z",
+   "pad": "Haiyang Oriental Spaceport",
+   "precision": "Hour",
+   "provider": "China Rocket Co. Ltd.",
+   "rocket": "Smart Dragon 3",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-22T21:18:00Z"
+ "updated": "2026-12-22T22:59:28Z"
 }
