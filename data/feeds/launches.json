@@ -37,6 +37,15 @@
    "status": "Go"
   },
   {
+   "mission": "BlackSky Gen-3 7",
+   "net": "2026-12-26T05:15:00Z",
+   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+   "precision": "Hour",
+   "provider": "Rocket Lab",
+   "rocket": "Electron",
+   "status": "TBC"
+  },
+  {
    "mission": "IRIDE 1",
    "net": "2026-12-26T09:44:25Z",
    "pad": "Guiana Space Centre, French Guiana",
@@ -44,19 +53,10 @@
    "provider": "Avio S.p.A",
    "rocket": "Vega-C",
    "status": "TBC"
-  },
-  {
-   "mission": "Unknown Payload",
-   "net": "2026-12-26T11:40:00Z",
-   "pad": "Jiuquan Satellite Launch Center, China",
-   "precision": "Hour",
-   "provider": "CASC (China)",
-   "rocket": "Long March 4B",
-   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-21T22:35:46Z"
+ "updated": "2026-12-22T03:18:11Z"
 }

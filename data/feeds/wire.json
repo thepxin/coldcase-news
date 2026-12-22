@@ -1,10 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-12-21T23:50:55Z",
+   "date": "2026-12-22T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "[Editorial] Trust: The Foundation of a True AI Companion",
+   "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion"
+  },
+  {
+   "date": "2026-12-22T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+   "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j"
+  },
+  {
+   "date": "2026-12-22T03:11:41Z",
    "outlet": "Engadget",
-   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+   "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+   "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
+  },
+  {
+   "date": "2026-12-22T02:11:05Z",
+   "outlet": "Engadget",
+   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "date": "2026-12-22T02:02:26Z",
+   "outlet": "Electrek",
+   "title": "Made in America: Toyota’s $100 million electric forklift factory",
+   "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/"
+  },
+  {
+   "date": "2026-12-22T01:00:34Z",
+   "outlet": "Electrek",
+   "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
+   "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/"
   },
   {
    "date": "2026-12-21T23:45:00Z",
@@ -13,42 +43,12 @@
    "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/"
   },
   {
-   "date": "2026-12-21T23:30:00Z",
-   "outlet": "Engadget",
-   "title": "Why the difference between Ethernet cable types and categories matter",
-   "url": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/"
-  },
-  {
-   "date": "2026-12-21T23:27:55Z",
-   "outlet": "9to5Mac",
-   "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
-   "url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/"
-  },
-  {
-   "date": "2026-12-21T23:13:22Z",
-   "outlet": "Electrek",
-   "title": "10 states have adopted plug-in solar – New York just said no",
-   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no/"
-  },
-  {
-   "date": "2026-12-21T23:05:26Z",
-   "outlet": "The Verge",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-  },
-  {
-   "date": "2026-12-21T23:02:44Z",
-   "outlet": "Electrek",
-   "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
-   "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death/"
-  },
-  {
-   "date": "2026-12-21T22:37:01Z",
-   "outlet": "The Verge",
-   "title": "Congress approves warrantless surveillance — but swears change is coming",
-   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+   "date": "2026-12-21T23:43:48Z",
+   "outlet": "NASA",
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-22T00:17:55Z"
+ "updated": "2026-12-22T03:18:10Z"
 }
