@@ -1,28 +1,40 @@
 {
  "items": [
   {
-   "date": "2026-12-22T08:00:00Z",
+   "date": "2026-12-22T11:00:00Z",
    "outlet": "Samsung",
-   "title": "[Editorial] Trust: The Foundation of a True AI Companion",
-   "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion"
+   "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+   "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027"
   },
   {
-   "date": "2026-12-22T08:00:00Z",
+   "date": "2026-12-22T10:48:29Z",
    "outlet": "Samsung",
-   "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
-   "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j"
+   "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+   "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory"
+  },
+  {
+   "date": "2026-12-22T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+  },
+  {
+   "date": "2026-12-22T05:00:39Z",
+   "outlet": "Engadget",
+   "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+   "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
+  },
+  {
+   "date": "2026-12-22T03:49:39Z",
+   "outlet": "Ars Technica",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
   },
   {
    "date": "2026-12-22T03:11:41Z",
    "outlet": "Engadget",
    "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
    "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
-  },
-  {
-   "date": "2026-12-22T02:11:05Z",
-   "outlet": "Engadget",
-   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
-   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
   },
   {
    "date": "2026-12-22T02:02:26Z",
@@ -35,20 +47,8 @@
    "outlet": "Electrek",
    "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
    "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/"
-  },
-  {
-   "date": "2026-12-21T23:45:00Z",
-   "outlet": "9to5Google",
-   "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-   "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/"
-  },
-  {
-   "date": "2026-12-21T23:43:48Z",
-   "outlet": "NASA",
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-22T03:18:10Z"
+ "updated": "2026-12-22T06:18:03Z"
 }
