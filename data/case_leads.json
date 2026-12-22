@@ -84,29 +84,29 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
    {
-    "outlet": "9to5Mac",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "Vision Pro pickup is unavailable at 99% of US Apple stores",
-    "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
-    "date": "2026-12-16"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Seven 'Apple Home Collection' products now available, including smart lock",
-    "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
-    "date": "2026-12-16"
+    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+    "date": "2026-12-10"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
     "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
     "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
+    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
     "date": "2026-12-17"
    },
    {
@@ -126,7 +126,7 @@
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -138,30 +138,30 @@
     "date": "2026-12-08"
    },
    {
-    "outlet": "PlayStation (Sony)",
+    "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-    "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-    "date": "2026-12-16"
+    "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+    "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+    "date": "2026-12-21"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
-    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
-    "date": "2026-12-17"
+    "title": "Four Apple Watch AI apps to try, including ChatGPT and Claude",
+    "url": "https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/",
+    "date": "2026-12-18"
    },
    {
-    "outlet": "Tom's Hardware",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Dune II 3D remake expands game footprint from four to 5,000 floppy disks — thankfully, Dune 20K is actually a free 7.7GB ZIP download with no diskettes required",
-    "url": "https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required",
-    "date": "2026-12-19"
+    "title": "Proton Translate vs. Apple Translate on iPhone",
+    "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
+    "date": "2026-12-21"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,6 +170,13 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed — GTA IV, Muse Dash, and Minecraft playable with unreleased AMD microcode",
+    "url": "https://www.tomshardware.com/video-games/playstation/windows-now-runs-directly-on-ps4-hardware-thanks-to-open-source-tools-no-vm-or-compatibility-layer-needed-gta-iv-muse-dash-and-minecraft-playable-with-unreleased-amd-microcode",
     "date": "2026-12-21"
    }
   ]
@@ -210,7 +217,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -224,7 +231,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -248,11 +255,18 @@
     "title": "ChatGPT for Apple Watch lets you call or message your Dot",
     "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
     "date": "2026-12-18"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "date": "2026-12-21"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
@@ -264,20 +278,6 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
-    "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
-   },
-   {
     "outlet": "Samsung",
     "tier": "A",
     "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
@@ -287,14 +287,28 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
+    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
     "title": "Next Week on XBOX: New Games for December 21 to 25",
     "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
     "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+    "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+    "date": "2026-12-21"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
@@ -306,20 +320,6 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
-    "url": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
-   },
-   {
     "outlet": "Samsung",
     "tier": "A",
     "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
@@ -329,9 +329,23 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
+    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
     "title": "Next Week on XBOX: New Games for December 21 to 25",
     "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
     "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+    "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+    "date": "2026-12-21"
    }
   ]
  },
@@ -413,7 +427,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -425,11 +439,32 @@
     "date": "2026-12-11"
    },
    {
-    "outlet": "Electrek",
+    "outlet": "The Register",
     "tier": "B",
-    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
-    "date": "2026-12-14"
+    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+    "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "MIT Technology Review",
+    "tier": "B",
+    "title": "The shocking methane math of the data center boom",
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Perplexity for Mac imports Codex and Claude Code projects",
+    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+    "date": "2026-12-19"
+   },
+   {
+    "outlet": "MIT Technology Review",
+    "tier": "B",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "date": "2026-12-21"
    }
   ]
  },
@@ -462,16 +497,16 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-17",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
    {
-    "outlet": "PlayStation (Sony)",
+    "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
-    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
-    "date": "2026-12-12"
+    "title": "Gear Up For The Holidays With XBOX Accessories",
+    "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
+    "date": "2026-12-21"
    }
   ]
  },
@@ -595,16 +630,16 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Plexamp adds Apple Music-style pins to CarPlay",
-    "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
-    "date": "2026-12-16"
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "Apple begins Mac mini final assembly in Houston",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+    "date": "2026-12-15"
    },
    {
     "outlet": "9to5Mac",
@@ -621,13 +656,6 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "All 297 Apple Arcade games for iPhone, iPad, Mac, and more",
-    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
-    "date": "2026-12-17"
-   },
-   {
     "outlet": "Tom's Hardware",
     "tier": "B",
     "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
@@ -637,7 +665,7 @@
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -651,7 +679,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -672,16 +700,16 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
+    "title": "2026 XBOX Console Experience Wrap Up",
+    "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
+    "date": "2026-12-21"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-    "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-    "date": "2026-12-19"
+    "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
+    "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
+    "date": "2026-12-21"
    }
   ]
  },
@@ -791,7 +819,7 @@
   ]
  },
  "2026-11-01-xbox-new-games-november-2-to-6": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "past_due": true,
   "cc": "CC-0026",
   "sources": [
@@ -805,30 +833,16 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
    {
-    "outlet": "blog.github.com",
-    "tier": "B",
-    "title": "Secure your repository in two minutes with gh secure",
-    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-    "date": "2026-12-08"
-   },
-   {
-    "outlet": "The Verge",
-    "tier": "B",
-    "title": "Silksong’s first expansion feels like a grand pirate adventure",
-    "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "The Verge",
-    "tier": "B",
-    "title": "Three more Verge-approved deals",
-    "url": "https://www.theverge.com/rss/index.xml",
-    "date": "2026-12-18"
+    "outlet": "PlayStation (Sony)",
+    "tier": "A",
+    "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+    "url": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+    "date": "2026-12-21"
    }
   ]
  },

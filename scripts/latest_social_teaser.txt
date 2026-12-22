@@ -1,28 +1,26 @@
 ================================================================
-Google to pay $1 billion in record children's privacy settlement over Gemini defaults
+Anthropic will block Claude from pretraining research, starting with its next Opus model
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (141/280):
-Google will pay a record $1 billion over Gemini defaults for children under 13.
+X (214/280):
+Anthropic says it will block Claude from pretraining research, starting with its next Opus model. Blocked work falls back to an earlier Claude model.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-21-google-record-children-privacy-settlement-gemini/
+Every line sourced: https://coldcasetech.com/posts/2026-12-22-anthropic-blocks-claude-pretraining-research/
 
-#Google #Gemini
+#Anthropic #Claude
 
 INSTAGRAM (post this caption with the image from the share kit):
-Google will pay a record $1 billion over Gemini defaults for children under 13.
-
-Google will pay a $1 billion penalty, the largest ever for a children's privacy rule violation, over Gemini being on by default for children.
+Anthropic says it will block Claude from pretraining research, starting with its next Opus model. Blocked work falls back to an earlier Claude model.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #google #gemini #privacy #technews #tech
+#coldcasetech #anthropic #claude #opus #ai #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: the Federal Trade Commission announced on December 16, 2026 that Google will pay a record $1 billion settlement over Gemini defaults for children.
-2. The clock: the Commission states the penalty is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule.
-3. Fact: the order requires parental controls that allow parents to turn Gemini on and off. How will those controls work in practice?
+1. Anthropic announced on December 18, 2026 that it will block Claude from pretraining research, starting with its next Opus model.
+2. The company says blocked work will fall back to an earlier Claude model in its apps, and that any blocks will be visible to users.
+3. The post names three risks behind the decision: dangerous models spreading, progress outpacing human control and China catching up. Which risk matters most to you?

@@ -940,8 +940,13 @@
   "published": "2026-12-21T02:47:58Z",
   "status": "published"
  },
- "ready/anthropic-blocks-pretraining-research-next-opus.md": {
-  "first_seen": "2026-12-19T11:42:01Z"
+ "published/2026-12-22-anthropic-blocks-pretraining-research-next-opus.md": {
+  "article": "content/posts/2026-12-22-anthropic-blocks-claude-pretraining-research.md",
+  "first_seen": "2026-12-19T11:42:01Z",
+  "hash": "e7035c6f512a42ee",
+  "kind": "report",
+  "published": "2026-12-22T02:47:51Z",
+  "status": "published"
  },
  "ready/google-gemini-helium-launch-pricing.md": {
   "first_seen": "2026-12-20T08:41:56Z"
