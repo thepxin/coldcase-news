@@ -1,16 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-22T17:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
+  },
+  {
    "date": "2026-12-22T11:00:00Z",
    "outlet": "Samsung",
    "title": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
    "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027"
   },
   {
-   "date": "2026-12-22T10:48:29Z",
-   "outlet": "Samsung",
-   "title": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
-   "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory"
+   "date": "2026-12-22T09:00:00Z",
+   "outlet": "The Register",
+   "title": "The missing middle of AI infrastructure",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749"
+  },
+  {
+   "date": "2026-12-22T07:45:00Z",
+   "outlet": "9to5Google",
+   "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+   "url": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/"
   },
   {
    "date": "2026-12-22T05:05:00Z",
@@ -35,20 +47,8 @@
    "outlet": "Engadget",
    "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
    "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/"
-  },
-  {
-   "date": "2026-12-22T02:02:26Z",
-   "outlet": "Electrek",
-   "title": "Made in America: Toyota’s $100 million electric forklift factory",
-   "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/"
-  },
-  {
-   "date": "2026-12-22T01:00:34Z",
-   "outlet": "Electrek",
-   "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
-   "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-22T06:18:03Z"
+ "updated": "2026-12-22T09:18:01Z"
 }
