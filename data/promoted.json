@@ -1704,8 +1704,10 @@
   "telegram": "226"
  },
  "2026-12-22-google-gemini-helium-launch-pricing-context": {
-  "at": "2026-12-22T08:50:18Z",
+  "at": "2026-12-22T09:34:41Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5aoc54jxx2n",
+  "facebook": "2314284386137553",
+  "facebook_reel": "2314284386137553",
   "telegram": "228"
  },
  "2026-12-22-openai-gpt-live-default-voice-model-video": {
@@ -1716,7 +1718,7 @@
   "telegram": "227"
  },
  "_last_post": {
-  "facebook": "2026-12-22T05:52:14Z",
+  "facebook": "2026-12-22T09:34:41Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
