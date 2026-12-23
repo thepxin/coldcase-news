@@ -31,9 +31,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/sap-pigment-acquisition-first-half-2027.md": {
-  "first_seen": "2026-12-22T12:57:31Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1001,6 +998,14 @@
   "hash": "b3acd9630e9a747b",
   "kind": "open",
   "published": "2026-12-23T02:52:52Z",
+  "status": "published"
+ },
+ "published/2026-12-23-sap-pigment-acquisition-first-half-2027.md": {
+  "article": "content/posts/2026-12-23-sap-acquisition-pigment-exclusive-discussions.md",
+  "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "83abd2b682787033",
+  "kind": "open",
+  "published": "2026-12-23T05:44:43Z",
   "status": "published"
  },
  "ready/anthropic-model-8-waiting-period-results.md": {
