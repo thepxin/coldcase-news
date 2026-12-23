@@ -1,30 +1,28 @@
 ================================================================
-Apple Home Collection is on sale, with the Floodlight Cam due in the United Kingdom in early 2027
+Anthropic completes its first 14-day waiting period on a new model, Model 8
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (224/280):
-Apple Home Collection is on sale from December 16, 2026. The LG Floodlight Cam reaches the United Kingdom only in early 2027.
+X (186/280):
+Anthropic says its first 14-day waiting period on Model 8 is complete, with 0.3 per cent of usage going to capabilities work.
 
-Verdict: Partially Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-23-anthropic-completes-first-waiting-period-model-8/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-23-apple-home-collection-floodlight-cam-availability/
-
-#Apple #FloodlightCam
+#Anthropic #AI
 
 INSTAGRAM (post this caption with the image from the share kit):
-Apple Home Collection is on sale from December 16, 2026. The LG Floodlight Cam reaches the United Kingdom only in early 2027.
+Anthropic says its first 14-day waiting period on Model 8 is complete, with 0.3 per cent of usage going to capabilities work.
 
-Verdict: Partially Delivered.
+Anthropic reports the results of its first 14-day waiting period, during which staff could use its new Model 8 for safety work but not capabilities research.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #apple #floodlightcam #unitedkingdom #gadgets #technews #tech
+#coldcasetech #anthropic #ai #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Apple says select Apple Home Collection accessories went on sale on December 16, 2026, with the LG Floodlight Cam listed for the United States and Canada.
-2. The October 2026 promise said select accessories would arrive from early 2027, and the Floodlight Cam United Kingdom date is early 2027. Where does it stand now?
-3. Apple stated that Home app data is stored end-to-end encrypted in iCloud and is never accessible to Apple, LG Electronics or Schneider Electric.
+1. Receipt: Anthropic announced the 14-day waiting period pilot on November 30 as a small step toward a speed limit on self-improvement.
+2. Clock: the waiting period has finished, and Anthropic reports 0.3 per cent of Model 8 usage went to capabilities work during it.
+3. Anthropic says Model 8 finished training on December 3 and was not clearly above the bar for a waiting period. Which models should face such delays?
