@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-23T21:11:01Z",
+   "outlet": "9to5Mac",
+   "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+   "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
+  },
+  {
+   "date": "2026-12-23T21:09:22Z",
+   "outlet": "The Verge",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+  },
+  {
+   "date": "2026-12-23T21:00:50Z",
+   "outlet": "Ars Technica",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+  },
+  {
+   "date": "2026-12-23T21:00:00Z",
+   "outlet": "Engadget",
+   "title": "Ways you can improve your Google search results",
+   "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
+  },
+  {
    "date": "2026-12-23T20:27:25Z",
    "outlet": "Electrek",
    "title": "Podcast: Electrek car of the year, 2026 in the EV world, and more",
@@ -23,32 +47,8 @@
    "outlet": "Electrek",
    "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat",
    "url": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/"
-  },
-  {
-   "date": "2026-12-23T20:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen"
-  },
-  {
-   "date": "2026-12-23T19:45:07Z",
-   "outlet": "9to5Mac",
-   "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
-   "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/"
-  },
-  {
-   "date": "2026-12-23T19:40:41Z",
-   "outlet": "Engadget",
-   "title": "LG is updating the webOS home screen for 2027",
-   "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/"
-  },
-  {
-   "date": "2026-12-23T19:27:01Z",
-   "outlet": "TechCrunch",
-   "title": "Tesla delivers its first Cybercab to a private customer",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-23T20:38:30Z"
+ "updated": "2026-12-23T21:18:02Z"
 }
