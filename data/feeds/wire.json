@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-23T12:00:55Z",
-   "outlet": "Ars Technica",
-   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
-  },
-  {
-   "date": "2026-12-23T12:00:48Z",
-   "outlet": "Ars Technica",
-   "title": "Ars Technica's top video games of 2026",
-   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
-  },
-  {
-   "date": "2026-12-23T12:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two Display",
-   "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo"
-  },
-  {
-   "date": "2026-12-23T12:00:00Z",
+   "date": "2026-12-23T13:30:00Z",
    "outlet": "The Verge",
-   "title": "No human in the loop",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+   "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+   "url": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
   },
   {
-   "date": "2026-12-23T12:00:00Z",
-   "outlet": "Wired",
-   "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
-   "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
-  },
-  {
-   "date": "2026-12-23T11:45:00Z",
-   "outlet": "Wired",
-   "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
-   "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
-  },
-  {
-   "date": "2026-12-23T11:30:00Z",
+   "date": "2026-12-23T13:18:13Z",
    "outlet": "Tom's Hardware",
-   "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 adver",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic"
+   "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
+   "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process"
   },
   {
-   "date": "2026-12-23T10:39:56Z",
-   "outlet": "The Verge",
-   "title": "This $99 phone has a vibe-codable OS",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+   "date": "2026-12-23T13:16:40Z",
+   "outlet": "9to5Mac",
+   "title": "Are you wasting money on subscriptions? Make these three checks",
+   "url": "https://9to5mac.com/2026/12/23/are-you-wasting-money-on-subscriptions-make-these-three-checks/"
+  },
+  {
+   "date": "2026-12-23T13:15:00Z",
+   "outlet": "Engadget",
+   "title": "Android Auto is finally getting widgets — here's what we know so far",
+   "url": "https://www.engadget.com/2354962/android-auto-getting-widgets-what-we-know/"
+  },
+  {
+   "date": "2026-12-23T13:10:00Z",
+   "outlet": "MIT Technology Review",
+   "title": "The Download: Science’s existential AI crisis and the right to know",
+   "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+  },
+  {
+   "date": "2026-12-23T13:03:00Z",
+   "outlet": "The Register",
+   "title": "Former Acorn bigwig on taking the BBC Micro to market",
+   "url": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224"
+  },
+  {
+   "date": "2026-12-23T13:00:00Z",
+   "outlet": "Engadget",
+   "title": "Tech's biggest winners of 2026",
+   "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/"
+  },
+  {
+   "date": "2026-12-23T13:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit — Japan-backed project targets orbiting data centers and cosmic r",
+   "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience"
   }
  ],
  "status": "ok",
- "updated": "2026-12-23T12:17:59Z"
+ "updated": "2026-12-23T13:38:50Z"
 }
