@@ -2,12 +2,12 @@
  "items": [
   {
    "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T04:45:00Z",
+   "net": "2026-12-23T05:16:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "precision": "Minute",
    "provider": "Rocket Lab",
    "rocket": "Electron",
-   "status": "Go"
+   "status": "In Flight"
   },
   {
    "mission": "Starlink Group 15-21",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-22T22:59:28Z"
+ "updated": "2026-12-23T05:53:30Z"
 }
