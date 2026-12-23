@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "LOX'd & Loaded (LOXSAT 1)",
-   "net": "2026-12-23T05:16:00Z",
-   "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "precision": "Minute",
-   "provider": "Rocket Lab",
-   "rocket": "Electron",
-   "status": "In Flight"
-  },
-  {
    "mission": "Starlink Group 15-21",
    "net": "2026-12-23T20:02:00Z",
    "pad": "Vandenberg SFB, CA, USA",
@@ -53,10 +44,19 @@
    "provider": "China Rocket Co. Ltd.",
    "rocket": "Smart Dragon 3",
    "status": "Go"
+  },
+  {
+   "mission": "USSF-494",
+   "net": "2026-12-28T01:48:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-23T05:53:30Z"
+ "updated": "2026-12-23T06:18:04Z"
 }
