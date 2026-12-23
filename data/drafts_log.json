@@ -10,7 +10,14 @@
   "status": "held"
  },
  "cases/asml-match-act-immersion-capacity-2027.md": {
+  "checked": "2026-12-23T02:49:05Z",
   "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "4a71113d12543ad8",
+  "reasons": [
+   "No approved source or newsroom could be read (price tables alone do not count)."
+  ],
+  "rules": 7,
+  "status": "held",
   "waits": 1,
   "waits_hash": "4a71113d12543ad8"
  },
@@ -23,18 +30,6 @@
   ],
   "rules": 7,
   "status": "held"
- },
- "cases/samnvidia.md": {
-  "checked": "2026-12-19T14:38:45Z",
-  "first_seen": "2026-12-18T19:13:36Z",
-  "hash": "de75cc3d70de4a61",
-  "reasons": [
-   "No approved source or newsroom could be read (price tables alone do not count)."
-  ],
-  "rules": 7,
-  "status": "held",
-  "waits": 1,
-  "waits_hash": "b3acd9630e9a747b"
  },
  "cases/sap-pigment-acquisition-first-half-2027.md": {
   "first_seen": "2026-12-22T12:57:31Z"
@@ -998,6 +993,14 @@
   "hash": "62a8f6cf6acad755",
   "kind": "report",
   "published": "2026-12-22T11:44:47Z",
+  "status": "published"
+ },
+ "published/2026-12-23-samnvidia.md": {
+  "article": "content/posts/2026-12-23-samsung-nvidia-hdr10-gaming-geforce-now.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "b3acd9630e9a747b",
+  "kind": "open",
+  "published": "2026-12-23T02:52:52Z",
   "status": "published"
  },
  "ready/anthropic-model-8-waiting-period-results.md": {

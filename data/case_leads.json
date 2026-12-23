@@ -84,24 +84,10 @@
   ]
  },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
-    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
-    "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
-    "date": "2026-12-17"
-   },
    {
     "outlet": "Electrek",
     "tier": "B",
@@ -122,11 +108,25 @@
     "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
     "url": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
     "date": "2026-12-20"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "The types of MacBook apps you should probably stay away from",
+    "url": "https://www.engadget.com/2347862/macbook-app-types-to-avoid/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "OLED iPad Air rumors point to a spring 2027 launch",
+    "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -147,21 +147,21 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Four Apple Watch AI apps to try, including ChatGPT and Claude",
-    "url": "https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/",
+    "title": "iOS 27.3 adds new features in six iPhone apps, details here",
+    "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/",
     "date": "2026-12-18"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Proton Translate vs. Apple Translate on iPhone",
-    "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
-    "date": "2026-12-21"
+    "title": "43 Apple Arcade games for iPhone Duo and where to find them",
+    "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+    "date": "2026-12-22"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,7 +170,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    },
    {
     "outlet": "Tom's Hardware",
@@ -217,7 +217,7 @@
   ]
  },
  "2026-12-05-lori-glaze-retirement-human-spaceflight": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0137",
   "sources": [
@@ -231,7 +231,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -243,59 +243,31 @@
     "date": "2026-12-18"
    },
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
-    "url": "https://9to5mac.com/2026/12/17/happy-hour-621/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "ChatGPT for Apple Watch lets you call or message your Dot",
-    "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
-    "date": "2026-12-18"
-   },
-   {
     "outlet": "TechCrunch",
     "tier": "B",
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
     "date": "2026-12-21"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "How to clear the cache on your Apple TV",
+    "url": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
-    "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
     "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
     "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Next Week on XBOX: New Games for December 21 to 25",
-    "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
     "date": "2026-12-18"
    },
    {
@@ -304,40 +276,26 @@
     "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
     "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
     "date": "2026-12-21"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
+    "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+    "date": "2026-12-22"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
-    "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
     "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
     "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Next Week on XBOX: New Games for December 21 to 25",
-    "url": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
     "date": "2026-12-18"
    },
    {
@@ -346,27 +304,48 @@
     "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
     "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
     "date": "2026-12-21"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
+    "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+    "date": "2026-12-22"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-19",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-    "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-    "date": "2026-12-18"
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at 'Valle Grande'",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+    "date": "2026-12-21"
    },
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "EIC: Earth Science Technology Office",
-    "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-    "date": "2026-12-18"
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "Ars Technica",
+    "tier": "B",
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google finally says the quiet part out loud",
+    "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
+    "date": "2026-12-22"
    }
   ]
  },
@@ -413,21 +392,28 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-17",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
    {
-    "outlet": "PlayStation (Sony)",
+    "outlet": "Samsung",
     "tier": "A",
-    "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
-    "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
-    "date": "2026-12-12"
+    "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+    "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+    "date": "2026-12-17"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
+    "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
+    "date": "2026-12-22"
    }
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -439,32 +425,11 @@
     "date": "2026-12-11"
    },
    {
-    "outlet": "The Register",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-    "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "MIT Technology Review",
-    "tier": "B",
-    "title": "The shocking methane math of the data center boom",
-    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Perplexity for Mac imports Codex and Claude Code projects",
-    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-    "date": "2026-12-19"
-   },
-   {
-    "outlet": "MIT Technology Review",
-    "tier": "B",
-    "title": "Why biologists sense an AI reckoning ahead",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "date": "2026-12-21"
+    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
+    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
+    "date": "2026-12-14"
    }
   ]
  },
@@ -497,7 +462,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -539,51 +504,37 @@
   ]
  },
  "2026-11-08-apple-health-app-redesign-ios-27-3-beta": {
-  "date": "2026-12-19",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0048",
   "sources": [
    {
     "outlet": "Apple",
     "tier": "A",
-    "title": "The redesigned Apple Health app is now available",
-    "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "The redesigned Apple Health app is now available",
-    "url": "https://www.apple.com/sg/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-    "date": "2026-12-15"
-   },
-   {
-    "outlet": "Google",
-    "tier": "A",
-    "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
-    "date": "2026-12-16"
-   },
-   {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Google opens Android Auto beta to everyone as redesign rolls out",
-    "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/",
-    "date": "2026-12-12"
-   },
-   {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Android Auto redesign will probably remove your weather card again, at least for now",
-    "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
-    "date": "2026-12-14"
+    "title": "About iOS 27 Updates",
+    "url": "https://support.apple.com/en-by/149076",
+    "date": "2026-12-22"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "iOS 27.3's redesigned Apple Health app requires newer iPhone model",
-    "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-    "date": "2026-12-18"
+    "title": "Apple Photos could soon get another app redesign, here's what it looks like",
+    "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple Health keeps evolving, here's what's new and coming next",
+    "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+    "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
+    "date": "2026-12-22"
    }
   ]
  },
@@ -630,7 +581,7 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
@@ -642,13 +593,6 @@
     "date": "2026-12-15"
    },
    {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
-    "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
-    "date": "2026-12-17"
-   },
-   {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
@@ -656,16 +600,30 @@
     "date": "2026-12-17"
    },
    {
-    "outlet": "Tom's Hardware",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
-    "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review",
-    "date": "2026-12-19"
+    "title": "Siri AI on HomePod may leave some accessories without Siri",
+    "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
+    "url": "https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "OLED iPad Air rumors point to a spring 2027 launch",
+    "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -679,24 +637,10 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
-    "url": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "PlayStation (Sony)",
-    "tier": "A",
-    "title": "An inside look at how PS5 is tested for quality and reliability",
-    "url": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
-    "date": "2026-12-17"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -710,6 +654,20 @@
     "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
     "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
     "date": "2026-12-21"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
+    "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Simple Tools, Impossible Creations",
+    "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+    "date": "2026-12-22"
    }
   ]
  },
@@ -735,30 +693,30 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-18",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "date": "2026-12-16"
+    "title": "Space Out in the Large Magellanic Cloud",
+    "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+    "date": "2026-12-22"
    },
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-    "date": "2026-12-17"
+    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+    "date": "2026-12-22"
    },
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Northern Coalsack Nebula",
-    "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-    "date": "2026-12-17"
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "date": "2026-12-22"
    }
   ]
  },
@@ -784,7 +742,7 @@
   ]
  },
  "2026-12-16-metop-sg-b1-launch-on-ariane-6": {
-  "date": "2026-12-19",
+  "date": "2026-12-23",
   "past_due": true,
   "cc": "CC-0186",
   "sources": [
@@ -793,28 +751,28 @@
     "tier": "A",
     "title": "Time to wake up MetOp-SG-B1 weather satellite",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/time-to-wake-up-metop-sg-b1-weather-satellite",
-    "date": "2026-12-19"
+    "date": "2026-12-23"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "MetOp-SG-B1 weather satellite arrives at Europe’s Spaceport",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-weather-satellite-arrives-at-europe-s-spaceport",
-    "date": "2026-12-19"
+    "date": "2026-12-23"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "Live mitverfolgen: Start von MetOp-SG-B1 mit der Ariane 6",
     "url": "https://www.esa.int/de/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-    "date": "2026-12-19"
+    "date": "2026-12-23"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "Ariane 6 overview",
     "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/launch-vehicles/ariane-6-overview",
-    "date": "2026-12-19"
+    "date": "2026-12-23"
    }
   ]
  },
@@ -833,7 +791,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -878,6 +836,188 @@
     "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
     "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
     "date": "2026-12-20"
+   }
+  ]
+ },
+ "2026-12-13-cloudflare-1111-belgium-withdrawal": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0171",
+  "sources": [
+   {
+    "outlet": "Cloudflare",
+    "tier": "A",
+    "title": "Introducing Autonomous WAF: the attack is in the pattern",
+    "url": "https://blog.cloudflare.com/autonomous-waf/",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0200",
+  "sources": [
+   {
+    "outlet": "PlayStation (Sony)",
+    "tier": "A",
+    "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+    "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ "2026-12-16-judas-xbox-series-launch-promise": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0185",
+  "sources": [
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+    "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+    "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+    "date": "2026-12-19"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
+    "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ "2026-12-15-artemis-crewed-moon-return-kick-stage": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0181",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA 'Moon Joy' Exhibit Shares Artemis II with Orlando Travelers",
+    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ "2026-12-17-micron-apple-virginia-memory-modems": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0192",
+  "sources": [
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iPhone 18, iPhone 18e, and iPhone Air 2 dummy units leak",
+    "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google confirms cars that support Android Auto video apps and how to check",
+    "url": "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iOS 27.3 brings Enhanced Safety Alerts to Canada",
+    "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "OLED iPad Air rumors point to a spring 2027 launch",
+    "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+    "date": "2026-12-23"
+   }
+  ]
+ },
+ "2026-12-20-klarna-settles-ftc-buyer-protection-allegations": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0207",
+  "sources": [
+   {
+    "outlet": "US FTC",
+    "tier": "A",
+    "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+    "url": "https://www.ftc.gov/node/340482",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "US FTC",
+    "tier": "A",
+    "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "date": "2026-12-22"
+   }
+  ]
+ },
+ "2026-12-19-apple-health-app-redesign-arrives": {
+  "date": "2026-12-23",
+  "past_due": false,
+  "cc": "CC-0048",
+  "sources": [
+   {
+    "outlet": "Apple",
+    "tier": "A",
+    "title": "About iOS 27 Updates",
+    "url": "https://support.apple.com/en-by/149076",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple Photos could soon get another app redesign, here's what it looks like",
+    "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple Health keeps evolving, here's what's new and coming next",
+    "url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+    "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
+    "date": "2026-12-22"
    }
   ]
  }
