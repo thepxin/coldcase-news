@@ -1,14 +1,4 @@
 {
- "cases/applehome.md": {
-  "checked": "2026-12-20T05:44:43Z",
-  "first_seen": "2026-12-18T19:13:36Z",
-  "hash": "da4b896d26438f7d",
-  "reasons": [
-   "Verdict not supported by the sources."
-  ],
-  "rules": 7,
-  "status": "held"
- },
  "cases/asml-match-act-immersion-capacity-2027.md": {
   "checked": "2026-12-23T02:49:05Z",
   "first_seen": "2026-12-22T12:57:31Z",
@@ -990,6 +980,14 @@
   "hash": "62a8f6cf6acad755",
   "kind": "report",
   "published": "2026-12-22T11:44:47Z",
+  "status": "published"
+ },
+ "published/2026-12-23-applehome.md": {
+  "article": "content/posts/2026-12-23-apple-home-collection-floodlight-cam-availability.md",
+  "first_seen": "2026-12-18T19:13:36Z",
+  "hash": "ed118ccc3404feb8",
+  "kind": "closed",
+  "published": "2026-12-23T08:45:01Z",
   "status": "published"
  },
  "published/2026-12-23-samnvidia.md": {
