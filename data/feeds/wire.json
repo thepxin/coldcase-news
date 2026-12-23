@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-23T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
-   "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television"
+   "date": "2026-12-23T12:00:55Z",
+   "outlet": "Ars Technica",
+   "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+   "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/"
   },
   {
-   "date": "2026-12-23T07:12:08Z",
-   "outlet": "Engadget",
-   "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-   "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/"
+   "date": "2026-12-23T12:00:48Z",
+   "outlet": "Ars Technica",
+   "title": "Ars Technica's top video games of 2026",
+   "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/"
   },
   {
-   "date": "2026-12-23T07:00:00Z",
+   "date": "2026-12-23T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two Display",
+   "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo"
+  },
+  {
+   "date": "2026-12-23T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "No human in the loop",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+  },
+  {
+   "date": "2026-12-23T12:00:00Z",
    "outlet": "Wired",
-   "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
-   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/"
+   "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+   "url": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/"
   },
   {
-   "date": "2026-12-23T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+   "date": "2026-12-23T11:45:00Z",
+   "outlet": "Wired",
+   "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+   "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
   },
   {
-   "date": "2026-12-23T03:34:27Z",
-   "outlet": "9to5Mac",
-   "title": "This free Mac app lets you fling snow off your Dock and windows",
-   "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/"
+   "date": "2026-12-23T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 adver",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic"
   },
   {
-   "date": "2026-12-23T02:08:58Z",
-   "outlet": "9to5Mac",
-   "title": "OLED iPad Air could be just a few months away, here’s what to expect",
-   "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/"
-  },
-  {
-   "date": "2026-12-23T02:00:00Z",
-   "outlet": "Google",
-   "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
-   "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/"
-  },
-  {
-   "date": "2026-12-23T01:40:59Z",
-   "outlet": "Engadget",
-   "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
-   "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/"
+   "date": "2026-12-23T10:39:56Z",
+   "outlet": "The Verge",
+   "title": "This $99 phone has a vibe-codable OS",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
   }
  ],
  "status": "ok",
- "updated": "2026-12-23T09:17:58Z"
+ "updated": "2026-12-23T12:17:59Z"
 }
