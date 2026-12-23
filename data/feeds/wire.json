@@ -1,10 +1,40 @@
 {
  "items": [
   {
+   "date": "2026-12-23T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+   "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television"
+  },
+  {
+   "date": "2026-12-23T00:00:00Z",
+   "outlet": "PlayStation (Sony)",
+   "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+   "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+  },
+  {
+   "date": "2026-12-22T23:14:44Z",
+   "outlet": "Ars Technica",
+   "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
+  },
+  {
+   "date": "2026-12-22T23:00:00Z",
+   "outlet": "9to5Mac",
+   "title": "Anyone can buy your home address right now – here’s how to fix that",
+   "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/"
+  },
+  {
    "date": "2026-12-22T22:54:35Z",
    "outlet": "The Verge",
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+   "date": "2026-12-22T22:48:00Z",
+   "outlet": "The Register",
+   "title": "If someone you love is freaking out about AI, have them read this article",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
   },
   {
    "date": "2026-12-22T22:39:00Z",
@@ -17,38 +47,8 @@
    "outlet": "Ars Technica",
    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
    "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"
-  },
-  {
-   "date": "2026-12-22T22:28:49Z",
-   "outlet": "NASA",
-   "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-   "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-  },
-  {
-   "date": "2026-12-22T22:26:02Z",
-   "outlet": "9to5Mac",
-   "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
-   "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/"
-  },
-  {
-   "date": "2026-12-22T22:17:19Z",
-   "outlet": "Electrek",
-   "title": "GM starts bringing its new AI assistant to Cadillac Lyriq drivers",
-   "url": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/"
-  },
-  {
-   "date": "2026-12-22T22:00:35Z",
-   "outlet": "9to5Mac",
-   "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/"
-  },
-  {
-   "date": "2026-12-22T21:57:06Z",
-   "outlet": "NASA",
-   "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-   "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-22T22:59:27Z"
+ "updated": "2026-12-23T00:18:03Z"
 }
