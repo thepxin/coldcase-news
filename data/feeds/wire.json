@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-24T10:03:00Z",
+   "outlet": "The Register",
+   "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844"
+  },
+  {
+   "date": "2026-12-24T10:00:00Z",
+   "outlet": "Wired",
+   "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+   "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/"
+  },
+  {
+   "date": "2026-12-24T09:30:00Z",
+   "outlet": "The Register",
+   "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+   "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345"
+  },
+  {
+   "date": "2026-12-24T09:29:46Z",
+   "outlet": "Engadget",
+   "title": "Tesla makes its first Cybercab delivery to an external customer",
+   "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
+  },
+  {
    "date": "2026-12-24T08:01:00Z",
    "outlet": "Tom's Hardware",
    "title": "'Twas The Night Before Tom's Christmas 2026",
@@ -23,32 +47,8 @@
    "outlet": "NASA",
    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
-  },
-  {
-   "date": "2026-12-24T00:48:52Z",
-   "outlet": "Electrek",
-   "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
-   "url": "https://electrek.co/2026/12/23/another-myth-busted-19-of-19-chinese-cars-scored-5-stars-on-euro-ncap/"
-  },
-  {
-   "date": "2026-12-23T23:10:59Z",
-   "outlet": "Ars Technica",
-   "title": "In Memoriam: Clint Eastwood",
-   "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
-  },
-  {
-   "date": "2026-12-23T22:52:34Z",
-   "outlet": "Electrek",
-   "title": "Sweden has a clever way to get more solar power when the sun is low",
-   "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/"
-  },
-  {
-   "date": "2026-12-23T22:42:08Z",
-   "outlet": "NASA",
-   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T09:17:58Z"
+ "updated": "2026-12-24T10:12:24Z"
 }
