@@ -126,17 +126,10 @@
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
-   {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple Arcade unwraps a festive holiday surprise for Sneaky Sasquatch",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/",
-    "date": "2026-12-08"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -147,21 +140,21 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "iOS 27.3 adds new features in six iPhone apps, details here",
-    "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/",
-    "date": "2026-12-18"
+    "title": "iOS 27's Find My app adds convenient feature I've long wished for",
+    "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
+    "date": "2026-12-21"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "43 Apple Arcade games for iPhone Duo and where to find them",
+    "title": "45 Apple Arcade games for iPhone Duo and where to find them",
     "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
     "date": "2026-12-22"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -170,14 +163,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-23"
-   },
-   {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed — GTA IV, Muse Dash, and Minecraft playable with unreleased AMD microcode",
-    "url": "https://www.tomshardware.com/video-games/playstation/windows-now-runs-directly-on-ps4-hardware-thanks-to-open-source-tools-no-vm-or-compatibility-layer-needed-gta-iv-muse-dash-and-minecraft-playable-with-unreleased-amd-microcode",
-    "date": "2026-12-21"
+    "date": "2026-12-24"
    }
   ]
  },
@@ -231,7 +217,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -259,10 +245,17 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -287,10 +280,17 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -315,30 +315,30 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at 'Valle Grande'",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-    "date": "2026-12-21"
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "date": "2026-12-23"
    },
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-    "date": "2026-12-22"
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+    "date": "2026-12-23"
    },
    {
-    "outlet": "Ars Technica",
-    "tier": "B",
-    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-    "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-    "date": "2026-12-22"
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "date": "2026-12-23"
    },
    {
     "outlet": "9to5Google",
@@ -392,7 +392,7 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
@@ -404,16 +404,37 @@
     "date": "2026-12-17"
    },
    {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+    "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+    "date": "2026-12-21"
+   },
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+    "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+    "date": "2026-12-22"
+   },
+   {
     "outlet": "9to5Google",
     "tier": "B",
     "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
     "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
     "date": "2026-12-22"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
+    "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -462,7 +483,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -539,24 +560,10 @@
   ]
  },
  "2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription": {
-  "date": "2026-12-20",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0067",
   "sources": [
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-    "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Tesla Model Y L now costs $64,000, and you’ll wait until spring for one",
-    "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
-    "date": "2026-12-14"
-   },
    {
     "outlet": "Electrek",
     "tier": "B",
@@ -565,23 +572,44 @@
     "date": "2026-12-16"
    },
    {
-    "outlet": "TechCrunch",
-    "tier": "B",
-    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-    "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-    "date": "2026-12-17"
-   },
-   {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Tesla Cybercab drives onto pedestrian-only Miami Beach walkway, cyclist stops it",
     "url": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
     "date": "2026-12-17"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "date": "2026-12-23"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "date": "2026-12-23"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "Tesla Cybercab ‘delivers itself’ to first buyer — we’ve seen this stunt",
+    "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+    "date": "2026-12-23"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "What we shipped",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
@@ -623,7 +651,7 @@
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -637,7 +665,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -672,28 +700,28 @@
   ]
  },
  "2026-12-08-amazon-trainium4-launch-timeline": {
-  "date": "2026-12-15",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0149",
   "sources": [
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iPhone Handoff rolls out to Verizon for $10 per month",
-    "url": "https://9to5mac.com/2026/12/14/iphone-handoff-now-rolling-out-on-verizon-for-10-per-month/",
-    "date": "2026-12-14"
-   },
    {
     "outlet": "Electrek",
     "tier": "B",
     "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
     "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
@@ -742,7 +770,7 @@
   ]
  },
  "2026-12-16-metop-sg-b1-launch-on-ariane-6": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": true,
   "cc": "CC-0186",
   "sources": [
@@ -751,28 +779,28 @@
     "tier": "A",
     "title": "Time to wake up MetOp-SG-B1 weather satellite",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/time-to-wake-up-metop-sg-b1-weather-satellite",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "MetOp-SG-B1 weather satellite arrives at Europe’s Spaceport",
     "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-weather-satellite-arrives-at-europe-s-spaceport",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "Live mitverfolgen: Start von MetOp-SG-B1 mit der Ariane 6",
     "url": "https://www.esa.int/de/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    },
    {
     "outlet": "ESA",
     "tier": "A",
     "title": "Ariane 6 overview",
     "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/launch-vehicles/ariane-6-overview",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   ]
  },
@@ -791,7 +819,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -840,7 +868,7 @@
   ]
  },
  "2026-12-13-cloudflare-1111-belgium-withdrawal": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0171",
   "sources": [
@@ -854,7 +882,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -868,7 +896,7 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
@@ -892,28 +920,21 @@
     "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
     "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
     "date": "2026-12-22"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+    "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
+    "date": "2026-12-23"
    }
   ]
  },
  "2026-12-15-artemis-crewed-moon-return-kick-stage": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0181",
   "sources": [
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA Awards Contracts to Expand Moon Base Development",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-    "date": "2026-12-21"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA 'Moon Joy' Exhibit Shares Artemis II with Orlando Travelers",
-    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-    "date": "2026-12-21"
-   },
    {
     "outlet": "NASA",
     "tier": "A",
@@ -924,17 +945,10 @@
   ]
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0192",
   "sources": [
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iPhone 18, iPhone 18e, and iPhone Air 2 dummy units leak",
-    "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "9to5Google",
     "tier": "B",
@@ -959,7 +973,7 @@
   ]
  },
  "2026-12-20-klarna-settles-ftc-buyer-protection-allegations": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "past_due": false,
   "cc": "CC-0207",
   "sources": [
@@ -978,11 +992,18 @@
     "date": "2026-12-22"
    },
    {
-    "outlet": "The Verge",
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "date": "2026-12-22"
+    "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
+    "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
+    "date": "2026-12-23"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+    "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+    "date": "2026-12-23"
    }
   ]
  },
@@ -1018,6 +1039,20 @@
     "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
     "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
     "date": "2026-12-22"
+   }
+  ]
+ },
+ "2026-12-22-voyager-griffin-1-moon-mission-launch": {
+  "date": "2026-12-24",
+  "past_due": false,
+  "cc": "CC-0218",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+    "date": "2026-12-23"
    }
   ]
  }

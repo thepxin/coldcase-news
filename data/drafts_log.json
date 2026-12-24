@@ -1022,8 +1022,13 @@
   "published": "2026-12-23T05:44:43Z",
   "status": "published"
  },
- "ready/att-fcc-consent-decree-75-million-data-breach.md": {
-  "first_seen": "2026-12-22T12:57:31Z"
+ "published/2026-12-24-att-fcc-consent-decree-75-million-data-breach.md": {
+  "article": "content/posts/2026-12-24-att-data-security-breach-settlement.md",
+  "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "359fe2f4f775fa68",
+  "kind": "report",
+  "published": "2026-12-24T02:50:24Z",
+  "status": "published"
  },
  "ready/nasa-space-station-cooling-loop-b-shutdown.md": {
   "first_seen": "2026-12-22T12:57:31Z"

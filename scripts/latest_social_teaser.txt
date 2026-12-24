@@ -1,26 +1,21 @@
 ================================================================
-Apple releases iOS 27.3.1, fixing a flaw that may have been exploited in a targeted attack
+AT&T will invest at least $75 million in data security to settle 2024 breach investigation
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (170/280):
-Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix a flaw that may have been exploited in a targeted attack.
+X (215/280):
+AT&T will invest at least $75 million in data protection and pay $15 million to settle a Federal Communications Commission investigation of its 2024 breach.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-23-apple-releases-ios-update-fixing-targeted-attack-flaw/
+Every line sourced: https://coldcasetech.com/posts/2026-12-24-att-data-security-breach-settlement/
 
-#Apple #iOS
+#AT #Telecom
 
 INSTAGRAM (post this caption with the image from the share kit):
-Apple has released iOS 27.3.1 and iPadOS 27.3.1 to fix a flaw that may have been exploited in a targeted attack.
+AT&T will invest at least $75 million in data protection and pay $15 million to settle a Federal Communications Commission investigation of its 2024 breach.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #apple #ios #software #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21, 2026. The update addresses CVE-2026-145459 in MobileBackup.
-2. The flaw may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.
-3. Apple restricted the folders where SQLite databases are processed during backup. Which devices in your household are running the update?
+#coldcasetech #at #telecom #technews #tech
