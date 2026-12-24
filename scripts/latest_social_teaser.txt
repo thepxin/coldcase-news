@@ -1,28 +1,28 @@
 ================================================================
-NASA assesses space station cooling loop that shut down unexpectedly, and the crew is safe
+OpenAI introduces GPT-6.2 Cyber and makes it available to select Daybreak Red customers
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (211/280):
-NASA says one of the International Space Station's two cooling loops shut down unexpectedly. The crew is safe and the second loop is operating normally.
+X (192/280):
+OpenAI introduces GPT-6.2 Cyber for select Daybreak Red customers. It scored 82.7 per cent on ExploitBench Plus, according to OpenAI.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-24-space-station-cooling-loop-shutdown-crew-safe/
+Every line sourced: https://coldcasetech.com/posts/2026-12-24-openai-introduces-gpt-6-2-cyber/
 
-#NASA #Space
+#OpenAI #GPT
 
 INSTAGRAM (post this caption with the image from the share kit):
-NASA says one of the International Space Station's two cooling loops shut down unexpectedly. The crew is safe and the second loop is operating normally.
+OpenAI introduces GPT-6.2 Cyber for select Daybreak Red customers. It scored 82.7 per cent on ExploitBench Plus, according to OpenAI.
 
-NASA is assessing an International Space Station cooling loop that shut down on December 21, 2026, and states that the crew is safe and the station stable.
+OpenAI has introduced GPT-6.2 Cyber, a cybersecurity model available to select Daybreak Red customers, including through Amazon Bedrock.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nasa #space #technews #tech
+#coldcasetech #openai #gpt #daybreakred #ai #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. NASA reported that cooling Loop B on the International Space Station shut down unexpectedly on Monday, December 21, 2026, at approximately 8:30 in the morning, Central time.
-2. Restart attempts for the Loop B pump were unsuccessful, while Loop A operates normally and the crew is safe. NASA says teams are still determining next steps.
-3. A spare pump is already at the space station, and possible spacewalks are under assessment. Will NASA confirm a replacement date?
+1. OpenAI introduced GPT-6.2 Cyber on December 21, 2026, and is making it available to select Daybreak Red customers.
+2. OpenAI states it took extra time to strengthen its safeguards before expanding access to the model.
+3. OpenAI reported 82.7 per cent on ExploitBench Plus, against 63.5 per cent for Gemini Titanium. Which safeguards matter most?
