@@ -1,10 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-24T08:01:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "'Twas The Night Before Tom's Christmas 2026",
+   "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026"
+  },
+  {
    "date": "2026-12-24T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
    "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries"
+  },
+  {
+   "date": "2026-12-24T07:53:55Z",
+   "outlet": "Engadget",
+   "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+   "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
   },
   {
    "date": "2026-12-24T05:05:00Z",
@@ -35,20 +47,8 @@
    "outlet": "NASA",
    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
-  },
-  {
-   "date": "2026-12-23T22:26:32Z",
-   "outlet": "9to5Mac",
-   "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
-  },
-  {
-   "date": "2026-12-23T22:19:38Z",
-   "outlet": "TechCrunch",
-   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T06:18:00Z"
+ "updated": "2026-12-24T09:17:58Z"
 }
