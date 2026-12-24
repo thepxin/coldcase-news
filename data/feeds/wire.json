@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-24T10:03:00Z",
-   "outlet": "The Register",
-   "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844"
+   "date": "2026-12-24T12:00:10Z",
+   "outlet": "Ars Technica",
+   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+   "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
   },
   {
-   "date": "2026-12-24T10:00:00Z",
-   "outlet": "Wired",
-   "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
-   "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/"
-  },
-  {
-   "date": "2026-12-24T09:30:00Z",
-   "outlet": "The Register",
-   "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
-   "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345"
-  },
-  {
-   "date": "2026-12-24T09:29:46Z",
-   "outlet": "Engadget",
-   "title": "Tesla makes its first Cybercab delivery to an external customer",
-   "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
-  },
-  {
-   "date": "2026-12-24T08:01:00Z",
+   "date": "2026-12-24T12:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "'Twas The Night Before Tom's Christmas 2026",
-   "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026"
+   "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farme",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
   },
   {
-   "date": "2026-12-24T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
-   "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries"
+   "date": "2026-12-24T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "The night sky is not your server farm",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
   },
   {
-   "date": "2026-12-24T07:53:55Z",
+   "date": "2026-12-24T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests",
+   "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests"
+  },
+  {
+   "date": "2026-12-24T11:30:00Z",
+   "outlet": "Wired",
+   "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+   "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/"
+  },
+  {
+   "date": "2026-12-24T11:27:03Z",
+   "outlet": "The Verge",
+   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
+  },
+  {
+   "date": "2026-12-24T11:18:00Z",
+   "outlet": "The Register",
+   "title": "The rules of the internet are made by people who show up. You should show up",
+   "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200"
+  },
+  {
+   "date": "2026-12-24T11:05:54Z",
    "outlet": "Engadget",
-   "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-   "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
-  },
-  {
-   "date": "2026-12-24T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+   "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+   "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T10:12:24Z"
+ "updated": "2026-12-24T12:17:55Z"
 }
