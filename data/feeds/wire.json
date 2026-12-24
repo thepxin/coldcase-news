@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-23T21:11:01Z",
-   "outlet": "9to5Mac",
-   "title": "Apple details age assurance requirements for California, Alabama rollout paused",
-   "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
-  },
-  {
-   "date": "2026-12-23T21:09:22Z",
-   "outlet": "The Verge",
-   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
-  },
-  {
-   "date": "2026-12-23T21:00:50Z",
+   "date": "2026-12-23T23:10:59Z",
    "outlet": "Ars Technica",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+   "title": "In Memoriam: Clint Eastwood",
+   "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
   },
   {
-   "date": "2026-12-23T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Ways you can improve your Google search results",
-   "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/"
-  },
-  {
-   "date": "2026-12-23T20:27:25Z",
+   "date": "2026-12-23T22:52:34Z",
    "outlet": "Electrek",
-   "title": "Podcast: Electrek car of the year, 2026 in the EV world, and more",
-   "url": "https://electrek.co/2026/12/23/podcast-electrek-car-of-the-year-2026-in-the-ev-world-and-more/"
+   "title": "Sweden has a clever way to get more solar power when the sun is low",
+   "url": "https://electrek.co/2026/12/23/sweden-has-a-clever-way-to-get-more-solar-power-when-the-sun-is-low/"
   },
   {
-   "date": "2026-12-23T20:19:41Z",
+   "date": "2026-12-23T22:42:08Z",
+   "outlet": "NASA",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+  },
+  {
+   "date": "2026-12-23T22:26:32Z",
    "outlet": "9to5Mac",
-   "title": "Apple says Epic’s document review fails to prove it withheld key records",
-   "url": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/"
+   "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
   },
   {
-   "date": "2026-12-23T20:11:04Z",
-   "outlet": "Cloudflare",
-   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-   "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+   "date": "2026-12-23T22:19:38Z",
+   "outlet": "TechCrunch",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
   {
-   "date": "2026-12-23T20:08:56Z",
+   "date": "2026-12-23T22:18:13Z",
+   "outlet": "The Register",
+   "title": "Developers share 3 ways to keep your AI agents from going rogue",
+   "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
+  },
+  {
+   "date": "2026-12-23T22:06:41Z",
    "outlet": "Electrek",
-   "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat",
-   "url": "https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/"
+   "title": "America’s most affordable new EV is finally rolling off the assembly line [video]",
+   "url": "https://electrek.co/2026/12/23/americas-most-affordable-new-ev-is-finally-rolling-off-the-assembly-line-video/"
+  },
+  {
+   "date": "2026-12-23T21:40:44Z",
+   "outlet": "The Verge",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
   }
  ],
  "status": "ok",
- "updated": "2026-12-23T21:18:02Z"
+ "updated": "2026-12-24T00:17:58Z"
 }

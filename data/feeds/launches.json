@@ -1,21 +1,21 @@
 {
  "items": [
   {
-   "mission": "Starlink Group 15-21",
-   "net": "2026-12-23T22:49:25Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Second",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Unknown Payload",
    "net": "2026-12-24T14:25:00Z",
    "pad": "Xichang Satellite Launch Center, China",
    "precision": "Hour",
    "provider": "CASC (China)",
    "rocket": "Long March 2C",
+   "status": "Go"
+  },
+  {
+   "mission": "Starlink Group 15-21",
+   "net": "2026-12-24T19:47:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
    "status": "Go"
   },
   {
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-23T20:38:30Z"
+ "updated": "2026-12-24T00:17:58Z"
 }
