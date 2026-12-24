@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-24T12:00:10Z",
+   "date": "2026-12-24T15:00:23Z",
    "outlet": "Ars Technica",
-   "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-   "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+   "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
   },
   {
-   "date": "2026-12-24T12:00:00Z",
+   "date": "2026-12-24T15:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+  },
+  {
+   "date": "2026-12-24T15:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farme",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines"
+   "title": "ASRock Z890M Riptide Motherboard Review: budget Micro ATX board offers a lot for the money",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review"
   },
   {
-   "date": "2026-12-24T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "The night sky is not your server farm",
-   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+   "date": "2026-12-24T14:46:54Z",
+   "outlet": "Electrek",
+   "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
+   "url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/"
   },
   {
-   "date": "2026-12-24T11:30:00Z",
+   "date": "2026-12-24T14:30:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Open-source 'NoModem' turns an $8 Wi-Fi radio into a 4G LTE radio — no modem or SIM card needed, passes 24 of 24 lab tests",
-   "url": "https://www.tomshardware.com/raspberry-pi/open-source-nomodem-turns-an-usd8-wi-fi-radio-into-a-4g-lte-radio-no-modem-or-sim-card-needed-passes-24-of-24-lab-tests"
+   "title": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithograp",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
   },
   {
-   "date": "2026-12-24T11:30:00Z",
-   "outlet": "Wired",
-   "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-   "url": "https://www.wired.com/gallery/best-prepaid-phone-plans/"
+   "date": "2026-12-24T14:00:03Z",
+   "outlet": "IEEE Spectrum",
+   "title": "Humanoid Robots Take a Step Back From Legs",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
   },
   {
-   "date": "2026-12-24T11:27:03Z",
-   "outlet": "The Verge",
-   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban"
-  },
-  {
-   "date": "2026-12-24T11:18:00Z",
-   "outlet": "The Register",
-   "title": "The rules of the internet are made by people who show up. You should show up",
-   "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200"
-  },
-  {
-   "date": "2026-12-24T11:05:54Z",
+   "date": "2026-12-24T13:55:27Z",
    "outlet": "Engadget",
-   "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-   "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/"
+   "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+   "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/"
+  },
+  {
+   "date": "2026-12-24T13:45:26Z",
+   "outlet": "TechCrunch",
+   "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T12:17:55Z"
+ "updated": "2026-12-24T15:17:58Z"
 }

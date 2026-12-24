@@ -1,13 +1,13 @@
 {
  "items": [
   {
-   "mission": "Unknown Payload",
-   "net": "2026-12-24T14:25:00Z",
+   "mission": "Yaogan 51-01 to 03",
+   "net": "2026-12-24T14:27:00Z",
    "pad": "Xichang Satellite Launch Center, China",
-   "precision": "Hour",
+   "precision": "Minute",
    "provider": "CASC (China)",
    "rocket": "Long March 2C",
-   "status": "Go"
+   "status": "Success"
   },
   {
    "mission": "Unknown Payload",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-24T06:18:00Z"
+ "updated": "2026-12-24T15:17:59Z"
 }
