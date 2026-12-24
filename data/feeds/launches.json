@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Yaogan 51-01 to 03",
-   "net": "2026-12-24T14:27:00Z",
-   "pad": "Xichang Satellite Launch Center, China",
-   "precision": "Minute",
-   "provider": "CASC (China)",
-   "rocket": "Long March 2C",
-   "status": "Success"
-  },
-  {
    "mission": "Unknown Payload",
    "net": "2026-12-26T11:40:00Z",
    "pad": "Jiuquan Satellite Launch Center, China",
@@ -46,8 +37,17 @@
    "status": "Go"
   },
   {
+   "mission": "IRIDE 1",
+   "net": "2026-12-28T09:44:25Z",
+   "pad": "Guiana Space Centre, French Guiana",
+   "precision": "Second",
+   "provider": "Avio S.p.A",
+   "rocket": "Vega-C",
+   "status": "Go"
+  },
+  {
    "mission": "USSF-494",
-   "net": "2026-12-28T01:48:00Z",
+   "net": "2026-12-30T01:20:00Z",
    "pad": "Vandenberg SFB, CA, USA",
    "precision": "Minute",
    "provider": "SpaceX",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-24T15:17:59Z"
+ "updated": "2026-12-24T18:17:57Z"
 }

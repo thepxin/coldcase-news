@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-24T15:00:23Z",
-   "outlet": "Ars Technica",
-   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-   "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
+   "date": "2026-12-24T18:08:37Z",
+   "outlet": "9to5Mac",
+   "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+   "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/"
   },
   {
-   "date": "2026-12-24T15:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+   "date": "2026-12-24T18:00:00Z",
+   "outlet": "The Verge",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
   },
   {
-   "date": "2026-12-24T15:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "ASRock Z890M Riptide Motherboard Review: budget Micro ATX board offers a lot for the money",
-   "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-z890m-riptide-motherboard-review"
-  },
-  {
-   "date": "2026-12-24T14:46:54Z",
-   "outlet": "Electrek",
-   "title": "All I want for Christmas is a REAL electric sports car, and Nissan should build it",
-   "url": "https://electrek.co/2026/12/24/all-i-want-for-christmas-is-a-real-electric-sports-car-and-nissan-should-build-it/"
-  },
-  {
-   "date": "2026-12-24T14:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithograp",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
-  },
-  {
-   "date": "2026-12-24T14:00:03Z",
-   "outlet": "IEEE Spectrum",
-   "title": "Humanoid Robots Take a Step Back From Legs",
-   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
-  },
-  {
-   "date": "2026-12-24T13:55:27Z",
+   "date": "2026-12-24T17:45:00Z",
    "outlet": "Engadget",
-   "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-   "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/"
+   "title": "4 downsides of using solar thermal energy you should know about",
+   "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/"
   },
   {
-   "date": "2026-12-24T13:45:26Z",
+   "date": "2026-12-24T17:40:00Z",
+   "outlet": "9to5Google",
+   "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+   "url": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/"
+  },
+  {
+   "date": "2026-12-24T16:48:25Z",
+   "outlet": "The Register",
+   "title": "Apply mitigations now for this unpatched Windows SMB bug",
+   "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+  },
+  {
+   "date": "2026-12-24T16:43:48Z",
+   "outlet": "Tom's Hardware",
+   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongs",
+   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+  },
+  {
+   "date": "2026-12-24T16:38:02Z",
    "outlet": "TechCrunch",
-   "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+   "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+  },
+  {
+   "date": "2026-12-24T16:13:19Z",
+   "outlet": "Engadget",
+   "title": "Singapore plans charges against Megaspeed",
+   "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T15:17:58Z"
+ "updated": "2026-12-24T18:17:57Z"
 }
