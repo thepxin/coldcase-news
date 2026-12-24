@@ -7,6 +7,12 @@
    "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries"
   },
   {
+   "date": "2026-12-24T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  },
+  {
    "date": "2026-12-24T00:48:52Z",
    "outlet": "Electrek",
    "title": "Another myth busted: 19 of 19 Chinese cars scored 5 stars on Euro NCAP",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-  },
-  {
-   "date": "2026-12-23T22:18:13Z",
-   "outlet": "The Register",
-   "title": "Developers share 3 ways to keep your AI agents from going rogue",
-   "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T01:24:33Z"
+ "updated": "2026-12-24T06:18:00Z"
 }
