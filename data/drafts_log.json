@@ -1030,8 +1030,13 @@
   "published": "2026-12-24T02:50:24Z",
   "status": "published"
  },
- "ready/nasa-space-station-cooling-loop-b-shutdown.md": {
-  "first_seen": "2026-12-22T12:57:31Z"
+ "published/2026-12-24-nasa-space-station-cooling-loop-b-shutdown.md": {
+  "article": "content/posts/2026-12-24-space-station-cooling-loop-shutdown-crew-safe.md",
+  "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "695814b4e13407de",
+  "kind": "report",
+  "published": "2026-12-24T05:45:05Z",
+  "status": "published"
  },
  "ready/openai-gpt-6-2-cyber-daybreak-red.md": {
   "first_seen": "2026-12-22T12:57:31Z"
