@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-24T18:40:01Z",
+   "outlet": "Electrek",
+   "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
+   "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/"
+  },
+  {
    "date": "2026-12-24T18:08:37Z",
    "outlet": "9to5Mac",
    "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
-  },
-  {
-   "date": "2026-12-24T16:13:19Z",
-   "outlet": "Engadget",
-   "title": "Singapore plans charges against Megaspeed",
-   "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T18:17:57Z"
+ "updated": "2026-12-24T18:41:42Z"
 }
