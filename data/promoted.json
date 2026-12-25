@@ -1798,9 +1798,17 @@
   "facebook_reel": "2392648748131837",
   "telegram": "239"
  },
+ "2026-12-25-asml-immersion-capacity-expansion-plan": {
+  "at": "2026-12-25T08:48:55Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5i7m2ayjz2t",
+  "telegram": "245",
+  "youtube_reel": "https://youtu.be/PlNI1yieY-Y"
+ },
  "2026-12-25-football-manager-27-pit-of-goblin-launch": {
-  "at": "2026-12-25T06:02:38Z",
+  "at": "2026-12-25T08:48:53Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5hwczxkdu2w",
+  "facebook": "1194921989659076",
+  "facebook_reel": "1194921989659076",
   "telegram": "244",
   "youtube_reel": "https://youtu.be/3184SGddaj4"
  },
@@ -1813,11 +1821,11 @@
   "youtube_reel": "https://youtu.be/rS-SsemALGk"
  },
  "_last_post": {
-  "facebook": "2026-12-25T03:08:29Z",
+  "facebook": "2026-12-25T08:48:53Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-25": 2
+  "2026-12-25": 3
  },
  "_reels": {
   "2026-12-02": {
