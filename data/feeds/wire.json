@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-25T01:33:46Z",
+   "outlet": "9to5Mac",
+   "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+   "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
+  },
+  {
    "date": "2026-12-25T01:15:00Z",
    "outlet": "9to5Google",
    "title": "What new Google Messages features are rolling out [December 2026]",
@@ -41,14 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
    "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
-  },
-  {
-   "date": "2026-12-24T21:04:38Z",
-   "outlet": "9to5Mac",
-   "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-   "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T01:16:56Z"
+ "updated": "2026-12-25T03:18:06Z"
 }
