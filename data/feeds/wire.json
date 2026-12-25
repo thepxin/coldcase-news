@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-25T01:15:00Z",
+   "outlet": "9to5Google",
+   "title": "What new Google Messages features are rolling out [December 2026]",
+   "url": "https://9to5google.com/2026/12/24/new-google-messages-features/"
+  },
+  {
+   "date": "2026-12-25T00:28:54Z",
+   "outlet": "9to5Google",
+   "title": "Google Antigravity resets Gemini quota as holiday surprise",
+   "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
+  },
+  {
    "date": "2026-12-24T23:00:00Z",
    "outlet": "Electrek",
    "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
@@ -35,20 +47,8 @@
    "outlet": "9to5Mac",
    "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
    "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
-  },
-  {
-   "date": "2026-12-24T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "4 new Tesla models making their debut in 2027",
-   "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/"
-  },
-  {
-   "date": "2026-12-24T21:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also ",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T00:18:01Z"
+ "updated": "2026-12-25T01:16:56Z"
 }
