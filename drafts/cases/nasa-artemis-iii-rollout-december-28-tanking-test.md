@@ -1,0 +1,41 @@
+# NASA targets December 28 for Artemis III rocket rollout and January 6 for its tanking test
+type: open
+then: NASA announced that it is targeting no earlier than Monday, December 28, to roll the Artemis III rocket's short stack to the launch pad, with tanking test coverage on Wednesday, January 6 ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+now: On December 23, 2026, NASA reported that teams are readying the rocket and its twin solid rocket boosters for rollout to Launch Pad 39B ([NASA](https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/)).
+summary: NASA targets December 28 for the Artemis III rocket rollout at Kennedy Space Center, with a tanking test of the core stage to follow on January 6.
+due: Wednesday, January 6
+due date: 2027-01-06
+
+NASA is targeting no earlier than 6 in the morning, Eastern time, on Monday, December 28, to begin rolling the Artemis III rocket to Launch Pad 39B at Kennedy Space Center in Florida ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)). A tanking test of the core stage is to follow, with coverage starting at 7 in the morning on Wednesday, January 6 ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+
+The vehicle making the journey is the short stack of the Space Launch System, which consists of the core stage and the solid rocket boosters without the upper stage ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)). Technicians recently completed engineering tests of both, the agency reported on December 23, 2026 ([NASA](https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/)).
+
+The trip covers approximately 4 miles, at about 1 mile per hour, and will take up to 12 hours ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)). It will be the second Space Launch System rocket to travel to the launch pad this year, after the Artemis II mission in April ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+
+At the pad, teams will load cryogenic propellants into the core stage tanks to test newly redesigned quick disconnect hardware ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)). That hardware previously experienced hydrogen leaks during the Artemis I and Artemis II missions, NASA states ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)). The countdown will stop just after the 30-second mark ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+
+## Promised vs. Status Now
+
+| Item | Promised | Status now | Source |
+|---|---|---|---|
+| Rollout to Launch Pad 39B | No earlier than December 28 | Teams readying the rocket | [NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/), [NASA](https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/) |
+| Tanking test | January 6 | Scheduled | [NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/) |
+| News conference on the test | January 7 | Scheduled | [NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/) |
+
+## Timeline
+
+- **2026-12-22**: NASA announced its coverage of the rollout and the tanking test ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+- **2026-12-23**: The agency reported that engineering tests of the core stage and boosters were complete ([NASA](https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/)).
+- **2026-12-28**: The earliest date for the rollout, according to NASA ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+
+## Details (as Reported)
+
+- NASA states that the time of the rollout and the tanking test is subject to change for technical preparations or weather ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+- The core stage stands 212 feet, and its tanks hold roughly 733,000 gallons, according to the agency ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+- Artemis III will carry Randy Bresnik, Frank Rubio and Andre Douglas of NASA and Luca Parmitano of the European Space Agency ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+- The mission will demonstrate rendezvous and docking in low Earth orbit with test versions of commercial landing systems ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
+- Three Blue Origin BE-7 engines are to fire simultaneously in a separate cluster engine test in early 2027, NASA states ([NASA](https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/)).
+
+## What Is Not Yet Confirmed
+
+The sources do not list open questions.

@@ -1,0 +1,6 @@
+# Tesla delivers its first Cybercab to a private customer, in Austin, Elon Musk states
+type: update
+case: CC-0067
+now: Tesla has delivered its first Cybercab to an external customer, chief executive officer Elon Musk stated on X on December 23, 2026, TechCrunch reported ([TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)).
+
+Tesla has delivered its first Cybercab to a private customer, chief executive officer Elon Musk stated on X on December 23, 2026, according to TechCrunch ([TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)). The car went to the founder of the Tesla Owners Club of Austin, Texas ([TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)). Electrek reported that the company states the $29,990 car drove itself to the buyer's home ([Electrek](https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/)). The delivery came during a federal investigation into whether the vehicle meets safety standards ([TechCrunch](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)).
