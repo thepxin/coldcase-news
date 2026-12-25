@@ -38,6 +38,8 @@ social:
 snapshots:
   - date: "2026-12-07"
     url: "https://web.archive.org/web/20261207145054/https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
+  - date: "2026-12-25"
+    url: "https://web.archive.org/web/20261225030339/https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/"
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
   alt: "Where Winds Meet's Jiangnan expansion is due December 25, free of charge"

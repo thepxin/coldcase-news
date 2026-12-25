@@ -11,15 +11,14 @@
   "waits": 1,
   "waits_hash": "4a71113d12543ad8"
  },
- "cases/metop-sg-b1-launch-rescheduled-december-23.md": {
-  "checked": "2026-12-22T13:00:57Z",
-  "first_seen": "2026-12-22T12:57:31Z",
-  "hash": "73325ef227fc7944",
-  "reasons": [
-   "The site could not fix these lines: due_text gives the year 2026 for the launch; the source states no year for the 23 December launch, and its reference to MetOp-SG-A1 launching in August 2025 points to December 2025."
-  ],
-  "rules": 7,
-  "status": "held"
+ "cases/nasa-artemis-iii-rollout-december-28-tanking-test.md": {
+  "first_seen": "2026-12-25T02:41:51Z"
+ },
+ "cases/tesla-first-cybercab-private-customer-austin.md": {
+  "first_seen": "2026-12-25T02:41:51Z"
+ },
+ "cases/xbox-november-games-void-breaker-football-manager-27.md": {
+  "first_seen": "2026-12-25T02:41:51Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -1053,5 +1052,38 @@
   "kind": "report",
   "published": "2026-12-24T11:45:34Z",
   "status": "published"
+ },
+ "published/2026-12-25-cloudflare-1111-belgium-withdrawal-january-9.md": {
+  "article": "content/posts/2026-12-13-cloudflare-1111-belgium-withdrawal.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "6cc0ec1c6b8fe021",
+  "kind": "update",
+  "published": "2026-12-25T02:57:16Z",
+  "status": "published"
+ },
+ "published/2026-12-25-metop-sg-b1-launch-rescheduled-december-23.md": {
+  "article": "content/posts/2026-12-16-metop-sg-b1-launch-on-ariane-6.md",
+  "first_seen": "2026-12-22T12:57:31Z",
+  "hash": "bb21a349d36d121d",
+  "kind": "update",
+  "published": "2026-12-25T02:57:10Z",
+  "status": "published"
+ },
+ "published/2026-12-25-nasa-station-pump-spacewalk-december-27.md": {
+  "article": "content/posts/2026-12-25-nasa-pump-module-spacewalk-lines-removed.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "86356a84da39caad",
+  "kind": "closed",
+  "published": "2026-12-25T03:02:44Z",
+  "status": "published"
+ },
+ "ready/microsoft-exposed-attacker-servers-agent-costs.md": {
+  "first_seen": "2026-12-25T02:41:51Z"
+ },
+ "ready/openai-eim-1-internal-use-resumes-agents-wedding.md": {
+  "first_seen": "2026-12-25T02:41:51Z"
+ },
+ "ready/treasury-genius-act-final-rule-state-stablecoin-regimes.md": {
+  "first_seen": "2026-12-25T02:41:51Z"
  }
 }
