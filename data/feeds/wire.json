@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-24T23:00:00Z",
+   "outlet": "Electrek",
+   "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
+   "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/"
+  },
+  {
+   "date": "2026-12-24T22:32:42Z",
+   "outlet": "TechCrunch",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+  },
+  {
+   "date": "2026-12-24T22:31:06Z",
+   "outlet": "Electrek",
+   "title": "One of the US’s largest solar farms just added 2 million panels",
+   "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/"
+  },
+  {
+   "date": "2026-12-24T21:52:13Z",
+   "outlet": "9to5Mac",
+   "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+   "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/"
+  },
+  {
+   "date": "2026-12-24T21:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
+  },
+  {
    "date": "2026-12-24T21:04:38Z",
    "outlet": "9to5Mac",
    "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
@@ -17,38 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also ",
    "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
-  },
-  {
-   "date": "2026-12-24T21:00:00Z",
-   "outlet": "Xbox (Microsoft)",
-   "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
-   "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/"
-  },
-  {
-   "date": "2026-12-24T20:41:10Z",
-   "outlet": "9to5Mac",
-   "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
-   "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/"
-  },
-  {
-   "date": "2026-12-24T20:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
-   "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads"
-  },
-  {
-   "date": "2026-12-24T18:44:38Z",
-   "outlet": "Ars Technica",
-   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
-  },
-  {
-   "date": "2026-12-24T18:40:01Z",
-   "outlet": "Electrek",
-   "title": "Hyundai’s new IONIQ P EV spotted with a big screen and a high-tech cabin [Video]",
-   "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-24T21:18:03Z"
+ "updated": "2026-12-25T00:18:01Z"
 }
