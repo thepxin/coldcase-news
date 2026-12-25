@@ -14,12 +14,6 @@
  "cases/nasa-artemis-iii-rollout-december-28-tanking-test.md": {
   "first_seen": "2026-12-25T02:41:51Z"
  },
- "cases/tesla-first-cybercab-private-customer-austin.md": {
-  "first_seen": "2026-12-25T02:41:51Z"
- },
- "cases/xbox-november-games-void-breaker-football-manager-27.md": {
-  "first_seen": "2026-12-25T02:41:51Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1075,6 +1069,22 @@
   "hash": "86356a84da39caad",
   "kind": "closed",
   "published": "2026-12-25T03:02:44Z",
+  "status": "published"
+ },
+ "published/2026-12-25-tesla-first-cybercab-private-customer-austin.md": {
+  "article": "content/posts/2026-11-14-tesla-cybercab-pre-orders-299-monthly-subscription.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "268a3fb2899572f8",
+  "kind": "update",
+  "published": "2026-12-25T05:57:32Z",
+  "status": "published"
+ },
+ "published/2026-12-25-xbox-november-games-void-breaker-football-manager-27.md": {
+  "article": "content/posts/2026-12-25-football-manager-27-pit-of-goblin-launch.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "d09cfe8a7dc5027c",
+  "kind": "closed",
+  "published": "2026-12-25T05:59:02Z",
   "status": "published"
  },
  "ready/microsoft-exposed-attacker-servers-agent-costs.md": {
