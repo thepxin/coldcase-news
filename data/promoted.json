@@ -1798,6 +1798,12 @@
   "facebook_reel": "2392648748131837",
   "telegram": "239"
  },
+ "2026-12-25-football-manager-27-pit-of-goblin-launch": {
+  "at": "2026-12-25T06:02:38Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5hwczxkdu2w",
+  "telegram": "244",
+  "youtube_reel": "https://youtu.be/3184SGddaj4"
+ },
  "2026-12-25-nasa-pump-module-spacewalk-lines-removed": {
   "at": "2026-12-25T03:08:31Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5hmlcymu32c",
@@ -1811,7 +1817,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-25": 1
+  "2026-12-25": 2
  },
  "_reels": {
   "2026-12-02": {
