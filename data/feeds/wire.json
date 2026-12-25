@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-25T10:00:00Z",
+   "date": "2026-12-25T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD w",
+   "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker"
+  },
+  {
+   "date": "2026-12-25T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+  },
+  {
+   "date": "2026-12-25T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "Volkswagen is the canary in China’s automotive coal mine",
+   "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+  },
+  {
+   "date": "2026-12-25T12:00:00Z",
    "outlet": "Wired",
-   "title": "This Is What a Quantum Guitar Sounds Like",
-   "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+   "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+   "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
   },
   {
-   "date": "2026-12-25T08:31:00Z",
-   "outlet": "The Register",
-   "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-   "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958"
+   "date": "2026-12-25T11:44:57Z",
+   "outlet": "Tom's Hardware",
+   "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no ne",
+   "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
   },
   {
-   "date": "2026-12-25T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+   "date": "2026-12-25T11:15:00Z",
+   "outlet": "Wired",
+   "title": "Element Roku TV Smart Projector Review: Simply Budget",
+   "url": "https://www.wired.com/review/element-roku-tv-smart-projector/"
   },
   {
-   "date": "2026-12-25T01:33:46Z",
-   "outlet": "9to5Mac",
-   "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-   "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
+   "date": "2026-12-25T11:02:53Z",
+   "outlet": "Engadget",
+   "title": "X's free users can now post long-form articles",
+   "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/"
   },
   {
-   "date": "2026-12-25T01:15:00Z",
-   "outlet": "9to5Google",
-   "title": "What new Google Messages features are rolling out [December 2026]",
-   "url": "https://9to5google.com/2026/12/24/new-google-messages-features/"
-  },
-  {
-   "date": "2026-12-25T00:28:54Z",
-   "outlet": "9to5Google",
-   "title": "Google Antigravity resets Gemini quota as holiday surprise",
-   "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
-  },
-  {
-   "date": "2026-12-24T23:00:00Z",
-   "outlet": "Electrek",
-   "title": "Give your parents BLUETTI backup power this Christmas – and yourself peace of mind",
-   "url": "https://electrek.co/2026/12/24/give-your-parents-bluetti-backup-power-this-christmas-and-yourself-peace-of-mind/"
-  },
-  {
-   "date": "2026-12-24T22:32:42Z",
-   "outlet": "TechCrunch",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+   "date": "2026-12-25T11:00:28Z",
+   "outlet": "Ars Technica",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T10:21:40Z"
+ "updated": "2026-12-25T12:18:01Z"
 }
