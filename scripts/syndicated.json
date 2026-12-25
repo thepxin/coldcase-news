@@ -1273,5 +1273,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/nasa-assesses-space-station-cooling-loop-that-shut-down-unexpectedly-and-the-crew-is-safe-417d",
   "done": true
+ },
+ "content/posts/2026-12-25-nasa-pump-module-spacewalk-lines-removed.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/nasa-crew-removes-two-of-four-failed-pump-lines-next-spacewalk-is-no-earlier-than-december-27-5flc",
+  "done": true
  }
 }
