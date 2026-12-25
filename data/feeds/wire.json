@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-25T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+  },
+  {
    "date": "2026-12-25T01:33:46Z",
    "outlet": "9to5Mac",
    "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
@@ -41,14 +47,8 @@
    "outlet": "9to5Mac",
    "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
    "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/"
-  },
-  {
-   "date": "2026-12-24T21:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
-   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T03:18:06Z"
+ "updated": "2026-12-25T06:17:53Z"
 }
