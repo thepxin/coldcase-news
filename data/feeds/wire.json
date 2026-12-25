@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-25T10:00:00Z",
+   "outlet": "Wired",
+   "title": "This Is What a Quantum Guitar Sounds Like",
+   "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"
+  },
+  {
    "date": "2026-12-25T08:31:00Z",
    "outlet": "The Register",
    "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-  },
-  {
-   "date": "2026-12-24T22:31:06Z",
-   "outlet": "Electrek",
-   "title": "One of the US’s largest solar farms just added 2 million panels",
-   "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T09:17:58Z"
+ "updated": "2026-12-25T10:21:40Z"
 }
