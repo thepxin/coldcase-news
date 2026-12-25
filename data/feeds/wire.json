@@ -1,16 +1,40 @@
 {
  "items": [
   {
+   "date": "2026-12-25T17:45:00Z",
+   "outlet": "Engadget",
+   "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+   "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/"
+  },
+  {
+   "date": "2026-12-25T16:30:00Z",
+   "outlet": "9to5Google",
+   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
+  },
+  {
+   "date": "2026-12-25T15:45:00Z",
+   "outlet": "Engadget",
+   "title": "Common reasons your iPhone battery can drain while charging",
+   "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/"
+  },
+  {
+   "date": "2026-12-25T15:40:00Z",
+   "outlet": "9to5Google",
+   "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+   "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/"
+  },
+  {
+   "date": "2026-12-25T15:28:06Z",
+   "outlet": "Tom's Hardware",
+   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopter",
+   "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters"
+  },
+  {
    "date": "2026-12-25T15:00:00Z",
    "outlet": "Tom's Hardware",
    "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
    "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review"
-  },
-  {
-   "date": "2026-12-25T14:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others"
   },
   {
    "date": "2026-12-25T14:29:45Z",
@@ -23,32 +47,8 @@
    "outlet": "Electrek",
    "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
    "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/"
-  },
-  {
-   "date": "2026-12-25T13:29:57Z",
-   "outlet": "9to5Google",
-   "title": "You install or try these apps on your new Android smartphone",
-   "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/"
-  },
-  {
-   "date": "2026-12-25T13:15:00Z",
-   "outlet": "Engadget",
-   "title": "5 ways Apple's accessibility features have updated with iOS 27",
-   "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/"
-  },
-  {
-   "date": "2026-12-25T13:00:00Z",
-   "outlet": "The Verge",
-   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
-  },
-  {
-   "date": "2026-12-25T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T15:17:55Z"
+ "updated": "2026-12-25T18:17:53Z"
 }
