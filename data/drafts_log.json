@@ -1,7 +1,4 @@
 {
- "cases/nasa-artemis-iii-rollout-december-28-tanking-test.md": {
-  "first_seen": "2026-12-25T02:41:51Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1057,6 +1054,14 @@
   "hash": "bb21a349d36d121d",
   "kind": "update",
   "published": "2026-12-25T02:57:10Z",
+  "status": "published"
+ },
+ "published/2026-12-25-nasa-artemis-iii-rollout-december-28-tanking-test.md": {
+  "article": "content/posts/2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "6f014dfa305f606b",
+  "kind": "open",
+  "published": "2026-12-25T11:59:44Z",
   "status": "published"
  },
  "published/2026-12-25-nasa-station-pump-spacewalk-december-27.md": {
