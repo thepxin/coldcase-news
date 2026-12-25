@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-25T21:00:00Z",
+   "outlet": "Engadget",
+   "title": "Your next set of power tools may include Bluetooth — here's why",
+   "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/"
+  },
+  {
    "date": "2026-12-25T17:45:00Z",
    "outlet": "Engadget",
    "title": "Here's how much AppleCare cost in 2020 vs. 2026",
@@ -11,12 +17,6 @@
    "outlet": "9to5Google",
    "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
    "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
-  },
-  {
-   "date": "2026-12-25T15:45:00Z",
-   "outlet": "Engadget",
-   "title": "Common reasons your iPhone battery can drain while charging",
-   "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/"
   },
   {
    "date": "2026-12-25T15:40:00Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T18:17:53Z"
+ "updated": "2026-12-25T21:18:03Z"
 }
