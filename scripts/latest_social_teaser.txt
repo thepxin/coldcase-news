@@ -1,32 +1,21 @@
 ================================================================
-NASA targets December 28 for Artemis III rocket rollout and January 6 for its tanking test
+Microsoft estimates $30 in model costs behind attacks aimed at 25 financial hostnames
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (207/280):
-NASA targets December 28 for the Artemis III rollout and January 6 for its tanking test.
+X (217/280):
+Microsoft reports that hundreds of exposed attacker servers show how agents are used in attacks, with one operation costing an estimated $30 over five days.
 
-Open case: due Wednesday, January 6. We check every day.
+Every line sourced: https://coldcasetech.com/posts/2026-12-25-microsoft-finds-attacker-servers-hosting-agent-framewor/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad/
-
-#NASA #Artemis
+#Microsoft #AI
 
 INSTAGRAM (post this caption with the image from the share kit):
-NASA targets December 28 for the Artemis III rollout and January 6 for its tanking test.
-
-NASA targets December 28 for the Artemis III rocket rollout at Kennedy Space Center, with a tanking test of the core stage to follow on January 6.
-
-Open case: due Wednesday, January 6. We check every day.
+Microsoft reports that hundreds of exposed attacker servers show how agents are used in attacks, with one operation costing an estimated $30 over five days.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nasa #artemis #iii #space #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. NASA set coverage for the Artemis III short stack rollout and tanking test on December 22, 2026.
-2. The clock is running: rollout no earliest than Monday, December 28, with the tanking test set for Wednesday, January 6.
-3. The short stack travels approximately 4 miles at about 1 mile per hour. Will the schedule hold for technical preparations or weather?
+#coldcasetech #microsoft #ai #technews #tech

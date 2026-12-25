@@ -1056,6 +1056,14 @@
   "published": "2026-12-25T02:57:10Z",
   "status": "published"
  },
+ "published/2026-12-25-microsoft-exposed-attacker-servers-agent-costs.md": {
+  "article": "content/posts/2026-12-25-microsoft-finds-attacker-servers-hosting-agent-framewor.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "f136f33375b97df6",
+  "kind": "report",
+  "published": "2026-12-25T14:48:29Z",
+  "status": "published"
+ },
  "published/2026-12-25-nasa-artemis-iii-rollout-december-28-tanking-test.md": {
   "article": "content/posts/2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad.md",
   "first_seen": "2026-12-25T02:41:51Z",
@@ -1087,9 +1095,6 @@
   "kind": "closed",
   "published": "2026-12-25T05:59:02Z",
   "status": "published"
- },
- "ready/microsoft-exposed-attacker-servers-agent-costs.md": {
-  "first_seen": "2026-12-25T02:41:51Z"
  },
  "ready/openai-eim-1-internal-use-resumes-agents-wedding.md": {
   "first_seen": "2026-12-25T02:41:51Z"

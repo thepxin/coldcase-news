@@ -6,11 +6,12 @@
   "backlog": "done"
  },
  "ai_day": "2026-12-25",
- "ai_calls": 13,
+ "ai_calls": 17,
  "gemini_day": "2026-12-25",
  "gemini_calls": 0,
- "tech_published": 4,
+ "tech_published": 5,
  "tech_fields": [
+  "ai",
   "chips and silicon",
   "gaming",
   "space"
