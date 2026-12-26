@@ -1,22 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-26T18:15:00Z",
+   "outlet": "Engadget",
+   "title": "6 apps we wish we could use with Android Auto",
+   "url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto/"
+  },
+  {
+   "date": "2026-12-26T18:15:00Z",
+   "outlet": "Engadget",
+   "title": "You can turn your smartphone into a satellite phone — here's how",
+   "url": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone/"
+  },
+  {
    "date": "2026-12-26T17:30:00Z",
    "outlet": "Tom's Hardware",
    "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your gra",
    "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
-  },
-  {
-   "date": "2026-12-26T17:15:00Z",
-   "outlet": "Engadget",
-   "title": "15 weird and rare phones you've probably never heard of",
-   "url": "https://www.engadget.com/2352434/weird-rare-phones-never-heard-of/"
-  },
-  {
-   "date": "2026-12-26T17:15:00Z",
-   "outlet": "Engadget",
-   "title": "How much electricity can a 6kW solar power system produce for your home?",
-   "url": "https://www.engadget.com/2352602/how-much-6kw-solar-power-system-produce-for-home/"
   },
   {
    "date": "2026-12-26T17:00:00Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T17:38:46Z"
+ "updated": "2026-12-26T18:18:09Z"
 }
