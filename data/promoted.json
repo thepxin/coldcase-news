@@ -1837,6 +1837,14 @@
   "telegram": "243",
   "youtube_reel": "https://youtu.be/rS-SsemALGk"
  },
+ "2026-12-26-loxsat-launches-within-late-december-schedule": {
+  "at": "2026-12-26T11:48:53Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5l24ntawi2i",
+  "facebook": "1832261521160356",
+  "facebook_reel": "1832261521160356",
+  "telegram": "251",
+  "youtube_reel": "https://youtu.be/uh1qkfJ_9oM"
+ },
  "2026-12-26-openai-resumes-eim-1-under-restrictive-conditions": {
   "at": "2026-12-26T02:51:18Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5k43jqxla2a",
@@ -1852,11 +1860,11 @@
   "telegram": "250"
  },
  "_last_post": {
-  "facebook": "2026-12-26T06:39:02Z",
+  "facebook": "2026-12-26T11:48:50Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-25": 4
+  "2026-12-26": 1
  },
  "_reels": {
   "2026-12-02": {
