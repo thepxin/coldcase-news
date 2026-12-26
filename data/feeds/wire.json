@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-26T08:32:00Z",
+   "outlet": "The Register",
+   "title": "If you must vibe code, here are some projects we'd like to see",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528"
+  },
+  {
    "date": "2026-12-26T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -41,14 +47,8 @@
    "outlet": "Engadget",
    "title": "Here's how much AppleCare cost in 2020 vs. 2026",
    "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/"
-  },
-  {
-   "date": "2026-12-25T16:30:00Z",
-   "outlet": "9to5Google",
-   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T06:17:57Z"
+ "updated": "2026-12-26T09:17:57Z"
 }
