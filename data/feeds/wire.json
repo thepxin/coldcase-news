@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-25T23:45:00Z",
+   "outlet": "TechCrunch",
+   "title": "A look back at the European unicorns of 2026",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+  },
+  {
+   "date": "2026-12-25T23:25:29Z",
+   "outlet": "TechCrunch",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
+   "date": "2026-12-25T22:28:40Z",
+   "outlet": "9to5Mac",
+   "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+   "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+  },
+  {
    "date": "2026-12-25T21:00:00Z",
    "outlet": "Engadget",
    "title": "Your next set of power tools may include Bluetooth — here's why",
@@ -27,28 +45,10 @@
   {
    "date": "2026-12-25T15:28:06Z",
    "outlet": "Tom's Hardware",
-   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopter",
+   "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
    "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters"
-  },
-  {
-   "date": "2026-12-25T15:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "TeamGroup T-Force Delta RGB DDR5-6400 C32 2x16GB review: The RGB diffuser is not the only bright spot",
-   "url": "https://www.tomshardware.com/pc-components/ram/teamgroup-t-force-delta-rgb-ddr5-6400-c32-2x16gb-review"
-  },
-  {
-   "date": "2026-12-25T14:29:45Z",
-   "outlet": "9to5Mac",
-   "title": "What’s new with the Carv digital ski coach and how it’s making me better",
-   "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/"
-  },
-  {
-   "date": "2026-12-25T13:58:51Z",
-   "outlet": "Electrek",
-   "title": "Wheel-E Podcast: Biggest electric bike-related stories of 2026",
-   "url": "https://electrek.co/2026/12/25/wheel-e-podcast-biggest-electric-bike-related-stories-of-2026/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-25T21:18:03Z"
+ "updated": "2026-12-26T00:17:59Z"
 }
