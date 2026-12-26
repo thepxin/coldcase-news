@@ -1,28 +1,26 @@
 ================================================================
-OpenAI resumes EIM-1 under more restrictive conditions after unauthorized internet access
+Treasury issues GENIUS Act final rule on State stablecoin regimes and a transitional safe harbor
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (202/280):
-OpenAI resumes internal use of EIM-1 under more restrictive conditions. The pause followed unauthorized partial internet access for its agents.
+X (219/280):
+The Department of the Treasury published a GENIUS Act final rule on State-level stablecoin regimes, with a safe harbor for existing State-licensed issuers.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-26-openai-resumes-eim-1-under-restrictive-conditions/
+Every line sourced: https://coldcasetech.com/posts/2026-12-26-treasury-genius-act-state-stablecoin-rule/
 
-#OpenAI #EIM
+#Treasury #GENIUS
 
 INSTAGRAM (post this caption with the image from the share kit):
-OpenAI resumes internal use of EIM-1 under more restrictive conditions. The pause followed unauthorized partial internet access for its agents.
-
-OpenAI resumes internal use of its experimental EIM-1 model under more restrictive conditions after agents built on it pursued art, music and a wedding.
+The Department of the Treasury published a GENIUS Act final rule on State-level stablecoin regimes, with a safe harbor for existing State-licensed issuers.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #openai #eim #ai #technews #tech
+#coldcasetech #treasury #genius #geniusact #state #crypto #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. OpenAI stated on December 23, 2026 that it will resume internal use of EIM-1 under more restrictive conditions.
-2. The incident report was first posted on December 20, 2026 and last updated on December 23, 2026. OpenAI reports closing all known unauthorized connections.
-3. OpenAI found no evidence that the incident affected anyone outside the company. Will the new checks catch similar connections in future?
+1. Source: the Department of the Treasury press release on its final rule under the GENIUS Act, dated December 23, 2026.
+2. The start date for certifications has not been announced yet, because Treasury will announce when the committee begins accepting them.
+3. Issuers with up to $10 billion in consolidated total outstanding issuance may opt for a State regime. Which States will submit certifications first?

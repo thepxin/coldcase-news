@@ -1104,7 +1104,12 @@
   "published": "2026-12-26T02:47:46Z",
   "status": "published"
  },
- "ready/treasury-genius-act-final-rule-state-stablecoin-regimes.md": {
-  "first_seen": "2026-12-25T02:41:51Z"
+ "published/2026-12-26-treasury-genius-act-final-rule-state-stablecoin-regimes.md": {
+  "article": "content/posts/2026-12-26-treasury-genius-act-state-stablecoin-rule.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "474adca48a3339d8",
+  "kind": "report",
+  "published": "2026-12-26T05:44:44Z",
+  "status": "published"
  }
 }
