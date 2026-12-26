@@ -1,98 +1,14 @@
 {
- "2026-12-06-bepicolombo-two-orbiters-separation-plan": {
-  "date": "2026-12-11",
-  "past_due": true,
-  "cc": "CC-0140",
-  "sources": [
-   {
-    "outlet": "ESA",
-    "tier": "A",
-    "title": "BepiColombo orbiters to separate on 9–10 December",
-    "url": "https://www.esa.int/cs/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "ESA",
-    "tier": "A",
-    "title": "BepiColombo orbiters to separate on 9–10 December",
-    "url": "https://www.esa.int/nl/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "ESA",
-    "tier": "A",
-    "title": "BepiColombo orbiters to separate on 9–10 December",
-    "url": "https://www.esa.int/et/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "ESA",
-    "tier": "A",
-    "title": "BepiColombo orbiters to separate on 9–10 December",
-    "url": "https://www.esa.int/fi/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
-    "date": "2026-12-11"
-   }
-  ]
- },
- "2026-11-12-google-intelligent-eyewear-pre-orders-december-10": {
-  "date": "2026-12-11",
-  "past_due": false,
-  "cc": "CC-0061",
-  "sources": [
-   {
-    "outlet": "Google",
-    "tier": "A",
-    "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
-    "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "Google (official statement)",
-    "tier": "A",
-    "title": "Engadget",
-    "url": "https://profile.google.com/@engadget",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "Engadget",
-    "tier": "B",
-    "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
-    "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "Google Lens on Your Face: A Week With ‘Intelligent Eyewear’",
-    "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Android XR audio glasses review: No display, no problem",
-    "url": "https://9to5google.com/2026/12/10/android-xr-audio-glasses-review/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
-    "url": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
-    "date": "2026-12-10"
-   }
-  ]
- },
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
    {
-    "outlet": "Electrek",
+    "outlet": "Wired",
     "tier": "B",
-    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
-    "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+    "title": "The Best Last-Minute Gifts You Can Get Delivered",
+    "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
     "date": "2026-12-10"
    },
    {
@@ -108,11 +24,18 @@
     "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
     "date": "2026-12-24"
+   },
+   {
+    "outlet": "Wired",
+    "tier": "B",
+    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+    "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+    "date": "2026-12-25"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -147,7 +70,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -156,7 +79,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
    }
   ]
  },
@@ -210,7 +133,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -231,10 +154,17 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -259,10 +189,17 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -287,7 +224,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -406,7 +343,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -437,46 +374,39 @@
     "title": "Perplexity for Mac imports Codex and Claude Code projects",
     "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
     "date": "2026-12-19"
-   },
-   {
-    "outlet": "MIT Technology Review",
-    "tier": "B",
-    "title": "Why biologists sense an AI reckoning ahead",
-    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "date": "2026-12-21"
    }
   ]
  },
  "2026-10-30-apple-macbook-pro-proled-xdr-november-6": {
-  "date": "2026-12-14",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0020",
   "sources": [
    {
-    "outlet": "9to5Mac",
+    "outlet": "Wired",
     "tier": "B",
-    "title": "You can run Grand Theft Auto V on an M5 MacBook Pro, but have to really want to",
-    "url": "https://9to5mac.com/2026/12/09/you-can-run-grand-theft-auto-v-on-an-m5-macbook-pro-but-have-to-really-want-to/",
-    "date": "2026-12-09"
+    "title": "The Best Last-Minute Gifts You Can Get Delivered",
+    "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
+    "date": "2026-12-10"
    },
    {
-    "outlet": "9to5Mac",
+    "outlet": "Tom's Hardware",
     "tier": "B",
-    "title": "Here's why Apple TV gaming isn't more prominent, despite the powerful hardware",
-    "url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
-    "date": "2026-12-12"
+    "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+    "date": "2026-12-24"
    },
    {
-    "outlet": "Engadget",
+    "outlet": "Wired",
     "tier": "B",
-    "title": "How to easily factory reset your MacBook Pro",
-    "url": "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
-    "date": "2026-12-13"
+    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+    "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+    "date": "2026-12-25"
    }
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -595,7 +525,7 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
@@ -623,21 +553,21 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
-    "url": "https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less/",
-    "date": "2026-12-22"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
     "title": "OLED iPad Air rumors point to a spring 2027 launch",
     "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
     "date": "2026-12-23"
+   },
+   {
+    "outlet": "Wired",
+    "tier": "B",
+    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+    "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
+    "date": "2026-12-25"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -651,7 +581,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -686,7 +616,7 @@
   ]
  },
  "2026-12-08-amazon-trainium4-launch-timeline": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0149",
   "sources": [
@@ -707,7 +637,7 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
@@ -716,13 +646,6 @@
     "tier": "A",
     "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
     "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-    "date": "2026-12-22"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
     "date": "2026-12-22"
    }
   ]
@@ -812,7 +735,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -896,7 +819,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -910,7 +833,7 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
@@ -959,7 +882,7 @@
   ]
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0192",
   "sources": [
@@ -1057,7 +980,7 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [

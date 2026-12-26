@@ -1096,8 +1096,13 @@
   "published": "2026-12-25T05:59:02Z",
   "status": "published"
  },
- "ready/openai-eim-1-internal-use-resumes-agents-wedding.md": {
-  "first_seen": "2026-12-25T02:41:51Z"
+ "published/2026-12-26-openai-eim-1-internal-use-resumes-agents-wedding.md": {
+  "article": "content/posts/2026-12-26-openai-resumes-eim-1-under-restrictive-conditions.md",
+  "first_seen": "2026-12-25T02:41:51Z",
+  "hash": "288a2fe00afc8278",
+  "kind": "report",
+  "published": "2026-12-26T02:47:46Z",
+  "status": "published"
  },
  "ready/treasury-genius-act-final-rule-state-stablecoin-regimes.md": {
   "first_seen": "2026-12-25T02:41:51Z"
