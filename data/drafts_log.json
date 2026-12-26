@@ -1096,6 +1096,14 @@
   "published": "2026-12-25T05:59:02Z",
   "status": "published"
  },
+ "published/2026-12-26-hubble-star-magnetic-field-planet-atmosphere.md": {
+  "article": "content/posts/2026-12-26-hubble-spots-magnetic-siphoning-of-planet-atmosphere.md",
+  "first_seen": "2026-12-26T11:42:06Z",
+  "hash": "d7b6c93dc6eac912",
+  "kind": "report",
+  "published": "2026-12-26T11:58:35Z",
+  "status": "published"
+ },
  "published/2026-12-26-loxsat-launch-december-23-nasa-late-december.md": {
   "article": "content/posts/2026-12-26-loxsat-launches-within-late-december-schedule.md",
   "first_seen": "2026-12-26T11:42:06Z",
@@ -1119,9 +1127,6 @@
   "kind": "report",
   "published": "2026-12-26T05:44:44Z",
   "status": "published"
- },
- "ready/hubble-star-magnetic-field-planet-atmosphere.md": {
-  "first_seen": "2026-12-26T11:42:06Z"
  },
  "ready/ubuntu-anacron-backdoor-fix-december-25.md": {
   "first_seen": "2026-12-26T11:42:06Z"
