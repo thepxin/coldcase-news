@@ -1096,6 +1096,14 @@
   "published": "2026-12-25T05:59:02Z",
   "status": "published"
  },
+ "published/2026-12-26-loxsat-launch-december-23-nasa-late-december.md": {
+  "article": "content/posts/2026-12-26-loxsat-launches-within-late-december-schedule.md",
+  "first_seen": "2026-12-26T11:42:06Z",
+  "hash": "f792fbc13ac47bd1",
+  "kind": "closed",
+  "published": "2026-12-26T11:44:11Z",
+  "status": "published"
+ },
  "published/2026-12-26-openai-eim-1-internal-use-resumes-agents-wedding.md": {
   "article": "content/posts/2026-12-26-openai-resumes-eim-1-under-restrictive-conditions.md",
   "first_seen": "2026-12-25T02:41:51Z",
@@ -1111,5 +1119,11 @@
   "kind": "report",
   "published": "2026-12-26T05:44:44Z",
   "status": "published"
+ },
+ "ready/hubble-star-magnetic-field-planet-atmosphere.md": {
+  "first_seen": "2026-12-26T11:42:06Z"
+ },
+ "ready/ubuntu-anacron-backdoor-fix-december-25.md": {
+  "first_seen": "2026-12-26T11:42:06Z"
  }
 }
