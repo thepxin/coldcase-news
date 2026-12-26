@@ -1838,8 +1838,10 @@
   "youtube_reel": "https://youtu.be/rS-SsemALGk"
  },
  "2026-12-26-hubble-spots-magnetic-siphoning-of-planet-atmosphere": {
-  "at": "2026-12-26T12:02:27Z",
+  "at": "2026-12-26T19:05:21Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5l2vfzvjm26",
+  "facebook": "2385228215643300",
+  "facebook_reel": "2385228215643300",
   "telegram": "252"
  },
  "2026-12-26-loxsat-launches-within-late-december-schedule": {
@@ -1872,7 +1874,7 @@
   "telegram": "253"
  },
  "_last_post": {
-  "facebook": "2026-12-26T15:15:34Z",
+  "facebook": "2026-12-26T19:05:21Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
