@@ -1128,7 +1128,12 @@
   "published": "2026-12-26T05:44:44Z",
   "status": "published"
  },
- "ready/ubuntu-anacron-backdoor-fix-december-25.md": {
-  "first_seen": "2026-12-26T11:42:06Z"
+ "published/2026-12-26-ubuntu-anacron-backdoor-fix-december-25.md": {
+  "article": "content/posts/2026-12-26-ubuntu-anacron-backdoor-security-fix.md",
+  "first_seen": "2026-12-26T11:42:06Z",
+  "hash": "18380791569c0de4",
+  "kind": "report",
+  "published": "2026-12-26T14:45:22Z",
+  "status": "published"
  }
 }

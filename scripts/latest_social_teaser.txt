@@ -1,28 +1,28 @@
 ================================================================
-Hubble spots a star's magnetic field funneling a planet's atmosphere toward the star
+Ubuntu fixes hidden Anacron backdoor in version 26.10 with a December 25 update
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (197/280):
-Hubble has spotted a star's magnetic field pulling a planet's atmosphere toward the star. The finding was published in Nature Astronomy.
+X (166/280):
+Ubuntu has fixed a hidden Anacron backdoor in version 26.10. The corrected package is 2.3-50ubuntu1.1.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-26-hubble-spots-magnetic-siphoning-of-planet-atmosphere/
+Every line sourced: https://coldcasetech.com/posts/2026-12-26-ubuntu-anacron-backdoor-security-fix/
 
-#Hubble #Space
+#Ubuntu #Software
 
 INSTAGRAM (post this caption with the image from the share kit):
-Hubble has spotted a star's magnetic field pulling a planet's atmosphere toward the star. The finding was published in Nature Astronomy.
+Ubuntu has fixed a hidden Anacron backdoor in version 26.10. The corrected package is 2.3-50ubuntu1.1.
 
-NASA's Hubble Space Telescope has found that the atmosphere of the planet DS Tucanae A b is being funneled toward its star by the star's magnetic field.
+Ubuntu has corrected a hidden backdoor in the Anacron package of Ubuntu 26.10 that a local attacker could possibly use to run code as an administrator.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #hubble #space #technews #tech
+#coldcasetech #ubuntu #software #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. NASA reported on December 24, 2026 that Hubble found a planet's atmosphere being funneled toward its star by a magnetic field, published in Nature Astronomy.
-2. The planet DS Tucanae A b orbits its star every eight days at a distance of less than 8 million miles.
-3. Hydrogen gas was measured streaming toward the star at 60 to 250 miles per second. Will the loss rate slow as the star ages?
+1. Ubuntu published a security notice on December 25, 2026 for a hidden backdoor in the Anacron scheduling program.
+2. The corrected package for Ubuntu 26.10 is 2.3-50ubuntu1.1, and a standard system update will make the necessary changes.
+3. The severity score is 7.0, rated High. Has your system received the update yet?
