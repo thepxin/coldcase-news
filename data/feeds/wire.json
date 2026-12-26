@@ -1,22 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-26T21:30:32Z",
+   "outlet": "TechCrunch",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  {
+   "date": "2026-12-26T21:30:32Z",
+   "outlet": "TechCrunch",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+  },
+  {
+   "date": "2026-12-26T21:30:00Z",
+   "outlet": "Engadget",
+   "title": "The reason why your PlayStation 5 has so many firmware updates",
+   "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/"
+  },
+  {
    "date": "2026-12-26T21:15:00Z",
    "outlet": "Engadget",
    "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
    "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/"
-  },
-  {
-   "date": "2026-12-26T21:15:00Z",
-   "outlet": "Engadget",
-   "title": "5 of the most valuable vintage gadgets ever sold",
-   "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/"
-  },
-  {
-   "date": "2026-12-26T20:56:38Z",
-   "outlet": "TechCrunch",
-   "title": "It’s a tough time for influencers",
-   "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
   },
   {
    "date": "2026-12-26T20:30:00Z",
@@ -29,12 +35,6 @@
    "outlet": "9to5Mac",
    "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
    "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/"
-  },
-  {
-   "date": "2026-12-26T18:25:12Z",
-   "outlet": "TechCrunch",
-   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   },
   {
    "date": "2026-12-26T17:30:00Z",
@@ -50,5 +50,5 @@
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T21:18:16Z"
+ "updated": "2026-12-26T21:44:02Z"
 }
