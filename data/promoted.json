@@ -1837,8 +1837,15 @@
   "telegram": "243",
   "youtube_reel": "https://youtu.be/rS-SsemALGk"
  },
+ "2026-12-26-openai-resumes-eim-1-under-restrictive-conditions": {
+  "at": "2026-12-26T02:51:18Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5k43jqxla2a",
+  "facebook": "1151098117798144",
+  "facebook_reel": "1151098117798144",
+  "telegram": "249"
+ },
  "_last_post": {
-  "facebook": "2026-12-25T19:00:03Z",
+  "facebook": "2026-12-26T02:51:18Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
