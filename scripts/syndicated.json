@@ -1318,5 +1318,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/treasury-issues-genius-act-final-rule-on-state-stablecoin-regimes-and-a-transitional-safe-harbor-5j6",
   "done": true
+ },
+ "content/posts/2026-12-26-ubuntu-anacron-backdoor-security-fix.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/ubuntu-fixes-hidden-anacron-backdoor-in-version-2610-with-a-december-25-update-2fl7",
+  "done": true
  }
 }
