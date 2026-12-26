@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-26T12:15:00Z",
+   "date": "2026-12-26T15:15:00Z",
+   "outlet": "Engadget",
+   "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+   "url": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/"
+  },
+  {
+   "date": "2026-12-26T15:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+   "date": "2026-12-26T15:00:00Z",
+   "outlet": "Engadget",
+   "title": "Why your USB ports stop working after your PC wakes from sleep",
+   "url": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/"
+  },
+  {
+   "date": "2026-12-26T15:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Ope",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
+   "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
+   "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs"
   },
   {
-   "date": "2026-12-26T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+   "date": "2026-12-26T15:00:00Z",
+   "outlet": "Electrek",
+   "title": "The world’s largest offshore wind farm just generated its first power",
+   "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/"
   },
   {
-   "date": "2026-12-26T12:00:00Z",
-   "outlet": "Wired",
-   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
-  },
-  {
-   "date": "2026-12-26T11:50:00Z",
+   "date": "2026-12-26T14:30:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagno",
-   "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows"
+   "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and k",
+   "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required"
   },
   {
-   "date": "2026-12-26T11:31:00Z",
-   "outlet": "Wired",
-   "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-   "url": "https://www.wired.com/gallery/the-best-puffer-jacket/"
-  },
-  {
-   "date": "2026-12-26T08:32:00Z",
-   "outlet": "The Register",
-   "title": "If you must vibe code, here are some projects we'd like to see",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528"
-  },
-  {
-   "date": "2026-12-26T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
-  },
-  {
-   "date": "2026-12-26T03:14:29Z",
+   "date": "2026-12-26T14:26:00Z",
    "outlet": "9to5Mac",
-   "title": "What the App Store reveals about how people spent Christmas Day",
-   "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/"
+   "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
+   "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/"
+  },
+  {
+   "date": "2026-12-26T13:00:00Z",
+   "outlet": "The Verge",
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T12:18:00Z"
+ "updated": "2026-12-26T15:18:04Z"
 }
