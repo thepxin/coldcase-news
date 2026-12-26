@@ -34,6 +34,11 @@
    "pair": "gemini-4-argon-high-vs-gemini-4-neon-xhigh",
    "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5hel6evhi26",
    "telegram": "242"
+  },
+  "2026-12-26": {
+   "pair": "gemini-4-argon-high-vs-muse-wonder-max",
+   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5jugn4asc2o",
+   "telegram": "248"
   }
  },
  "last": {
@@ -43,6 +48,7 @@
   "muse-wonder-max-vs-claude-fable-5-2-max": "2026-12-22",
   "gemini-4-neon-xhigh-vs-claude-fable-5-2-max": "2026-12-23",
   "gemini-4-argon-high-vs-claude-fable-5-2-max": "2026-12-24",
-  "gemini-4-argon-high-vs-gemini-4-neon-xhigh": "2026-12-25"
+  "gemini-4-argon-high-vs-gemini-4-neon-xhigh": "2026-12-25",
+  "gemini-4-argon-high-vs-muse-wonder-max": "2026-12-26"
  }
 }
