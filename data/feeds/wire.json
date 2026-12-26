@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-26T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+  },
+  {
    "date": "2026-12-26T03:14:29Z",
    "outlet": "9to5Mac",
    "title": "What the App Store reveals about how people spent Christmas Day",
@@ -41,14 +47,8 @@
    "outlet": "9to5Google",
    "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
    "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/"
-  },
-  {
-   "date": "2026-12-25T15:40:00Z",
-   "outlet": "9to5Google",
-   "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
-   "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T03:18:15Z"
+ "updated": "2026-12-26T06:17:57Z"
 }
