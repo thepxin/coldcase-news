@@ -1864,6 +1864,11 @@
   "facebook_reel": "1568379291785001",
   "telegram": "250"
  },
+ "2026-12-26-ubuntu-anacron-backdoor-security-fix": {
+  "at": "2026-12-26T14:48:36Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5le6isdqk2o",
+  "telegram": "253"
+ },
  "_last_post": {
   "facebook": "2026-12-26T11:48:50Z",
   "instagram": "2026-12-15T02:56:53Z"
