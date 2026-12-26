@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-26T12:15:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Ope",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
+  },
+  {
+   "date": "2026-12-26T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+  },
+  {
+   "date": "2026-12-26T12:00:00Z",
+   "outlet": "Wired",
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
+  },
+  {
+   "date": "2026-12-26T11:50:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagno",
+   "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows"
+  },
+  {
+   "date": "2026-12-26T11:31:00Z",
+   "outlet": "Wired",
+   "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
+   "url": "https://www.wired.com/gallery/the-best-puffer-jacket/"
+  },
+  {
    "date": "2026-12-26T08:32:00Z",
    "outlet": "The Register",
    "title": "If you must vibe code, here are some projects we'd like to see",
@@ -17,38 +47,8 @@
    "outlet": "9to5Mac",
    "title": "What the App Store reveals about how people spent Christmas Day",
    "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/"
-  },
-  {
-   "date": "2026-12-25T23:45:00Z",
-   "outlet": "TechCrunch",
-   "title": "A look back at the European unicorns of 2026",
-   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
-  },
-  {
-   "date": "2026-12-25T23:25:29Z",
-   "outlet": "TechCrunch",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-  },
-  {
-   "date": "2026-12-25T22:28:40Z",
-   "outlet": "9to5Mac",
-   "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
-   "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
-  },
-  {
-   "date": "2026-12-25T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Your next set of power tools may include Bluetooth — here's why",
-   "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/"
-  },
-  {
-   "date": "2026-12-25T17:45:00Z",
-   "outlet": "Engadget",
-   "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-   "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T09:17:57Z"
+ "updated": "2026-12-26T12:18:00Z"
 }
