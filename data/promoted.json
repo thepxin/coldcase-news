@@ -1873,6 +1873,12 @@
   "facebook_reel": "1179019371495507",
   "telegram": "253"
  },
+ "2026-12-27-apple-14-inch-macbook-pro-m6-availability": {
+  "at": "2026-12-27T17:36:38Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5o5ztlxgk2c",
+  "telegram": "256",
+  "youtube_reel": "https://youtu.be/3vSoU5f2VfU"
+ },
  "2026-12-27-nasa-second-spacewalk-replace-failed-pump": {
   "at": "2026-12-27T15:43:24Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5nxp3nuoa2n",
@@ -1885,7 +1891,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-26": 1
+  "2026-12-27": 1
  },
  "_reels": {
   "2026-12-02": {
