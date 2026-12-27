@@ -1323,5 +1323,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/ubuntu-fixes-hidden-anacron-backdoor-in-version-2610-with-a-december-25-update-2fl7",
   "done": true
+ },
+ "content/posts/2026-12-27-nasa-second-spacewalk-replace-failed-pump.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/nasa-astronauts-begin-second-spacewalk-to-replace-failed-space-station-pump-2dnm",
+  "done": true
  }
 }
