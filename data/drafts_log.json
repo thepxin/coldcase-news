@@ -1,9 +1,13 @@
 {
  "cases/apple-arcade-four-games-december-3-verdict.md": {
-  "first_seen": "2026-12-27T15:37:09Z"
- },
- "cases/apple-ipad-mini-a20-pro-on-sale-november-6-verdict.md": {
-  "first_seen": "2026-12-27T15:37:09Z"
+  "checked": "2026-12-27T17:49:23Z",
+  "first_seen": "2026-12-27T15:37:09Z",
+  "hash": "9865fa2ca865e98a",
+  "reasons": [
+   "Delivered needs official evidence that it arrived (the product on sale, the release notes, the company's own statement) dated after the promise. A news report can add to it, not carry it."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "cases/apple-macbook-pro-proled-xdr-on-sale-verdict.md": {
   "first_seen": "2026-12-27T15:37:09Z"
@@ -1151,6 +1155,14 @@
   "hash": "a6097bbbb92eaa30",
   "kind": "closed",
   "published": "2026-12-27T17:32:38Z",
+  "status": "published"
+ },
+ "published/2026-12-27-apple-ipad-mini-a20-pro-on-sale-november-6-verdict.md": {
+  "article": "content/posts/2026-12-27-apple-ipad-mini-a20-pro-on-sale.md",
+  "first_seen": "2026-12-27T15:37:09Z",
+  "hash": "3f07e689bb839f8a",
+  "kind": "closed",
+  "published": "2026-12-27T17:56:23Z",
   "status": "published"
  },
  "published/2026-12-27-nasa-second-spacewalk-begins-space-station-pump.md": {
