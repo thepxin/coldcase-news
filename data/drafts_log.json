@@ -9,9 +9,6 @@
   "rules": 7,
   "status": "held"
  },
- "cases/apple-macbook-pro-proled-xdr-on-sale-verdict.md": {
-  "first_seen": "2026-12-27T15:37:09Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1163,6 +1160,14 @@
   "hash": "3f07e689bb839f8a",
   "kind": "closed",
   "published": "2026-12-27T17:56:23Z",
+  "status": "published"
+ },
+ "published/2026-12-27-apple-macbook-pro-proled-xdr-on-sale-verdict.md": {
+  "article": "content/posts/2026-12-27-apple-macbook-pro-proled-xdr-availability.md",
+  "first_seen": "2026-12-27T15:37:09Z",
+  "hash": "45cc5fc34ab642a2",
+  "kind": "closed",
+  "published": "2026-12-27T19:13:26Z",
   "status": "published"
  },
  "published/2026-12-27-nasa-second-spacewalk-begins-space-station-pump.md": {
