@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-27T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+  },
+  {
    "date": "2026-12-27T04:47:59Z",
    "outlet": "9to5Mac",
    "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
@@ -41,14 +47,8 @@
    "outlet": "TechCrunch",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-   "date": "2026-12-26T21:30:32Z",
-   "outlet": "TechCrunch",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-27T05:36:43Z"
+ "updated": "2026-12-27T06:17:50Z"
 }
