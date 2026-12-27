@@ -1885,6 +1885,14 @@
   "telegram": "257",
   "youtube_reel": "https://youtu.be/VvCekIE5r-c"
  },
+ "2026-12-27-apple-macbook-pro-proled-xdr-availability": {
+  "at": "2026-12-27T19:18:32Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5odpn46ob26",
+  "facebook": "1690728253098646",
+  "facebook_reel": "1690728253098646",
+  "telegram": "258",
+  "youtube_reel": "https://youtu.be/bATrMAsETQM"
+ },
  "2026-12-27-nasa-second-spacewalk-replace-failed-pump": {
   "at": "2026-12-27T15:43:24Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5nxp3nuoa2n",
@@ -1893,11 +1901,11 @@
   "telegram": "255"
  },
  "_last_post": {
-  "facebook": "2026-12-27T15:43:24Z",
+  "facebook": "2026-12-27T19:18:30Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-27": 2
+  "2026-12-27": 3
  },
  "_reels": {
   "2026-12-02": {
