@@ -1,28 +1,21 @@
 ================================================================
-Ubuntu fixes hidden Anacron backdoor in version 26.10 with a December 25 update
+NASA astronauts begin second spacewalk to replace failed space station pump
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (166/280):
-Ubuntu has fixed a hidden Anacron backdoor in version 26.10. The corrected package is 2.3-50ubuntu1.1.
+X (183/280):
+NASA reports that a second spacewalk to replace a failed International Space Station pump module began on December 27, 2026.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-26-ubuntu-anacron-backdoor-security-fix/
+Every line sourced: https://coldcasetech.com/posts/2026-12-27-nasa-second-spacewalk-replace-failed-pump/
 
-#Ubuntu #Software
+#NASA #Space
 
 INSTAGRAM (post this caption with the image from the share kit):
-Ubuntu has fixed a hidden Anacron backdoor in version 26.10. The corrected package is 2.3-50ubuntu1.1.
-
-Ubuntu has corrected a hidden backdoor in the Anacron package of Ubuntu 26.10 that a local attacker could possibly use to run code as an administrator.
+NASA reports that a second spacewalk to replace a failed International Space Station pump module began on December 27, 2026.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #ubuntu #software #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Ubuntu published a security notice on December 25, 2026 for a hidden backdoor in the Anacron scheduling program.
-2. The corrected package for Ubuntu 26.10 is 2.3-50ubuntu1.1, and a standard system update will make the necessary changes.
-3. The severity score is 7.0, rated High. Has your system received the update yet?
+#coldcasetech #nasa #space #technews #tech

@@ -1,4 +1,16 @@
 {
+ "cases/apple-14-inch-macbook-pro-m6-on-sale-verdict.md": {
+  "first_seen": "2026-12-27T15:37:09Z"
+ },
+ "cases/apple-arcade-four-games-december-3-verdict.md": {
+  "first_seen": "2026-12-27T15:37:09Z"
+ },
+ "cases/apple-ipad-mini-a20-pro-on-sale-november-6-verdict.md": {
+  "first_seen": "2026-12-27T15:37:09Z"
+ },
+ "cases/apple-macbook-pro-proled-xdr-on-sale-verdict.md": {
+  "first_seen": "2026-12-27T15:37:09Z"
+ },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1134,6 +1146,14 @@
   "hash": "18380791569c0de4",
   "kind": "report",
   "published": "2026-12-26T14:45:22Z",
+  "status": "published"
+ },
+ "published/2026-12-27-nasa-second-spacewalk-begins-space-station-pump.md": {
+  "article": "content/posts/2026-12-27-nasa-second-spacewalk-replace-failed-pump.md",
+  "first_seen": "2026-12-27T15:37:09Z",
+  "hash": "a483a39bd351515e",
+  "kind": "report",
+  "published": "2026-12-27T15:39:56Z",
   "status": "published"
  }
 }
