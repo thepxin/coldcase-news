@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-27T00:15:00Z",
+   "outlet": "Engadget",
+   "title": "10 devices that can be powered by an Ethernet cable",
+   "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/"
+  },
+  {
+   "date": "2026-12-27T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "Is it safe to leave LED lights on 24/7?",
+   "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/"
+  },
+  {
+   "date": "2026-12-26T22:52:00Z",
+   "outlet": "9to5Google",
+   "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+   "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/"
+  },
+  {
+   "date": "2026-12-26T21:45:50Z",
+   "outlet": "9to5Mac",
+   "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+   "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/"
+  },
+  {
    "date": "2026-12-26T21:30:32Z",
    "outlet": "TechCrunch",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -11,18 +35,6 @@
    "outlet": "TechCrunch",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-   "date": "2026-12-26T21:30:00Z",
-   "outlet": "Engadget",
-   "title": "The reason why your PlayStation 5 has so many firmware updates",
-   "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/"
-  },
-  {
-   "date": "2026-12-26T21:15:00Z",
-   "outlet": "Engadget",
-   "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
-   "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/"
   },
   {
    "date": "2026-12-26T20:30:00Z",
@@ -31,24 +43,12 @@
    "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/"
   },
   {
-   "date": "2026-12-26T18:53:27Z",
-   "outlet": "9to5Mac",
-   "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
-   "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/"
-  },
-  {
    "date": "2026-12-26T17:30:00Z",
    "outlet": "Tom's Hardware",
    "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your gra",
    "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
-  },
-  {
-   "date": "2026-12-26T17:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
-   "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review"
   }
  ],
  "status": "ok",
- "updated": "2026-12-26T21:44:02Z"
+ "updated": "2026-12-27T00:18:12Z"
 }

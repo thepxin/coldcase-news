@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Starlink Group 15-21",
-   "net": "2026-12-26T22:28:02Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Second",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Geely Constellation Group 07?",
    "net": "2026-12-27T00:50:00Z",
    "pad": "Haiyang Oriental Spaceport",
@@ -53,10 +44,19 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "Go"
+  },
+  {
+   "mission": "IGS Optical Time Diversification 1",
+   "net": "2027-01-10T23:00:00Z",
+   "pad": "Tanegashima Space Center, Japan",
+   "precision": "Minute",
+   "provider": "Mitsubishi (Japan)",
+   "rocket": "H3-30",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-26T21:44:02Z"
+ "updated": "2026-12-27T00:18:13Z"
 }
