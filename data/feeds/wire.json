@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-27T12:40:00Z",
+   "date": "2026-12-27T15:11:22Z",
+   "outlet": "Electrek",
+   "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+   "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/"
+  },
+  {
+   "date": "2026-12-27T15:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+   "date": "2026-12-27T15:00:00Z",
+   "outlet": "Engadget",
+   "title": "6 iPhone apps for managing your money like a pro",
+   "url": "https://www.engadget.com/2353350/iphone-apps-managing-money-like-pro/"
+  },
+  {
+   "date": "2026-12-27T15:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvi",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas"
+   "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+   "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds"
   },
   {
-   "date": "2026-12-27T12:20:00Z",
+   "date": "2026-12-27T14:45:00Z",
+   "outlet": "Engadget",
+   "title": "The pros and cons of using Anker headphones",
+   "url": "https://www.engadget.com/2353349/using-anker-headphones-pros-cons/"
+  },
+  {
+   "date": "2026-12-27T14:35:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
-   "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus"
+   "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two ",
+   "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides"
   },
   {
-   "date": "2026-12-27T12:00:00Z",
-   "outlet": "Wired",
-   "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
-   "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/"
-  },
-  {
-   "date": "2026-12-27T12:00:00Z",
-   "outlet": "9to5Google",
-   "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-   "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/"
-  },
-  {
-   "date": "2026-12-27T11:41:00Z",
+   "date": "2026-12-27T14:28:00Z",
    "outlet": "The Register",
-   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-   "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276"
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
   },
   {
-   "date": "2026-12-27T11:30:00Z",
-   "outlet": "Wired",
-   "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
-   "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/"
-  },
-  {
-   "date": "2026-12-27T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
-  },
-  {
-   "date": "2026-12-27T04:47:59Z",
-   "outlet": "9to5Mac",
-   "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-   "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/"
+   "date": "2026-12-27T14:19:55Z",
+   "outlet": "Electrek",
+   "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+   "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-27T13:05:00Z"
+ "updated": "2026-12-27T15:18:14Z"
 }
