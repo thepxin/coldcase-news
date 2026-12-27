@@ -2,7 +2,7 @@
  "items": [
   {
    "mission": "BlackSky Gen-3 7",
-   "net": "2026-12-27T12:15:00Z",
+   "net": "2026-12-27T12:45:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "precision": "Hour",
    "provider": "Rocket Lab",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-27T03:17:51Z"
+ "updated": "2026-12-27T12:18:03Z"
 }
