@@ -1,23 +1,9 @@
 {
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
-   {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "The Best Last-Minute Gifts You Can Get Delivered",
-    "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-    "url": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Tom's Hardware",
     "tier": "B",
@@ -31,11 +17,18 @@
     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
     "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
     "date": "2026-12-25"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple finally made a touchscreen MacBook: Here's when the rest of the lineup may follow",
+    "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
+    "date": "2026-12-26"
    }
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -56,21 +49,21 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Proton Translate vs. Apple Translate on iPhone",
-    "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
-    "date": "2026-12-21"
+    "title": "45 Apple Arcade games for iPhone Duo and where to find them",
+    "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+    "date": "2026-12-22"
    },
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "45 Apple Arcade games for iPhone Duo and where to find them",
-    "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
-    "date": "2026-12-22"
+    "title": "Remembering 'Project Bongo': Could solid-state buttons finally debut on iPhone 20 Pro?",
+    "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+    "date": "2026-12-26"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -79,7 +72,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-26"
+    "date": "2026-12-27"
    }
   ]
  },
@@ -133,7 +126,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -154,17 +147,10 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -189,17 +175,10 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -224,7 +203,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -286,39 +265,11 @@
    }
   ]
  },
- "2026-11-18-nvidia-kinsus-substrate-capacity-2028": {
-  "date": "2026-12-12",
-  "past_due": false,
-  "cc": "CC-0077",
-  "sources": [
-   {
-    "outlet": "NVIDIA",
-    "tier": "A",
-    "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-    "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-    "date": "2026-12-01"
-   }
-  ]
- },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-24",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
-    "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
-    "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
-    "date": "2026-12-21"
-   },
    {
     "outlet": "Samsung",
     "tier": "A",
@@ -343,17 +294,10 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
-   {
-    "outlet": "Cloudflare",
-    "tier": "A",
-    "title": "Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography",
-    "url": "https://blog.cloudflare.com/pq-your-domain/",
-    "date": "2026-12-11"
-   },
    {
     "outlet": "Cloudflare",
     "tier": "A",
@@ -367,28 +311,14 @@
     "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
     "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
     "date": "2026-12-14"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Perplexity for Mac imports Codex and Claude Code projects",
-    "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-    "date": "2026-12-19"
    }
   ]
  },
  "2026-10-30-apple-macbook-pro-proled-xdr-november-6": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0020",
   "sources": [
-   {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "The Best Last-Minute Gifts You Can Get Delivered",
-    "url": "https://www.wired.com/gallery/uber-eats-last-minute-gifts/",
-    "date": "2026-12-10"
-   },
    {
     "outlet": "Tom's Hardware",
     "tier": "B",
@@ -402,11 +332,18 @@
     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
     "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
     "date": "2026-12-25"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Apple finally made a touchscreen MacBook: Here's when the rest of the lineup may follow",
+    "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
+    "date": "2026-12-26"
    }
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -525,7 +462,7 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
@@ -546,13 +483,6 @@
    {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "Siri AI on HomePod may leave some accessories without Siri",
-    "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
-    "date": "2026-12-22"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
     "title": "OLED iPad Air rumors point to a spring 2027 launch",
     "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
     "date": "2026-12-23"
@@ -563,11 +493,18 @@
     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
     "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
     "date": "2026-12-25"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "These older iPad models are less likely to update in 2027",
+    "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
+    "date": "2026-12-26"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -581,7 +518,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -637,7 +574,7 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
@@ -735,7 +672,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -819,7 +756,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -833,7 +770,7 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
@@ -857,13 +794,6 @@
     "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
     "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
     "date": "2026-12-22"
-   },
-   {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
-    "url": "https://www.tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen",
-    "date": "2026-12-23"
    }
   ]
  },
@@ -882,7 +812,7 @@
   ]
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0192",
   "sources": [
@@ -980,7 +910,7 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [
