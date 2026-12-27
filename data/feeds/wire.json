@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-27T18:00:00Z",
+   "date": "2026-12-27T19:32:22Z",
+   "outlet": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "date": "2026-12-27T19:32:22Z",
+   "outlet": "TechCrunch",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+   "date": "2026-12-27T19:30:00Z",
    "outlet": "Engadget",
-   "title": "3 budget-friendly ways to speed up your old PC",
-   "url": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/"
+   "title": "How long can you expect your EV charger to actually last?",
+   "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/"
+  },
+  {
+   "date": "2026-12-27T19:15:00Z",
+   "outlet": "Engadget",
+   "title": "3 tips to make your SSD perform better and extend its lifespan",
+   "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/"
+  },
+  {
+   "date": "2026-12-27T18:47:10Z",
+   "outlet": "Electrek",
+   "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+   "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/"
+  },
+  {
+   "date": "2026-12-27T18:35:44Z",
+   "outlet": "9to5Google",
+   "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+   "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+  },
+  {
+   "date": "2026-12-27T18:25:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+   "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199"
   },
   {
    "date": "2026-12-27T17:58:07Z",
    "outlet": "Tom's Hardware",
    "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
    "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync"
-  },
-  {
-   "date": "2026-12-27T17:45:00Z",
-   "outlet": "Engadget",
-   "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
-   "url": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/"
-  },
-  {
-   "date": "2026-12-27T17:35:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables — latency between browser ",
-   "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing"
-  },
-  {
-   "date": "2026-12-27T17:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-  },
-  {
-   "date": "2026-12-27T17:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-  },
-  {
-   "date": "2026-12-27T16:36:40Z",
-   "outlet": "Electrek",
-   "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
-   "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
-  },
-  {
-   "date": "2026-12-27T15:30:32Z",
-   "outlet": "9to5Mac",
-   "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-   "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-27T18:17:59Z"
+ "updated": "2026-12-27T19:41:34Z"
 }
