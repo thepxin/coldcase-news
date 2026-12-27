@@ -1,16 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-27T00:15:00Z",
-   "outlet": "Engadget",
-   "title": "10 devices that can be powered by an Ethernet cable",
-   "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/"
+   "date": "2026-12-27T02:12:34Z",
+   "outlet": "9to5Mac",
+   "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+   "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/"
   },
   {
-   "date": "2026-12-27T00:00:00Z",
+   "date": "2026-12-27T02:05:00Z",
+   "outlet": "9to5Google",
+   "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+   "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/"
+  },
+  {
+   "date": "2026-12-27T01:30:00Z",
    "outlet": "Engadget",
-   "title": "Is it safe to leave LED lights on 24/7?",
-   "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/"
+   "title": "Don't waste your money by making the wrong PC upgrades",
+   "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/"
+  },
+  {
+   "date": "2026-12-27T01:00:00Z",
+   "outlet": "Engadget",
+   "title": "How to block apps from using mobile data on your Android phone",
+   "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/"
   },
   {
    "date": "2026-12-26T22:52:00Z",
@@ -35,20 +47,8 @@
    "outlet": "TechCrunch",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-  },
-  {
-   "date": "2026-12-26T20:30:00Z",
-   "outlet": "9to5Mac",
-   "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
-   "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/"
-  },
-  {
-   "date": "2026-12-26T17:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your gra",
-   "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card"
   }
  ],
  "status": "ok",
- "updated": "2026-12-27T00:18:12Z"
+ "updated": "2026-12-27T03:17:50Z"
 }

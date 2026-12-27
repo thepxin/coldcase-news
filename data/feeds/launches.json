@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Geely Constellation Group 07?",
-   "net": "2026-12-27T00:50:00Z",
-   "pad": "Haiyang Oriental Spaceport",
-   "precision": "Hour",
-   "provider": "China Rocket Co. Ltd.",
-   "rocket": "Smart Dragon 3",
-   "status": "Go"
-  },
-  {
    "mission": "BlackSky Gen-3 7",
    "net": "2026-12-27T12:15:00Z",
    "pad": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
@@ -53,10 +44,19 @@
    "provider": "Mitsubishi (Japan)",
    "rocket": "H3-30",
    "status": "Go"
+  },
+  {
+   "mission": "SatNet LEO Group",
+   "net": "2027-01-16T14:00:00Z",
+   "pad": "Wenchang Space Launch Site, China",
+   "precision": "Hour",
+   "provider": "CASC (China)",
+   "rocket": "Long March 12",
+   "status": "TBC"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-27T00:18:13Z"
+ "updated": "2026-12-27T03:17:51Z"
 }
