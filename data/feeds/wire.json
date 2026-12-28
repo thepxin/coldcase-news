@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-28T12:10:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design",
-   "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper"
-  },
-  {
-   "date": "2026-12-28T12:00:05Z",
-   "outlet": "Ars Technica",
-   "title": "TV Technica: Our picks for best 2026 shows",
-   "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
-  },
-  {
-   "date": "2026-12-28T12:00:00Z",
+   "date": "2026-12-28T15:13:10Z",
    "outlet": "The Verge",
-   "title": "The Pixel Tag is almost the best Android tracker around",
-   "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
   },
   {
-   "date": "2026-12-28T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "The AI race to where?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+   "date": "2026-12-28T15:13:01Z",
+   "outlet": "NASA",
+   "title": "Webb Telescope Brings Hidden Stars to Light",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
   },
   {
-   "date": "2026-12-28T12:00:00Z",
-   "outlet": "Wired",
-   "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
-   "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/"
-  },
-  {
-   "date": "2026-12-28T12:00:00Z",
-   "outlet": "Wired",
-   "title": "The 6 Best Laptops for Battery Life",
-   "url": "https://www.wired.com/story/best-laptops-for-battery-life/"
-  },
-  {
-   "date": "2026-12-28T11:50:00Z",
+   "date": "2026-12-28T15:05:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame g",
-   "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate"
+   "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypre",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
   },
   {
-   "date": "2026-12-28T11:42:00Z",
-   "outlet": "The Register",
-   "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
+   "date": "2026-12-28T15:00:05Z",
+   "outlet": "Electrek",
+   "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+   "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/"
+  },
+  {
+   "date": "2026-12-28T15:00:03Z",
+   "outlet": "IEEE Spectrum",
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+  },
+  {
+   "date": "2026-12-28T15:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+   "date": "2026-12-28T14:55:00Z",
+   "outlet": "9to5Google",
+   "title": "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches",
+   "url": "https://9to5google.com/2026/12/28/gmail-will-keep-send-as-feature-as-gmailify-shutdown-approaches/"
+  },
+  {
+   "date": "2026-12-28T14:50:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
+   "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T12:17:54Z"
+ "updated": "2026-12-28T15:17:52Z"
 }
