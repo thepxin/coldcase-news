@@ -1,16 +1,28 @@
 {
  "items": [
   {
-   "date": "2026-12-28T00:00:00Z",
-   "outlet": "Engadget",
-   "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
-   "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/"
+   "date": "2026-12-28T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+   "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027"
   },
   {
-   "date": "2026-12-27T23:30:00Z",
+   "date": "2026-12-28T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+   "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai"
+  },
+  {
+   "date": "2026-12-28T00:30:00Z",
    "outlet": "Engadget",
-   "title": "The pros and cons of using dual SIM instead of two separate phones",
-   "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/"
+   "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+   "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/"
+  },
+  {
+   "date": "2026-12-28T00:15:00Z",
+   "outlet": "Engadget",
+   "title": "The best small ereaders that aren't a Kindle",
+   "url": "https://www.engadget.com/2352447/best-small-ereaders/"
   },
   {
    "date": "2026-12-27T23:20:28Z",
@@ -35,20 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Tired of doomscrolling? Try these apps instead",
    "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
-  },
-  {
-   "date": "2026-12-27T21:53:35Z",
-   "outlet": "Electrek",
-   "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
-   "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
-  },
-  {
-   "date": "2026-12-27T21:11:54Z",
-   "outlet": "9to5Mac",
-   "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-   "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T00:17:51Z"
+ "updated": "2026-12-28T01:00:19Z"
 }
