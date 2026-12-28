@@ -2,16 +2,6 @@
  "cases/aawireless-nexus-nano-on-sale-december-8-verdict.md": {
   "first_seen": "2026-12-28T02:46:04Z"
  },
- "cases/apple-arcade-four-games-december-3-verdict.md": {
-  "checked": "2026-12-27T17:49:23Z",
-  "first_seen": "2026-12-27T15:37:09Z",
-  "hash": "9865fa2ca865e98a",
-  "reasons": [
-   "Delivered needs official evidence that it arrived (the product on sale, the release notes, the company's own statement) dated after the promise. A news report can add to it, not carry it."
-  ],
-  "rules": 7,
-  "status": "held"
- },
  "cases/nasa-spare-pump-installed-third-spacewalk-december-29.md": {
   "first_seen": "2026-12-28T02:46:04Z"
  },
@@ -1188,6 +1178,14 @@
   "hash": "a483a39bd351515e",
   "kind": "report",
   "published": "2026-12-27T15:39:56Z",
+  "status": "published"
+ },
+ "published/2026-12-28-apple-arcade-four-games-december-3-verdict.md": {
+  "article": "content/posts/2026-12-28-apple-arcade-four-promised-games.md",
+  "first_seen": "2026-12-27T15:37:09Z",
+  "hash": "451e0777a4e027a6",
+  "kind": "closed",
+  "published": "2026-12-28T05:46:03Z",
   "status": "published"
  },
  "published/2026-12-28-blackboard-begins-restoring-learning-platform-incident.md": {

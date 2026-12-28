@@ -1,28 +1,32 @@
 ================================================================
-Blackboard begins restoring the learning platform it took offline over a security incident
+Apple Arcade added its four promised games on December 3, including Plants vs. Zombies: Replanted
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (193/280):
-Blackboard has begun restoring its Learning Management System for most customers. Services are expected back over 24-36 hours.
+X (184/280):
+Apple Arcade added its four promised games on December 3. The date promised in November was met.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-28-blackboard-restores-learning-platform-after-security-in/
+Verdict: Delivered.
 
-#Blackboard #BigTech
+Every line sourced: https://coldcasetech.com/posts/2026-12-28-apple-arcade-four-promised-games/
+
+#AppleArcade #Plants
 
 INSTAGRAM (post this caption with the image from the share kit):
-Blackboard has begun restoring its Learning Management System for most customers. Services are expected back over 24-36 hours.
+Apple Arcade added its four promised games on December 3. The date promised in November was met.
 
-Blackboard states that it has begun restoring its learning management system, which it took offline on December 26 over a security incident.
+Apple Arcade added Plants vs. Zombies: Replanted and three other games on December 3, the date Apple had announced.
+
+Verdict: Delivered.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #blackboard #bigtech #technews #tech
+#coldcasetech #applearcade #plants #zombies #replanted #gaming #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Blackboard announced on December 27, 2026 that restoration of its Learning Management System had begun for most customers.
-2. The platform was taken offline at 2:30 in the morning, Eastern time, on December 26. The company expects services over the course of 24-36 hours.
-3. Blackboard says no unauthorized access to data occurred outside the institutions directly affected. Which customers will need to change their configuration first?
+1. Apple said on November 10 that four games would join Apple Arcade on December 3.
+2. 9to5Mac reported on December 3 that the four games were available to subscribers that day, so the verdict is Delivered.
+3. The App Store states Party Mode in Plants vs. Zombies: Replanted is exclusive to Apple Arcade. Which of the four games will you try first?
