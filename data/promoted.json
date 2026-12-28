@@ -1926,8 +1926,10 @@
   "telegram": "259"
  },
  "2026-12-28-gaganyaan-g1-launch-target": {
-  "at": "2026-12-28T11:49:48Z",
+  "at": "2026-12-28T23:56:49Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5q34jwqgu2r",
+  "facebook": "4155089761451373",
+  "facebook_reel": "4155089761451373",
   "telegram": "263",
   "youtube_reel": "https://youtu.be/CMUk5LLvBSc"
  },
@@ -1940,7 +1942,7 @@
   "youtube_reel": "https://youtu.be/2JNlTd-ulLM"
  },
  "_last_post": {
-  "facebook": "2026-12-28T19:26:10Z",
+  "facebook": "2026-12-28T23:56:49Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
