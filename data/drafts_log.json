@@ -1,7 +1,4 @@
 {
- "cases/aawireless-nexus-nano-on-sale-december-8-verdict.md": {
-  "first_seen": "2026-12-28T02:46:04Z"
- },
  "cases/nasa-spare-pump-installed-third-spacewalk-december-29.md": {
   "first_seen": "2026-12-28T02:46:04Z"
  },
@@ -1178,6 +1175,14 @@
   "hash": "a483a39bd351515e",
   "kind": "report",
   "published": "2026-12-27T15:39:56Z",
+  "status": "published"
+ },
+ "published/2026-12-28-aawireless-nexus-nano-on-sale-december-8-verdict.md": {
+  "article": "content/posts/2026-12-28-aawireless-nexus-nano-availability-promise.md",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "c1cf20faff1764e2",
+  "kind": "closed",
+  "published": "2026-12-28T08:44:59Z",
   "status": "published"
  },
  "published/2026-12-28-apple-arcade-four-games-december-3-verdict.md": {
