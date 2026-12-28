@@ -1,54 +1,54 @@
 {
  "items": [
   {
+   "date": "2026-12-28T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+   "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/"
+  },
+  {
+   "date": "2026-12-27T23:30:00Z",
+   "outlet": "Engadget",
+   "title": "The pros and cons of using dual SIM instead of two separate phones",
+   "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/"
+  },
+  {
+   "date": "2026-12-27T23:20:28Z",
+   "outlet": "Tom's Hardware",
+   "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+  },
+  {
+   "date": "2026-12-27T22:31:57Z",
+   "outlet": "9to5Mac",
+   "title": "These are the first things I do when setting up a new Mac",
+   "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/"
+  },
+  {
+   "date": "2026-12-27T22:15:00Z",
+   "outlet": "TechCrunch",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+  },
+  {
+   "date": "2026-12-27T22:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+  },
+  {
+   "date": "2026-12-27T21:53:35Z",
+   "outlet": "Electrek",
+   "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+   "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/"
+  },
+  {
    "date": "2026-12-27T21:11:54Z",
    "outlet": "9to5Mac",
    "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
    "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/"
-  },
-  {
-   "date": "2026-12-27T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
-   "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/"
-  },
-  {
-   "date": "2026-12-27T20:46:37Z",
-   "outlet": "TechCrunch",
-   "title": "Elizabeth Holmes has a new legal team",
-   "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
-  },
-  {
-   "date": "2026-12-27T20:30:00Z",
-   "outlet": "Engadget",
-   "title": "4 ways to help extend the life of your power banks",
-   "url": "https://www.engadget.com/2354115/ways-extend-power-bank-life/"
-  },
-  {
-   "date": "2026-12-27T19:32:22Z",
-   "outlet": "TechCrunch",
-   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-  },
-  {
-   "date": "2026-12-27T18:47:10Z",
-   "outlet": "Electrek",
-   "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
-   "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in/"
-  },
-  {
-   "date": "2026-12-27T18:35:44Z",
-   "outlet": "9to5Google",
-   "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-   "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
-  },
-  {
-   "date": "2026-12-27T18:25:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
-   "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199"
   }
  ],
  "status": "ok",
- "updated": "2026-12-27T21:17:56Z"
+ "updated": "2026-12-28T00:17:51Z"
 }
