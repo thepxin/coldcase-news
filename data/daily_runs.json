@@ -2,14 +2,14 @@
  "date": "2026-12-28",
  "jobs": {
   "updates": "done",
-  "tech": "done",
+  "tech": "published",
   "backlog": "done"
  },
  "ai_day": "2026-12-28",
- "ai_calls": 13,
+ "ai_calls": 15,
  "gemini_day": "2026-12-28",
  "gemini_calls": 0,
- "tech_published": 4,
+ "tech_published": 5,
  "tech_fields": [
   "devices",
   "gaming",

@@ -1,7 +1,4 @@
 {
- "cases/nasa-spare-pump-installed-third-spacewalk-december-29.md": {
-  "first_seen": "2026-12-28T02:46:04Z"
- },
  "cases/path-of-exile-2-xbox-store-december-11-verdict.md": {
   "checked": "2026-12-28T14:45:45Z",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -1221,6 +1218,14 @@
   "hash": "cacbf3043dc48c4c",
   "kind": "open",
   "published": "2026-12-28T11:44:58Z",
+  "status": "published"
+ },
+ "published/2026-12-28-nasa-spare-pump-installed-third-spacewalk-december-29.md": {
+  "article": "content/posts/2026-12-28-nasa-spare-pump-module-installed-space-station.md",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "00a02f85c5a809a5",
+  "kind": "closed",
+  "published": "2026-12-28T14:52:33Z",
   "status": "published"
  },
  "ready/ansible-galaxy-down-for-maintenance-no-return-time.md": {
