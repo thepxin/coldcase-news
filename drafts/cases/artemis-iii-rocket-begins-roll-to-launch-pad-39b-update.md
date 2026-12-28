@@ -1,0 +1,6 @@
+# The Artemis III rocket has begun its roll to Launch Pad 39B, NASA reports
+type: update
+case: CC-0230
+now: On December 28, 2026, NASA reported that the Artemis III rocket began rolling to Launch Pad 39B shortly after 6 in the morning, Eastern time ([NASA](https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/)).
+
+NASA reported on December 28, 2026 that its Artemis III rocket began rolling to Launch Pad 39B at Kennedy Space Center shortly after 6 in the morning, Eastern time ([NASA](https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/)). The vehicle is in its short stack configuration, with the core stage and solid rocket boosters but without the upper stage or the Orion spacecraft ([NASA](https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/)). The agency expects the journey of approximately 4 miles to take up to 12 hours ([NASA](https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/)). The tanking test that follows remains listed for January 6 in the agency's coverage schedule of December 22 ([NASA](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)).
