@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "date": "2026-12-28T11:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware — new Portable 64 video series shows the process of gutting and mod",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "outlet": "Wired",
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
+  },
+  {
+   "date": "2026-12-28T11:00:00Z",
+   "outlet": "Wired",
+   "title": "Carbon Removal’s New Hero? Big Oil",
+   "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/"
+  },
+  {
+   "date": "2026-12-28T10:00:00Z",
+   "outlet": "MIT Technology Review",
+   "title": "This invisible light could make indoor air safer",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+  },
+  {
+   "date": "2026-12-28T10:00:00Z",
+   "outlet": "MIT Technology Review",
+   "title": "What’s next in space for 2027",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+  },
+  {
    "date": "2026-12-28T08:24:00Z",
    "outlet": "The Register",
    "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
@@ -17,38 +47,8 @@
    "outlet": "Samsung",
    "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
    "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai"
-  },
-  {
-   "date": "2026-12-28T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
-  },
-  {
-   "date": "2026-12-28T05:01:00Z",
-   "outlet": "NASA",
-   "title": "Counting Down to 2027: Four",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
-  },
-  {
-   "date": "2026-12-28T02:39:52Z",
-   "outlet": "9to5Mac",
-   "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
-   "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/"
-  },
-  {
-   "date": "2026-12-28T02:25:44Z",
-   "outlet": "9to5Mac",
-   "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
-   "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/"
-  },
-  {
-   "date": "2026-12-28T02:15:00Z",
-   "outlet": "Engadget",
-   "title": "The purpose of the four colored dots button on your Samsung remote",
-   "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T09:18:16Z"
+ "updated": "2026-12-28T11:16:46Z"
 }
