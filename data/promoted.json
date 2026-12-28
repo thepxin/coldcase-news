@@ -1902,6 +1902,12 @@
   "facebook_reel": "2664190407420314",
   "telegram": "255"
  },
+ "2026-12-28-apple-arcade-four-promised-games": {
+  "at": "2026-12-28T05:49:32Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5pgyfiube2a",
+  "telegram": "261",
+  "youtube_reel": "https://youtu.be/-tjj5ej1WYU"
+ },
  "2026-12-28-blackboard-restores-learning-platform-after-security-in": {
   "at": "2026-12-28T02:53:00Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5p54qu6372i",
@@ -1912,7 +1918,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-27": 3
+  "2026-12-28": 1
  },
  "_reels": {
   "2026-12-02": {
