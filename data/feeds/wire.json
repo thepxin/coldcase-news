@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-28T11:00:00Z",
+   "date": "2026-12-28T12:10:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware — new Portable 64 video series shows the process of gutting and mod",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank"
+   "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design",
+   "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper"
   },
   {
-   "date": "2026-12-28T11:00:00Z",
+   "date": "2026-12-28T12:00:05Z",
+   "outlet": "Ars Technica",
+   "title": "TV Technica: Our picks for best 2026 shows",
+   "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
+  },
+  {
+   "date": "2026-12-28T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "The Pixel Tag is almost the best Android tracker around",
+   "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review"
+  },
+  {
+   "date": "2026-12-28T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+  },
+  {
+   "date": "2026-12-28T12:00:00Z",
    "outlet": "Wired",
-   "title": "Math Drama Is Officially the Sexiest Drama",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
+   "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+   "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/"
   },
   {
-   "date": "2026-12-28T11:00:00Z",
+   "date": "2026-12-28T12:00:00Z",
    "outlet": "Wired",
-   "title": "Carbon Removal’s New Hero? Big Oil",
-   "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/"
+   "title": "The 6 Best Laptops for Battery Life",
+   "url": "https://www.wired.com/story/best-laptops-for-battery-life/"
   },
   {
-   "date": "2026-12-28T10:00:00Z",
-   "outlet": "MIT Technology Review",
-   "title": "This invisible light could make indoor air safer",
-   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+   "date": "2026-12-28T11:50:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame g",
+   "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate"
   },
   {
-   "date": "2026-12-28T10:00:00Z",
-   "outlet": "MIT Technology Review",
-   "title": "What’s next in space for 2027",
-   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
-  },
-  {
-   "date": "2026-12-28T08:24:00Z",
+   "date": "2026-12-28T11:42:00Z",
    "outlet": "The Register",
-   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-   "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953"
-  },
-  {
-   "date": "2026-12-28T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
-   "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027"
-  },
-  {
-   "date": "2026-12-28T08:00:00Z",
-   "outlet": "Samsung",
-   "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
-   "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai"
+   "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T11:16:46Z"
+ "updated": "2026-12-28T12:17:54Z"
 }
