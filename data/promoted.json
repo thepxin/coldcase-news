@@ -1880,8 +1880,10 @@
   "youtube_reel": "https://youtu.be/3vSoU5f2VfU"
  },
  "2026-12-27-apple-ipad-mini-a20-pro-on-sale": {
-  "at": "2026-12-27T18:00:51Z",
+  "at": "2026-12-28T02:53:17Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5o7f36sya2n",
+  "facebook": "2335255540540776",
+  "facebook_reel": "2335255540540776",
   "telegram": "257",
   "youtube_reel": "https://youtu.be/VvCekIE5r-c"
  },
@@ -1900,8 +1902,13 @@
   "facebook_reel": "2664190407420314",
   "telegram": "255"
  },
+ "2026-12-28-blackboard-restores-learning-platform-after-security-in": {
+  "at": "2026-12-28T02:53:00Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5p54qu6372i",
+  "telegram": "259"
+ },
  "_last_post": {
-  "facebook": "2026-12-27T19:18:30Z",
+  "facebook": "2026-12-28T02:53:17Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
