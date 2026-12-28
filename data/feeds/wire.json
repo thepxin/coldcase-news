@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-28T15:13:10Z",
-   "outlet": "The Verge",
-   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-  },
-  {
-   "date": "2026-12-28T15:13:01Z",
-   "outlet": "NASA",
-   "title": "Webb Telescope Brings Hidden Stars to Light",
-   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-  },
-  {
-   "date": "2026-12-28T15:05:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypre",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
-  },
-  {
-   "date": "2026-12-28T15:00:05Z",
-   "outlet": "Electrek",
-   "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
-   "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/"
-  },
-  {
-   "date": "2026-12-28T15:00:03Z",
-   "outlet": "IEEE Spectrum",
-   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-   "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
-  },
-  {
-   "date": "2026-12-28T15:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
-  },
-  {
-   "date": "2026-12-28T14:55:00Z",
+   "date": "2026-12-28T18:05:00Z",
    "outlet": "9to5Google",
-   "title": "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches",
-   "url": "https://9to5google.com/2026/12/28/gmail-will-keep-send-as-feature-as-gmailify-shutdown-approaches/"
+   "title": "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable",
+   "url": "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/"
   },
   {
-   "date": "2026-12-28T14:50:00Z",
+   "date": "2026-12-28T18:00:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
-   "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump"
+   "title": "China calls for ‘international cooperation’ in new all-encompassing 81-article law — draft guardrails have been in development since 2017",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017"
+  },
+  {
+   "date": "2026-12-28T17:45:00Z",
+   "outlet": "Engadget",
+   "title": "The clever trick Costco and other retailers use to sell TVs",
+   "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/"
+  },
+  {
+   "date": "2026-12-28T17:45:00Z",
+   "outlet": "9to5Google",
+   "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+   "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/"
+  },
+  {
+   "date": "2026-12-28T17:36:16Z",
+   "outlet": "Electrek",
+   "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
+   "url": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/"
+  },
+  {
+   "date": "2026-12-28T17:35:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain — report cites $10",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo"
+  },
+  {
+   "date": "2026-12-28T17:30:10Z",
+   "outlet": "9to5Mac",
+   "title": "Got a new Mac? Here are five apps I can’t live without",
+   "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/"
+  },
+  {
+   "date": "2026-12-28T17:24:27Z",
+   "outlet": "Engadget",
+   "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+   "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T15:17:52Z"
+ "updated": "2026-12-28T18:18:13Z"
 }
