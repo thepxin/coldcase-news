@@ -1204,6 +1204,14 @@
   "published": "2026-12-28T05:46:03Z",
   "status": "published"
  },
+ "published/2026-12-28-artemis-iii-rocket-begins-roll-to-launch-pad-39b-update.md": {
+  "article": "content/posts/2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad.md",
+  "first_seen": "2026-12-28T19:24:09Z",
+  "hash": "5471773e8c86699b",
+  "kind": "update",
+  "published": "2026-12-28T19:27:56Z",
+  "status": "published"
+ },
  "published/2026-12-28-blackboard-begins-restoring-learning-platform-incident.md": {
   "article": "content/posts/2026-12-28-blackboard-restores-learning-platform-after-security-in.md",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -1228,11 +1236,14 @@
   "published": "2026-12-28T14:52:33Z",
   "status": "published"
  },
- "ready/ansible-galaxy-down-for-maintenance-no-return-time.md": {
-  "first_seen": "2026-12-28T11:41:52Z"
+ "ready/ansible-galaxy-offline-security-incident-investigation.md": {
+  "first_seen": "2026-12-28T19:24:09Z"
  },
  "ready/google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
   "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "ready/openssh-10-7-release-security-fixes-post-quantum.md": {
+  "first_seen": "2026-12-28T19:24:09Z"
  },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
   "first_seen": "2026-12-28T02:46:04Z"
@@ -1242,5 +1253,8 @@
  },
  "ready/sk-hynix-hbm4e-mass-production-eight-layer.md": {
   "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "ready/university-of-arizona-systems-unavailable-incident.md": {
+  "first_seen": "2026-12-28T19:24:09Z"
  }
 }
