@@ -1903,8 +1903,10 @@
   "telegram": "255"
  },
  "2026-12-28-apple-arcade-four-promised-games": {
-  "at": "2026-12-28T05:49:32Z",
+  "at": "2026-12-28T07:23:23Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5pgyfiube2a",
+  "facebook": "30305534365711396",
+  "facebook_reel": "30305534365711396",
   "telegram": "261",
   "youtube_reel": "https://youtu.be/-tjj5ej1WYU"
  },
@@ -1914,7 +1916,7 @@
   "telegram": "259"
  },
  "_last_post": {
-  "facebook": "2026-12-28T02:53:17Z",
+  "facebook": "2026-12-28T07:23:23Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
