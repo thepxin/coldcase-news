@@ -251,6 +251,27 @@
         "science.org",
         "aaas.org"
       ]
+    },
+    {
+      "name": "SK hynix",
+      "kind": "company",
+      "domains": [
+        "skhynix.com"
+      ]
+    },
+    {
+      "name": "Orlando Health",
+      "kind": "company",
+      "domains": [
+        "orlandohealth.com"
+      ]
+    },
+    {
+      "name": "Where Winds Meet (Everstone Studio, NetEase)",
+      "kind": "company",
+      "domains": [
+        "wherewindsmeetgame.com"
+      ]
     }
   ],
   "editor_list": [
