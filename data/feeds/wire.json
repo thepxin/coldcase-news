@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-28T08:24:00Z",
+   "outlet": "The Register",
+   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+   "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953"
+  },
+  {
    "date": "2026-12-28T08:00:00Z",
    "outlet": "Samsung",
    "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
@@ -41,14 +47,8 @@
    "outlet": "Engadget",
    "title": "The purpose of the four colored dots button on your Samsung remote",
    "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/"
-  },
-  {
-   "date": "2026-12-28T01:30:00Z",
-   "outlet": "Engadget",
-   "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-   "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T06:17:53Z"
+ "updated": "2026-12-28T09:18:16Z"
 }
