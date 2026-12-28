@@ -1201,6 +1201,17 @@
   "published": "2026-12-28T02:48:50Z",
   "status": "published"
  },
+ "published/2026-12-28-gaganyaan-g1-launch-first-quarter-2027-orbital-module-tests.md": {
+  "article": "content/posts/2026-12-28-gaganyaan-g1-launch-target.md",
+  "first_seen": "2026-12-28T11:41:52Z",
+  "hash": "cacbf3043dc48c4c",
+  "kind": "open",
+  "published": "2026-12-28T11:44:58Z",
+  "status": "published"
+ },
+ "ready/ansible-galaxy-down-for-maintenance-no-return-time.md": {
+  "first_seen": "2026-12-28T11:41:52Z"
+ },
  "ready/google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
   "first_seen": "2026-12-28T02:46:04Z"
  },
