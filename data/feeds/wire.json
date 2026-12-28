@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-28T22:19:11Z",
+   "outlet": "Electrek",
+   "title": "The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?",
+   "url": "https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals/"
+  },
+  {
+   "date": "2026-12-28T22:15:19Z",
+   "outlet": "9to5Mac",
+   "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+   "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"
+  },
+  {
+   "date": "2026-12-28T21:27:00Z",
+   "outlet": "TechCrunch",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+  },
+  {
+   "date": "2026-12-28T21:24:37Z",
+   "outlet": "TechCrunch",
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+  },
+  {
    "date": "2026-12-28T21:06:04Z",
    "outlet": "Ars Technica",
    "title": "Trump's attempts to prop up coal aren't working",
@@ -23,32 +47,8 @@
    "outlet": "9to5Mac",
    "title": "My MX Master 4 is even better now with this TextSniper shortcut",
    "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/"
-  },
-  {
-   "date": "2026-12-28T20:33:01Z",
-   "outlet": "TechCrunch",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-  },
-  {
-   "date": "2026-12-28T20:30:49Z",
-   "outlet": "Tom's Hardware",
-   "title": "US Navy highlights benefits of shipboard 3D printing for mission readiness — onboard workshops can make critical parts in hours, avoiding we",
-   "url": "https://www.tomshardware.com/3d-printing/us-navy-highlights-benefits-of-shipboard-3d-printing-for-mission-readiness-onboard-workshops-can-make-critical-parts-in-hours-avoiding-weeks-long-waits-for-traditional-logistics-supply-chains"
-  },
-  {
-   "date": "2026-12-28T20:22:21Z",
-   "outlet": "Electrek",
-   "title": "Chevy’s bigger electric SUV could be running out of time",
-   "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/"
-  },
-  {
-   "date": "2026-12-28T20:20:12Z",
-   "outlet": "Electrek",
-   "title": "Ireland just broke its wind power record – but there’s a catch",
-   "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T21:17:57Z"
+ "updated": "2026-12-28T22:22:22Z"
 }
