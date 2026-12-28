@@ -1,32 +1,28 @@
 ================================================================
-Apple MacBook Pro with PROLED XDR Display is on sale, with November 6 the promised date
+Blackboard begins restoring the learning platform it took offline over a security incident
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (212/280):
-Apple promised November 6 availability for the MacBook Pro with PROLED XDR Display. 9to5Mac reports it was released this fall.
+X (193/280):
+Blackboard has begun restoring its Learning Management System for most customers. Services are expected back over 24-36 hours.
 
-Verdict: Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-28-blackboard-restores-learning-platform-after-security-in/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-27-apple-macbook-pro-proled-xdr-availability/
-
-#Apple #MacBookPro
+#Blackboard #BigTech
 
 INSTAGRAM (post this caption with the image from the share kit):
-Apple promised November 6 availability for the MacBook Pro with PROLED XDR Display. 9to5Mac reports it was released this fall.
+Blackboard has begun restoring its Learning Management System for most customers. Services are expected back over 24-36 hours.
 
-The Apple MacBook Pro with PROLED XDR Display is on sale from $2,899, after Apple set availability for November 6.
-
-Verdict: Delivered.
+Blackboard states that it has begun restoring its learning management system, which it took offline on December 26 over a security incident.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #apple #macbookpro #proled #gadgets #technews #tech
+#coldcasetech #blackboard #bigtech #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Receipt: Apple said on October 28 that availability would begin on Friday, November 6.
-2. Verdict: 9to5Mac reported on December 26, 2026 that Apple released the touchscreen MacBook Pro this fall, so the verdict is Delivered.
-3. One fact: the MacBook Pro with PROLED XDR Display starts at $2,899 in Apple's online store. Which Apple release will be checked next?
+1. Blackboard announced on December 27, 2026 that restoration of its Learning Management System had begun for most customers.
+2. The platform was taken offline at 2:30 in the morning, Eastern time, on December 26. The company expects services over the course of 24-36 hours.
+3. Blackboard says no unauthorized access to data occurred outside the institutions directly affected. Which customers will need to change their configuration first?

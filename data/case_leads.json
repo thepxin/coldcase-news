@@ -28,7 +28,7 @@
   ]
  },
  "2026-11-14-apple-arcade-four-new-games-december-3": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0066",
   "sources": [
@@ -37,13 +37,6 @@
     "tier": "A",
     "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
     "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
-    "date": "2026-12-21"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iOS 27's Find My app adds convenient feature I've long wished for",
-    "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
     "date": "2026-12-21"
    },
    {
@@ -59,11 +52,18 @@
     "title": "Remembering 'Project Bongo': Could solid-state buttons finally debut on iPhone 20 Pro?",
     "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
     "date": "2026-12-26"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+    "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+    "date": "2026-12-27"
    }
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -72,7 +72,7 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
    }
   ]
  },
@@ -126,7 +126,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -203,7 +203,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -294,7 +294,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -343,7 +343,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -504,7 +504,7 @@
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -518,7 +518,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -672,7 +672,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -756,7 +756,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -812,7 +812,7 @@
   ]
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0192",
   "sources": [
@@ -910,7 +910,7 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [

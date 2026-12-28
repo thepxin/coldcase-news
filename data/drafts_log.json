@@ -1,4 +1,7 @@
 {
+ "cases/aawireless-nexus-nano-on-sale-december-8-verdict.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
+ },
  "cases/apple-arcade-four-games-december-3-verdict.md": {
   "checked": "2026-12-27T17:49:23Z",
   "first_seen": "2026-12-27T15:37:09Z",
@@ -8,6 +11,15 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "cases/nasa-spare-pump-installed-third-spacewalk-december-29.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "cases/path-of-exile-2-xbox-store-december-11-verdict.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "cases/where-winds-meet-jiangnan-december-25-verdict.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -1177,5 +1189,25 @@
   "kind": "report",
   "published": "2026-12-27T15:39:56Z",
   "status": "published"
+ },
+ "published/2026-12-28-blackboard-begins-restoring-learning-platform-incident.md": {
+  "article": "content/posts/2026-12-28-blackboard-restores-learning-platform-after-security-in.md",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "9e755d4f98f25a7e",
+  "kind": "report",
+  "published": "2026-12-28T02:48:50Z",
+  "status": "published"
+ },
+ "ready/google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "ready/orlando-health-epic-records-restoration-cyberattack.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "ready/pointclickcare-senior-care-platform-back-online.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
+ },
+ "ready/sk-hynix-hbm4e-mass-production-eight-layer.md": {
+  "first_seen": "2026-12-28T02:46:04Z"
  }
 }
