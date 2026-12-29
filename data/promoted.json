@@ -1950,13 +1950,20 @@
   "facebook_reel": "2405787196823430",
   "telegram": "266"
  },
+ "2026-12-29-openssh-10-7-released-with-bug-fixes": {
+  "at": "2026-12-29T11:52:50Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5slqongsz26",
+  "facebook": "1574886984687472",
+  "facebook_reel": "1574886984687472",
+  "telegram": "268"
+ },
  "2026-12-29-sk-hynix-hbm4e-mass-production": {
   "at": "2026-12-29T10:47:03Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5si3dzs6j26",
   "telegram": "267"
  },
  "_last_post": {
-  "facebook": "2026-12-29T08:46:07Z",
+  "facebook": "2026-12-29T11:52:50Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
