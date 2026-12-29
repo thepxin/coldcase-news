@@ -807,7 +807,7 @@ def _call_claude(prompt: str, schema=FollowUpArticle, purpose: str = "write", mo
 # ---------------------------------------------------------------- fallback model
 # If Claude cannot answer (overloaded after the retries, out of credit, key problem or rate limit), the rest of the run
 # uses Gemini (free tier, the existing GEMINI_API_KEY secret). Same prompts, same hard checks, same fact-check rules.
-GEMINI_MODEL = "gemini-3.8-flash"
+GEMINI_MODEL = "gemini-helium"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_DAILY_CAP = int(os.environ.get("GEMINI_DAILY_CAP", "18"))   # free tier: 20 requests per Pacific-time day
 GEMINI_RUN_LEFT = GEMINI_DAILY_CAP        # set in main from today's earlier runs
