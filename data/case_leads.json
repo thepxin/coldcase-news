@@ -63,16 +63,23 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
+    "title": "The Elder Scrolls: A Legacy of Innovation",
+    "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+    "date": "2026-12-28"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
    }
   ]
  },
@@ -126,7 +133,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -147,10 +154,17 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -175,10 +189,17 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -203,30 +224,16 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-    "date": "2026-12-23"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-    "date": "2026-12-23"
-   },
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-    "date": "2026-12-23"
+    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+    "date": "2026-12-21"
    },
    {
     "outlet": "9to5Google",
@@ -266,10 +273,17 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+    "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+    "date": "2026-12-21"
+   },
    {
     "outlet": "Samsung",
     "tier": "A",
@@ -294,7 +308,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -311,6 +325,20 @@
     "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
     "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
     "date": "2026-12-14"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "date": "2026-12-28"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "The Pixel Tag is almost the best Android tracker around",
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "date": "2026-12-28"
    }
   ]
  },
@@ -343,7 +371,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -462,49 +490,28 @@
   ]
  },
  "2026-10-29-apple-ipad-mini-oled-november-6": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0018",
   "sources": [
    {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple begins Mac mini final assembly in Houston",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-    "date": "2026-12-15"
-   },
-   {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Yozma launches IN 11 Pro e-dirt bike + $395 exclusive savings, Bluetti 1,005Wh Elite 100 Mini power station hits new $379 low, more",
-    "url": "https://electrek.co/2026/12/17/yozma-launches-in-11-pro-electric-dirt-bike/",
-    "date": "2026-12-17"
-   },
-   {
     "outlet": "9to5Mac",
     "tier": "B",
-    "title": "OLED iPad Air rumors point to a spring 2027 launch",
-    "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
-    "date": "2026-12-23"
-   },
-   {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-    "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-    "date": "2026-12-25"
+    "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+    "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+    "date": "2026-12-28"
    },
    {
     "outlet": "Engadget",
     "tier": "B",
-    "title": "These older iPad models are less likely to update in 2027",
-    "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
-    "date": "2026-12-26"
+    "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
+    "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+    "date": "2026-12-28"
    }
   ]
  },
  "2026-12-12-cloudflare-managed-certificates-p-384-reissue": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0170",
   "sources": [
@@ -518,7 +525,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -532,13 +539,6 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
-    "url": "https://news.xbox.com/en-us/2026/12/21/four-generations-xbox-game-pass-holiday/",
-    "date": "2026-12-21"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
     "title": "Simple Tools, Impossible Creations",
     "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
     "date": "2026-12-22"
@@ -546,9 +546,9 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
-    "url": "https://news.xbox.com/en-us/2026/12/24/mysterious-mages-join-starward/",
-    "date": "2026-12-24"
+    "title": "The Elder Scrolls: A Legacy of Innovation",
+    "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+    "date": "2026-12-28"
    }
   ]
  },
@@ -574,16 +574,16 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-    "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-    "date": "2026-12-22"
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+    "date": "2026-12-28"
    }
   ]
  },
@@ -672,7 +672,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -756,7 +756,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -770,7 +770,7 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-27",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
@@ -794,6 +794,13 @@
     "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
     "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
     "date": "2026-12-22"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+    "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+    "date": "2026-12-27"
    }
   ]
  },
@@ -812,7 +819,7 @@
   ]
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "past_due": false,
   "cc": "CC-0192",
   "sources": [
@@ -920,6 +927,48 @@
     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
     "date": "2026-12-23"
+   }
+  ]
+ },
+ "2026-12-12-spyro-a-realm-beyond-launch-date": {
+  "date": "2026-12-29",
+  "past_due": false,
+  "cc": "CC-0168",
+  "sources": [
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
+    "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
+    "date": "2026-12-27"
+   },
+   {
+    "outlet": "Ars Technica",
+    "tier": "B",
+    "title": "Big scientific publisher down for five days due to cybersecurity incident",
+    "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+    "date": "2026-12-28"
+   }
+  ]
+ },
+ "2026-12-27-nasa-second-spacewalk-replace-failed-pump": {
+  "date": "2026-12-29",
+  "past_due": false,
+  "cc": "CC-0237",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "date": "2026-12-28"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Webb Telescope Brings Hidden Stars to Light",
+    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+    "date": "2026-12-28"
    }
   ]
  }
