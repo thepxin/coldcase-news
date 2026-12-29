@@ -4,6 +4,7 @@ import json
 import time
 import hashlib
 from datetime import datetime, timedelta, timezone
+from typing import Literal
 from pydantic import BaseModel
 import anthropic
 
@@ -15,7 +16,8 @@ import trends
 from source_discovery import (discover, evaluate, load_config, find_update, find_due_evidence, case_keys, Finder, can_give_verdict,
                               TECH_AREAS, fetch_html, extract, outlet_for, host_of, parse_date, iso, strip_tracking)
 
-# Claude writes AND fact-checks every case (the fact-check is a separate request that never sees the writing step).
+# Claude is the BACKUP for the checks and page data (Gemini goes first, see AI_FIRST below) and the writer of plain drafts.
+# A check is always a separate request that never sees the writing step.
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-6")
 client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=0)  # retries are handled below
 
@@ -26,14 +28,15 @@ DESK = "tech"              # ColdCaseTech is tech-only (the old security desk wa
 DESK_CALL_LIMIT = 10
 UPDATE_BUDGET = int(os.environ.get("UPDATE_BUDGET", "5"))   # case updates: 1 update = write + check (+ fix + re-check),
                                                             # plus 1 spare for a case whose coverage has nothing new
-# Claude API is paid per use, so every run has a request budget (this keeps the monthly bill predictable):
-# each run uses at most 18: case updates 3, then up to 3 tech articles (each = write + check, sometimes a fix + re-check,
-# plus drafts that fail a check). All runs of one day together use at most AI_DAILY_CAP (bottom of this file).
+# Each run may use at most 18 AI requests, Gemini and Claude together. An approved article needs 2 (page data + check).
+# Per day: Claude (paid) at most AI_DAILY_CAP, Gemini (free) at most GEMINI_DAILY_CAP. The two are counted separately.
 AI_BUDGET = int(os.environ.get("AI_RUN_BUDGET", "18"))
 MAX_WRITE_ATTEMPTS = int(os.environ.get("MAX_WRITE_ATTEMPTS", "5"))   # drafts that fail a check, per article
 MIN_SECONDS_BETWEEN_CALLS = 13  # gentle pacing: stays well inside the API's per-minute token limits
 _LAST_CALL = 0.0
-AI_CALLS = 0
+AI_CALLS = 0               # all AI requests of this run
+CLAUDE_CALLS = 0           # ... of which Claude (paid)
+CLAUDE_RUN_LEFT = 30       # Claude requests left today (set at the start of the run)
 WRITE_CALLS = 0
 
 
@@ -79,7 +82,7 @@ class DraftArticle(FollowUpArticle):
 
 class Flag(BaseModel):
     line: str       # copied exactly from the article
-    kind: str       # contradicted / not_stated / opinion / wording
+    kind: Literal["contradicted", "not_stated", "opinion", "wording"]
     source: str     # what the source says instead, in its own words, or "not stated"
 
 
@@ -627,7 +630,7 @@ abbreviations, acronyms, initials or contractions (direct quotations and officia
 figures stay as figures). Full, complete sentences.
 OUTPUT: one JSON object with exactly these keys, nothing else.
 """
-    meta = call_ai(prompt, schema=ReadyMeta, purpose="write", model=POLISH_MODEL)
+    meta = call_ai(prompt, schema=ReadyMeta, purpose="page data", model=POLISH_MODEL)
     if meta is not None:
         area = (meta.area or "").strip().lower()
         meta.area = area if area in TECH_AREAS else ""
@@ -635,7 +638,8 @@ OUTPUT: one JSON object with exactly these keys, nothing else.
 
 
 BUSY_WAITS = (30, 90)   # Claude overloaded (529) or a server error: wait, then retry the SAME request (3 tries)
-WRITE_MAX_TOKENS = 8000
+WRITE_MAX_TOKENS = 16000   # a ceiling, not a target: only what is used is billed. Sonnet 5.6 always thinks, and that counts.
+NO_ANSWER_STOPS = ("max_tokens", "refusal", "schema_enforcement_failed")
 # Money saver: the style-only polish pass uses the small, cheap model (about 20x cheaper). It never adds facts, the
 # machine checks reject any change to a fact, link or number, and the full fact-check runs after it.
 POLISH_MODEL = os.environ.get("POLISH_MODEL", "claude-haiku-5-5")
@@ -708,7 +712,7 @@ def _batch_parse(model: str, content, schema, purpose: str):
     msg = result.message
     text = "".join(getattr(b, "text", "") for b in msg.content if getattr(b, "type", "") == "text")
     parsed = None
-    if getattr(msg, "stop_reason", "") not in ("max_tokens", "refusal"):
+    if getattr(msg, "stop_reason", "") not in NO_ANSWER_STOPS:
         try:
             parsed = schema.model_validate_json(text)
         except Exception:
@@ -729,7 +733,7 @@ def _call_claude(prompt: str, schema=FollowUpArticle, purpose: str = "write", mo
     Overloaded (529) / server errors are retried on the same request after 30 s and 90 s; if Claude is still
     overloaded, the run stops (AI_BUSY) and the catch-up run later the same day tries again.
     Overload never uses up a story's writing attempt. An empty credit balance stops the run (AI_EXHAUSTED)."""
-    global AI_EXHAUSTED, AI_BUSY, AI_CALLS, WRITE_CALLS, _LAST_CALL, DESK_OUT, BATCH_ON
+    global AI_EXHAUSTED, AI_BUSY, AI_CALLS, CLAUDE_CALLS, WRITE_CALLS, _LAST_CALL, DESK_OUT, BATCH_ON
     rate_waited = False
     busy_tries = 0
     for attempt in range(1, 5):
@@ -744,11 +748,16 @@ def _call_claude(prompt: str, schema=FollowUpArticle, purpose: str = "write", mo
             print(f"[{DESK}] budget: none left for {purpose} ({AI_CALLS}/{AI_BUDGET} used in this run).")
             DESK_OUT = True
             return None
+        if CLAUDE_CALLS >= CLAUDE_RUN_LEFT:
+            print(f"Claude: today's limit of {DAILY_CAP} paid requests is used up (AI_DAILY_CAP).")
+            AI_EXHAUSTED = True
+            return None
         gap = time.time() - _LAST_CALL
         if gap < MIN_SECONDS_BETWEEN_CALLS:
             time.sleep(MIN_SECONDS_BETWEEN_CALLS - gap)
         _LAST_CALL = time.time()
         AI_CALLS += 1
+        CLAUDE_CALLS += 1
         if purpose == "write" and attempt == 1:  # retries of the same request are the same attempt
             WRITE_CALLS += 1
         try:
@@ -769,7 +778,7 @@ def _call_claude(prompt: str, schema=FollowUpArticle, purpose: str = "write", mo
                     output_format=schema,
                 )
                 BATCH_STATS["normal"] += 1
-            if getattr(response, "stop_reason", "") in ("max_tokens", "refusal") or response.parsed_output is None:
+            if getattr(response, "stop_reason", "") in NO_ANSWER_STOPS or response.parsed_output is None:
                 print(f"Claude {purpose} request ended early ({getattr(response, 'stop_reason', '?')}); "
                       f"no usable answer ({AI_CALLS}/{AI_BUDGET} used).")
                 return None
@@ -814,14 +823,13 @@ def _call_claude(prompt: str, schema=FollowUpArticle, purpose: str = "write", mo
     return None
 
 
-# ---------------------------------------------------------------- fallback model
-# If Claude cannot answer (overloaded after the retries, out of credit, key problem or rate limit), the rest of the run
-# uses Gemini (free tier, the existing GEMINI_API_KEY secret). Same prompts, same hard checks, same fact-check rules.
+# ---------------------------------------------------------------- which model answers
+# CHECKS AND PAGE DATA (everything an approved article needs): Gemini FIRST (free, the GEMINI_API_KEY secret). Claude is
+# asked only when Gemini is overloaded, out of free requests or gives no usable answer.
+# PLAIN DRAFTS the site has to write up: Claude first, Gemini as the backup.
 GEMINI_MODEL = "gemini-helium"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-# 29 Dec 2026: the check and the page data ask Gemini FIRST (free) and Claude (paid) only when Gemini cannot answer.
-# Writing from a plain draft stays with Claude. To go back to Claude first:
-# change "gemini" to "claude" in the next line.
+# To ask Claude first for the checks as well: change "gemini" to "claude" in the next line.
 AI_FIRST = os.environ.get("AI_FIRST", "gemini").strip().lower()
 GEMINI_OFF = False   # True for the rest of the run once Gemini is overloaded or out of free requests
 GEMINI_DAILY_CAP = int(os.environ.get("GEMINI_DAILY_CAP", "18"))   # free tier: 20 requests per Pacific-time day
@@ -864,10 +872,9 @@ def call_ai(prompt: str, schema=FollowUpArticle, purpose: str = "write", model: 
         if not (AI_BUSY or AI_EXHAUSTED):
             return None
         if GEMINI_OFF or not gemini_available():
-            print("No fallback model available (no GEMINI_API_KEY, or its free requests are used up today). Stopping here; "
-                  "the catch-up run later today will try the unfinished jobs again.")
+            print("Neither Gemini nor Claude can answer right now. Stopping here; a later run tries the unfinished jobs again.")
             return None
-        print(f"Switching to the fallback model ({GEMINI_MODEL}) for the rest of this run.")
+        print(f"Claude cannot answer; using Gemini ({GEMINI_MODEL}) for the rest of this run.")
         PROVIDER, AI_BUSY, AI_EXHAUSTED = "gemini", False, False
         WRITE_CALLS = writes_before  # the failed Claude try does not use up this story's writing attempt
     out = _call_gemini(prompt, schema, purpose)
@@ -880,7 +887,8 @@ def _call_gemini(prompt: str, schema=FollowUpArticle, purpose: str = "write"):
     global AI_EXHAUSTED, AI_BUSY, AI_CALLS, GEMINI_CALLS, WRITE_CALLS, _GEMINI_CLIENT, _GEMINI_LAST, DESK_OUT
     if _GEMINI_CLIENT is None:
         from google import genai
-        _GEMINI_CLIENT = genai.Client(api_key=GEMINI_KEY)
+        from google.genai import types as _t
+        _GEMINI_CLIENT = genai.Client(api_key=GEMINI_KEY, http_options=_t.HttpOptions(timeout=600_000))   # 10 min
     from google.genai import types
     per_minute_waited, busy_tries = False, 0
     for attempt in range(1, 5):
@@ -911,9 +919,14 @@ def _call_gemini(prompt: str, schema=FollowUpArticle, purpose: str = "write"):
                 model=GEMINI_MODEL, contents=prompt,
                 config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema,
                                                    temperature=0.2 if purpose == "check" else 0.4))
+            try:
+                answer = schema.model_validate_json(response.text or "")
+            except ValueError as e:   # an answer that was cut off or malformed says nothing about Gemini's quota
+                print(f"Gemini {purpose} request: no usable answer ({str(e).splitlines()[0][:120]}).")
+                return None
             print(f"Gemini {purpose} request OK ({GEMINI_MODEL}, {AI_CALLS}/{AI_BUDGET} used in this run, "
                   f"{GEMINI_CALLS} Gemini).")
-            return schema.model_validate_json(response.text)
+            return answer
         except Exception as e:
             msg = str(e)
             print(f"Gemini {purpose} request failed: {msg[:300]}")
@@ -924,17 +937,17 @@ def _call_gemini(prompt: str, schema=FollowUpArticle, purpose: str = "write"):
                     time.sleep(65)
                     continue
                 AI_EXHAUSTED = True
-                print("Gemini's free daily quota is used up too; stopping. The catch-up run will try again.")
+                print("Gemini's free requests for today are used up.")
                 return None
-            if any(k in msg for k in ("503", "UNAVAILABLE", "overloaded", "high demand", "500", "INTERNAL")):
+            if any(k in msg for k in ("503", "UNAVAILABLE", "overloaded", "high demand", "500", "INTERNAL", "504", "DEADLINE", "timed out")):
                 if busy_tries < len(BUSY_WAITS):
                     wait = BUSY_WAITS[busy_tries]
                     busy_tries += 1
-                    print(f"Gemini is overloaded too; waiting {wait} s, then retrying the same request.")
+                    print(f"Gemini is overloaded; waiting {wait} s, then retrying the same request.")
                     time.sleep(wait)
                     continue
                 AI_BUSY = True
-                print("Both models are unavailable right now; stopping. The catch-up run later today will try again.")
+                print("Gemini is still overloaded after 3 tries.")
                 return None
             return None
     return None
@@ -1140,8 +1153,8 @@ FLAGS: go through the article line by line. Add a flag only for a real problem, 
 - line: the sentence, bullet or table row, copied exactly.
 - kind, one of:
   contradicted = a source gives a different number, date, name, status or meaning. This includes a promise reported as
-    done, "could" reported as "is", a figure under the wrong heading, and a list of names with one missing when the
-    line presents it as complete.
+    done, "could" reported as "is", a part reported as the whole or a test as the real event, a figure under the
+    wrong heading, and a list of names with one missing when the line presents it as complete.
   not_stated = a fact in the line appears in none of the three texts of any source. Search all of them first.
   opinion = a conclusion, advice, prediction or judgement that no source makes.
   wording = a small point of wording that does not change a fact.
@@ -1252,6 +1265,8 @@ def fact_check_editor(article: FollowUpArticle, sources: list[dict], site_lines:
         if problem:
             return None, problem, []
     # 1. The free rule checks: links, figures, dates, a source on every sentence.
+    if site_summary and guards.check_article([article.summary_description], sources):
+        article.summary_description = article.headline   # the site wrote this line, so it never holds the editor's text
     rules = _hard_checks(article, sources)
     gone = {guards._norm_url(u) for u in dropped}
     unread = [u for u in dict.fromkeys(p.split(": ", 1)[1] for p in rules
@@ -1273,20 +1288,27 @@ def fact_check_editor(article: FollowUpArticle, sources: list[dict], site_lines:
         return None, "fact-check could not run", []
     if not check.own_statements_genuine:
         must.append("A source marked as the organisation's own statement is not its own.")
-    if not check.open_case_supported:
+    if article.case_status == "open" and not check.open_case_supported:
         must.append("The open case is not supported: no official dated promise, or the outcome is already reported.")
-    if not check.verdict_supported:
+    if article.case_status == "closed" and not check.verdict_supported:
         why = f"The verdict \"{article.verdict_score}\" is not supported by the sources: {check.verdict_reason.strip()}"
         # The editor may confirm that something arrived. Saying a company failed always needs a source that says so.
         (ask if article.verdict_score == "Delivered" else must).append(why)
     flat = lambda t: " ".join((t or "").split())
+    on_page = flat("\n".join([article.headline, article.original_claim, article.current_reality,
+                              article.summary_description, article.markdown_body]))
+    posts = flat("\n".join([article.social_hook, article.reddit_teaser, *article.x_replies, *article.reel_lines]))
     small, seen = [], set()
-    for f in check.flags:
-        line = flat(f.line)
+    # Serious flags first, so a small remark about a line can never hide a serious one about the same line.
+    for f in sorted(check.flags, key=lambda x: x.kind in ("opinion", "wording")):
+        line = re.sub(r"^(headline|then|now|summary|due|verdict): ", "", flat(f.line))
         if not line or line in seen:
             continue
         seen.add(line)
-        if f.kind not in ("contradicted", "not_stated"):
+        if line in posts and line not in on_page:
+            check.social_supported = False   # a social post the site wrote: drop the posts, never hold the article
+            continue
+        if f.kind in ("opinion", "wording"):
             small.append(f'"{line}" ({f.kind}: {f.source.strip()})')
             continue
         own = {article.original_claim: check.then_from_sources, article.current_reality: check.now_from_sources}
@@ -2158,7 +2180,7 @@ def run_desk(desk: str, used_urls: set, call_limit: int, known=(), want: int = 1
         published.append((filename, sources, report, checked))
         WRITE_CALLS = 0  # each article gets its own writing attempts
     if AI_BUSY or AI_EXHAUSTED:
-        who = "Claude and the fallback model were" if PROVIDER == "gemini" else "Claude was"
+        who = "both AI models were"
         print(f"[tech] Stopped early because {who} {'overloaded' if AI_BUSY else 'unavailable (see above)'}.")
     elif len(published) < want:
         print(f"[tech] Published {len(published)} of {want}: no other story passed every source rule and check today.")
@@ -2297,6 +2319,25 @@ def _due_problem(due_date: str, due_text: str, body: str) -> str:
     return ""
 
 
+NO_ANSWER_TRIES = 3
+
+
+def _no_answer(path, text, log, notes) -> str:
+    """The AI gave no usable answer. That is not the article's fault: it stays waiting and a later run tries again.
+    After NO_ANSWER_TRIES runs it is held with a plain note, so it cannot use requests for ever."""
+    entry = log.setdefault(drafts.key(path), {})
+    if entry.get("no_answer_hash") != drafts.digest(text):
+        entry["no_answer_hash"], entry["no_answer"] = drafts.digest(text), 0
+    entry["no_answer"] += 1
+    if entry["no_answer"] >= NO_ANSWER_TRIES:
+        drafts.hold(path, log, text, [f"The AI gave no usable answer in {NO_ANSWER_TRIES} runs. Nothing is wrong with "
+                                      "the article as far as we know. Save it again (any small edit) to retry."], notes)
+    else:
+        print(f"[drafts] {drafts.key(path)}: the AI gave no usable answer (try {entry['no_answer']} of "
+              f"{NO_ANSWER_TRIES}); the article stays waiting for a later run.")
+    return "spent"
+
+
 def _run_case_update(path, text, log, cfg, used_urls):
     """One dated update to one of our open cases (type: update + case: line). It is checked line by line like any
     article and added to the case page itself: no new article and no publishing slot. Returns "done", "held",
@@ -2360,6 +2401,8 @@ def _run_case_update(path, text, log, cfg, used_urls):
     if checked is None:
         if AI_EXHAUSTED or AI_BUSY or DESK_OUT or report.startswith("the AI budget ran out"):
             return "stop"
+        if report == "fact-check could not run":
+            return _no_answer(path, text, log, notes)
         drafts.hold(path, log, text, hold_reasons(report), notes, can_confirm=report.endswith(CAN_CONFIRM))
         return "spent"
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -2444,6 +2487,7 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
     if short:
         drafts.hold(path, log, text, [short], notes)
         return "held"
+    drafts.settle_dates(sources, r["body"], guards._dates)   # before any rule reads a source's date
     skipped = [n for n in notes if n.startswith("Not used")]
     if head is not None:
         problem = case_source_problem(r["type"], head, sources)
@@ -2473,9 +2517,7 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
         if AI_EXHAUSTED or AI_BUSY or DESK_OUT:
             print("[drafts] Stopped: the AI is busy or this run's budget is used. The article stays waiting.")
             return "stop"
-        drafts.hold(path, log, text, ["The page data could not be prepared. Save the file again (any small edit) "
-                                      "to have it tried once more."], notes)
-        return "spent"
+        return _no_answer(path, text, log, notes)
     fields = meta.model_dump()
     fields["case_status"] = r["type"] or meta.case_status
     fields.pop("area", None)
@@ -2487,7 +2529,6 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
         print("[drafts] page data from the article file: " + ", ".join(sorted(given)))
     article = FollowUpArticle(has_meaningful_update=True, headline=r["headline"], plain_headline="",
                               markdown_body=r["body"], **fields)
-    drafts.settle_dates(sources, r["body"], guards._dates)
     checked, report, notes_for_him = fact_check_editor(
         article, sources, confirmed=r["checked"], site_summary="summary_description" not in given, site_lines=not ({"original_claim", "current_reality"} & set(given)), dropped=dropped,
         own_case=head if (head is not None and r["type"] == "closed") else None,
@@ -2496,6 +2537,8 @@ def _run_ready(path, text, log, cfg, fields_done, used_urls, known):
         if AI_EXHAUSTED or AI_BUSY or DESK_OUT or report.startswith("the AI budget ran out"):
             print("[drafts] Stopped during the check: the AI is busy or out of budget. The article stays waiting.")
             return "stop"
+        if report == "fact-check could not run":
+            return _no_answer(path, text, log, notes)
         drafts.hold(path, log, text, hold_reasons(report), notes, can_confirm=report.endswith(CAN_CONFIRM))
         return "spent"
     print(f"Verification result: {report}.")
@@ -2594,7 +2637,7 @@ def run_drafts(used_urls: set, call_limit: int, known, want: int = 1, fields_tod
             drafts.hold(path, log, text, [short + " Add a link to the company's own announcement or to a second "
                                           "approved outlet (the list is in data/sources.json)."], notes)
             continue
-        print(f"[drafts] sources: " + ", ".join(f"{s['outlet']} ({s['tier']})" for s in sources))
+        print("[drafts] sources: " + ", ".join(f"{s['outlet']} ({s['tier']})" for s in sources))
         if min(AI_BUDGET, DESK_CALL_LIMIT) - AI_CALLS < 3:
             print("[drafts] Not enough AI requests left in today's budget for a rewrite and a check; the draft "
                   "waits for the next run (the budget resets each day).")
@@ -2671,7 +2714,7 @@ def queued_cases(all_cases: list, skip=()) -> list:
 
 
 def share_for(job: str, plan: list, owed: int = 0) -> int:
-    """How many Claude requests this job may use. Case updates get UPDATE_BUDGET; the tech desk gets the rest.
+    """How many AI requests this job may use. Case updates get UPDATE_BUDGET; the tech desk gets the rest.
     backlog (the waiting case updates, after the articles): only what is left after keeping 6 requests for each
     article still owed today, so waiting updates never take an article's requests."""
     left = AI_BUDGET - AI_CALLS
@@ -2683,8 +2726,8 @@ def share_for(job: str, plan: list, owed: int = 0) -> int:
 
 
 RUN_LOG = "data/daily_runs.json"
-# Spending guard: all of today's runs together (scheduled, catch-up and manual) use at most this many Claude
-# requests. 30 requests is roughly $1.30 on the busiest possible day; a normal day uses about 12.
+# Spending guard: all of today's runs together (scheduled, catch-up and manual) use at most this many CLAUDE (paid)
+# requests. Free Gemini requests do not count here; they have their own limit (GEMINI_DAILY_CAP).
 DAILY_CAP = int(os.environ.get("AI_DAILY_CAP", "30"))
 
 
@@ -2729,16 +2772,19 @@ if __name__ == "__main__":
     run_log = load_run_log()
     used_before = int(run_log.get("ai_calls", 0))
     done_today = int(run_log.get("tech_published", 0))
-    AI_BUDGET = max(0, min(AI_BUDGET, DAILY_CAP - used_before))
+    CLAUDE_RUN_LEFT = max(0, DAILY_CAP - used_before)
     gemini_before = int(run_log.get("gemini_calls", 0))
     GEMINI_RUN_LEFT = max(0, GEMINI_DAILY_CAP - gemini_before)
+    AI_BUDGET = max(0, min(AI_BUDGET, CLAUDE_RUN_LEFT + (GEMINI_RUN_LEFT if GEMINI_KEY else 0)))
     print(f"Today is {today_name} (UTC). Order: {' -> '.join(plan)}. "
           f"Tech articles today so far: {done_today} of {ARTICLES_PER_DAY}.")
-    print(f"Claude ({MODEL}): {used_before} request(s) already used today by earlier runs; this run may use "
-          f"{AI_BUDGET} (daily cap {DAILY_CAP}). Gemini: "
-          + (f"{GEMINI_MODEL}, {GEMINI_RUN_LEFT} free request(s) left today." if GEMINI_KEY else "none (no GEMINI_API_KEY)."))
-    print("Checks and page data go to " + ("Gemini first (free), then Claude if it cannot answer."
-                                           if AI_FIRST != "claude" and GEMINI_KEY else "Claude first."))
+    gemini_first = bool(GEMINI_KEY) and AI_FIRST != "claude"
+    print("Checks and page data: " + ("Gemini first (free), Claude only if Gemini cannot answer." if gemini_first
+                                      else "Claude first."))
+    print("  Gemini (free): " + (f"{GEMINI_MODEL}, {gemini_before} used today, {GEMINI_RUN_LEFT} left (resets at midnight "
+                                 "Pacific time)." if GEMINI_KEY else "none (no GEMINI_API_KEY)."))
+    print(f"  Claude (paid): {MODEL}, {used_before} used today, {CLAUDE_RUN_LEFT} left (resets at midnight UTC).")
+    print(f"  This run may use {AI_BUDGET} request(s) in all.")
     print("Claude billing: " + (f"HALF PRICE batches (if no answer in {BATCH_WAIT // 60} min, sent normally)." if CLAUDE_BATCH
                                 else "normal requests (batches switched off with CLAUDE_BATCH=off)."))
     watch = []   # open cases due today or yesterday (the due-day watch)
@@ -2778,7 +2824,7 @@ if __name__ == "__main__":
             print(f"Case updates added in this run: {n} (no publishing slot used).")
     for job in plan:
         if AI_EXHAUSTED or AI_BUSY:
-            print(f"'{job}' did not run: Claude is {'overloaded' if AI_BUSY else 'unavailable (credit or key)'}. "
+            print(f"'{job}' did not run: both AI models are {'overloaded' if AI_BUSY else 'unavailable'}. "
                   "The catch-up run will try it again.")
             run_log["jobs"][job] = "cut"
             continue
@@ -2807,8 +2853,9 @@ if __name__ == "__main__":
                     result["update"], result["update_desk"] = up["file"], up["desk"]
             continue
         share = share_for(job, plan)
-        if share < 3:
-            print(f"Not enough Claude requests left today for '{job}' ({share}); it needs at least 3.")
+        need = 2 if AI_ARTICLES_PAUSED else 3   # an approved article: page data + check
+        if share < need:
+            print(f"Not enough AI requests left today for '{job}' ({share}); it needs at least {need}.")
             run_log["jobs"][job] = "cut"
             continue
         if job in ("updates", "duewatch"):
@@ -2834,7 +2881,7 @@ if __name__ == "__main__":
         run_log["tech_published"] = done_today
         run_log["tech_fields"] = sorted(fields_today)
         run_log["jobs"][job] = "cut" if (AI_BUSY or AI_EXHAUSTED) else ("published" if out else "done")
-    run_log["ai_calls"] = used_before + AI_CALLS
+    run_log["ai_calls"] = used_before + CLAUDE_CALLS
     run_log["gemini_calls"] = gemini_before + GEMINI_CALLS
     save_run_log(run_log)
     result["case_files"] = sorted(set(CASE_FILES))
@@ -2843,5 +2890,5 @@ if __name__ == "__main__":
     if BATCH_STATS["half"] or BATCH_STATS["normal"]:
         print(f"Claude billing this run: {BATCH_STATS['half']} request(s) at half price (batch), "
               f"{BATCH_STATS['normal']} at normal price.")
-    print(f"\nRun result: {result}  (Claude requests used: {AI_CALLS} in this run, "
-          f"{run_log['ai_calls']} today). Jobs today: {run_log['jobs']}")
+    print(f"\nRun result: {result}  (AI requests in this run: {GEMINI_CALLS} Gemini, "
+          f"{CLAUDE_CALLS} Claude; today: {run_log['gemini_calls']} Gemini, {run_log['ai_calls']} Claude). Jobs today: {run_log['jobs']}")
