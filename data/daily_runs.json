@@ -6,12 +6,13 @@
   "backlog": "done"
  },
  "ai_day": "2026-12-29",
- "ai_calls": 23,
+ "ai_calls": 28,
  "gemini_day": "2026-12-29",
- "gemini_calls": 10,
- "tech_published": 2,
+ "gemini_calls": 14,
+ "tech_published": 3,
  "tech_fields": [
   "chips and silicon",
-  "crypto"
+  "crypto",
+  "software"
  ]
 }

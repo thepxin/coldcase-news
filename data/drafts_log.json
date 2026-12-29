@@ -1244,6 +1244,14 @@
   "published": "2026-12-29T02:48:32Z",
   "status": "published"
  },
+ "published/2026-12-29-openssh-10-7-release-security-fixes-post-quantum.md": {
+  "article": "content/posts/2026-12-29-openssh-10-7-released-with-bug-fixes.md",
+  "first_seen": "2026-12-28T19:24:09Z",
+  "hash": "aba2545a8cc870b5",
+  "kind": "report",
+  "published": "2026-12-29T11:48:46Z",
+  "status": "published"
+ },
  "published/2026-12-29-sk-hynix-hbm4e-mass-production-eight-layer.md": {
   "article": "content/posts/2026-12-29-sk-hynix-hbm4e-mass-production.md",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -1261,9 +1269,6 @@
   ],
   "rules": 7,
   "status": "held"
- },
- "ready/openssh-10-7-release-security-fixes-post-quantum.md": {
-  "first_seen": "2026-12-28T19:24:09Z"
  },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
   "checked": "2026-12-29T10:38:17Z",

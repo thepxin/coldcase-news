@@ -1,21 +1,26 @@
 ================================================================
-SK hynix starts mass production of HBM4E memory, ahead of schedule by its own account
+OpenSSH 10.7 is released with an unprecedented number of bug fixes, the project states
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (179/280):
-SK hynix has completed development of its HBM4E memory and started mass production of an eight-layer, 32-gigabyte version.
+X (200/280):
+The OpenSSH project released OpenSSH 10.7 on December 28, 2026. It describes the update as having an unprecedented number of bug fixes.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-29-sk-hynix-hbm4e-mass-production/
+Every line sourced: https://coldcasetech.com/posts/2026-12-29-openssh-10-7-released-with-bug-fixes/
 
-#SK #HBM4E
+#OpenSSH #Software
 
 INSTAGRAM (post this caption with the image from the share kit):
-SK hynix has completed development of its HBM4E memory and started mass production of an eight-layer, 32-gigabyte version.
+The OpenSSH project released OpenSSH 10.7 on December 28, 2026. It describes the update as having an unprecedented number of bug fixes.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #sk #hbm4e #semiconductors #technews #tech
+#coldcasetech #openssh #software #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. According to the official OpenSSH release notes, version 10.7 was released on December 28, 2026, with more changes in 2.5 months than in the whole of 2025.
+2. The OpenSSH team states that it will make more frequent releases for now, and a future release will begin the process of removing support for compression.
+3. OpenSSH reports cases where a security bug found by artificial intelligence tools was later discovered by another researcher. Will you update more frequently?
