@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-29T18:10:01Z",
+   "outlet": "Ars Technica",
+   "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/"
+  },
+  {
+   "date": "2026-12-29T18:00:00Z",
+   "outlet": "Engadget",
+   "title": "Why your GoPro Webcam app won't open and how to fix it",
+   "url": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/"
+  },
+  {
+   "date": "2026-12-29T17:45:00Z",
+   "outlet": "Engadget",
+   "title": "The meaning behind the little arrow icons on your Android phone",
+   "url": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/"
+  },
+  {
+   "date": "2026-12-29T17:25:08Z",
+   "outlet": "Electrek",
+   "title": "BMW may have a luxury EV hit on its hands, and the sales numbers back it up",
+   "url": "https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/"
+  },
+  {
    "date": "2026-12-29T17:05:00Z",
    "outlet": "Xbox (Microsoft)",
    "title": "Introducing the Lunar New Year Special Edition Controller",
@@ -13,42 +37,18 @@
    "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/"
   },
   {
+   "date": "2026-12-29T17:00:00Z",
+   "outlet": "9to5Google",
+   "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
+   "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/"
+  },
+  {
    "date": "2026-12-29T16:55:00Z",
    "outlet": "9to5Google",
    "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
    "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/"
-  },
-  {
-   "date": "2026-12-29T16:45:00Z",
-   "outlet": "Engadget",
-   "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
-   "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/"
-  },
-  {
-   "date": "2026-12-29T16:45:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressi",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys"
-  },
-  {
-   "date": "2026-12-29T16:40:41Z",
-   "outlet": "Engadget",
-   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
-  },
-  {
-   "date": "2026-12-29T16:30:00Z",
-   "outlet": "9to5Google",
-   "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
-   "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/"
-  },
-  {
-   "date": "2026-12-29T16:27:09Z",
-   "outlet": "9to5Mac",
-   "title": "New Home Screen changes in the works for iPhone, per leak",
-   "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-29T17:11:52Z"
+ "updated": "2026-12-29T18:17:57Z"
 }
