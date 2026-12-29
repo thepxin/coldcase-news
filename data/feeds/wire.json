@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-29T15:05:42Z",
+   "date": "2026-12-29T17:05:00Z",
+   "outlet": "Xbox (Microsoft)",
+   "title": "Introducing the Lunar New Year Special Edition Controller",
+   "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/"
+  },
+  {
+   "date": "2026-12-29T17:03:22Z",
    "outlet": "9to5Mac",
-   "title": "iOS 27 has five new iPhone features I’ve been really loving",
-   "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving/"
+   "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
+   "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/"
   },
   {
-   "date": "2026-12-29T15:03:14Z",
-   "outlet": "Tom's Hardware",
-   "title": "Kioxia Exceria G3 4TB SSD Review — PCIe 5.0 Speed, QLC Limits",
-   "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review"
+   "date": "2026-12-29T16:55:00Z",
+   "outlet": "9to5Google",
+   "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
+   "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/"
   },
   {
-   "date": "2026-12-29T15:00:15Z",
-   "outlet": "Electrek",
-   "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
-   "url": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/"
-  },
-  {
-   "date": "2026-12-29T15:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
-  },
-  {
-   "date": "2026-12-29T14:57:26Z",
-   "outlet": "Electrek",
-   "title": "Volkswagen brings back a familiar name for its new affordable EV with Rivian tech",
-   "url": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/"
-  },
-  {
-   "date": "2026-12-29T14:47:00Z",
-   "outlet": "The Register",
-   "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
-  },
-  {
-   "date": "2026-12-29T14:45:00Z",
+   "date": "2026-12-29T16:45:00Z",
    "outlet": "Engadget",
-   "title": "Should you back up your security camera to an external drive?",
-   "url": "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/"
+   "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
+   "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/"
   },
   {
-   "date": "2026-12-29T14:15:49Z",
+   "date": "2026-12-29T16:45:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums"
+   "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressi",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys"
+  },
+  {
+   "date": "2026-12-29T16:40:41Z",
+   "outlet": "Engadget",
+   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/"
+  },
+  {
+   "date": "2026-12-29T16:30:00Z",
+   "outlet": "9to5Google",
+   "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+   "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/"
+  },
+  {
+   "date": "2026-12-29T16:27:09Z",
+   "outlet": "9to5Mac",
+   "title": "New Home Screen changes in the works for iPhone, per leak",
+   "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-29T15:17:56Z"
+ "updated": "2026-12-29T17:11:52Z"
 }
