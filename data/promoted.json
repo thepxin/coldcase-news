@@ -1942,12 +1942,14 @@
   "youtube_reel": "https://youtu.be/2JNlTd-ulLM"
  },
  "2026-12-29-google-gemini-safeguards-against-breaking-cryptography": {
-  "at": "2026-12-29T02:54:27Z",
+  "at": "2026-12-29T03:12:50Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5rnoblcsr2e",
+  "facebook": "2405787196823430",
+  "facebook_reel": "2405787196823430",
   "telegram": "266"
  },
  "_last_post": {
-  "facebook": "2026-12-28T23:56:49Z",
+  "facebook": "2026-12-29T03:12:50Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
