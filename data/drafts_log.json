@@ -1236,11 +1236,23 @@
   "published": "2026-12-28T14:52:33Z",
   "status": "published"
  },
- "ready/ansible-galaxy-offline-security-incident-investigation.md": {
-  "first_seen": "2026-12-28T19:24:09Z"
+ "published/2026-12-29-google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
+  "article": "content/posts/2026-12-29-google-gemini-safeguards-against-breaking-cryptography.md",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "a8322adedb04dd10",
+  "kind": "report",
+  "published": "2026-12-29T02:48:32Z",
+  "status": "published"
  },
- "ready/google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
-  "first_seen": "2026-12-28T02:46:04Z"
+ "ready/ansible-galaxy-offline-security-incident-investigation.md": {
+  "checked": "2026-12-29T02:45:06Z",
+  "first_seen": "2026-12-28T19:24:09Z",
+  "hash": "3e7e15d6b4b213b1",
+  "reasons": [
+   "Too much would change (7 lines reworded): date not found in sources: 2026-12-27 | date not found in sources: 2026-12-28 | date not found in sources: month 12, day 27 | date not found in sources: month 12, day 28."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/openssh-10-7-release-security-fixes-post-quantum.md": {
   "first_seen": "2026-12-28T19:24:09Z"

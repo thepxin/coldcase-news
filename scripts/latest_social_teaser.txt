@@ -1,32 +1,21 @@
 ================================================================
-NASA crew installs spare space station pump and leaves its fluid lines for a third spacewalk
+Google starts rolling out Gemini safeguards against breaking widely used cryptography
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (201/280):
-The spare pump module is bolted in on the space station, but four fluid lines still wait for a third spacewalk.
+X (206/280):
+Google DeepMind has started rolling out safeguards on Gemini Carbon and Neon intended to prevent their use in breaking widely used cryptography.
 
-Verdict: Partially Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-29-google-gemini-safeguards-against-breaking-cryptography/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-28-nasa-spare-pump-module-installed-space-station/
-
-#NASA #Space
+#Google #Gemini
 
 INSTAGRAM (post this caption with the image from the share kit):
-The spare pump module is bolted in on the space station, but four fluid lines still wait for a third spacewalk.
-
-NASA reports that a December 27 spacewalk installed a spare International Space Station pump, with four fluid lines left for a third spacewalk.
-
-Verdict: Partially Delivered.
+Google DeepMind has started rolling out safeguards on Gemini Carbon and Neon intended to prevent their use in breaking widely used cryptography.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nasa #space #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. NASA reported that the spare pump module was installed and bolted on the International Space Station on December 27.
-2. Four fluid lines remain to be connected, and NASA says a third spacewalk will be scheduled no earlier than Tuesday, December 29.
-3. The original plan called for fluid lines to be connected on this outing. Will the third spacewalk complete the job as planned?
+#coldcasetech #google #gemini #crypto #technews #tech
