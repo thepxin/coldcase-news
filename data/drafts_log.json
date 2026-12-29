@@ -1259,7 +1259,7 @@
  },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
   "first_seen": "2026-12-28T02:46:04Z",
-  "waits": 1,
+  "waits": 2,
   "waits_hash": "178ecfe703ac228a"
  },
  "ready/pointclickcare-senior-care-platform-back-online.md": {
