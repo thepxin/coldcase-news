@@ -1,21 +1,21 @@
 ================================================================
-Google starts rolling out Gemini safeguards against breaking widely used cryptography
+SK hynix starts mass production of HBM4E memory, ahead of schedule by its own account
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (206/280):
-Google DeepMind has started rolling out safeguards on Gemini Carbon and Neon intended to prevent their use in breaking widely used cryptography.
+X (179/280):
+SK hynix has completed development of its HBM4E memory and started mass production of an eight-layer, 32-gigabyte version.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-29-google-gemini-safeguards-against-breaking-cryptography/
+Every line sourced: https://coldcasetech.com/posts/2026-12-29-sk-hynix-hbm4e-mass-production/
 
-#Google #Gemini
+#SK #HBM4E
 
 INSTAGRAM (post this caption with the image from the share kit):
-Google DeepMind has started rolling out safeguards on Gemini Carbon and Neon intended to prevent their use in breaking widely used cryptography.
+SK hynix has completed development of its HBM4E memory and started mass production of an eight-layer, 32-gigabyte version.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #google #gemini #crypto #technews #tech
+#coldcasetech #sk #hbm4e #semiconductors #technews #tech
