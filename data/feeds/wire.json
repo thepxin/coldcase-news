@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-29T08:00:00Z",
+   "outlet": "Samsung",
+   "title": "Samsung To Showcase C-Lab Startups at CES 2027",
+   "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027"
+  },
+  {
+   "date": "2026-12-29T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "What causes your phone to get hot while charging and when should you be worried?",
+   "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/"
+  },
+  {
+   "date": "2026-12-28T23:30:00Z",
+   "outlet": "Engadget",
+   "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+   "url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/"
+  },
+  {
    "date": "2026-12-28T22:19:11Z",
    "outlet": "Electrek",
    "title": "The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?",
@@ -13,6 +31,12 @@
    "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"
   },
   {
+   "date": "2026-12-28T22:03:09Z",
+   "outlet": "The Register",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+  },
+  {
    "date": "2026-12-28T21:27:00Z",
    "outlet": "TechCrunch",
    "title": "Can a word-guessing game keep AI under control?",
@@ -23,32 +47,8 @@
    "outlet": "TechCrunch",
    "title": "Megaspeed now faces criminal charges in Singapore",
    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
-  },
-  {
-   "date": "2026-12-28T21:06:04Z",
-   "outlet": "Ars Technica",
-   "title": "Trump's attempts to prop up coal aren't working",
-   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
-  },
-  {
-   "date": "2026-12-28T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
-   "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/"
-  },
-  {
-   "date": "2026-12-28T20:58:44Z",
-   "outlet": "NASA",
-   "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
-  },
-  {
-   "date": "2026-12-28T20:50:38Z",
-   "outlet": "9to5Mac",
-   "title": "My MX Master 4 is even better now with this TextSniper shortcut",
-   "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-28T22:22:22Z"
+ "updated": "2026-12-29T00:17:53Z"
 }
