@@ -1,4 +1,7 @@
 {
+ "cases/glamsterdam-tentative-mainnet-date-january-26-update.md": {
+  "first_seen": "2026-12-29T13:56:45Z"
+ },
  "cases/path-of-exile-2-xbox-store-december-11-verdict.md": {
   "checked": "2026-12-28T14:45:45Z",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -8,6 +11,9 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "cases/vega-c-iride-six-radar-satellites-december-28-verdict.md": {
+  "first_seen": "2026-12-29T13:56:45Z"
  },
  "cases/where-winds-meet-jiangnan-december-25-verdict.md": {
   "checked": "2026-12-28T14:48:51Z",
@@ -1236,6 +1242,14 @@
   "published": "2026-12-28T14:52:33Z",
   "status": "published"
  },
+ "published/2026-12-29-artemis-iii-rocket-arrives-launch-pad-39b-update.md": {
+  "article": "content/posts/2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad.md",
+  "first_seen": "2026-12-29T13:56:45Z",
+  "hash": "be0602c11d384259",
+  "kind": "update",
+  "published": "2026-12-29T14:01:21Z",
+  "status": "published"
+ },
  "published/2026-12-29-google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
   "article": "content/posts/2026-12-29-google-gemini-safeguards-against-breaking-cryptography.md",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -1270,6 +1284,15 @@
   "rules": 7,
   "status": "held"
  },
+ "ready/claude-desktop-fraud-prevention-test-removed.md": {
+  "first_seen": "2026-12-29T13:56:45Z"
+ },
+ "ready/justice-department-18-charged-bank-account-takeover-ring.md": {
+  "first_seen": "2026-12-29T13:56:45Z"
+ },
+ "ready/nasa-third-spacewalk-begins-spare-pump-december-29.md": {
+  "first_seen": "2026-12-29T13:56:45Z"
+ },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
   "checked": "2026-12-29T10:38:17Z",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -1291,6 +1314,9 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "ready/sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
+  "first_seen": "2026-12-29T13:56:45Z"
  },
  "ready/university-of-arizona-systems-unavailable-incident.md": {
   "first_seen": "2026-12-28T19:24:09Z"
