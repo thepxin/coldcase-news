@@ -1368,5 +1368,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/nasa-crew-installs-spare-space-station-pump-and-leaves-its-fluid-lines-for-a-third-spacewalk-2o7b",
   "done": true
+ },
+ "content/posts/2026-12-29-google-gemini-safeguards-against-breaking-cryptography.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/google-starts-rolling-out-gemini-safeguards-against-breaking-widely-used-cryptography-3ai1",
+  "done": true
  }
 }
