@@ -22,7 +22,7 @@ sources:
   - outlet: "Blackboard"
     tier: "A"
     kind: "official"
-    date: "2026-01-01"
+    date: ""
     title: "Blackboard LMS Outage Updates"
     url: "https://www.blackboard.com/outage-updates"
   - outlet: "Blackboard"

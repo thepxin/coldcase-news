@@ -20,7 +20,7 @@ sources:
   - outlet: "ESA"
     tier: "A"
     kind: "official"
-    date: "2025-01-01"
+    date: "2026-12-02"
     title: "Gaia unveils two-billion-star map of our galaxy and beyond"
     url: "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
 social:
@@ -60,6 +60,7 @@ The agency stated that the fifth Gaia data release will come not before the end 
 
 - **2014-07-25**: The data collection period covered by Gaia Data Release 4 began ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)).
 - **2020-01-20**: The data collection period covered by Gaia Data Release 4 ended ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)).
+- **2026-12-02**: The European Space Agency released Gaia Data Release 4 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)).
 
 ## Details (as Reported)
 

@@ -87,8 +87,22 @@ def _values(text, include_words=False):
     return vals
 
 
+DAY_RANGE_MD = re.compile(MONTH_NAMES + r"\.?\s+(\d{1,2})\s*(?:to|through|until|and|[-–—])\s*(\d{1,2})(?:,?\s+((?:19|20)\d{2}))?\b", re.I)
+DAY_RANGE_DM = re.compile(r"\b(\d{1,2})\s*(?:to|through|until|and|[-–—])\s*(\d{1,2})\s+" + MONTH_NAMES + r"\.?,?(?:\s+((?:19|20)\d{2}))?\b", re.I)
+NUMBER_RANGE = re.compile(r"(?<![\w.\-/])(\d{1,3}(?:\.\d+)?)\s?[-–—]\s?(\d{1,3}(?:\.\d+)?)(?![\w\-/])")
+VERSION_V = re.compile(r"\bv(?=\d)", re.I)
+
+
 def _dates(text):
     full, partial, years = set(), set(), set()
+    # "Nov. 3 to 6, 2026" and "9-10 December": both ends of the range are stated
+    ranges = [(mn, a, b, y) for mn, a, b, y in DAY_RANGE_MD.findall(text)]
+    ranges += [(mn, a, b, y) for a, b, mn, y in DAY_RANGE_DM.findall(text)]
+    for mn, a, b, y in ranges:
+        for d in (int(a), int(b)):
+            if 1 <= d <= 31:
+                mo = MONTHS[mn.lower()[:3]]
+                (full.add((int(y), mo, d)) if y else partial.add((mo, d)))
     for m in ISO_DATE.finditer(text):
         y, mo, d = map(int, m.group(0).split("-"))
         full.add((y, mo, d))
@@ -110,7 +124,10 @@ def check_article(article_texts, sources, must_cite=None):
     cite the case's original sources, but must cite every NEW source."""
     problems = []
     text = "\n".join(article_texts)
-    src_text = "\n".join((s.get("title") or "") + "\n" + (s.get("excerpt") or "") for s in sources)
+    # The whole visible page counts, not only the article reader's extract: it leaves out bylines, notices and boxes.
+    src_text = "\n".join((s.get("title") or "") + "\n" + (s.get("excerpt") or "") + "\n" + (s.get("page_text") or "")
+                         for s in sources)
+    src_text = VERSION_V.sub("", src_text)   # "v26.11.2" states the figure 26.11.2
     src_urls = {_norm_url(s["url"]) for s in sources}
 
     # 1. links
@@ -127,8 +144,7 @@ def check_article(article_texts, sources, must_cite=None):
 
     # 3. dates and years
     s_full, s_partial, s_years = _dates(src_text)
-    for s in sources:
-        m = ISO_DATE.search(s.get("date") or "")
+    for m in [ISO_DATE.search(d or "") for s in sources for d in {s.get("date") or "", *(s.get("dates") or [])}]:
         if m:
             y, mo, d = map(int, m.group(0).split("-"))
             s_full.add((y, mo, d))
@@ -155,6 +171,9 @@ def check_article(article_texts, sources, must_cite=None):
 
     # 4. numbers
     src_vals = _values(_strip_for_numbers(src_text), include_words=True)
+    for a, b in NUMBER_RANGE.findall(src_text):   # "25-30 kilometres" states both 25 and 30
+        src_vals |= _values(f"{a} {b} {b}%", include_words=False) if re.search(
+            re.escape(b) + r"\s?(%|per ?cent)", src_text) else _values(f"{a} {b}", include_words=False)
     # A fall written with a minus sign ("-4.34%" in a price table) is reported in words ("down 4.34 per cent").
     for num in NEGATIVE_PCT.findall(src_text):
         try:

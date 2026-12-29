@@ -38,6 +38,9 @@ Two to four sourced sentences.
 
 Every open case and verdict, with its number and days overdue: https://coldcasetech.com/cases.json
 
+**The check never changes your text.** A wrong or missing fact holds the draft with a `.NOTE.md`; correct it, or add
+`checked: yes` under the headline if you opened the source and your line is right. Details: `drafts/README.md`.
+
 **Who can say what** (the site checks these before anything else; if one fails, a `.NOTE.md` says why):
 
 - The promise: only the company's or an official body's own page. A news report about a promise does not open a case.

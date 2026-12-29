@@ -35,8 +35,10 @@ publishes it first, ahead of case work and past the one-report-a-day rule. The l
 **Sourcing rule:** at least one official source (the company's own page, an SEC filing, a regulator) or articles
 from two different newsrooms. Two TechCrunch articles count as one newsroom.
 
-Before publishing, the site adds the page data and social posts, then runs its own independent claim-by-claim check.
-Every link must be an accepted, readable source. If anything fails, nothing is published and a
-`<name>.NOTE.md` appears here saying what to fix. Edit and commit again to retry.
+Before publishing, the site adds the page data and social posts, then checks the article once against your sources.
+**It never changes your text.** Every link must be an accepted, readable source. If a line is wrong or missing in the
+sources, nothing is published and a `<name>.NOTE.md` appears here with the line and what the source says. Correct it
+and commit, or, if you opened the source and your line is right, add `checked: yes` under the headline. Details:
+"When the check stops an article" in `drafts/README.md`.
 
 Published articles carry the byline "Written and edited by Rishit K. with AI assistance".

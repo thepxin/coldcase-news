@@ -21,7 +21,7 @@ If no story passes, nothing is published that day.
 import json
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlsplit, urlunsplit
 
 import requests
@@ -239,6 +239,145 @@ def plain_text(html):
         return re.sub(r"\s+", " ", doc.text_content()).strip()
     except Exception:
         return ""
+
+
+# ---------------------------------------------------------------- a page's own date, byline and full text (29 Dec 2026)
+# trafilatura guesses a publication date from anything on the page, image addresses included: an ESA article of
+# 9 December 2026 was read as "2024-04-01", and the checker then "corrected" the editor's right date to the wrong one.
+# It also leaves out the byline. page_facts reads both the way a visitor does.
+_MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+_MON = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
+_D_MDY = re.compile(r"\b" + _MON + r"\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\b", re.I)
+_D_DMY = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+" + _MON + r"\.?,?\s+(20\d\d)\b", re.I)
+_D_ISO = re.compile(r"\b(20\d\d)-(\d\d)-(\d\d)")
+_D_URL = re.compile(r"/(20\d\d)[/-](\d{1,2})[/-](\d{1,2})(?=[/-]|$)")
+_META_DATE = re.compile(r"^(article:published_time|og:article:published_time|date|dc\.?date(\.issued)?|dcterms\.(date|issued)|"
+                        r"publish-?_?date|pubdate|publication_?-?date|citation_publication_date|parsely-pub-date|"
+                        r"sailthru\.date|datepublished|release_?date)$", re.I)
+_DATE_LABEL = re.compile(r"\b(published|publication date|posted|issued|release date)\b", re.I)
+_UPDATE_LABEL = re.compile(r"\b(updated|modified|revised|reviewed)\b", re.I)
+_BLOCKS = {"p", "div", "li", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "br", "section", "article", "header", "td", "th",
+           "dt", "dd", "ul", "ol", "table", "blockquote", "figcaption", "main", "aside", "time", "address"}
+PAGE_TOP_CHARS = 700        # the lines around the title: byline, job title, company, date
+PAGE_TEXT_CHARS = 60000     # the visible page, for the free rule checks only (never sent to the AI)
+
+
+def _dates_in(text):
+    out = []
+    for rx, order in ((_D_ISO, "ymd"), (_D_MDY, "mdy"), (_D_DMY, "dmy")):
+        for m in rx.finditer(text or ""):
+            a, b, c = m.groups()
+            y, mo, d = ((a, b, c) if order == "ymd" else (c, _MONTHS[a[:3].lower()], b) if order == "mdy"
+                        else (c, _MONTHS[b[:3].lower()], a))
+            try:
+                out.append((m.start(), datetime(int(y), int(mo), int(d), tzinfo=timezone.utc)))
+            except ValueError:
+                pass
+    return [d for _, d in sorted(out, key=lambda x: x[0])]
+
+
+def visible_lines(html):
+    """The page's visible text as lines, in reading order, without scripts, menus and footers."""
+    try:
+        from lxml import html as lxml_html
+        doc = lxml_html.fromstring(html)
+    except Exception:
+        return []
+    for bad in doc.xpath("//script|//style|//noscript|//template|//svg|//nav|//footer|//form|//iframe|//head"):
+        try:
+            bad.drop_tree()
+        except Exception:
+            pass
+    out, buf = [], []
+
+    def flush():
+        line = re.sub(r"\s+", " ", "".join(buf)).strip()
+        buf.clear()
+        if line:
+            out.append(line)
+
+    def walk(el):
+        tag = el.tag if isinstance(el.tag, str) else ""
+        block = tag in _BLOCKS
+        if block:
+            flush()
+        if tag == "h1":
+            buf.append("\x02")
+        if tag:
+            if el.text:
+                buf.append(el.text)
+            if tag == "time":   # "2 hours ago" on screen: the exact day is in the tag
+                stamp = _D_ISO.search(el.get("datetime") or "")
+                if stamp and not _dates_in(el.text_content()):
+                    buf.append(f" {stamp.group(0)} ")
+        for child in el:
+            walk(child)
+            if child.tail:
+                buf.append(child.tail)
+        if block:
+            flush()
+
+    try:
+        walk(doc)
+        flush()
+    except RecursionError:
+        return []
+    return out
+
+
+def page_facts(html, url, now=None):
+    """{"date": "YYYY-MM-DD" or "", "dates": every date the page itself gives as its publication day, "page_top": the
+    lines around the title, "page_text": all visible text}. The date a visitor sees next to the title comes first,
+    then the page's own labels for machines, then a date in the address. Never a guess."""
+    now = now or datetime.now(timezone.utc)
+    fine = lambda d: d and datetime(1995, 1, 1, tzinfo=timezone.utc) <= d <= now + timedelta(days=1)
+    lines = visible_lines(html or "")
+    at = next((i for i, l in enumerate(lines) if "\x02" in l), None)
+    lines = [l.replace("\x02", "").strip() for l in lines]
+    seen, coded = [], []
+    if at is not None:
+        near = lines[max(0, at - 4):at] + lines[at + 1:at + 12]
+        size = 0
+        for i, l in enumerate(near):
+            size += len(l)
+            if size > 1500:
+                break
+            before = near[i - 1] if i else ""
+            days = [d for d in _dates_in(l) if fine(d)]
+            # a line that is only a date (with a byline or a label), not a sentence that mentions one
+            if days and len(l) <= 90 and not re.search(r"[a-z]{3,}[.!?](\s|$)", l):
+                updated = _UPDATE_LABEL.search(l) or (len(before) < 25 and _UPDATE_LABEL.search(before))
+                if not (updated and not _DATE_LABEL.search(l)):
+                    seen.append(days[0])
+    if not seen:
+        for l in lines:
+            m = _DATE_LABEL.search(l)
+            days = [d for d in _dates_in(l) if fine(d)]
+            if m and days and len(l) <= 90 and not _UPDATE_LABEL.search(l):
+                seen.append(days[0])
+                break
+    for m in re.finditer(r"<meta\b[^>]*>", html or "", re.I):
+        tag = m.group(0)
+        name = re.search(r"(?:name|property|itemprop)\s*=\s*[\"']?([^\"'\s>]+)", tag, re.I)
+        value = re.search(r"content\s*=\s*[\"']([^\"']+)", tag, re.I)
+        if name and value and _META_DATE.match(name.group(1)):
+            coded += [d for d in _dates_in(value.group(1)) if fine(d)][:1]
+    for m in re.finditer(r'"datePublished"\s*:\s*"([^"]+)"', html or ""):
+        coded += [d for d in _dates_in(m.group(1)) if fine(d)][:1]
+        break
+    m = _D_URL.search(url or "")
+    if m:
+        try:
+            coded.append(datetime(int(m[1]), int(m[2]), int(m[3]), tzinfo=timezone.utc))
+        except ValueError:
+            pass
+    every = []
+    for d in seen[:1] + coded:   # only the date by the title; later ones belong to related stories
+        if fine(d) and iso(d) not in every:
+            every.append(iso(d))
+    top = "" if at is None else " | ".join(l for l in lines[max(0, at - 3):at + 12] if l)[:PAGE_TOP_CHARS]
+    return {"date": every[0] if every else "", "dates": every, "page_top": top,
+            "page_text": "\n".join(l for l in lines if l)[:PAGE_TEXT_CHARS]}
 
 
 def extract(html, url):

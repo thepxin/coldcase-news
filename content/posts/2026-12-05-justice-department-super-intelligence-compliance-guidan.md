@@ -6,11 +6,14 @@ tags: ["Tech", "Policy and Privacy"]
 desk: "tech"
 verdict: ""
 status: "report"
-then: "The Department of Justice announced on November 4, 2026, the formation of its Super Intelligence Task Force, led by Associate Attorney General Stanley Woodward and Associate Deputy Attorney General Stephen Weiss ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force))."
+then: "The Department of Justice announced on November 5, 2026, the formation of its Super Intelligence Task Force, led by Associate Attorney General Stanley Woodward and Associate Deputy Attorney General Stephen Weiss ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force))."
 now: "On December 3, 2026, the Department announced guidance that prosecutors will use when evaluating corporate compliance programs at companies that develop, deploy or use Super Intelligence ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance))."
 verified: "2026-12-05"
 toolkit: "privacy"
 checked: "2026-12-05"
+corrections:
+  - date: "2026-12-29"
+    note: "An earlier version said the Department of Justice announced its Super Intelligence Task Force on November 4, 2026. The department's release is dated November 5, 2026."
 sourcing: "approved"
 models: ["claude-haiku-5-5", "claude-sonnet-5-5"]
 byline: "Rishit K."
@@ -20,7 +23,7 @@ sources:
   - outlet: "US Department of Justice"
     tier: "A"
     kind: "official"
-    date: "2026-11-04"
+    date: "2026-11-05"
     title: "Department of Justice Launches Super Intelligence Task Force"
     url: "https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force"
   - outlet: "US Department of Justice"
@@ -43,7 +46,7 @@ draft: false
 
 The United States Department of Justice announced on December 3, 2026, guidance that prosecutors will use when evaluating corporate compliance programs at companies that develop, deploy or use Super Intelligence ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance)). The Department stated that it is announcing the guidance in coordination with its Super Intelligence Task Force ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance)).
 
-The Department announced the formation of that task force on November 4, 2026 ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)). Its announcement stated that the task force, led by Associate Attorney General Stanley Woodward and Associate Deputy Attorney General Stephen Weiss, will ensure that American leadership in Super Intelligence is not compromised by misuse from foreign state and state-sponsored actors, transnational criminal organizations, and individual or corporate actors engaged in fraud or other unlawful conduct ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)).
+The Department announced the formation of that task force on November 5, 2026 ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)). Its announcement stated that the task force, led by Associate Attorney General Stanley Woodward and Associate Deputy Attorney General Stephen Weiss, will ensure that American leadership in Super Intelligence is not compromised by misuse from foreign state and state-sponsored actors, transnational criminal organizations, and individual or corporate actors engaged in fraud or other unlawful conduct ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)).
 
 Attorney General Todd Blanche stated that Super Intelligence technologies can introduce new ways in which criminal conduct can occur, and that the Department will continue responding to threats enabled by them ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance)). He added that, working alongside its interagency partners, the Department will continue investigating and prosecuting misconduct involving the technology ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance)).
 
@@ -61,12 +64,12 @@ The Department's announcement includes a link to a memorandum ([Department of Ju
 | Used by | Prosecutors evaluating corporate compliance programs | [Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance) |
 | Applies to | Companies that develop, deploy or use Super Intelligence | [Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance) |
 | Issued in coordination with | Super Intelligence Task Force | [Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance) |
-| Task force formed | November 4, 2026 | [Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force) |
+| Task force formed | November 5, 2026 | [Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force) |
 | Task force leaders | Stanley Woodward and Stephen Weiss | [Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force) |
 
 ## Timeline
 
-- **2026-11-04**: The Department of Justice announced the formation of its Super Intelligence Task Force ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)).
+- **2026-11-05**: The Department of Justice announced the formation of its Super Intelligence Task Force ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-launches-super-intelligence-task-force)).
 - **2026-12-03**: The Department announced compliance guidance for companies that develop, deploy or use Super Intelligence ([Department of Justice](https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance)).
 
 ## Details (as Reported)

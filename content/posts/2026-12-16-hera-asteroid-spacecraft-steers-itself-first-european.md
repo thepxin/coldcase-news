@@ -8,10 +8,13 @@ case_id: "CC-0189"
 verdict: ""
 status: "report"
 then: "During its two-year journey through deep space, Hera was steered manually from mission control, with engineers uploading its navigation commands in batches, according to the European Space Agency ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself))."
-now: "On April 1, 2024, the European Space Agency reported that Hera had fired its thrusters to change its course autonomously, using its own cameras to compute and perform the manoeuvre ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself))."
+now: "On December 9, 2026, the European Space Agency reported that Hera had fired its thrusters to change its course autonomously, using its own cameras to compute and perform the manoeuvre ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself))."
 verified: "2026-12-16"
 toolkit: "space"
 checked: "2026-12-16"
+corrections:
+  - date: "2026-12-29"
+    note: "An earlier version said the European Space Agency reported the manoeuvre on April 1, 2024. The agency's page is dated December 9, 2026. The wrong date came from our automated check, which misread the page."
 sourcing: "approved"
 models: ["claude-haiku-5-5", "claude-sonnet-5-5"]
 byline: "Rishit K."
@@ -21,7 +24,7 @@ sources:
   - outlet: "ESA"
     tier: "A"
     kind: "official"
-    date: "2024-04-01"
+    date: "2026-12-09"
     title: "Deep space first: Hera asteroid mission learns to fly itself"
     url: "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself"
 social:
@@ -36,7 +39,7 @@ cover:
 draft: false
 ---
 
-The European Space Agency's Hera spacecraft fired its thrusters to change its course autonomously, using its own cameras to compute and perform the manoeuvre, the agency reported on April 1, 2024 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)). The agency states that Hera is the first European deep space mission to do so ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)).
+The European Space Agency's Hera spacecraft fired its thrusters to change its course autonomously, using its own cameras to compute and perform the manoeuvre, the agency reported on December 9, 2026 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)). The agency states that Hera is the first European deep space mission to do so ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)).
 
 Ground control operators normally send carefully calculated commands for each step of a planned manoeuvre ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)). The fixed antenna that Hera uses to talk to Earth moves with the spacecraft, and contact is temporarily lost during manoeuvres ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)). Flight dynamics engineer Michael Mueller noted that the team could confirm success only a few hours later, when scheduled communication resumed ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)).
 
@@ -60,7 +63,7 @@ The system was activated again at around 100 kilometres from the asteroid pair (
 
 ## Timeline
 
-- **2024-04-01**: The European Space Agency reported the first autonomous course change by Hera ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)).
+- **2026-12-09**: The European Space Agency reported the first autonomous course change by Hera ([European Space Agency](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)).
 
 ## Details (as Reported)
 

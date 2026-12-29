@@ -297,8 +297,9 @@ C3. THE SITE'S FACT-CHECKER ASKS THESE QUESTIONS ABOUT EVERY LINE (copied from i
      definitions from what the sources state, not from what we infer?
 11l. Headline: does every part of it rest on what the sources state?
 11m. Does anything identify a private person in connection with wrongdoing, a relationship or a crime? Remove it.
-The site fixes small slips itself, but every fix it makes changes your byline from "Written and edited by" to
-"Written by ... edited with AI assistance". Your job is that it never has to.
+The site never fixes a line. A line its check finds wrong or missing in the sources holds the whole article until the
+editor corrects it. Your job is that nothing is held. Never write a "checked: yes" line: only the editor adds it, after
+opening the source himself.
 
 D. WORDS THE ROBOT REFUSES (anywhere, even inside a quotation; if a quotation contains one, do not quote it)
 12. lesson, lessons, takeaway, takeaways, we believe, in our view, we think, should consider, it is likely,

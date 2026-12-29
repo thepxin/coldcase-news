@@ -21,7 +21,7 @@ sources:
   - outlet: "Decart"
     tier: "A"
     kind: "official"
-    date: "2024-01-01"
+    date: ""
     title: "Decart Optimization Stack"
     url: "https://decart.ai/optimization-engine"
   - outlet: "Amazon"

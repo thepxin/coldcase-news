@@ -8,11 +8,14 @@ case_id: "CC-0140"
 case_of: "/posts/2026-12-06-bepicolombo-two-orbiters-separation-plan/"
 verdict: "Delivered"
 status: "closed"
-then: "On November 27, 2026, the European Space Agency announced that its Mercury Planetary Orbiter and the Japan Aerospace Exploration Agency's Mio orbiter would separate from one another on the night of December 9 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december))."
+then: "On December 4, 2026, the European Space Agency announced that its Mercury Planetary Orbiter and the Japan Aerospace Exploration Agency's Mio orbiter would separate from one another on the night of December 9 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december))."
 now: "The European Space Agency reported preliminary Doppler data indicating that the separation had taken place, followed by first signals from Mio and the Mercury Planetary Orbiter ([European Space Agency](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury))."
 verified: "2026-12-11"
 toolkit: "space"
 checked: "2026-12-11"
+corrections:
+  - date: "2026-12-29"
+    note: "An earlier version said the European Space Agency announced the separation plan on November 27, 2026. The agency's page is dated December 4, 2026. The wrong date came from our automated check, which misread the page."
 sourcing: "approved"
 models: ["claude-haiku-5-5", "claude-sonnet-5-5"]
 byline: "Rishit K."
@@ -22,7 +25,7 @@ sources:
   - outlet: "ESA"
     tier: "A"
     kind: "official"
-    date: "2026-11-27"
+    date: "2026-12-04"
     title: "BepiColombo orbiters to separate on 9–10 December"
     url: "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december"
   - outlet: "ESA"
@@ -63,7 +66,7 @@ The Japan Aerospace Exploration Agency received a first signal from Mio, which i
 
 ## Timeline
 
-- **2026-11-27**: The European Space Agency announced that the orbiters would separate on the night of December 9 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december)).
+- **2026-12-04**: The European Space Agency announced that the orbiters would separate on the night of December 9 ([European Space Agency](https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december)).
 - **2026-12-09**: Mission control gave the go for separation at 21:17 Central European Time, the agency reported ([European Space Agency](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)).
 
 ## Details (as Reported)

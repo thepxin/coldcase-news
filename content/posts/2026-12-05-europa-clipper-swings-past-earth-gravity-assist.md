@@ -20,7 +20,7 @@ sources:
   - outlet: "NASA"
     tier: "A"
     kind: "official"
-    date: "2017-12-01"
+    date: ""
     title: "Europa Clipper"
     url: "https://science.nasa.gov/mission/europa-clipper/"
   - outlet: "NASA"

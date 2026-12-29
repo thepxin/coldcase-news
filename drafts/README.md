@@ -4,7 +4,7 @@
 - **Chat desk (recommended):** check and polish your draft in a Claude chat with `MASTER_PROMPT.md`, approve it,
   then put it in `drafts/cases/` (verdicts, updates, open cases, reopenings) or `drafts/ready/` (news reports);
   see the README in each. Published word for word, byline "Written and edited by
-  Rishit K. with AI assistance". About half the AI cost.
+  Rishit K. with AI assistance". The check normally runs on Gemini's free requests.
 - **Plain draft (below):** put your draft here and the pipeline polishes it for you, byline "Written by Rishit K. ·
   edited with AI assistance". Approved articles in `drafts/cases/` and `drafts/ready/` always go first.
 
@@ -73,3 +73,24 @@ The next run publishes it ahead of everything else, case work included, even if 
 line itself is never published, and it is used up when the draft is published (the draft moves to
 `drafts/published/`). Several drafts with `first: yes` go oldest first. It does not get past the five-a-day limit:
 when today's five are out, it goes first tomorrow (or use **Run workflow → tech** above to publish it now).
+
+## When the check stops an article
+
+The check **never changes your text**. It reads your article against your sources once and points at lines:
+
+- **Wrong or missing in the source** (a different number, date, name or status, or a fact no source states): the
+  article is held. `<name>.NOTE.md` lists each line and what the source says instead.
+- **Small remarks** (wording, tone): the article is published as you wrote it. The remarks are in
+  `drafts/published/<name>.CHECK.md`. Read them if you like; nothing has to be done.
+
+**You opened the source and your line is right?** When the note offers it, add this line on its own under the headline
+and commit. The article then goes out exactly as you wrote it:
+
+```
+checked: yes
+```
+
+Use it only after opening the source yourself: our About page tells readers that you did. The line is never published.
+It does not work for a source that is missing, unreadable or not on our lists, for a sentence without a link, or for
+"Not Delivered" and "Partially Delivered" verdicts the sources do not support. Saying a company failed always needs a
+source that says so.

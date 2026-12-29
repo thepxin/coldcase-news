@@ -28,12 +28,14 @@ CASES_DIR = os.path.join(DRAFTS_DIR, "cases")   # approved case work: verdicts, 
 REPORTS_PER_DAY_WHILE_CASES_WAIT = 1            # case work first: one report a day while case drafts wait
 LOG_PATH = os.path.join("data", "drafts_log.json")
 # Raise this when the site's own checks are fixed: every held draft is then tried once more without being edited.
-RULES = 7
+RULES = 8   # 29 Dec 2026: the check flags lines instead of rewriting them, and reads dates and bylines properly
 FETCH_TRIES = 2          # each source page is tried twice in a run, RETRY_PAUSE seconds apart
 RETRY_PAUSE = 10
 # Archive fallback (11 Dec 2026): some official sites (nhtsa.gov, news.samsung.com/global) refuse GitHub's servers,
 # and some pages are built by script (binance.com). When a page cannot be read directly, the Internet Archive's copy
 # of the SAME page is read instead. The article still cites the original page; the copy only lets the robot read it.
+GUESSED_DAY = re.compile(r"-01$")   # a date guess on the 1st comes from an address like /2024/04/, not from the page
+MORE_TEXT_CHARS = 6000   # visible page text the article reader left out (captions, notices, boxes), for the checker
 ARCHIVE_API = "https://archive.org/wayback/available"
 ARCHIVE_SAVE = "https://web.archive.org/save/"
 ARCHIVE_UA = "ColdCaseTech/1.0 (+https://coldcasetech.com/about/; reading official pages cited by the editor)"
@@ -200,6 +202,22 @@ def take_first(text: str) -> tuple[str, bool]:
     return "\n".join(kept), first
 
 
+# "checked: yes" on its own line (29 Dec 2026): the editor opened the source and confirms the lines the check flagged.
+CHECKED_LINE = re.compile(r"^\s*\**\s*checked\s*:\s*(yes|y|true|no|n|false)\s*\**\s*$", re.I)
+
+
+def take_checked(text: str) -> tuple[str, bool]:
+    """Remove any "checked: yes" line. Returns (text without it, True when the editor confirmed the flagged lines)."""
+    ok, kept = False, []
+    for line in text.splitlines():
+        m = CHECKED_LINE.match(line)
+        if m:
+            ok = ok or m.group(1).lower() in ("yes", "y", "true")
+            continue
+        kept.append(line)
+    return "\n".join(kept), ok
+
+
 def is_first(path: str) -> bool:
     """True when the draft carries the editor's "first: yes" line."""
     try:
@@ -216,6 +234,7 @@ def parse_ready(text: str) -> dict:
     ignored, so the chat's code block can be pasted as it is. Text that went through Google Docs is repaired.
     A "first: yes" line (the editor's publish-next flag) is taken out and reported as "first"."""
     text, first = take_first(unmangle(text))
+    text, confirmed = take_checked(text)
     lines = [l for l in text.strip().splitlines() if not l.strip().startswith("```")]
     headline, kind = "", ""
     while lines and not headline:
@@ -244,7 +263,8 @@ def parse_ready(text: str) -> dict:
         if u not in links:
             links.append(u)
     return {"headline": headline, "type": kind, "fields": fields, "body": body, "links": links,
-            "words": len(re.sub(URL_RE, " ", body).split()), "html": bool(HTML_CITE.search(body)), "first": first}
+            "words": len(re.sub(URL_RE, " ", body).split()), "html": bool(HTML_CITE.search(body)), "first": first,
+            "checked": confirmed}
 
 
 def parse(text: str) -> dict:
@@ -379,6 +399,59 @@ def archive_note(tried: bool, outlet: dict) -> str:
     return ")."
 
 
+def read_facts(html: str, url: str, data: dict, text: str) -> dict:
+    """The date, byline and extra text of a page, for its entry in the sources list. A date the page does not give
+    itself is left empty (never the reader's guess from an image address); "read_on" then says when it was read."""
+    try:
+        from source_discovery import page_facts
+        facts = page_facts(html, url)
+    except Exception as e:
+        print(f"[drafts] {url}: the page's own date and byline could not be read ({str(e)[:80]}).")
+        facts = {"date": "", "dates": [], "page_top": "", "page_text": ""}
+    date, dates = facts["date"], list(facts["dates"])
+    if not date:
+        guess = str((data or {}).get("date") or "")[:10]
+        if re.match(r"^\d{4}-\d\d-\d\d$", guess) and not GUESSED_DAY.search(guess):
+            date = guess
+    have = " ".join((text or "").split()).lower()
+    more, size = [], 0
+    for line in facts["page_text"].splitlines():
+        flat = " ".join(line.split())
+        if len(flat) < 20 or flat.lower()[:80] in have or flat in more:
+            continue
+        size += len(flat)
+        if size > MORE_TEXT_CHARS:
+            break
+        more.append(flat)
+    out = {"date": date, "dates": dates, "page_top": facts["page_top"], "more_text": "\n".join(more),
+           "page_text": facts["page_text"]}
+    if not dates:
+        out["read_on"] = _now().strftime("%Y-%m-%d")
+    return out
+
+
+def for_ai(sources: list[dict]) -> list[dict]:
+    """The sources as the AI sees them: without the raw page text and the robot's own working fields."""
+    out = []
+    for s in sources:
+        x = {k: v for k, v in s.items() if k not in ("page_text", "dates", "read_on") and v != ""}
+        if not s.get("dates") and "read_on" in s:
+            x["date"] = "not stated on the page (do not judge any date by it)"
+        out.append(x)
+    return out
+
+
+def settle_dates(sources: list[dict], body: str, dates_of) -> None:
+    """A page can give two publication days (a US evening post is one day on screen and the next in its code). When
+    the editor's article names one of them, that is the one used on the page."""
+    full, _, _ = dates_of(body or "")
+    named = {f"{y:04d}-{m:02d}-{d:02d}" for y, m, d in full}
+    for s in sources:
+        hits = [d for d in s.get("dates") or [] if d in named]
+        if hits and s.get("date") not in named:
+            s["date"] = hits[0]
+
+
 def gather(links: list[str], cfg, fetch_html, extract, outlet_for, host_of, parse_date, iso, strip_tracking, extra=None,
            headline: str = "", editor=None, archive=None):
     """Open each link. Returns (sources, notes). Outlets on the approved list (data/sources.json) keep their tier;
@@ -457,8 +530,8 @@ def gather(links: list[str], cfg, fetch_html, extract, outlet_for, host_of, pars
             "kind": kind,
             "title": (data or {}).get("title") or url,
             "url": url,
-            "date": iso(parse_date((data or {}).get("date"))),
             "excerpt": text[:EXCERPT_CHARS],
+            **read_facts(html, url, data, text),
             **({"archive": copy} if copy else {}),
         })
     if len(links) > MAX_LINKS:
@@ -478,8 +551,8 @@ def enough_sources(sources: list[dict]) -> str:
             "different outlets.")
 
 
-def hold(path: str, log: dict, text: str, reasons: list[str], notes=(), now=None):
-    """Mark a draft as held and write the note next to it."""
+def hold(path: str, log: dict, text: str, reasons: list[str], notes=(), now=None, can_confirm: bool = False):
+    """Mark a draft as held and write the note next to it. can_confirm: the editor may settle it with "checked: yes"."""
     now = now or _now()
     name = os.path.basename(path)
     entry = log.setdefault(key(path), {})
@@ -493,6 +566,8 @@ def hold(path: str, log: dict, text: str, reasons: list[str], notes=(), now=None
         lines += ["", "## Links", ""] + [f"- {n}" for n in notes]
     lines += ["", "## Then", "",
               f"Edit `{name}` and save it (Commit changes). A changed draft is tried again in the next run.",
+              *(["", "**You opened the source and your line is right?** Add this line on its own under the headline, and "
+                 "the article goes out exactly as you wrote it:", "", "```", "checked: yes", "```", ""] if can_confirm else []),
               "This note is replaced or removed automatically. Lines you are unsure of can simply be deleted.", ""]
     with open(note_path(path), "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
@@ -539,18 +614,17 @@ def should_wait(log: dict, path: str, text: str, notes: list) -> bool:
     return True
 
 
-def write_changes(target: str, article_file: str, fixes: list) -> str:
-    """List every line the site changed in an approved article, next to the published draft."""
-    path = os.path.splitext(target)[0] + ".CHANGES.md"
-    out = [f"# Lines the site changed before publishing", "",
-           f"Published as `{article_file}`. Your approved text is `{os.path.basename(target)}`.",
-           "Because lines were changed, the page says \"Written by Rishit K. · edited with AI assistance\".", ""]
-    for i, (old, new) in enumerate(fixes, 1):
-        out += [f"## {i}", "", "Was:", "", f"> {old}", "", "Now:", "", f"> {new}" if new else "> (deleted)", ""]
-    out += ["If a change is wrong, edit the article file in `content/posts/` (and tell the checker why next time)."]
+def write_notes(target: str, article_file: str, notes: list, confirmed: bool = False) -> str:
+    """Lines the check pointed at although the article was published exactly as written (nothing was changed)."""
+    path = os.path.splitext(target)[0] + ".CHECK.md"
+    out = ["# Published as you wrote it, with notes", "",
+           f"Published as `{article_file}`. The check changed nothing.",
+           ("You confirmed these lines with `checked: yes`:" if confirmed else
+            "These are small points that did not stop it. Change the article only if you agree:"), ""]
+    out += [f"- {n}" for n in notes]
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
-    print(f"[drafts] the site changed {len(fixes)} line(s); the list is in {path}")
+    print(f"[drafts] {len(notes)} note(s) for the editor are in {path}; the article was not changed")
     return path
 
 
