@@ -1,7 +1,4 @@
 {
- "cases/glamsterdam-tentative-mainnet-date-january-26-update.md": {
-  "first_seen": "2026-12-29T13:56:45Z"
- },
  "cases/path-of-exile-2-xbox-store-december-11-verdict.md": {
   "checked": "2026-12-28T14:45:45Z",
   "first_seen": "2026-12-28T02:46:04Z",
@@ -1248,6 +1245,14 @@
   "hash": "be0602c11d384259",
   "kind": "update",
   "published": "2026-12-29T14:01:21Z",
+  "status": "published"
+ },
+ "published/2026-12-29-glamsterdam-tentative-mainnet-date-january-26-update.md": {
+  "article": "content/posts/2026-12-07-glamsterdam-hoodi-testnet-activation-schedule.md",
+  "first_seen": "2026-12-29T13:56:45Z",
+  "hash": "32524841d1a2ed9d",
+  "kind": "update",
+  "published": "2026-12-29T16:47:55Z",
   "status": "published"
  },
  "published/2026-12-29-google-gemini-cryptanalysis-safeguards-carbon-neon.md": {
