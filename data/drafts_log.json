@@ -1258,10 +1258,19 @@
   "first_seen": "2026-12-28T19:24:09Z"
  },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
-  "first_seen": "2026-12-28T02:46:04Z"
+  "first_seen": "2026-12-28T02:46:04Z",
+  "waits": 1,
+  "waits_hash": "178ecfe703ac228a"
  },
  "ready/pointclickcare-senior-care-platform-back-online.md": {
-  "first_seen": "2026-12-28T02:46:04Z"
+  "checked": "2026-12-29T05:51:31Z",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "409d93c104557817",
+  "reasons": [
+   "The site could not fix these lines: date not found in sources: 2026-12-25 | date not found in sources: month 12, day 25."
+  ],
+  "rules": 7,
+  "status": "held"
  },
  "ready/sk-hynix-hbm4e-mass-production-eight-layer.md": {
   "first_seen": "2026-12-28T02:46:04Z"
