@@ -16,7 +16,7 @@ from source_discovery import (discover, evaluate, load_config, find_update, find
                               TECH_AREAS, fetch_html, extract, outlet_for, host_of, parse_date, iso, strip_tracking)
 
 # Claude writes AND fact-checks every case (the fact-check is a separate request that never sees the writing step).
-MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
+MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-6")
 client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"], max_retries=0)  # retries are handled below
 
 AI_EXHAUSTED = False   # True once the API credit is used up (or today's cap is reached): stop everything
