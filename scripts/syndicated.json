@@ -1383,5 +1383,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/sk-hynix-starts-mass-production-of-hbm4e-memory-ahead-of-schedule-by-its-own-account-344i",
   "done": true
+ },
+ "content/posts/2026-12-30-ansible-galaxy-offline-security-incident.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/ansible-galaxy-is-offline-over-a-security-incident-the-ansible-community-states-2l1m",
+  "done": true
  }
 }
