@@ -1,26 +1,18 @@
 {
  "cases/path-of-exile-2-xbox-store-december-11-verdict.md": {
-  "checked": "2026-12-28T14:45:45Z",
+  "checked": "2026-12-30T08:46:04Z",
   "first_seen": "2026-12-28T02:46:04Z",
   "hash": "e71c749111e994a0",
   "reasons": [
-   "Verdict not supported by the sources."
+   "\"- The game carries a rating of Mature 17+, for blood and gore, nudity and violence ([Xbox](https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx)).\" -> the sources do not state this",
+   "\"- Members of Xbox Game Pass Essential, Premium or Ultimate can play it through the cloud, according to the store ([Xbox](https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx)).\" -> the source says: Cloud playable with XBOX Game Pass Essential, Premium or Ultimate. Game purchase required.",
+   "\"| Terms | Free to play | Free to play | [Xbox Wire](https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/), [Xbox](https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx) |\" -> the source says: Cloud playable with XBOX Game Pass Essential, Premium or Ultimate. Game purchase required. Ad-supported streaming with XBOX account. Game purchase required."
   ],
-  "rules": 7,
+  "rules": 8,
   "status": "held"
  },
  "cases/vega-c-iride-six-radar-satellites-december-28-verdict.md": {
   "first_seen": "2026-12-29T13:56:45Z"
- },
- "cases/where-winds-meet-jiangnan-december-25-verdict.md": {
-  "checked": "2026-12-28T14:48:51Z",
-  "first_seen": "2026-12-28T02:46:04Z",
-  "hash": "a84c8ce37e942658",
-  "reasons": [
-   "Verdict not supported by the sources."
-  ],
-  "rules": 7,
-  "status": "held"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -1293,6 +1285,14 @@
   "hash": "84e432199b1f5e6b",
   "kind": "report",
   "published": "2026-12-30T05:42:21Z",
+  "status": "published"
+ },
+ "published/2026-12-30-where-winds-meet-jiangnan-december-25-verdict.md": {
+  "article": "content/posts/2026-12-30-where-winds-meet-jiangnan-expansion-launch.md",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "a84c8ce37e942658",
+  "kind": "closed",
+  "published": "2026-12-30T08:49:35Z",
   "status": "published"
  },
  "ready/claude-desktop-fraud-prevention-test-removed.md": {
