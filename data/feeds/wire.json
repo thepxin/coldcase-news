@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-30T00:14:24Z",
+   "outlet": "9to5Mac",
+   "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+   "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
+  },
+  {
+   "date": "2026-12-30T00:02:26Z",
+   "outlet": "TechCrunch",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+  },
+  {
+   "date": "2026-12-30T00:00:00Z",
+   "outlet": "Engadget",
+   "title": "The reason why some USB ports are white",
+   "url": "https://www.engadget.com/2354142/reason-why-usb-ports-white/"
+  },
+  {
    "date": "2026-12-29T23:24:45Z",
    "outlet": "The Verge",
    "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
@@ -25,30 +43,12 @@
    "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev/"
   },
   {
-   "date": "2026-12-29T23:05:08Z",
-   "outlet": "9to5Mac",
-   "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-   "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/"
-  },
-  {
    "date": "2026-12-29T23:03:57Z",
    "outlet": "Electrek",
    "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
    "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/"
-  },
-  {
-   "date": "2026-12-29T23:00:00Z",
-   "outlet": "Engadget",
-   "title": "What Apple's iCloud link checks could mean for your security",
-   "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/"
-  },
-  {
-   "date": "2026-12-29T22:49:58Z",
-   "outlet": "Engadget",
-   "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-   "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-29T23:30:28Z"
+ "updated": "2026-12-30T00:18:05Z"
 }
