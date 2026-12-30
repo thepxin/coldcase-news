@@ -1,28 +1,26 @@
 ================================================================
-Ansible Galaxy is offline over a security incident, the Ansible Community states
+NASA begins third spacewalk to finish installing a spare space station pump
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (200/280):
-Ansible Galaxy remains offline during a security incident investigation, the Ansible Community states. Containment measures are in place.
+X (198/280):
+NASA reports that a third spacewalk began on December 29, 2026 to finish installing a spare pump module on the International Space Station.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-30-ansible-galaxy-offline-security-incident/
+Every line sourced: https://coldcasetech.com/posts/2026-12-30-nasa-third-spacewalk-spare-pump-module/
 
-#Ansible #Galaxy
+#NASA #Space
 
 INSTAGRAM (post this caption with the image from the share kit):
-Ansible Galaxy remains offline during a security incident investigation, the Ansible Community states. Containment measures are in place.
-
-Ansible Galaxy will remain offline during an active investigation of a security incident, an Ansible Community notice of December 28 states.
+NASA reports that a third spacewalk began on December 29, 2026 to finish installing a spare pump module on the International Space Station.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #ansible #galaxy #software #technews #tech
+#coldcasetech #nasa #space #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The Ansible Community notice, updated on December 28, 2026, says Ansible Galaxy will remain offline during the security incident investigation.
-2. The notice was first posted on December 26, 2026. On December 27 the author said there was still no estimated time for the work.
-3. Containment measures include credential rotation and invalidating all Galaxy sessions. What comes next once forensic analysis concludes?
+1. Receipt: NASA's official blog reported that the third spacewalk began at 7:06 in the morning, Eastern time, on December 29, 2026.
+2. The clock: the spacewalk was scheduled for approximately 7:30 in the morning, with a length of about six and a half hours. Did the schedule hold?
+3. Fact: the crew is to connect four fluid lines to finish installing the spare pump module and then move the failed module to a storage platform. What comes after that?
