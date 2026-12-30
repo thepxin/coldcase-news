@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "date": "2026-12-30T15:08:53Z",
+   "outlet": "Tom's Hardware",
+   "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype"
+  },
+  {
+   "date": "2026-12-30T15:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+  },
+  {
+   "date": "2026-12-30T14:58:50Z",
+   "outlet": "9to5Mac",
+   "title": "New iPhone 20 Pro leak signals an unexpected size change",
+   "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/"
+  },
+  {
+   "date": "2026-12-30T14:45:00Z",
+   "outlet": "9to5Google",
+   "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
+   "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/"
+  },
+  {
+   "date": "2026-12-30T14:40:59Z",
+   "outlet": "The Register",
+   "title": "Airport departure board has lost the GPS plot",
+   "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595"
+  },
+  {
+   "date": "2026-12-30T14:36:40Z",
+   "outlet": "The Register",
+   "title": "International Space Station chills out during the holidays",
+   "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603"
+  },
+  {
    "date": "2026-12-30T14:00:00Z",
    "outlet": "The Verge",
    "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
@@ -11,44 +47,8 @@
    "outlet": "Electrek",
    "title": "Are EVs really ready for prime time? This delivery fleet is putting that to the test",
    "url": "https://electrek.co/2026/12/30/are-evs-really-ready-for-prime-time-this-delivery-fleet-is-putting-that-to-the-test/"
-  },
-  {
-   "date": "2026-12-30T13:51:35Z",
-   "outlet": "IEEE Spectrum",
-   "title": "Top Tech 2027",
-   "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/"
-  },
-  {
-   "date": "2026-12-30T13:21:12Z",
-   "outlet": "Electrek",
-   "title": "I found the perfect bike light for e-bike riders who forget to turn on their lights",
-   "url": "https://electrek.co/2026/12/30/i-found-the-perfect-bike-light-for-e-bike-riders-who-forget-to-turn-on-their-lights/"
-  },
-  {
-   "date": "2026-12-30T13:20:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application ",
-   "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
-  },
-  {
-   "date": "2026-12-30T13:15:00Z",
-   "outlet": "Engadget",
-   "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
-   "url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/"
-  },
-  {
-   "date": "2026-12-30T13:11:00Z",
-   "outlet": "The Register",
-   "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-   "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365"
-  },
-  {
-   "date": "2026-12-30T13:00:53Z",
-   "outlet": "Engadget",
-   "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
-   "url": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-30T14:11:48Z"
+ "updated": "2026-12-30T15:17:58Z"
 }
