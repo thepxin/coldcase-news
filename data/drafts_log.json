@@ -1,15 +1,26 @@
 {
  "cases/ethereum-pause-attester-slashings-january-7-2027.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
+  "checked": "2026-12-30T14:43:12Z",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "86359666321cf3d0",
+  "reasons": [
+   "\"| Hoodi and Sepolia test networks | January 7, 2027 | Scheduled | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |\" -> the sources do not state this"
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "cases/helldivers-2-dune-warbond-december-15-verdict.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
+  "checked": "2026-12-30T14:41:59Z",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "aed995ce64247a04",
+  "reasons": [
+   "No source dated on or after 2026-12-10 (when the case was opened) could report the outcome. A verdict needs a source that states what happened; until then the case stays 'Overdue, no outcome stated'."
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "cases/nasa-space-station-cooling-restored-third-spacewalk-verdict.md": {
   "first_seen": "2026-12-30T11:42:00Z"
- },
- "cases/vega-c-iride-six-radar-satellites-december-28-verdict.md": {
-  "first_seen": "2026-12-29T13:56:45Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -1306,6 +1317,14 @@
   "hash": "1dcba61ed013d555",
   "kind": "closed",
   "published": "2026-12-30T11:48:37Z",
+  "status": "published"
+ },
+ "published/2026-12-30-vega-c-iride-six-radar-satellites-december-28-verdict.md": {
+  "article": "content/posts/2026-12-30-vega-c-launches-six-iride-radar-satellites.md",
+  "first_seen": "2026-12-29T13:56:45Z",
+  "hash": "56c95277298c4504",
+  "kind": "closed",
+  "published": "2026-12-30T14:43:52Z",
   "status": "published"
  },
  "published/2026-12-30-where-winds-meet-jiangnan-december-25-verdict.md": {
