@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "USSF-494",
-   "net": "2027-01-04T00:11:00Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "Amazon Leo (LF-05)",
    "net": "2027-01-07T23:49:00Z",
    "pad": "Cape Canaveral SFS, FL, USA",
@@ -17,6 +8,15 @@
    "provider": "SpaceX",
    "rocket": "Falcon 9",
    "status": "TBC"
+  },
+  {
+   "mission": "USSF-494",
+   "net": "2027-01-08T23:02:00Z",
+   "pad": "Vandenberg SFB, CA, USA",
+   "precision": "Minute",
+   "provider": "SpaceX",
+   "rocket": "Falcon 9",
+   "status": "Go"
   },
   {
    "mission": "USSF-xxx (\"R-10\")",
@@ -58,5 +58,5 @@
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-30T18:17:55Z"
+ "updated": "2026-12-30T21:17:49Z"
 }
