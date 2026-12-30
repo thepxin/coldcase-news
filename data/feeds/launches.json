@@ -1,15 +1,6 @@
 {
  "items": [
   {
-   "mission": "Starlink Group 15-19",
-   "net": "2027-01-02T17:38:00Z",
-   "pad": "Vandenberg SFB, CA, USA",
-   "precision": "Minute",
-   "provider": "SpaceX",
-   "rocket": "Falcon 9",
-   "status": "Go"
-  },
-  {
    "mission": "USSF-494",
    "net": "2027-01-04T00:11:00Z",
    "pad": "Vandenberg SFB, CA, USA",
@@ -53,10 +44,19 @@
    "provider": "ULA",
    "rocket": "Atlas V N22",
    "status": "Go"
+  },
+  {
+   "mission": "JSDF SDA Demonstration satellite",
+   "net": "2027-01-22T06:00:00Z",
+   "pad": "Spaceport Kii, Japan",
+   "precision": "Minute",
+   "provider": "Space One",
+   "rocket": "KAIROS",
+   "status": "Go"
   }
  ],
  "source": "The Space Devs (Launch Library 2)",
  "source_url": "https://thespacedevs.com/llapi",
  "status": "ok",
- "updated": "2026-12-30T03:17:55Z"
+ "updated": "2026-12-30T09:17:55Z"
 }

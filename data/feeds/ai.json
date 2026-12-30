@@ -1851,8 +1851,15 @@
   "muse-wonder-max-vs-claude-fable-5-high"
  ],
  "releases": {
-  "fetched": "2026-12-29T12:18:22Z",
+  "fetched": "2026-12-30T09:21:08Z",
   "items": [
+   {
+    "access": "API access",
+    "date": "2026-12-22",
+    "link": "https://platform.kimi.ai/docs/platform-changelog",
+    "name": "Kimi K3.2 Flash",
+    "org": "Moonshot"
+   },
    {
     "access": "Limited access",
     "date": "2026-12-21",
@@ -2125,13 +2132,6 @@
     "link": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1",
     "name": "Gemini 3.6 Flash Image (Nano Banana 2.1)",
     "org": "Google DeepMind"
-   },
-   {
-    "access": "Open weights (unrestricted)",
-    "date": "2026-10-05",
-    "link": "https://reflection.ai/blog/introducing-beam",
-    "name": "Beam 1.0",
-    "org": "Reflection"
    }
   ],
   "license": "CC BY 4.0",
@@ -2139,5 +2139,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-29T12:18:22Z"
+ "updated": "2026-12-30T09:21:08Z"
 }
