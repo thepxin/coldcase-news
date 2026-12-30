@@ -1978,6 +1978,14 @@
   "facebook_reel": "1158867300286200",
   "telegram": "271"
  },
+ "2026-12-30-path-of-exile-2-xbox-store-release": {
+  "at": "2026-12-30T11:52:58Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5v47pbnof2e",
+  "facebook": "1642972544184202",
+  "facebook_reel": "1642972544184202",
+  "telegram": "273",
+  "youtube_reel": "https://youtu.be/Qz7OWxAdtBc"
+ },
  "2026-12-30-where-winds-meet-jiangnan-expansion-launch": {
   "at": "2026-12-30T08:54:10Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5usa5lp3t2w",
@@ -1985,11 +1993,11 @@
   "youtube_reel": "https://youtu.be/eYkPdTHYLSQ"
  },
  "_last_post": {
-  "facebook": "2026-12-30T07:16:15Z",
+  "facebook": "2026-12-30T11:52:57Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-30": 1
+  "2026-12-30": 2
  },
  "_reels": {
   "2026-12-02": {
