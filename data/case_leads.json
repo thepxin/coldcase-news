@@ -1,29 +1,36 @@
 {
  "2026-10-30-apple-14-inch-macbook-pro-m6-november-6": {
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0022",
   "sources": [
    {
     "outlet": "Tom's Hardware",
     "tier": "B",
-    "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-    "date": "2026-12-24"
+    "title": "LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade",
+    "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+    "date": "2026-12-29"
    },
    {
-    "outlet": "Wired",
+    "outlet": "Engadget",
     "tier": "B",
-    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-    "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-    "date": "2026-12-25"
+    "title": "These 5 MacBook Pro settings can help boost your productivity",
+    "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+    "date": "2026-12-29"
    },
    {
-    "outlet": "9to5Mac",
+    "outlet": "Electrek",
     "tier": "B",
-    "title": "Apple finally made a touchscreen MacBook: Here's when the rest of the lineup may follow",
-    "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
-    "date": "2026-12-26"
+    "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
+    "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+    "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+    "date": "2026-12-29"
    }
   ]
  },
@@ -63,7 +70,7 @@
   ]
  },
  "2026-12-09-path-of-exile-2-xbox-release-listing": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": true,
   "cc": "CC-0153",
   "sources": [
@@ -79,42 +86,14 @@
     "tier": "A",
     "title": "Path of Exile 2",
     "url": "https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx",
+    "date": "2026-12-30"
+   },
+   {
+    "outlet": "9to5Google",
+    "tier": "B",
+    "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+    "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
     "date": "2026-12-29"
-   }
-  ]
- },
- "2026-10-28-apple-siri-ai-new-languages-end-of-year": {
-  "date": "2026-12-15",
-  "past_due": false,
-  "cc": "CC-0015",
-  "sources": [
-   {
-    "outlet": "Apple",
-    "tier": "A",
-    "title": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-    "date": "2026-12-14"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "New 'iPhone 20' leak raises a very big question about Apple's lineup",
-    "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
-    "date": "2026-12-10"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "HomeView 27.3 adds support for new languages and regional variants",
-    "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-support-for-new-languages-and-regional-variants/",
-    "date": "2026-12-11"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-    "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-    "date": "2026-12-11"
    }
   ]
  },
@@ -133,7 +112,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -154,25 +133,11 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
    {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
-   },
-   {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
     "title": "Four Generations of XBOX, One Game Pass Subscription, and Countless Ways to Play This Holiday",
@@ -185,28 +150,21 @@
     "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
     "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
     "date": "2026-12-22"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Introducing the Lunar New Year Special Edition Controller",
+    "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
-    "url": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -220,69 +178,55 @@
     "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
     "url": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
     "date": "2026-12-22"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Introducing the Lunar New Year Special Edition Controller",
+    "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
-   {
-    "outlet": "NASA",
-    "tier": "A",
-    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-    "date": "2026-12-21"
-   },
    {
     "outlet": "9to5Google",
     "tier": "B",
     "title": "Google finally says the quiet part out loud",
     "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
     "date": "2026-12-22"
-   }
-  ]
- },
- "2026-11-21-nvidia-vera-cpu-racks-early-2027": {
-  "date": "2026-12-15",
-  "past_due": false,
-  "cc": "CC-0087",
-  "sources": [
-   {
-    "outlet": "NVIDIA",
-    "tier": "A",
-    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-    "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-    "date": "2026-12-01"
    },
    {
-    "outlet": "NVIDIA",
-    "tier": "A",
-    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-    "date": "2026-12-01"
-   },
-   {
-    "outlet": "The Register",
+    "outlet": "IEEE Spectrum",
     "tier": "B",
-    "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-    "date": "2026-12-11"
+    "title": "Who Gets the Moon’s Radio Spectrum?",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "MIT Technology Review",
+    "tier": "B",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
    {
     "outlet": "Samsung",
     "tier": "A",
-    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
-    "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
-    "date": "2026-12-21"
+    "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+    "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+    "date": "2026-12-17"
    },
    {
     "outlet": "Samsung",
@@ -308,7 +252,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -320,13 +264,6 @@
     "date": "2026-12-16"
    },
    {
-    "outlet": "Electrek",
-    "tier": "B",
-    "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead",
-    "url": "https://electrek.co/2026/12/14/elon-musk-tesla-aws-dojo-compute-spacex/",
-    "date": "2026-12-14"
-   },
-   {
     "outlet": "TechCrunch",
     "tier": "B",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -334,44 +271,37 @@
     "date": "2026-12-28"
    },
    {
-    "outlet": "The Verge",
+    "outlet": "Tom's Hardware",
     "tier": "B",
-    "title": "The Pixel Tag is almost the best Android tracker around",
-    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-    "date": "2026-12-28"
+    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-10-30-apple-macbook-pro-proled-xdr-november-6": {
-  "date": "2026-12-27",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0020",
   "sources": [
    {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "These 5 MacBook Pro settings can help boost your productivity",
+    "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+    "date": "2026-12-29"
+   },
+   {
     "outlet": "Tom's Hardware",
     "tier": "B",
-    "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
-    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-    "date": "2026-12-24"
-   },
-   {
-    "outlet": "Wired",
-    "tier": "B",
-    "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-    "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-    "date": "2026-12-25"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "Apple finally made a touchscreen MacBook: Here's when the rest of the lineup may follow",
-    "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
-    "date": "2026-12-26"
+    "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+    "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -525,30 +455,30 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "2026 XBOX Console Experience Wrap Up",
-    "url": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
-    "date": "2026-12-21"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Simple Tools, Impossible Creations",
-    "url": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
-    "date": "2026-12-22"
-   },
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
     "title": "The Elder Scrolls: A Legacy of Innovation",
     "url": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
     "date": "2026-12-28"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Introducing the Lunar New Year Special Edition Controller",
+    "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+    "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+    "date": "2026-12-29"
    }
   ]
  },
@@ -574,7 +504,7 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
@@ -672,7 +602,7 @@
   ]
  },
  "2026-12-07-where-winds-meet-jiangnan-expansion-launch": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0148",
   "sources": [
@@ -756,7 +686,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -770,17 +700,10 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
-    "url": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -796,11 +719,11 @@
     "date": "2026-12-22"
    },
    {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
-    "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
-    "date": "2026-12-27"
+    "outlet": "Xbox (Microsoft)",
+    "tier": "A",
+    "title": "Introducing the Lunar New Year Special Edition Controller",
+    "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+    "date": "2026-12-29"
    }
   ]
  },
@@ -917,21 +840,28 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-    "date": "2026-12-23"
+    "title": "NASA Awards Program Analysis, Support Services Contract",
+    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "IEEE Spectrum",
+    "tier": "B",
+    "title": "Who Gets the Moon’s Radio Spectrum?",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-12-12-spyro-a-realm-beyond-launch-date": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "past_due": false,
   "cc": "CC-0168",
   "sources": [
@@ -969,6 +899,62 @@
     "title": "Webb Telescope Brings Hidden Stars to Light",
     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
     "date": "2026-12-28"
+   }
+  ]
+ },
+ "2026-12-27-apple-14-inch-macbook-pro-m6-availability": {
+  "date": "2026-12-30",
+  "past_due": false,
+  "cc": "CC-0022",
+  "sources": [
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "LG teases 3.46-pound, 17-inch RTX 5060 laptop — ‘world’s lightest 17-inch Aerominum laptop with GeForce RTX 5060 graphics’ weighs less than the 14-inch Razer Blade",
+    "url": "https://www.tomshardware.com/laptops/gaming-laptops/lg-teases-the-worlds-lightest-3-46-pound-17-inch-rtx-5060-laptop-it-weighs-less-than-a-14-inch-razer-blade",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "These 5 MacBook Pro settings can help boost your productivity",
+    "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
+    "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+    "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+    "date": "2026-12-29"
+   }
+  ]
+ },
+ "2026-12-27-apple-macbook-pro-proled-xdr-availability": {
+  "date": "2026-12-30",
+  "past_due": false,
+  "cc": "CC-0020",
+  "sources": [
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "These 5 MacBook Pro settings can help boost your productivity",
+    "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+    "date": "2026-12-29"
+   },
+   {
+    "outlet": "Tom's Hardware",
+    "tier": "B",
+    "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
+    "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+    "date": "2026-12-29"
    }
   ]
  }

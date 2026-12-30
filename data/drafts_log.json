@@ -1279,15 +1279,13 @@
   "published": "2026-12-29T10:42:24Z",
   "status": "published"
  },
- "ready/ansible-galaxy-offline-security-incident-investigation.md": {
-  "checked": "2026-12-29T02:45:06Z",
+ "published/2026-12-30-ansible-galaxy-offline-security-incident-investigation.md": {
+  "article": "content/posts/2026-12-30-ansible-galaxy-offline-security-incident.md",
   "first_seen": "2026-12-28T19:24:09Z",
   "hash": "3e7e15d6b4b213b1",
-  "reasons": [
-   "Too much would change (7 lines reworded): date not found in sources: 2026-12-27 | date not found in sources: 2026-12-28 | date not found in sources: month 12, day 27 | date not found in sources: month 12, day 28."
-  ],
-  "rules": 7,
-  "status": "held"
+  "kind": "report",
+  "published": "2026-12-30T02:51:31Z",
+  "status": "published"
  },
  "ready/claude-desktop-fraud-prevention-test-removed.md": {
   "first_seen": "2026-12-29T13:56:45Z"

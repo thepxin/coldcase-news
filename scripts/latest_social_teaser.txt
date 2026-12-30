@@ -1,26 +1,28 @@
 ================================================================
-OpenSSH 10.7 is released with an unprecedented number of bug fixes, the project states
+Ansible Galaxy is offline over a security incident, the Ansible Community states
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
 X (200/280):
-The OpenSSH project released OpenSSH 10.7 on December 28, 2026. It describes the update as having an unprecedented number of bug fixes.
+Ansible Galaxy remains offline during a security incident investigation, the Ansible Community states. Containment measures are in place.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-29-openssh-10-7-released-with-bug-fixes/
+Every line sourced: https://coldcasetech.com/posts/2026-12-30-ansible-galaxy-offline-security-incident/
 
-#OpenSSH #Software
+#Ansible #Galaxy
 
 INSTAGRAM (post this caption with the image from the share kit):
-The OpenSSH project released OpenSSH 10.7 on December 28, 2026. It describes the update as having an unprecedented number of bug fixes.
+Ansible Galaxy remains offline during a security incident investigation, the Ansible Community states. Containment measures are in place.
+
+Ansible Galaxy will remain offline during an active investigation of a security incident, an Ansible Community notice of December 28 states.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #openssh #software #technews #tech
+#coldcasetech #ansible #galaxy #software #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. According to the official OpenSSH release notes, version 10.7 was released on December 28, 2026, with more changes in 2.5 months than in the whole of 2025.
-2. The OpenSSH team states that it will make more frequent releases for now, and a future release will begin the process of removing support for compression.
-3. OpenSSH reports cases where a security bug found by artificial intelligence tools was later discovered by another researcher. Will you update more frequently?
+1. The Ansible Community notice, updated on December 28, 2026, says Ansible Galaxy will remain offline during the security incident investigation.
+2. The notice was first posted on December 26, 2026. On December 27 the author said there was still no estimated time for the work.
+3. Containment measures include credential rotation and invalidating all Galaxy sessions. What comes next once forensic analysis concludes?
