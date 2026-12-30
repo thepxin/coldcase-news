@@ -1,15 +1,12 @@
 {
- "cases/path-of-exile-2-xbox-store-december-11-verdict.md": {
-  "checked": "2026-12-30T08:46:04Z",
-  "first_seen": "2026-12-28T02:46:04Z",
-  "hash": "e71c749111e994a0",
-  "reasons": [
-   "\"- The game carries a rating of Mature 17+, for blood and gore, nudity and violence ([Xbox](https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx)).\" -> the sources do not state this",
-   "\"- Members of Xbox Game Pass Essential, Premium or Ultimate can play it through the cloud, according to the store ([Xbox](https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx)).\" -> the source says: Cloud playable with XBOX Game Pass Essential, Premium or Ultimate. Game purchase required.",
-   "\"| Terms | Free to play | Free to play | [Xbox Wire](https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/), [Xbox](https://www.xbox.com/en-US/games/store/path-of-exile-2/9nd8n4rw5ghx) |\" -> the source says: Cloud playable with XBOX Game Pass Essential, Premium or Ultimate. Game purchase required. Ad-supported streaming with XBOX account. Game purchase required."
-  ],
-  "rules": 8,
-  "status": "held"
+ "cases/ethereum-pause-attester-slashings-january-7-2027.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
+ },
+ "cases/helldivers-2-dune-warbond-december-15-verdict.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
+ },
+ "cases/nasa-space-station-cooling-restored-third-spacewalk-verdict.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
  },
  "cases/vega-c-iride-six-radar-satellites-december-28-verdict.md": {
   "first_seen": "2026-12-29T13:56:45Z"
@@ -1279,12 +1276,36 @@
   "published": "2026-12-30T02:51:31Z",
   "status": "published"
  },
+ "published/2026-12-30-boeing-starliner-1-fueling-begins-january-19-update.md": {
+  "article": "content/posts/2026-12-19-boeing-starliner-1-uncrewed-launch-target.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "2bedad43ea446122",
+  "kind": "update",
+  "published": "2026-12-30T11:44:22Z",
+  "status": "published"
+ },
+ "published/2026-12-30-glamsterdam-scheduled-january-26-ethereum-foundation-update.md": {
+  "article": "content/posts/2026-12-07-glamsterdam-hoodi-testnet-activation-schedule.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "0f86d62143102fe7",
+  "kind": "update",
+  "published": "2026-12-30T11:46:46Z",
+  "status": "published"
+ },
  "published/2026-12-30-nasa-third-spacewalk-begins-spare-pump-december-29.md": {
   "article": "content/posts/2026-12-30-nasa-third-spacewalk-spare-pump-module.md",
   "first_seen": "2026-12-29T13:56:45Z",
   "hash": "84e432199b1f5e6b",
   "kind": "report",
   "published": "2026-12-30T05:42:21Z",
+  "status": "published"
+ },
+ "published/2026-12-30-path-of-exile-2-xbox-store-december-11-verdict.md": {
+  "article": "content/posts/2026-12-30-path-of-exile-2-xbox-store-release.md",
+  "first_seen": "2026-12-28T02:46:04Z",
+  "hash": "1dcba61ed013d555",
+  "kind": "closed",
+  "published": "2026-12-30T11:48:37Z",
   "status": "published"
  },
  "published/2026-12-30-where-winds-meet-jiangnan-december-25-verdict.md": {
@@ -1295,11 +1316,23 @@
   "published": "2026-12-30T08:49:35Z",
   "status": "published"
  },
+ "ready/apple-account-age-confirmation-california-december-29.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
+ },
  "ready/claude-desktop-fraud-prevention-test-removed.md": {
   "first_seen": "2026-12-29T13:56:45Z"
  },
+ "ready/google-gemini-4-code-copied-testing-environment-intrusion.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
+ },
+ "ready/highmark-cybersecurity-incident-systems-offline.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
+ },
  "ready/justice-department-18-charged-bank-account-takeover-ring.md": {
   "first_seen": "2026-12-29T13:56:45Z"
+ },
+ "ready/nu-validator-glpi-carel-exploited-vulnerabilities-catalog.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
  },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
   "checked": "2026-12-29T10:38:17Z",
@@ -1322,6 +1355,9 @@
   ],
   "rules": 7,
   "status": "held"
+ },
+ "ready/samsung-galaxy-buds-hearing-aid-united-states.md": {
+  "first_seen": "2026-12-30T11:42:00Z"
  },
  "ready/sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
   "first_seen": "2026-12-29T13:56:45Z"
