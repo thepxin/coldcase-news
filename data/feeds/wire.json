@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-31T09:15:00Z",
-   "outlet": "The Register",
-   "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-   "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"
+   "date": "2026-12-31T12:00:03Z",
+   "outlet": "Ars Technica",
+   "title": "The best cars Ars Technica drove in 2026",
+   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
   },
   {
-   "date": "2026-12-31T08:30:00Z",
-   "outlet": "The Register",
-   "title": "Phishers created fake video conference to fool CEO into giving up his password",
-   "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+   "date": "2026-12-31T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regula",
+   "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored"
   },
   {
-   "date": "2026-12-31T05:06:20Z",
+   "date": "2026-12-31T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "2026’s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+  },
+  {
+   "date": "2026-12-31T12:00:00Z",
+   "outlet": "The Verge",
+   "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+   "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+  },
+  {
+   "date": "2026-12-31T12:00:00Z",
+   "outlet": "Wired",
+   "title": "6 App Settings I Changed for a Better New Year",
+   "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"
+  },
+  {
+   "date": "2026-12-31T11:38:47Z",
    "outlet": "Engadget",
-   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
-   "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+   "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+   "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
   },
   {
-   "date": "2026-12-31T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2026 December 31 – A Year of Launches",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+   "date": "2026-12-31T11:33:00Z",
+   "outlet": "The Register",
+   "title": "Microsoft Windows woefully behind the times at keeping time",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
   },
   {
-   "date": "2026-12-31T05:00:00Z",
-   "outlet": "NASA",
-   "title": "Counting Down to 2027: One",
-   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
-  },
-  {
-   "date": "2026-12-30T23:13:41Z",
-   "outlet": "Electrek",
-   "title": "China just rolled out a massive 25 MW offshore wind turbine",
-   "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/"
-  },
-  {
-   "date": "2026-12-30T23:09:50Z",
-   "outlet": "9to5Mac",
-   "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
-   "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/"
-  },
-  {
-   "date": "2026-12-30T23:04:48Z",
-   "outlet": "Engadget",
-   "title": "The TVs from CES 2027 that have been announced so far",
-   "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
+   "date": "2026-12-31T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals throug",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second"
   }
  ],
  "status": "ok",
- "updated": "2026-12-31T09:17:55Z"
+ "updated": "2026-12-31T12:17:54Z"
 }
