@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2026-12-31T12:00:03Z",
-   "outlet": "Ars Technica",
-   "title": "The best cars Ars Technica drove in 2026",
-   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
+   "date": "2026-12-31T14:15:00Z",
+   "outlet": "9to5Google",
+   "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
+   "url": "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/"
   },
   {
-   "date": "2026-12-31T12:00:00Z",
+   "date": "2026-12-31T14:00:03Z",
+   "outlet": "IEEE Spectrum",
+   "title": "Here’s to a Year of Innovating Interestingly",
+   "url": "https://spectrum.ieee.org/weird-times-in-tech"
+  },
+  {
+   "date": "2026-12-31T13:57:20Z",
    "outlet": "Tom's Hardware",
-   "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794 — customer endures 57-day RMA ordeal and contacts regula",
-   "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored"
+   "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, tim",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
   },
   {
-   "date": "2026-12-31T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "2026’s biggest power play",
-   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   "date": "2026-12-31T13:55:47Z",
+   "outlet": "Electrek",
+   "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+   "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/"
   },
   {
-   "date": "2026-12-31T12:00:00Z",
-   "outlet": "The Verge",
-   "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-   "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"
+   "date": "2026-12-31T13:52:56Z",
+   "outlet": "Electrek",
+   "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+   "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/"
   },
   {
-   "date": "2026-12-31T12:00:00Z",
-   "outlet": "Wired",
-   "title": "6 App Settings I Changed for a Better New Year",
-   "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"
+   "date": "2026-12-31T13:42:15Z",
+   "outlet": "9to5Mac",
+   "title": "9to5Mac Product of the Year: iPhone Duo",
+   "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo/"
   },
   {
-   "date": "2026-12-31T11:38:47Z",
+   "date": "2026-12-31T13:20:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance — year-on-year 10% speed bump is welcome news for open-source ga",
+   "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers"
+  },
+  {
+   "date": "2026-12-31T13:15:00Z",
    "outlet": "Engadget",
-   "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
-   "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/"
-  },
-  {
-   "date": "2026-12-31T11:33:00Z",
-   "outlet": "The Register",
-   "title": "Microsoft Windows woefully behind the times at keeping time",
-   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
-  },
-  {
-   "date": "2026-12-31T11:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals throug",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second"
+   "title": "Every browser has to add this privacy switch in 2027",
+   "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-31T12:17:54Z"
+ "updated": "2026-12-31T14:24:19Z"
 }
