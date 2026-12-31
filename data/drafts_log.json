@@ -19,9 +19,6 @@
   "rules": 8,
   "status": "held"
  },
- "cases/nasa-space-station-cooling-restored-third-spacewalk-verdict.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1333,6 +1330,14 @@
   "hash": "a84c8ce37e942658",
   "kind": "closed",
   "published": "2026-12-30T08:49:35Z",
+  "status": "published"
+ },
+ "published/2026-12-31-nasa-space-station-cooling-restored-third-spacewalk-verdict.md": {
+  "article": "content/posts/2026-12-31-nasa-restores-space-station-cooling-loop.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "3fe943afa65aa179",
+  "kind": "closed",
+  "published": "2026-12-31T02:52:54Z",
   "status": "published"
  },
  "ready/apple-account-age-confirmation-california-december-29.md": {

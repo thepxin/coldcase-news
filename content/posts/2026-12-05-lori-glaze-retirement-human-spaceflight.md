@@ -31,6 +31,9 @@ social:
   x: "The National Aeronautics and Space Administration announced that Lori Glaze will retire on December 31, with Joel Montalbano acting in her place.\n\nOpen case: due Thursday, December 31. We check every day.\n\nEvery line sourced: https://coldcasetech.com/posts/2026-12-05-lori-glaze-retirement-human-spaceflight/\n\n#LoriGlaze #Space"
   instagram: "The National Aeronautics and Space Administration announced that Lori Glaze will retire on December 31, with Joel Montalbano acting in her place.\n\nOpen case: due Thursday, December 31. We check every day.\n\nFull story and every source: link in bio.\n\nColdCaseTech · An independent record of technology's promises\n\n#coldcasetech #loriglaze #space #technews #tech"
   tags: ["LoriGlaze"]
+snapshots:
+  - date: "2026-12-31"
+    url: "https://web.archive.org/web/20261231025400/https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80"
   alt: "Lori Glaze will retire as head of human spaceflight, effective December 31"

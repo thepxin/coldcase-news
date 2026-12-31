@@ -112,7 +112,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -133,10 +133,17 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -161,10 +168,17 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -189,10 +203,17 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+    "date": "2026-12-30"
+   },
    {
     "outlet": "9to5Google",
     "tier": "B",
@@ -217,17 +238,10 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
-    "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
-    "date": "2026-12-17"
-   },
    {
     "outlet": "Samsung",
     "tier": "A",
@@ -252,7 +266,7 @@
   ]
  },
  "2026-12-07-anthropic-openai-cryptography-weaknesses-migration": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0147",
   "sources": [
@@ -301,7 +315,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -455,7 +469,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -469,16 +483,16 @@
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Introducing the Lunar New Year Special Edition Controller",
-    "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+    "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+    "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
     "date": "2026-12-29"
    },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
-    "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
-    "url": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
-    "date": "2026-12-29"
+    "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
+    "url": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+    "date": "2026-12-30"
    }
   ]
  },
@@ -686,7 +700,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -700,17 +714,10 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
-   {
-    "outlet": "Xbox (Microsoft)",
-    "tier": "A",
-    "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
-    "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
-    "date": "2026-12-19"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -840,7 +847,7 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [
@@ -861,7 +868,7 @@
   ]
  },
  "2026-12-12-spyro-a-realm-beyond-launch-date": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "past_due": false,
   "cc": "CC-0168",
   "sources": [
@@ -954,6 +961,55 @@
     "tier": "B",
     "title": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
     "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
+    "date": "2026-12-29"
+   }
+  ]
+ },
+ "2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad": {
+  "date": "2026-12-31",
+  "past_due": false,
+  "cc": "CC-0230",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+    "date": "2026-12-30"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+    "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+    "date": "2026-12-30"
+   }
+  ]
+ },
+ "2026-12-03-openai-funds-aws-credits-for-customers": {
+  "date": "2026-12-31",
+  "past_due": false,
+  "cc": "CC-0128",
+  "sources": [
+   {
+    "outlet": "AWS",
+    "tier": "A",
+    "title": "CVE-2026-156608",
+    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-240-aws/",
+    "date": "2026-12-30"
+   },
+   {
+    "outlet": "AWS",
+    "tier": "A",
+    "title": "CVE-2026-156608",
+    "url": "https://aws.amazon.com/security/security-bulletins/2026-240-aws/",
+    "date": "2026-12-30"
+   },
+   {
+    "outlet": "MIT Technology Review",
+    "tier": "B",
+    "title": "Four predictions for cybersecurity in 2027",
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
     "date": "2026-12-29"
    }
   ]
