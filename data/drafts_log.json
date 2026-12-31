@@ -1357,7 +1357,17 @@
   "status": "published"
  },
  "ready/apple-account-age-confirmation-california-december-29.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
+  "checked": "2026-12-31T11:49:24Z",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "aa20e8c2e08798b0",
+  "reasons": [
+   "\"A support document that Apple published on December 29, 2026 applies its California age requirements to new accounts created on or after that day ([Apple](https://support.apple.com/en-us/149442)).\" -> the sources do not state this",
+   "\"Apple published age requirements on December 29, 2026 for new Apple Accounts created in California on or after that day.\" -> the sources do not state this",
+   "\"Apple now applies age requirements to new Apple Accounts created in California on or after December 29, 2026, according to a support document it published that day ([Apple](https://support.apple.com/en-us/149442)).\" -> the sources do not state this",
+   "\"- **2026-12-29**: Apple published the support document for California ([Apple](https://support.apple.com/en-us/149442)).\" -> the sources do not state this"
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "ready/google-gemini-4-code-copied-testing-environment-intrusion.md": {
   "first_seen": "2026-12-30T11:42:00Z"
@@ -1366,7 +1376,14 @@
   "first_seen": "2026-12-30T11:42:00Z"
  },
  "ready/justice-department-18-charged-bank-account-takeover-ring.md": {
-  "first_seen": "2026-12-29T13:56:45Z"
+  "checked": "2026-12-31T11:43:02Z",
+  "first_seen": "2026-12-29T13:56:45Z",
+  "hash": "97c2dcf933528289",
+  "reasons": [
+   "No approved source or newsroom could be read (price tables alone do not count)."
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "ready/nu-validator-glpi-carel-exploited-vulnerabilities-catalog.md": {
   "first_seen": "2026-12-30T11:42:00Z"
@@ -1398,7 +1415,14 @@
   "first_seen": "2026-12-30T11:42:00Z"
  },
  "ready/sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
-  "first_seen": "2026-12-29T13:56:45Z"
+  "checked": "2026-12-31T11:47:13Z",
+  "first_seen": "2026-12-29T13:56:45Z",
+  "hash": "a5cfcb3ddc104661",
+  "reasons": [
+   "\"A federal directive requires civilian agencies of the United States to prioritize rapid remediation of high-risk vulnerabilities, specifically those listed in the Known Exploited Vulnerabilities Catalog ([Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)).\" -> the source says: BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities."
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "ready/university-of-arizona-systems-unavailable-incident.md": {
   "checked": "2026-12-31T08:43:58Z",
