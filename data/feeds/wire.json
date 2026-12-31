@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2026-12-31T09:15:00Z",
+   "outlet": "The Register",
+   "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442"
+  },
+  {
+   "date": "2026-12-31T08:30:00Z",
+   "outlet": "The Register",
+   "title": "Phishers created fake video conference to fool CEO into giving up his password",
+   "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+  },
+  {
    "date": "2026-12-31T05:06:20Z",
    "outlet": "Engadget",
    "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
@@ -35,20 +47,8 @@
    "outlet": "Engadget",
    "title": "The TVs from CES 2027 that have been announced so far",
    "url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/"
-  },
-  {
-   "date": "2026-12-30T22:59:07Z",
-   "outlet": "The Verge",
-   "title": "The EPA won’t pull the plug on its online archive just yet",
-   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
-  },
-  {
-   "date": "2026-12-30T22:56:06Z",
-   "outlet": "9to5Mac",
-   "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
-   "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-31T06:09:13Z"
+ "updated": "2026-12-31T09:17:55Z"
 }
