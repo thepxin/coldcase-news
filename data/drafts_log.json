@@ -1385,6 +1385,14 @@
   "published": "2026-12-31T14:46:51Z",
   "status": "published"
  },
+ "published/2026-12-31-university-of-arizona-systems-unavailable-incident.md": {
+  "article": "content/posts/2026-12-31-university-of-arizona-systems-cybersecurity-incident.md",
+  "first_seen": "2026-12-28T19:24:09Z",
+  "hash": "8298915cbcddf9c4",
+  "kind": "report",
+  "published": "2026-12-31T16:43:25Z",
+  "status": "published"
+ },
  "ready/apple-account-age-confirmation-california-december-29.md": {
   "checked": "2026-12-31T11:49:24Z",
   "first_seen": "2026-12-30T11:42:00Z",
@@ -1455,17 +1463,6 @@
   "hash": "a5cfcb3ddc104661",
   "reasons": [
    "\"A federal directive requires civilian agencies of the United States to prioritize rapid remediation of high-risk vulnerabilities, specifically those listed in the Known Exploited Vulnerabilities Catalog ([Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)).\" -> the source says: BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities."
-  ],
-  "rules": 8,
-  "status": "held"
- },
- "ready/university-of-arizona-systems-unavailable-incident.md": {
-  "checked": "2026-12-31T08:43:58Z",
-  "first_seen": "2026-12-28T19:24:09Z",
-  "hash": "39f02cdb21847e6c",
-  "reasons": [
-   "\"Winter session classes will be briefly delayed ([University of Arizona](https://it.arizona.edu/incident)).\" -> the source says: December 29, 2026 5:31 p.m. - Winter session classes: Students and instructors participating in winter session classes have received a text message asking them to provide a personal email address so that they can access Brightspace (D2L). Classes resumed today.",
-   "\"| Winter session classes | Briefly delayed | [University of Arizona](https://it.arizona.edu/incident) |\" -> the source says: December 29, 2026 5:31 p.m. - Winter session classes: Students and instructors participating in winter session classes have received a text message asking them to provide a personal email address so that they can access Brightspace (D2L). Classes resumed today."
   ],
   "rules": 8,
   "status": "held"
