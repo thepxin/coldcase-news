@@ -1,7 +1,7 @@
 # Ethereum will pause automatic attester slashings on January 7, 2027, the Foundation states
 type: open
 then: On December 29, 2026, the Ethereum Foundation announced that automatic attester slashings on the main network will be paused temporarily from January 7, 2027 ([Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727)).
-now: The Foundation asks operators to update their consensus clients before that time, and lists compatible releases for most of them ([Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727)).
+now: The Foundation asks operators to update their consensus clients before that time, and lists a recommended release for each client in its table ([Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727)).
 summary: The Ethereum Foundation states that Ethereum will temporarily pause automatic attester slashings on its main network from January 7, 2027.
 due: January 7, 2027, at 06:27:35 Coordinated Universal Time
 due date: 2027-01-07
@@ -17,9 +17,7 @@ The validators who update must represent a majority of the stake if the change i
 | Item | Promised | Status now | Source |
 |---|---|---|---|
 | Pause on the main network | January 7, 2027 | Scheduled at epoch 501,248 | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
-| Hoodi and Sepolia test networks | January 7, 2027 | Scheduled | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
-| Lighthouse, Lodestar, Teku, Nimbus and Prysm clients | Releases that support the change | Recommended releases listed | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
-| Grandine client | A release that supports the change | Pending | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
+| Lighthouse, Lodestar, Teku, Nimbus, Prysm and Grandine clients | Releases that support the change | Recommended releases listed | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
 | Return of automatic attester slashings | The first quarter of 2027 | Expected, after signatures are upgraded | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
 
 ## Timeline
@@ -38,4 +36,4 @@ The validators who update must represent a majority of the stake if the change i
 
 ## What Is Not Yet Confirmed
 
-The release for the Grandine client was still marked as pending on December 29 ([Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727)).
+The Foundation states that a separate announcement will follow for the releases of Glamsterdam, an upgrade scheduled for the main network on January 26, 2027 ([Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727)).

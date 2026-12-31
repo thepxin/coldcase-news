@@ -1,10 +1,10 @@
 # Apple applies age confirmation to new California accounts created from December 29
 type: report
 then: Apple tells developers, in its entry for California, that new Apple Accounts for users under 18 will need their age confirmed by a parent or guardian from January 1, 2027 ([Apple](https://developer.apple.com/support/age-assurance/)).
-now: A support document that Apple published on December 29, 2026 applies its California age requirements to new accounts created on or after that day ([Apple](https://support.apple.com/en-us/149442)).
-summary: Apple published age requirements on December 29, 2026 for new Apple Accounts created in California on or after that day.
+now: Apple states that its age requirements for California apply to new Apple Accounts created on or after December 29, 2026 ([Apple](https://support.apple.com/en-us/149442)).
+summary: The age requirements of Apple for California apply to new Apple Accounts created in the state on or after December 29, 2026.
 
-Apple now applies age requirements to new Apple Accounts created in California on or after December 29, 2026, according to a support document it published that day ([Apple](https://support.apple.com/en-us/149442)). The page the company keeps for developers gives January 1, 2027 as the start of its age confirmation for users under 18 ([Apple](https://developer.apple.com/support/age-assurance/)).
+Apple now applies age requirements to new Apple Accounts created in California on or after December 29, 2026, according to its support document ([Apple](https://support.apple.com/en-us/149442)). The page the company keeps for developers gives January 1, 2027 as the start of its age confirmation for users under 18 ([Apple](https://developer.apple.com/support/age-assurance/)).
 
 Adults must confirm that they are 18 or older before they download or purchase an app with an age rating of 18+ ([Apple](https://support.apple.com/en-us/149442)). Those who decline may go on using the device, without access to such downloads ([Apple](https://support.apple.com/en-us/149442)).
 
@@ -22,7 +22,7 @@ For a user under 18, an adult whose own age has been confirmed must confirm the 
 
 ## Timeline
 
-- **2026-12-29**: Apple published the support document for California ([Apple](https://support.apple.com/en-us/149442)).
+- **2026-12-29**: The date from which the requirements apply to new Apple Accounts created in California ([Apple](https://support.apple.com/en-us/149442)).
 
 ## Details (as Reported)
 
