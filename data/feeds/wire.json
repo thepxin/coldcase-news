@@ -1,10 +1,28 @@
 {
  "items": [
   {
+   "date": "2026-12-31T14:25:16Z",
+   "outlet": "9to5Mac",
+   "title": "iPhone users now getting new payout from $95 million Siri settlement",
+   "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"
+  },
+  {
    "date": "2026-12-31T14:15:00Z",
    "outlet": "9to5Google",
    "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
    "url": "https://9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick/"
+  },
+  {
+   "date": "2026-12-31T14:09:47Z",
+   "outlet": "The Register",
+   "title": "Ladybird browser flies onto Windows",
+   "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719"
+  },
+  {
+   "date": "2026-12-31T14:02:31Z",
+   "outlet": "The Register",
+   "title": "Pushing 50, Voyager 1 returns to science operations",
+   "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713"
   },
   {
    "date": "2026-12-31T14:00:03Z",
@@ -29,26 +47,8 @@
    "outlet": "Electrek",
    "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
    "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/"
-  },
-  {
-   "date": "2026-12-31T13:42:15Z",
-   "outlet": "9to5Mac",
-   "title": "9to5Mac Product of the Year: iPhone Duo",
-   "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo/"
-  },
-  {
-   "date": "2026-12-31T13:20:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Open-source Nouveau Linux driver reaches 60% of Nvidia's binary performance — year-on-year 10% speed bump is welcome news for open-source ga",
-   "url": "https://www.tomshardware.com/software/linux/open-source-nouveau-linux-driver-reaches-60-percent-of-nvidias-binary-performance-year-on-year-10-percent-speed-bump-is-welcome-news-for-open-source-gamers"
-  },
-  {
-   "date": "2026-12-31T13:15:00Z",
-   "outlet": "Engadget",
-   "title": "Every browser has to add this privacy switch in 2027",
-   "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-31T14:24:19Z"
+ "updated": "2026-12-31T15:18:06Z"
 }
