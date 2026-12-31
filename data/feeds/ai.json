@@ -1851,7 +1851,7 @@
   "muse-wonder-max-vs-claude-fable-5-high"
  ],
  "releases": {
-  "fetched": "2026-12-30T09:21:08Z",
+  "fetched": "2026-12-31T06:13:19Z",
   "items": [
    {
     "access": "API access",
@@ -2139,5 +2139,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-30T09:21:08Z"
+ "updated": "2026-12-31T06:13:20Z"
 }

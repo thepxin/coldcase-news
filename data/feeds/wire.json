@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "date": "2026-12-31T05:06:20Z",
+   "outlet": "Engadget",
+   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+   "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+  },
+  {
+   "date": "2026-12-31T05:05:00Z",
+   "outlet": "NASA",
+   "title": "APOD: 2026 December 31 – A Year of Launches",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+  },
+  {
+   "date": "2026-12-31T05:00:00Z",
+   "outlet": "NASA",
+   "title": "Counting Down to 2027: One",
+   "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+  },
+  {
    "date": "2026-12-30T23:13:41Z",
    "outlet": "Electrek",
    "title": "China just rolled out a massive 25 MW offshore wind turbine",
@@ -29,26 +47,8 @@
    "outlet": "9to5Mac",
    "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
    "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
-  },
-  {
-   "date": "2026-12-30T22:50:00Z",
-   "outlet": "Amazon",
-   "title": "Amazon data center communities: Here’s what’s happening near data centers across the US in 2026",
-   "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?utm_source=rss"
-  },
-  {
-   "date": "2026-12-30T22:33:44Z",
-   "outlet": "Electrek",
-   "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
-   "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028/"
-  },
-  {
-   "date": "2026-12-30T22:03:04Z",
-   "outlet": "9to5Google",
-   "title": "Gmail for Android gets big M3 Expressive settings redesign",
-   "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-31T00:17:56Z"
+ "updated": "2026-12-31T06:09:13Z"
 }
