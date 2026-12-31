@@ -7,11 +7,12 @@
  },
  "ai_day": "2026-12-31",
  "ai_calls": 3,
- "gemini_day": "2026-12-30",
- "gemini_calls": 18,
- "tech_published": 2,
+ "gemini_day": "2026-12-31",
+ "gemini_calls": 4,
+ "tech_published": 3,
  "tech_fields": [
   "platforms",
+  "policy and privacy",
   "space"
  ]
 }
