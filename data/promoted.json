@@ -2003,8 +2003,10 @@
   "youtube_reel": "https://youtu.be/eYkPdTHYLSQ"
  },
  "2026-12-31-claude-desktop-removes-fraud-prevention-test": {
-  "at": "2026-12-31T08:49:11Z",
+  "at": "2026-12-31T11:50:09Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5xcgggkxr2t",
+  "facebook": "2054772915219379",
+  "facebook_reel": "2054772915219379",
   "telegram": "278"
  },
  "2026-12-31-nasa-restores-space-station-cooling-loop": {
@@ -2023,7 +2025,7 @@
   "telegram": "277"
  },
  "_last_post": {
-  "facebook": "2026-12-31T07:20:17Z",
+  "facebook": "2026-12-31T11:50:09Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
