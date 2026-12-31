@@ -1,32 +1,28 @@
 ================================================================
-NASA restores space station cooling loop after third spacewalk connects four fluid lines
+PointClickCare states its senior care records platform is back online after a security incident
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (213/280):
-NASA restored Cooling Loop B on the International Space Station. The third spacewalk connected four fluid lines on December 29, 2026.
+X (221/280):
+PointClickCare says its Senior Care platform is back online after a security incident. Customers may resume normal clinical and operational workflows.
 
-Verdict: Delivered.
+Every line sourced: https://coldcasetech.com/posts/2026-12-31-pointclickcare-senior-care-platform-back-online/
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-31-nasa-restores-space-station-cooling-loop/
-
-#NASA #Space
+#PointClickCare #BigTech
 
 INSTAGRAM (post this caption with the image from the share kit):
-NASA restored Cooling Loop B on the International Space Station. The third spacewalk connected four fluid lines on December 29, 2026.
+PointClickCare says its Senior Care platform is back online after a security incident. Customers may resume normal clinical and operational workflows.
 
-NASA reported on December 29, 2026 that a third spacewalk finished installing a spare pump module and that cooling Loop B is operating normally.
-
-Verdict: Delivered.
+PointClickCare states that its Senior Care electronic health record platform, taken offline on December 25, is back after a security incident.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #nasa #space #technews #tech
+#coldcasetech #pointclickcare #bigtech #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. On December 27, 2026, NASA stated a third spacewalk no earlier than December 29 would finish installing the spare pump module by connecting four fluid lines.
-2. The verdict is Delivered. Cooling Loop B went offline on December 21 and returned to normal operation on December 29 after the third spacewalk finished the repair.
-3. Teams will spend the coming days restoring power to nonessential systems and payloads shut down after December 21. How soon do you expect those payloads to be back online?
+1. Receipt: PointClickCare's status page says its Senior Care electronic health record platform is back online after a security incident.
+2. Timeline: the platform went offline on December 25 as a precaution and was confirmed as a security incident on December 26.
+3. Fact: some environments and connections to outside partners were still coming online and could see intermittent delays. Is the return now complete?
