@@ -31,10 +31,14 @@
   "status": "held"
  },
  "cases/playstation-plus-january-ghost-of-yotei-legends-january-5.md": {
-  "first_seen": "2026-12-31T13:28:33Z"
- },
- "cases/snap-teen-safety-settlement-effective-february-1-2027.md": {
-  "first_seen": "2026-12-31T13:28:33Z"
+  "checked": "2026-12-31T14:43:57Z",
+  "first_seen": "2026-12-31T13:28:33Z",
+  "hash": "0299a21ae88456b1",
+  "reasons": [
+   "Open case: the due date is not stated in the article."
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -1371,6 +1375,14 @@
   "hash": "409d93c104557817",
   "kind": "report",
   "published": "2026-12-31T05:48:25Z",
+  "status": "published"
+ },
+ "published/2026-12-31-snap-teen-safety-settlement-effective-february-1-2027.md": {
+  "article": "content/posts/2026-12-31-snap-teen-safety-settlement-effective-date.md",
+  "first_seen": "2026-12-31T13:28:33Z",
+  "hash": "cf7b08517840cb76",
+  "kind": "open",
+  "published": "2026-12-31T14:46:51Z",
   "status": "published"
  },
  "ready/apple-account-age-confirmation-california-december-29.md": {
