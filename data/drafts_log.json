@@ -1417,6 +1417,14 @@
   "published": "2027-01-01T11:45:12Z",
   "status": "published"
  },
+ "published/2027-01-01-samsung-galaxy-buds-hearing-aid-united-states.md": {
+  "article": "content/posts/2027-01-01-samsung-galaxy-buds-pro-hearing-aid-feature.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "632d92a034bb76d9",
+  "kind": "report",
+  "published": "2027-01-01T14:45:51Z",
+  "status": "published"
+ },
  "published/2027-01-01-sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
   "article": "content/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities.md",
   "first_seen": "2026-12-29T13:56:45Z",
@@ -1473,9 +1481,6 @@
   "status": "held",
   "waits": 2,
   "waits_hash": "178ecfe703ac228a"
- },
- "ready/samsung-galaxy-buds-hearing-aid-united-states.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
  },
  "ready/vmware-vcenter-papercut-trellix-exploited-vulnerabilities.md": {
   "first_seen": "2026-12-31T13:28:33Z"
