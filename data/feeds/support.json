@@ -2,7 +2,7 @@
  "items": [
   {
    "ended": {
-    "date": "2026-10-01",
+    "date": "2026-11-01",
     "what": "Pixel 6 and 6 Pro"
    },
    "link": "https://endoflife.date/pixel",
@@ -10,7 +10,7 @@
    "name": "Google Pixel",
    "next": [
     {
-     "date": "2027-07-01",
+     "date": "2027-08-01",
      "what": "Pixel 6a"
     },
     {
@@ -63,5 +63,5 @@
  "source": "endoflife.date",
  "source_url": "https://endoflife.date/",
  "status": "ok",
- "updated": "2026-11-17T12:17:46Z"
+ "updated": "2027-01-01T18:17:53Z"
 }
