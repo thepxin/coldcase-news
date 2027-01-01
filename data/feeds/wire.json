@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2027-01-01T09:14:00Z",
+   "outlet": "The Register",
+   "title": "The rise of the alt AI accelerators",
+   "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"
+  },
+  {
    "date": "2027-01-01T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
@@ -11,6 +17,12 @@
    "outlet": "NASA",
    "title": "2027 and Still Counting",
    "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+  },
+  {
+   "date": "2027-01-01T03:55:00Z",
+   "outlet": "The Register",
+   "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+   "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731"
   },
   {
    "date": "2027-01-01T03:39:33Z",
@@ -35,20 +47,8 @@
    "outlet": "9to5Mac",
    "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
    "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/"
-  },
-  {
-   "date": "2026-12-31T22:22:02Z",
-   "outlet": "9to5Mac",
-   "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
-   "url": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/"
-  },
-  {
-   "date": "2026-12-31T21:00:00Z",
-   "outlet": "Engadget",
-   "title": "Are Googlebooks powerful enough to replace your daily laptop?",
-   "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T06:18:07Z"
+ "updated": "2027-01-01T09:17:55Z"
 }
