@@ -1443,5 +1443,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/sonicwall-sma1000-flaw-is-among-three-added-to-a-federal-catalog-of-exploited-vulnerabilities-2cg0",
   "done": true
+ },
+ "content/posts/2027-01-01-highmark-cybersecurity-incident-systems-offline.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/highmark-investigates-a-cybersecurity-incident-and-takes-several-systems-offline-2d6i",
+  "done": true
  }
 }
