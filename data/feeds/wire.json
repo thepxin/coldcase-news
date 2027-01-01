@@ -1,10 +1,40 @@
 {
  "items": [
   {
-   "date": "2027-01-01T18:10:10Z",
+   "date": "2027-01-01T20:00:00Z",
+   "outlet": "9to5Google",
+   "title": "Google botched the Pixel HiLight launch, but potential remains",
+   "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/"
+  },
+  {
+   "date": "2027-01-01T19:58:00Z",
+   "outlet": "9to5Mac",
+   "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+   "url": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/"
+  },
+  {
+   "date": "2027-01-01T19:14:18Z",
    "outlet": "Amazon",
-   "title": "5 ways Amazon is investing in Delaware",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-delaware-jobs-infrastructure-small-business?utm_source=rss"
+   "title": "5 Ways Amazon is investing in Utah",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-utah-jobs-infrastructure-small-business?utm_source=rss"
+  },
+  {
+   "date": "2027-01-01T19:10:18Z",
+   "outlet": "Tom's Hardware",
+   "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for u",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+  },
+  {
+   "date": "2027-01-01T19:06:28Z",
+   "outlet": "Amazon",
+   "title": "5 ways Amazon is investing in New Mexico",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-new-mexico-jobs-infrastructure-small-business?utm_source=rss"
+  },
+  {
+   "date": "2027-01-01T19:01:50Z",
+   "outlet": "Ars Technica",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
   },
   {
    "date": "2027-01-01T18:03:32Z",
@@ -17,38 +47,8 @@
    "outlet": "Tom's Hardware",
    "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to t",
    "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
-  },
-  {
-   "date": "2027-01-01T18:00:00Z",
-   "outlet": "TechCrunch",
-   "title": "How to regain control of your feed if you’re sticking with social media",
-   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
-  },
-  {
-   "date": "2027-01-01T17:46:21Z",
-   "outlet": "Amazon",
-   "title": "5 ways Amazon is investing in Minnesota",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-minnesota-jobs-infrastructure-small-business?utm_source=rss"
-  },
-  {
-   "date": "2027-01-01T17:38:59Z",
-   "outlet": "9to5Mac",
-   "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
-   "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/"
-  },
-  {
-   "date": "2027-01-01T17:36:33Z",
-   "outlet": "Tom's Hardware",
-   "title": "Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD",
-   "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review"
-  },
-  {
-   "date": "2027-01-01T17:01:02Z",
-   "outlet": "Ars Technica",
-   "title": "Bacterial debris can reset cells' internal clocks",
-   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T18:17:53Z"
+ "updated": "2027-01-01T21:17:51Z"
 }
