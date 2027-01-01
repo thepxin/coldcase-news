@@ -1,22 +1,28 @@
 {
  "items": [
   {
+   "date": "2027-01-01T00:08:33Z",
+   "outlet": "Electrek",
+   "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+   "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/"
+  },
+  {
+   "date": "2026-12-31T22:27:26Z",
+   "outlet": "9to5Mac",
+   "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/"
+  },
+  {
+   "date": "2026-12-31T22:22:02Z",
+   "outlet": "9to5Mac",
+   "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+   "url": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/"
+  },
+  {
    "date": "2026-12-31T21:00:00Z",
    "outlet": "Engadget",
    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
    "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/"
-  },
-  {
-   "date": "2026-12-31T20:58:52Z",
-   "outlet": "9to5Mac",
-   "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
-   "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
-  },
-  {
-   "date": "2026-12-31T20:27:31Z",
-   "outlet": "9to5Mac",
-   "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
-   "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/"
   },
   {
    "date": "2026-12-31T19:52:04Z",
@@ -41,14 +47,8 @@
    "outlet": "The Verge",
    "title": "What made California storms bad enough to postpone the Rose Parade",
    "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
-  },
-  {
-   "date": "2026-12-31T19:09:24Z",
-   "outlet": "9to5Google",
-   "title": "Honor confirms its wide foldable will debut at MWC 2027",
-   "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/"
   }
  ],
  "status": "ok",
- "updated": "2026-12-31T21:17:51Z"
+ "updated": "2027-01-01T00:17:53Z"
 }
