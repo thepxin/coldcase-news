@@ -1433,5 +1433,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/university-of-arizona-systems-remain-unavailable-after-a-december-24-cybersecurity-incident-5ak",
   "done": true
+ },
+ "content/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/sonicwall-sma1000-flaw-is-among-three-added-to-a-federal-catalog-of-exploited-vulnerabilities-2cg0",
+  "done": true
  }
 }
