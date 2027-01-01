@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2027-01-01T12:00:59Z",
-   "outlet": "Ars Technica",
-   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+   "date": "2027-01-01T15:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slight",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
   },
   {
-   "date": "2027-01-01T12:00:00Z",
+   "date": "2027-01-01T14:40:00Z",
    "outlet": "Tom's Hardware",
-   "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan ",
-   "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"
+   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 ",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads"
+  },
+  {
+   "date": "2027-01-01T14:17:10Z",
+   "outlet": "9to5Mac",
+   "title": "Here’s everything new Apple TV has coming in January",
+   "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/"
+  },
+  {
+   "date": "2027-01-01T14:11:07Z",
+   "outlet": "Ars Technica",
+   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+  },
+  {
+   "date": "2027-01-01T14:00:00Z",
+   "outlet": "The Verge",
+   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+  },
+  {
+   "date": "2027-01-01T13:00:00Z",
+   "outlet": "Ars Technica",
+   "title": "Strange prehistoric squid was the chunkiest of its kind",
+   "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
+  },
+  {
+   "date": "2027-01-01T13:00:00Z",
+   "outlet": "The Verge",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
   },
   {
    "date": "2027-01-01T12:00:00Z",
    "outlet": "Wired",
    "title": "Hyte Y50 Review: A PC Case With Endless Aura",
    "url": "https://www.wired.com/review/hyte-y50/"
-  },
-  {
-   "date": "2027-01-01T11:40:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million wei",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
-  },
-  {
-   "date": "2027-01-01T11:34:00Z",
-   "outlet": "Wired",
-   "title": "Best Humidifier for Home, Travel & More (2026)",
-   "url": "https://www.wired.com/story/best-humidifiers/"
-  },
-  {
-   "date": "2027-01-01T10:00:00Z",
-   "outlet": "MIT Technology Review",
-   "title": "Until breathing feels good",
-   "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
-  },
-  {
-   "date": "2027-01-01T09:14:00Z",
-   "outlet": "The Register",
-   "title": "The rise of the alt AI accelerators",
-   "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280"
-  },
-  {
-   "date": "2027-01-01T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T12:17:51Z"
+ "updated": "2027-01-01T15:17:53Z"
 }
