@@ -1393,6 +1393,14 @@
   "published": "2026-12-31T16:43:25Z",
   "status": "published"
  },
+ "published/2027-01-01-apple-account-age-confirmation-california-december-29.md": {
+  "article": "content/posts/2027-01-01-apple-age-confirmation-california-new-accounts.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "51e30f7a0ea5a867",
+  "kind": "report",
+  "published": "2027-01-01T05:42:38Z",
+  "status": "published"
+ },
  "published/2027-01-01-sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
   "article": "content/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities.md",
   "first_seen": "2026-12-29T13:56:45Z",
@@ -1400,19 +1408,6 @@
   "kind": "report",
   "published": "2027-01-01T02:51:02Z",
   "status": "published"
- },
- "ready/apple-account-age-confirmation-california-december-29.md": {
-  "checked": "2026-12-31T11:49:24Z",
-  "first_seen": "2026-12-30T11:42:00Z",
-  "hash": "aa20e8c2e08798b0",
-  "reasons": [
-   "\"A support document that Apple published on December 29, 2026 applies its California age requirements to new accounts created on or after that day ([Apple](https://support.apple.com/en-us/149442)).\" -> the sources do not state this",
-   "\"Apple published age requirements on December 29, 2026 for new Apple Accounts created in California on or after that day.\" -> the sources do not state this",
-   "\"Apple now applies age requirements to new Apple Accounts created in California on or after December 29, 2026, according to a support document it published that day ([Apple](https://support.apple.com/en-us/149442)).\" -> the sources do not state this",
-   "\"- **2026-12-29**: Apple published the support document for California ([Apple](https://support.apple.com/en-us/149442)).\" -> the sources do not state this"
-  ],
-  "rules": 8,
-  "status": "held"
  },
  "ready/coinbase-solana-deposit-flaw-loss-87-5-million.md": {
   "first_seen": "2026-12-31T13:28:33Z"

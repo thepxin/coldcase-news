@@ -1,28 +1,21 @@
 ================================================================
-SonicWall SMA1000 flaw is among three added to a federal catalog of exploited vulnerabilities
+Apple applies age confirmation to new California accounts created from December 29
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (225/280):
-The Cybersecurity and Infrastructure Security Agency added three exploited vulnerabilities to its catalog, including a SonicWall SMA1000 authentication bypass.
+X (189/280):
+The age requirements of Apple for California apply to new Apple Accounts created in the state on or after December 29, 2026.
 
-Every line sourced: https://coldcasetech.com/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities/
+Every line sourced: https://coldcasetech.com/posts/2027-01-01-apple-age-confirmation-california-new-accounts/
 
-#SonicWall #SMA1000
+#Apple #California
 
 INSTAGRAM (post this caption with the image from the share kit):
-The Cybersecurity and Infrastructure Security Agency added three exploited vulnerabilities to its catalog, including a SonicWall SMA1000 authentication bypass.
-
-A SonicWall SMA1000 flaw is among three vulnerabilities added on December 28, 2026 to a federal catalog, based on evidence of active exploitation.
+The age requirements of Apple for California apply to new Apple Accounts created in the state on or after December 29, 2026.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #sonicwall #sma1000 #privacy #technews #tech
-
-X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The Cybersecurity and Infrastructure Security Agency released its alert on three additions to its Known Exploited Vulnerabilities Catalog on December 28, 2026.
-2. The listing rests on evidence of active exploitation, and the directive requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities.
-3. The agency says it will continue to add vulnerabilities that meet its criteria. Which of these products runs in your network?
+#coldcasetech #apple #california #privacy #technews #tech
