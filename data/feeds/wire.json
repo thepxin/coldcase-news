@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2027-01-01T03:02:03Z",
+   "outlet": "NASA",
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa/"
+  },
+  {
+   "date": "2027-01-01T00:27:13Z",
+   "outlet": "TechCrunch",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+  },
+  {
    "date": "2027-01-01T00:08:33Z",
    "outlet": "Electrek",
    "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
@@ -35,20 +47,8 @@
    "outlet": "The Register",
    "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
    "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770"
-  },
-  {
-   "date": "2026-12-31T19:27:58Z",
-   "outlet": "TechCrunch",
-   "title": "AI is coming up with math that even experts find strange",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
-  },
-  {
-   "date": "2026-12-31T19:24:54Z",
-   "outlet": "The Verge",
-   "title": "What made California storms bad enough to postpone the Rose Parade",
-   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T00:17:53Z"
+ "updated": "2027-01-01T03:18:16Z"
 }

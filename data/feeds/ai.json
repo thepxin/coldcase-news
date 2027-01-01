@@ -1851,8 +1851,15 @@
   "muse-wonder-max-vs-claude-fable-5-high"
  ],
  "releases": {
-  "fetched": "2026-12-31T06:13:19Z",
+  "fetched": "2027-01-01T03:18:40Z",
   "items": [
+   {
+    "access": "API access",
+    "date": "2026-12-31",
+    "link": "https://spacexsi.com/news/grok-5",
+    "name": "Grok 5",
+    "org": "xAI"
+   },
    {
     "access": "API access",
     "date": "2026-12-22",
@@ -1891,7 +1898,7 @@
    {
     "access": "Open weights (unrestricted)",
     "date": "2026-12-18",
-    "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
     "name": "Muse Glimmer 1.5 INT4",
     "org": "Meta AI"
    },
@@ -2125,13 +2132,6 @@
     "link": "https://mistral.ai/news/mistral-large-4/",
     "name": "Mistral Large 4",
     "org": "Mistral AI"
-   },
-   {
-    "access": "API access",
-    "date": "2026-10-06",
-    "link": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1",
-    "name": "Gemini 3.6 Flash Image (Nano Banana 2.1)",
-    "org": "Google DeepMind"
    }
   ],
   "license": "CC BY 4.0",
@@ -2139,5 +2139,5 @@
   "source_url": "https://epoch.ai/data/ai-models"
  },
  "status": "ok",
- "updated": "2026-12-31T06:13:20Z"
+ "updated": "2027-01-01T03:18:40Z"
 }
