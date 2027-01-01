@@ -1,10 +1,22 @@
 {
  "items": [
   {
-   "date": "2027-01-01T03:02:03Z",
+   "date": "2027-01-01T05:05:00Z",
    "outlet": "NASA",
-   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
-   "url": "https://www.nasa.gov/news-release/nasa/"
+   "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
+  },
+  {
+   "date": "2027-01-01T05:00:00Z",
+   "outlet": "NASA",
+   "title": "2027 and Still Counting",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+  },
+  {
+   "date": "2027-01-01T03:39:33Z",
+   "outlet": "Engadget",
+   "title": "FCC grants second approval for an orbital AI data center",
+   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
   },
   {
    "date": "2027-01-01T00:27:13Z",
@@ -35,20 +47,8 @@
    "outlet": "Engadget",
    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
    "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/"
-  },
-  {
-   "date": "2026-12-31T19:52:04Z",
-   "outlet": "Tom's Hardware",
-   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Fir",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
-  },
-  {
-   "date": "2026-12-31T19:42:50Z",
-   "outlet": "The Register",
-   "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
-   "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T03:18:16Z"
+ "updated": "2027-01-01T06:18:07Z"
 }
