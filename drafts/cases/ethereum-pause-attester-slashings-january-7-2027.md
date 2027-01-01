@@ -17,7 +17,7 @@ The validators who update must represent a majority of the stake if the change i
 | Item | Promised | Status now | Source |
 |---|---|---|---|
 | Pause on the main network | January 7, 2027 | Scheduled at epoch 501,248 | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
-| Lighthouse, Lodestar, Teku, Nimbus, Prysm and Grandine clients | Releases that support the change | Recommended releases listed | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
+| Lighthouse, Lodestar, Teku, Nimbus, Prysm, Grandine, Ethlambda and Silver clients | Releases that support the change | Recommended releases listed | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
 | Return of automatic attester slashings | The first quarter of 2027 | Expected, after signatures are upgraded | [Ethereum Foundation](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) |
 
 ## Timeline

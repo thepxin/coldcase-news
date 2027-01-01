@@ -29,7 +29,6 @@ Google reports no signs that the models were tampered with or that an insider wa
 ## Details (as Reported)
 
 - The products and operations of Google continue to run normally, according to the filing ([Securities and Exchange Commission](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm)).
-- The statement carries the names of Heather Adkins, vice president of security engineering, and Chris Betz, chief information security officer of Google Cloud ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)).
 - The company reports a number of attempts to access, distill or take out the code of models belonging to Google and to other companies ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)).
 - Against such campaigns it cites automated detection, sampling designed to counter distillation and rapid action on accounts ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)).
 

@@ -18,8 +18,7 @@ The institute states that two developments have made the migration more urgent: 
 |---|---|---|---|
 | P-256 and Ed25519 for new signatures | Disallowed after December 31, 2027 | Deprecated | [National Institute of Standards and Technology](https://csrc.nist.gov/projects/crypto-transitions/timelines) |
 | P-256 for the establishment of new keys | Disallowed after December 31, 2027 | Deprecated | [National Institute of Standards and Technology](https://csrc.nist.gov/projects/crypto-transitions/timelines) |
-| RSA and elliptic curves of P-384 and larger | Deprecated after December 31, 2028 | Planned | [National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) |
-| Quantum-vulnerable public-key algorithms | Generally disallowed after December 31, 2032 | Planned | [National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) |
+| RSA of 2048 bits or more, and the curves P-384 and P-521, for signing | Deprecated from 2029 | Acceptable | [National Institute of Standards and Technology](https://csrc.nist.gov/projects/crypto-transitions/timelines) |
 
 ## Timeline
 
@@ -34,6 +33,7 @@ The institute states that two developments have made the migration more urgent: 
 - High-value assets should come before others, where the algorithms and the exposure are the same ([Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography)).
 - A deprecated algorithm may still be used but may present some level of security risk, by the institute's definition ([National Institute of Standards and Technology](https://csrc.nist.gov/projects/crypto-transitions/timelines)).
 - The institute names ML-KEM, ML-DSA and SLH-DSA as the algorithms to which users should move ([National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition)).
+- After December 31, 2032, quantum-vulnerable public-key algorithms are planned to be generally disallowed ([National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition)).
 - The new dates supersede the earlier transition guidelines of the institute ([National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition)).
 
 ## What Is Not Yet Confirmed
