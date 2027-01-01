@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2027-01-01T23:13:16Z",
+   "outlet": "9to5Google",
+   "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+   "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/"
+  },
+  {
+   "date": "2027-01-01T22:36:00Z",
+   "outlet": "Engadget",
+   "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+  },
+  {
    "date": "2027-01-01T20:00:00Z",
    "outlet": "9to5Google",
    "title": "Google botched the Pixel HiLight launch, but potential remains",
@@ -35,20 +47,8 @@
    "outlet": "Ars Technica",
    "title": "Exotic quantum vortexes can be modeled with soap bubbles",
    "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
-  },
-  {
-   "date": "2027-01-01T18:03:32Z",
-   "outlet": "The Verge",
-   "title": "Google raises Pixel 11 prices by up to $350",
-   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
-  },
-  {
-   "date": "2027-01-01T18:02:37Z",
-   "outlet": "Tom's Hardware",
-   "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to t",
-   "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T21:17:51Z"
+ "updated": "2027-01-01T23:31:42Z"
 }
