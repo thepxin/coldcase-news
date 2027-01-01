@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "date": "2027-01-01T12:00:59Z",
+   "outlet": "Ars Technica",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+  },
+  {
+   "date": "2027-01-01T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan ",
+   "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"
+  },
+  {
+   "date": "2027-01-01T12:00:00Z",
+   "outlet": "Wired",
+   "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+   "url": "https://www.wired.com/review/hyte-y50/"
+  },
+  {
+   "date": "2027-01-01T11:40:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline — 48 MHz CPU, 150KB RAM, and 3.74 million wei",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb"
+  },
+  {
+   "date": "2027-01-01T11:34:00Z",
+   "outlet": "Wired",
+   "title": "Best Humidifier for Home, Travel & More (2026)",
+   "url": "https://www.wired.com/story/best-humidifiers/"
+  },
+  {
+   "date": "2027-01-01T10:00:00Z",
+   "outlet": "MIT Technology Review",
+   "title": "Until breathing feels good",
+   "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+  },
+  {
    "date": "2027-01-01T09:14:00Z",
    "outlet": "The Register",
    "title": "The rise of the alt AI accelerators",
@@ -11,44 +47,8 @@
    "outlet": "NASA",
    "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
    "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
-  },
-  {
-   "date": "2027-01-01T05:00:00Z",
-   "outlet": "NASA",
-   "title": "2027 and Still Counting",
-   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
-  },
-  {
-   "date": "2027-01-01T03:55:00Z",
-   "outlet": "The Register",
-   "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-   "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731"
-  },
-  {
-   "date": "2027-01-01T03:39:33Z",
-   "outlet": "Engadget",
-   "title": "FCC grants second approval for an orbital AI data center",
-   "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/"
-  },
-  {
-   "date": "2027-01-01T00:27:13Z",
-   "outlet": "TechCrunch",
-   "title": "The government squeezes in one more startup stake before 2027",
-   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
-  },
-  {
-   "date": "2027-01-01T00:08:33Z",
-   "outlet": "Electrek",
-   "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
-   "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/"
-  },
-  {
-   "date": "2026-12-31T22:27:26Z",
-   "outlet": "9to5Mac",
-   "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
-   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T09:17:55Z"
+ "updated": "2027-01-01T12:17:51Z"
 }
