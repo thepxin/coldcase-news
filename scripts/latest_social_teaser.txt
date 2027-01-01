@@ -1,21 +1,28 @@
 ================================================================
-Apple applies age confirmation to new California accounts created from December 29
+Highmark investigates a cybersecurity incident and takes several systems offline
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (189/280):
-The age requirements of Apple for California apply to new Apple Accounts created in the state on or after December 29, 2026.
+X (207/280):
+Highmark is investigating a cybersecurity incident in cloud employee software. Several systems remain offline during a separate investigation.
 
-Every line sourced: https://coldcasetech.com/posts/2027-01-01-apple-age-confirmation-california-new-accounts/
+Every line sourced: https://coldcasetech.com/posts/2027-01-01-highmark-cybersecurity-incident-systems-offline/
 
-#Apple #California
+#Highmark #Privacy
 
 INSTAGRAM (post this caption with the image from the share kit):
-The age requirements of Apple for California apply to new Apple Accounts created in the state on or after December 29, 2026.
+Highmark is investigating a cybersecurity incident in cloud employee software. Several systems remain offline during a separate investigation.
+
+Highmark stated on December 29, 2026 that it is investigating a cybersecurity incident and has temporarily taken several systems offline.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #apple #california #privacy #technews #tech
+#coldcasetech #highmark #privacy #technews #tech
+
+X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
+1. On December 29, 2026, Highmark stated that unauthorized access to cloud-based employee productivity software followed a social engineering attack.
+2. Highmark first notified providers on 2026-12-28 and updated the notice on 2026-12-29, stating that it will notify affected individuals if personal information was compromised.
+3. Most functions in Availity Essentials remain active, while Provider Chat and Provider Facing Analytics are offline. Will Highmark confirm whether personal information was compromised?

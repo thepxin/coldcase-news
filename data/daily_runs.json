@@ -7,9 +7,9 @@
  },
  "ai_day": "2027-01-01",
  "ai_calls": 4,
- "gemini_day": "2026-12-31",
- "gemini_calls": 18,
- "tech_published": 2,
+ "gemini_day": "2027-01-01",
+ "gemini_calls": 5,
+ "tech_published": 3,
  "tech_fields": [
   "policy and privacy"
  ]

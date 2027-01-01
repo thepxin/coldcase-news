@@ -1401,6 +1401,14 @@
   "published": "2027-01-01T05:42:38Z",
   "status": "published"
  },
+ "published/2027-01-01-highmark-cybersecurity-incident-systems-offline.md": {
+  "article": "content/posts/2027-01-01-highmark-cybersecurity-incident-systems-offline.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "944976566fac13e5",
+  "kind": "report",
+  "published": "2027-01-01T08:49:50Z",
+  "status": "published"
+ },
  "published/2027-01-01-sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
   "article": "content/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities.md",
   "first_seen": "2026-12-29T13:56:45Z",
@@ -1413,10 +1421,14 @@
   "first_seen": "2026-12-31T13:28:33Z"
  },
  "ready/google-gemini-4-code-copied-testing-environment-intrusion.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
- },
- "ready/highmark-cybersecurity-incident-systems-offline.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
+  "checked": "2027-01-01T08:45:19Z",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "2f76ef79fcfb11ed",
+  "reasons": [
+   "\"- The statement carries the names of Heather Adkins, vice president of security engineering, and Chris Betz, chief information security officer of Google Cloud ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)).\" -> the sources do not state this"
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "ready/justice-department-18-charged-bank-account-takeover-ring.md": {
   "checked": "2026-12-31T11:43:02Z",
