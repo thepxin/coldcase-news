@@ -1409,6 +1409,14 @@
   "published": "2027-01-01T08:49:50Z",
   "status": "published"
  },
+ "published/2027-01-01-nu-validator-glpi-carel-exploited-vulnerabilities-catalog.md": {
+  "article": "content/posts/2027-01-01-four-exploited-vulnerabilities-added-to-federal-catalog.md",
+  "first_seen": "2026-12-30T11:42:00Z",
+  "hash": "8cf2b3a4aea3bdd8",
+  "kind": "report",
+  "published": "2027-01-01T11:45:12Z",
+  "status": "published"
+ },
  "published/2027-01-01-sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
   "article": "content/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities.md",
   "first_seen": "2026-12-29T13:56:45Z",
@@ -1442,9 +1450,6 @@
  },
  "ready/ladybird-browser-windows-alpha.md": {
   "first_seen": "2026-12-31T13:28:33Z"
- },
- "ready/nu-validator-glpi-carel-exploited-vulnerabilities-catalog.md": {
-  "first_seen": "2026-12-30T11:42:00Z"
  },
  "ready/orlando-health-epic-records-restoration-cyberattack.md": {
   "checked": "2026-12-31T05:48:00Z",

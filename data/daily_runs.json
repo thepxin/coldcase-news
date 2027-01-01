@@ -8,9 +8,10 @@
  "ai_day": "2027-01-01",
  "ai_calls": 4,
  "gemini_day": "2027-01-01",
- "gemini_calls": 5,
- "tech_published": 3,
+ "gemini_calls": 8,
+ "tech_published": 4,
  "tech_fields": [
-  "policy and privacy"
+  "policy and privacy",
+  "software"
  ]
 }
