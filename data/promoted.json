@@ -2040,8 +2040,10 @@
   "telegram": "280"
  },
  "2027-01-01-apple-age-confirmation-california-new-accounts": {
-  "at": "2027-01-01T05:45:52Z",
+  "at": "2027-01-01T21:27:53Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5zinkbtuh2t",
+  "facebook": "1215655557612778",
+  "facebook_reel": "1215655557612778",
   "telegram": "283"
  },
  "2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities": {
@@ -2073,7 +2075,7 @@
   "telegram": "286"
  },
  "_last_post": {
-  "facebook": "2027-01-01T16:55:18Z",
+  "facebook": "2027-01-01T21:27:53Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
