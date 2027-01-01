@@ -36,6 +36,8 @@ social:
 snapshots:
   - date: "2026-12-10"
     url: "https://web.archive.org/web/20261210054908/https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+  - date: "2027-01-01"
+    url: "https://web.archive.org/web/20261224044225/https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
 cover:
   image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80"
   alt: "Roman Space Telescope full science operations are expected to begin by January 1, 2027"

@@ -1,19 +1,15 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "jobs": {
   "updates": "done",
-  "tech": "published",
-  "backlog": "done"
+  "tech": "published"
  },
- "ai_day": "2026-12-31",
- "ai_calls": 5,
+ "ai_day": "2027-01-01",
+ "ai_calls": 2,
  "gemini_day": "2026-12-31",
  "gemini_calls": 18,
- "tech_published": 5,
+ "tech_published": 1,
  "tech_fields": [
-  "cloud and infrastructure",
-  "platforms",
-  "policy and privacy",
-  "space"
+  "policy and privacy"
  ]
 }

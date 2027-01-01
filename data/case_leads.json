@@ -112,38 +112,52 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
    {
     "outlet": "OpenAI",
     "tier": "A",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
     "date": "2026-12-18"
    },
    {
-    "outlet": "Wired",
+    "outlet": "OpenAI",
+    "tier": "A",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "date": "2026-12-18"
+   },
+   {
+    "outlet": "9to5Mac",
     "tier": "B",
-    "title": "This Home Battery Earns Its Keep When the Grid Goes Down",
-    "url": "https://www.wired.com/review/ecoflow-titan-5000-plus/",
-    "date": "2026-12-24"
+    "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+    "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+    "date": "2026-12-23"
+   },
+   {
+    "outlet": "9to5Mac",
+    "tier": "B",
+    "title": "Codex Cloud lets you preview iPhone apps without a Mac",
+    "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+    "date": "2026-12-28"
+   },
+   {
+    "outlet": "TechCrunch",
+    "tier": "B",
+    "title": "The AI graveyard: a running list of projects and startups that didn't make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "date": "2026-12-31"
    }
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -168,17 +182,10 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
-   {
-    "outlet": "Samsung",
-    "tier": "A",
-    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-    "date": "2026-12-18"
-   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -203,7 +210,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -238,30 +245,23 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
    {
     "outlet": "Samsung",
     "tier": "A",
-    "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
-    "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
-    "date": "2026-12-22"
+    "title": "Samsung Unveils ‘The First Look 2027’ Teaser",
+    "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+    "date": "2026-12-21"
    },
    {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
-    "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
-    "date": "2026-12-22"
-   },
-   {
-    "outlet": "9to5Google",
-    "tier": "B",
-    "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
-    "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
-    "date": "2026-12-23"
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung To Showcase C-Lab Startups at CES 2027",
+    "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+    "date": "2026-12-29"
    }
   ]
  },
@@ -315,7 +315,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -469,7 +469,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -518,16 +518,23 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2026-12-30",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "Webb Telescope Brings Hidden Stars to Light",
-    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-    "date": "2026-12-28"
+    "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+    "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "The Register",
+    "tier": "B",
+    "title": "Pushing 50, Voyager 1 returns to science operations",
+    "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+    "date": "2026-12-31"
    }
   ]
  },
@@ -700,7 +707,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -714,7 +721,7 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
@@ -735,21 +742,28 @@
   ]
  },
  "2026-12-15-artemis-crewed-moon-return-kick-stage": {
-  "date": "2026-12-25",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0181",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-    "date": "2026-12-22"
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "date": "2026-12-31"
+   },
+   {
+    "outlet": "IEEE Spectrum",
+    "tier": "B",
+    "title": "Who Gets the Moon’s Radio Spectrum?",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "date": "2026-12-29"
    }
   ]
  },
  "2026-12-17-micron-apple-virginia-memory-modems": {
-  "date": "2026-12-29",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0192",
   "sources": [
@@ -759,13 +773,6 @@
     "title": "Google confirms cars that support Android Auto video apps and how to check",
     "url": "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/",
     "date": "2026-12-21"
-   },
-   {
-    "outlet": "9to5Mac",
-    "tier": "B",
-    "title": "iOS 27.3 brings Enhanced Safety Alerts to Canada",
-    "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
-    "date": "2026-12-22"
    },
    {
     "outlet": "9to5Mac",
@@ -847,16 +854,16 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA Awards Program Analysis, Support Services Contract",
-    "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-    "date": "2026-12-29"
+    "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+    "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "date": "2026-12-31"
    },
    {
     "outlet": "IEEE Spectrum",
@@ -868,7 +875,7 @@
   ]
  },
  "2026-12-12-spyro-a-realm-beyond-launch-date": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0168",
   "sources": [
@@ -966,7 +973,7 @@
   ]
  },
  "2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0230",
   "sources": [
@@ -983,11 +990,18 @@
     "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
     "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
     "date": "2026-12-30"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "date": "2026-12-31"
    }
   ]
  },
  "2026-12-03-openai-funds-aws-credits-for-customers": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "past_due": false,
   "cc": "CC-0128",
   "sources": [
@@ -1011,6 +1025,41 @@
     "title": "Four predictions for cybersecurity in 2027",
     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
     "date": "2026-12-29"
+   }
+  ]
+ },
+ "2026-12-30-nasa-third-spacewalk-spare-pump-module": {
+  "date": "2027-01-01",
+  "past_due": false,
+  "cc": "CC-0245",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "Artemis III SLS Short Stack Rolls Out",
+    "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "date": "2026-12-31"
+   }
+  ]
+ },
+ "2026-12-29-sk-hynix-hbm4e-mass-production": {
+  "date": "2027-01-01",
+  "past_due": false,
+  "cc": "CC-0242",
+  "sources": [
+   {
+    "outlet": "Electrek",
+    "tier": "B",
+    "title": "China just rolled out a massive 25 MW offshore wind turbine",
+    "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+    "date": "2026-12-30"
+   },
+   {
+    "outlet": "The Register",
+    "tier": "B",
+    "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+    "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+    "date": "2026-12-31"
    }
   ]
  }

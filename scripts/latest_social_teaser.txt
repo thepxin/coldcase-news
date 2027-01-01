@@ -1,26 +1,28 @@
 ================================================================
-University of Arizona systems remain unavailable after a December 24 cybersecurity incident
+SonicWall SMA1000 flaw is among three added to a federal catalog of exploited vulnerabilities
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (199/280):
-University of Arizona systems stay offline after a December 24 cybersecurity incident. The university is still working to restore access.
+X (225/280):
+The Cybersecurity and Infrastructure Security Agency added three exploited vulnerabilities to its catalog, including a SonicWall SMA1000 authentication bypass.
 
-Every line sourced: https://coldcasetech.com/posts/2026-12-31-university-of-arizona-systems-cybersecurity-incident/
+Every line sourced: https://coldcasetech.com/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities/
 
-#Arizona #Cloud
+#SonicWall #SMA1000
 
 INSTAGRAM (post this caption with the image from the share kit):
-University of Arizona systems stay offline after a December 24 cybersecurity incident. The university is still working to restore access.
+The Cybersecurity and Infrastructure Security Agency added three exploited vulnerabilities to its catalog, including a SonicWall SMA1000 authentication bypass.
+
+A SonicWall SMA1000 flaw is among three vulnerabilities added on December 28, 2026 to a federal catalog, based on evidence of active exploitation.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #arizona #cloud #technews #tech
+#coldcasetech #sonicwall #sma1000 #privacy #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. The University of Arizona said on December 29, 2026 that it was still working to restore access to its systems after a cybersecurity incident on December 24.
-2. The university continues to investigate the incident and has advised employees to stop using university-owned laptops, desktops and iPads.
-3. The university cannot yet confirm whether any personal financial information was stolen. Which systems will be restored first?
+1. The Cybersecurity and Infrastructure Security Agency released its alert on three additions to its Known Exploited Vulnerabilities Catalog on December 28, 2026.
+2. The listing rests on evidence of active exploitation, and the directive requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities.
+3. The agency says it will continue to add vulnerabilities that meet its criteria. Which of these products runs in your network?

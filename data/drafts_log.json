@@ -1393,6 +1393,14 @@
   "published": "2026-12-31T16:43:25Z",
   "status": "published"
  },
+ "published/2027-01-01-sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
+  "article": "content/posts/2027-01-01-federal-catalog-adds-three-exploited-vulnerabilities.md",
+  "first_seen": "2026-12-29T13:56:45Z",
+  "hash": "f7f14413ca399bf7",
+  "kind": "report",
+  "published": "2027-01-01T02:51:02Z",
+  "status": "published"
+ },
  "ready/apple-account-age-confirmation-california-december-29.md": {
   "checked": "2026-12-31T11:49:24Z",
   "first_seen": "2026-12-30T11:42:00Z",
@@ -1456,16 +1464,6 @@
  },
  "ready/samsung-galaxy-buds-hearing-aid-united-states.md": {
   "first_seen": "2026-12-30T11:42:00Z"
- },
- "ready/sonicwall-sma1000-exploited-vulnerabilities-catalog.md": {
-  "checked": "2026-12-31T11:47:13Z",
-  "first_seen": "2026-12-29T13:56:45Z",
-  "hash": "a5cfcb3ddc104661",
-  "reasons": [
-   "\"A federal directive requires civilian agencies of the United States to prioritize rapid remediation of high-risk vulnerabilities, specifically those listed in the Known Exploited Vulnerabilities Catalog ([Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog)).\" -> the source says: BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities."
-  ],
-  "rules": 8,
-  "status": "held"
  },
  "ready/vmware-vcenter-papercut-trellix-exploited-vulnerabilities.md": {
   "first_seen": "2026-12-31T13:28:33Z"
