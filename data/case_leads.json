@@ -525,9 +525,16 @@
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
-    "url": "https://www.nasa.gov/news-release/nasa/",
-    "date": "2027-01-01"
+    "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+    "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+    "date": "2026-12-22"
+   },
+   {
+    "outlet": "The Register",
+    "tier": "B",
+    "title": "Pushing 50, Voyager 1 returns to science operations",
+    "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+    "date": "2026-12-31"
    }
   ]
  },
