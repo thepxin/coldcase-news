@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2027-01-01T15:00:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slight",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute"
-  },
-  {
-   "date": "2027-01-01T14:40:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 ",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads"
-  },
-  {
-   "date": "2027-01-01T14:17:10Z",
-   "outlet": "9to5Mac",
-   "title": "Here’s everything new Apple TV has coming in January",
-   "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/"
-  },
-  {
-   "date": "2027-01-01T14:11:07Z",
+   "date": "2027-01-01T17:01:02Z",
    "outlet": "Ars Technica",
-   "title": "Disney rings in the new year with full trailer for Ahsoka S2",
-   "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/"
   },
   {
-   "date": "2027-01-01T14:00:00Z",
+   "date": "2027-01-01T17:00:00Z",
+   "outlet": "TechCrunch",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+  },
+  {
+   "date": "2027-01-01T16:56:47Z",
    "outlet": "The Verge",
-   "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-   "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
   },
   {
-   "date": "2027-01-01T13:00:00Z",
+   "date": "2027-01-01T16:49:46Z",
+   "outlet": "9to5Google",
+   "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
+   "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/"
+  },
+  {
+   "date": "2027-01-01T16:30:00Z",
+   "outlet": "The Register",
+   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+   "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776"
+  },
+  {
+   "date": "2027-01-01T16:21:15Z",
    "outlet": "Ars Technica",
-   "title": "Strange prehistoric squid was the chunkiest of its kind",
-   "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
+   "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/"
   },
   {
-   "date": "2027-01-01T13:00:00Z",
-   "outlet": "The Verge",
-   "title": "Meet the new tech laws of 2027",
-   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+   "date": "2027-01-01T16:20:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and c",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models"
   },
   {
-   "date": "2027-01-01T12:00:00Z",
-   "outlet": "Wired",
-   "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-   "url": "https://www.wired.com/review/hyte-y50/"
+   "date": "2027-01-01T16:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design — laptop cooling system consumes 40% less power, pack",
+   "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T15:17:53Z"
+ "updated": "2027-01-01T17:19:47Z"
 }
