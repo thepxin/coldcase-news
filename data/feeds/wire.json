@@ -1,22 +1,40 @@
 {
  "items": [
   {
-   "date": "2027-01-02T12:00:00Z",
+   "date": "2027-01-02T13:15:00Z",
+   "outlet": "Engadget",
+   "title": "5 of the best smartphones we reviewed in 2026",
+   "url": "https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/"
+  },
+  {
+   "date": "2027-01-02T13:15:00Z",
+   "outlet": "Engadget",
+   "title": "4 unique Claude AI features you should be using",
+   "url": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/"
+  },
+  {
+   "date": "2027-01-02T13:00:02Z",
+   "outlet": "IEEE Spectrum",
+   "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
+   "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention"
+  },
+  {
+   "date": "2027-01-02T12:40:00Z",
    "outlet": "Tom's Hardware",
-   "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones — adds up to 30 minutes of battery life and cuts ",
-   "url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db"
+   "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up t",
+   "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes"
+  },
+  {
+   "date": "2027-01-02T12:20:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also pa",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach"
   },
   {
    "date": "2027-01-02T12:00:00Z",
    "outlet": "Wired",
    "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
    "url": "https://www.wired.com/story/best-gaming-monitors/"
-  },
-  {
-   "date": "2027-01-02T11:30:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen m",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
   },
   {
    "date": "2027-01-02T11:30:00Z",
@@ -29,26 +47,8 @@
    "outlet": "The Register",
    "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
    "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741"
-  },
-  {
-   "date": "2027-01-02T05:05:00Z",
-   "outlet": "NASA",
-   "title": "APOD: 2027 January 2 – Galaxies in Space",
-   "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
-  },
-  {
-   "date": "2027-01-02T04:32:46Z",
-   "outlet": "9to5Mac",
-   "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
-   "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/"
-  },
-  {
-   "date": "2027-01-02T01:53:42Z",
-   "outlet": "Amazon",
-   "title": "5 ways Amazon is investing in Montana",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-montana-jobs-infrastructure-small-business?utm_source=rss"
   }
  ],
  "status": "ok",
- "updated": "2027-01-02T12:17:53Z"
+ "updated": "2027-01-02T13:34:08Z"
 }
