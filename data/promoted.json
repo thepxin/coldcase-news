@@ -2074,12 +2074,20 @@
   "facebook_reel": "1700587468446406",
   "telegram": "286"
  },
+ "2027-01-02-ethereum-pause-automatic-attester-slashings": {
+  "at": "2027-01-02T02:58:54Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n63prjktsn2t",
+  "facebook": "1946718109821092",
+  "facebook_reel": "1946718109821092",
+  "telegram": "287",
+  "youtube_reel": "https://youtu.be/hlwu3WBIcRk"
+ },
  "_last_post": {
-  "facebook": "2027-01-01T21:27:53Z",
+  "facebook": "2027-01-02T02:58:52Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2026-12-31": 2
+  "2027-01-02": 1
  },
  "_reels": {
   "2026-12-02": {

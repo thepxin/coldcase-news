@@ -69,6 +69,11 @@
    "pair": "gemini-4-argon-high-vs-claude-fable-5-high",
    "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n5z2v3gitj2i",
    "telegram": "281"
+  },
+  "2027-01-02": {
+   "pair": "gemini-4-carbon-high-vs-claude-fable-5-high",
+   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n63przw7oq2o",
+   "telegram": "288"
   }
  },
  "last": {
@@ -85,6 +90,7 @@
   "gpt-6-3-astra-max-vs-gemini-4-carbon-high": "2026-12-29",
   "muse-wonder-max-vs-claude-fable-5-high": "2026-12-30",
   "gemini-4-neon-xhigh-vs-claude-fable-5-high": "2026-12-31",
-  "gemini-4-argon-high-vs-claude-fable-5-high": "2027-01-01"
+  "gemini-4-argon-high-vs-claude-fable-5-high": "2027-01-01",
+  "gemini-4-carbon-high-vs-claude-fable-5-high": "2027-01-02"
  }
 }
