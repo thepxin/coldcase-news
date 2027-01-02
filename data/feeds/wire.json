@@ -1,6 +1,18 @@
 {
  "items": [
   {
+   "date": "2027-01-02T01:53:42Z",
+   "outlet": "Amazon",
+   "title": "5 ways Amazon is investing in Montana",
+   "url": "https://www.aboutamazon.com/news/community/amazon-investment-montana-jobs-infrastructure-small-business?utm_source=rss"
+  },
+  {
+   "date": "2027-01-02T01:39:00Z",
+   "outlet": "Engadget",
+   "title": "Snap's $350 million settlement includes increased protections from online predators",
+   "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/"
+  },
+  {
    "date": "2027-01-01T23:35:10Z",
    "outlet": "9to5Mac",
    "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
@@ -35,20 +47,8 @@
    "outlet": "Amazon",
    "title": "5 Ways Amazon is investing in Utah",
    "url": "https://www.aboutamazon.com/news/community/amazon-investment-utah-jobs-infrastructure-small-business?utm_source=rss"
-  },
-  {
-   "date": "2027-01-01T19:10:18Z",
-   "outlet": "Tom's Hardware",
-   "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for u",
-   "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
-  },
-  {
-   "date": "2027-01-01T19:06:28Z",
-   "outlet": "Amazon",
-   "title": "5 ways Amazon is investing in New Mexico",
-   "url": "https://www.aboutamazon.com/news/community/amazon-investment-new-mexico-jobs-infrastructure-small-business?utm_source=rss"
   }
  ],
  "status": "ok",
- "updated": "2027-01-02T00:17:51Z"
+ "updated": "2027-01-02T03:17:50Z"
 }
