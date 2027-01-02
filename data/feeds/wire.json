@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2027-01-01T23:35:10Z",
+   "outlet": "9to5Mac",
+   "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+   "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/"
+  },
+  {
    "date": "2027-01-01T23:13:16Z",
    "outlet": "9to5Google",
    "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
@@ -41,14 +47,8 @@
    "outlet": "Amazon",
    "title": "5 ways Amazon is investing in New Mexico",
    "url": "https://www.aboutamazon.com/news/community/amazon-investment-new-mexico-jobs-infrastructure-small-business?utm_source=rss"
-  },
-  {
-   "date": "2027-01-01T19:01:50Z",
-   "outlet": "Ars Technica",
-   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
-   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-01T23:31:42Z"
+ "updated": "2027-01-02T00:17:51Z"
 }
