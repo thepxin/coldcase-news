@@ -1,10 +1,34 @@
 {
  "items": [
   {
-   "date": "2027-01-02T06:00:00Z",
+   "date": "2027-01-02T12:00:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones — adds up to 30 minutes of battery life and cuts ",
+   "url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db"
+  },
+  {
+   "date": "2027-01-02T12:00:00Z",
    "outlet": "Wired",
-   "title": "Verizon Promo Codes: $200 Verizon Gift Cards | January 2027",
-   "url": "https://www.wired.com/story/verizon-promo-code/"
+   "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
+   "url": "https://www.wired.com/story/best-gaming-monitors/"
+  },
+  {
+   "date": "2027-01-02T11:30:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen m",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times"
+  },
+  {
+   "date": "2027-01-02T11:30:00Z",
+   "outlet": "Wired",
+   "title": "Exoskeletons Are Coming for Your Knees",
+   "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/"
+  },
+  {
+   "date": "2027-01-02T10:15:00Z",
+   "outlet": "The Register",
+   "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+   "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741"
   },
   {
    "date": "2027-01-02T05:05:00Z",
@@ -23,32 +47,8 @@
    "outlet": "Amazon",
    "title": "5 ways Amazon is investing in Montana",
    "url": "https://www.aboutamazon.com/news/community/amazon-investment-montana-jobs-infrastructure-small-business?utm_source=rss"
-  },
-  {
-   "date": "2027-01-02T01:39:00Z",
-   "outlet": "Engadget",
-   "title": "Snap's $350 million settlement includes increased protections from online predators",
-   "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/"
-  },
-  {
-   "date": "2027-01-01T23:35:10Z",
-   "outlet": "9to5Mac",
-   "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
-   "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/"
-  },
-  {
-   "date": "2027-01-01T23:13:16Z",
-   "outlet": "9to5Google",
-   "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
-   "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/"
-  },
-  {
-   "date": "2027-01-01T22:36:00Z",
-   "outlet": "Engadget",
-   "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
-   "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-02T06:17:54Z"
+ "updated": "2027-01-02T12:17:53Z"
 }
