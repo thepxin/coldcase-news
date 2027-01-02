@@ -18,17 +18,6 @@
  "cases/nasa-moon-base-1-launch-early-2027-authorization-act.md": {
   "first_seen": "2027-01-02T02:50:45Z"
  },
- "cases/nist-p-256-ed25519-disallowed-after-december-31-2027.md": {
-  "checked": "2026-12-31T13:35:29Z",
-  "first_seen": "2026-12-31T13:28:33Z",
-  "hash": "f5a8b34e0abbf4e6",
-  "reasons": [
-   "\"| RSA and elliptic curves of P-384 and larger | Deprecated after December 31, 2028 | Planned | [National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) |\" -> the source says: RSA Modulus>= 2048 bits: Through 2027current: Acceptable; Curve P-384, P-521: Through 2027current: Acceptable; Curve K-409, K-571, B-409, B-571: Through 2027current: Deprecated",
-   "\"| Quantum-vulnerable public-key algorithms | Generally disallowed after December 31, 2032 | Planned | [National Institute of Standards and Technology](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) |\" -> the source says: Now: elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed. After December 31, 2032: quantum-vulnerable public-key algorithms are planned to be generally disallowed."
-  ],
-  "rules": 8,
-  "status": "held"
- },
  "cases/playstation-plus-january-ghost-of-yotei-legends-january-5.md": {
   "checked": "2026-12-31T14:43:57Z",
   "first_seen": "2026-12-31T13:28:33Z",
@@ -1438,6 +1427,14 @@
   "hash": "3c4f23a7b831d372",
   "kind": "open",
   "published": "2027-01-02T02:53:36Z",
+  "status": "published"
+ },
+ "published/2027-01-02-nist-p-256-ed25519-disallowed-after-december-31-2027.md": {
+  "article": "content/posts/2027-01-02-small-elliptic-curves-disallowed-for-new-signatures.md",
+  "first_seen": "2026-12-31T13:28:33Z",
+  "hash": "178ccdcc000c27fb",
+  "kind": "open",
+  "published": "2027-01-02T05:44:05Z",
   "status": "published"
  },
  "ready/claude-chat-titles-unintentionally-sent-to-sift.md": {

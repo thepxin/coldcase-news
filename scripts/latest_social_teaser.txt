@@ -1,28 +1,30 @@
 ================================================================
-Ethereum will pause automatic attester slashings on January 7, 2027, the Foundation states
+P-256 and Ed25519 to be disallowed for new signatures after December 31, 2027
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (268/280):
-Ethereum will pause automatic attester slashings on January 7, 2027. The Foundation describes it as a conservative safety measure.
+X (247/280):
+P-256 and Ed25519 will be disallowed for new signatures after December 31, 2027. Both curves are now deprecated.
 
-Open case: due January 7, 2027, at 06:27:35 Coordinated Universal Time. We check every day.
+Open case: due After December 31, 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2027-01-02-ethereum-pause-automatic-attester-slashings/
+Every line sourced: https://coldcasetech.com/posts/2027-01-02-small-elliptic-curves-disallowed-for-new-signatures/
+
+#QuantumComputing #TechNews
 
 INSTAGRAM (post this caption with the image from the share kit):
-Ethereum will pause automatic attester slashings on January 7, 2027. The Foundation describes it as a conservative safety measure.
+P-256 and Ed25519 will be disallowed for new signatures after December 31, 2027. Both curves are now deprecated.
 
-Open case: due January 7, 2027, at 06:27:35 Coordinated Universal Time. We check every day.
+Open case: due After December 31, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #ethereum #foundation #crypto #technews #tech
+#coldcasetech #quantumcomputing #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. On December 29, 2026, the Ethereum Foundation announced EIP-8560 to temporarily pause automatic attester slashings while Ethereum moves to post-quantum signatures.
-2. The pause is scheduled for January 7, 2027, at 06:27:35 Coordinated Universal Time, and automatic attester slashings are expected to return in the first quarter of 2027.
-3. The Ethereum Foundation acknowledges that the pause removes an economic deterrent against conflicting votes. Will validators representing a majority of the stake update in time?
+1. On December 30, 2026, the National Institute of Standards and Technology listed P-256 and Ed25519 as deprecated and recommended migrating off them now.
+2. Curves smaller than 384 bits are set to be disallowed after December 31, 2027, except for verifying signatures and recomputing keys for information that is already protected.
+3. Quantum-vulnerable public-key algorithms are planned to be generally disallowed after December 31, 2032. Are organizations ready for that schedule?
