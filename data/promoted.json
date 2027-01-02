@@ -2082,6 +2082,12 @@
   "telegram": "287",
   "youtube_reel": "https://youtu.be/hlwu3WBIcRk"
  },
+ "2027-01-02-playstation-plus-adds-ghost-of-yotei-legends": {
+  "at": "2027-01-02T08:49:08Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n64de54wzq2n",
+  "telegram": "290",
+  "youtube_reel": "https://youtu.be/B1_wU4eLSeE"
+ },
  "2027-01-02-small-elliptic-curves-disallowed-for-new-signatures": {
   "at": "2027-01-02T07:07:13Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n63za45twa2e",
@@ -2095,7 +2101,7 @@
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2027-01-02": 2
+  "2027-01-02": 3
  },
  "_reels": {
   "2026-12-02": {
