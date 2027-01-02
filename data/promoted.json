@@ -2090,6 +2090,14 @@
   "telegram": "287",
   "youtube_reel": "https://youtu.be/hlwu3WBIcRk"
  },
+ "2027-01-02-nasa-moon-base-launch-plan": {
+  "at": "2027-01-02T14:50:25Z",
+  "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n64xjup4rg2e",
+  "facebook": "1659030209308167",
+  "facebook_reel": "1659030209308167",
+  "telegram": "292",
+  "youtube_reel": "https://youtu.be/VgWLgkEbkUI"
+ },
  "2027-01-02-playstation-plus-adds-ghost-of-yotei-legends": {
   "at": "2027-01-02T08:49:08Z",
   "bluesky": "at://did:plc:ca76u45nqt47k3zbddt7aqoc/app.bsky.feed.post/3n64de54wzq2n",
@@ -2105,11 +2113,11 @@
   "youtube_reel": "https://youtu.be/Jhc-vgEx-5Y"
  },
  "_last_post": {
-  "facebook": "2027-01-02T11:47:34Z",
+  "facebook": "2027-01-02T14:50:23Z",
   "instagram": "2026-12-15T02:56:53Z"
  },
  "_reel_count": {
-  "2027-01-02": 4
+  "2027-01-02": 5
  },
  "_reels": {
   "2026-12-02": {
