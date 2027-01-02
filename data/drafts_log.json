@@ -1,7 +1,4 @@
 {
- "cases/air-space-intelligence-flow-management-end-of-2027.md": {
-  "first_seen": "2027-01-02T02:50:45Z"
- },
  "cases/ethereum-heze-upgrade-0x00-validators-2027.md": {
   "first_seen": "2027-01-02T02:50:45Z"
  },
@@ -1409,6 +1406,14 @@
   "hash": "f7f14413ca399bf7",
   "kind": "report",
   "published": "2027-01-01T02:51:02Z",
+  "status": "published"
+ },
+ "published/2027-01-02-air-space-intelligence-flow-management-end-of-2027.md": {
+  "article": "content/posts/2027-01-02-air-space-intelligence-flight-data-system-warrant.md",
+  "first_seen": "2027-01-02T02:50:45Z",
+  "hash": "54bdc1911cdf2b98",
+  "kind": "open",
+  "published": "2027-01-02T11:43:25Z",
   "status": "published"
  },
  "published/2027-01-02-ethereum-pause-attester-slashings-january-7-2027.md": {
