@@ -112,7 +112,7 @@
   ]
  },
  "2026-12-05-openai-dots-chatgpt-enterprise-trial": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0134",
   "sources": [
@@ -154,10 +154,17 @@
   ]
  },
  "2026-12-04-state-of-decay-3-early-access-launch": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0133",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -182,10 +189,17 @@
   ]
  },
  "2026-12-06-state-of-decay-3-early-access": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0142",
   "sources": [
+   {
+    "outlet": "Samsung",
+    "tier": "A",
+    "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "date": "2026-12-18"
+   },
    {
     "outlet": "Xbox (Microsoft)",
     "tier": "A",
@@ -210,7 +224,7 @@
   ]
  },
  "2026-11-09-nasa-escapade-earth-flybys-mars-september-2027": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0051",
   "sources": [
@@ -245,7 +259,7 @@
   ]
  },
  "2026-12-07-samsung-first-look-new-products-showcase": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0145",
   "sources": [
@@ -259,9 +273,9 @@
    {
     "outlet": "Samsung",
     "tier": "A",
-    "title": "Samsung To Showcase C-Lab Startups at CES 2027",
-    "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
-    "date": "2026-12-29"
+    "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+    "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+    "date": "2026-12-28"
    }
   ]
  },
@@ -315,7 +329,7 @@
   ]
  },
  "2026-12-11-forza-horizon-6-racers-paradise-okinawa": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0165",
   "sources": [
@@ -325,34 +339,6 @@
     "title": "Gear Up For The Holidays With XBOX Accessories",
     "url": "https://news.xbox.com/en-us/2026/12/21/designed-for-xbox-holiday-gift-guide-2026/",
     "date": "2026-12-21"
-   }
-  ]
- },
- "2026-11-23-nintendo-switch-2-bundle-50-off-december-5": {
-  "date": "2026-12-18",
-  "past_due": false,
-  "cc": "CC-0092",
-  "sources": [
-   {
-    "outlet": "The Verge",
-    "tier": "B",
-    "title": "I’ve tested many Switch 2 controllers, and these are the best",
-    "url": "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "Tom's Hardware",
-    "tier": "B",
-    "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion — GTA VI dethrones Avengers: Endgame as highest-grossing entertainment launch of all time",
-    "url": "https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time",
-    "date": "2026-12-17"
-   },
-   {
-    "outlet": "The Verge",
-    "tier": "B",
-    "title": "The best Switch 2 controller for most people",
-    "url": "https://www.theverge.com/rss/index.xml",
-    "date": "2026-12-18"
    }
   ]
  },
@@ -469,7 +455,7 @@
   ]
  },
  "2026-12-12-simpsons-hit-run-remaster-beenox-release": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0166",
   "sources": [
@@ -518,23 +504,16 @@
   ]
  },
  "2026-12-10-roman-space-telescope-full-science-operations": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0159",
   "sources": [
    {
     "outlet": "NASA",
     "tier": "A",
-    "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
-    "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
-    "date": "2026-12-22"
-   },
-   {
-    "outlet": "The Register",
-    "tier": "B",
-    "title": "Pushing 50, Voyager 1 returns to science operations",
-    "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
-    "date": "2026-12-31"
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "date": "2027-01-01"
    }
   ]
  },
@@ -707,7 +686,7 @@
   ]
  },
  "2026-12-19-mega-man-dual-override-release-date-pre-orders": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0200",
   "sources": [
@@ -721,7 +700,7 @@
   ]
  },
  "2026-12-16-judas-xbox-series-launch-promise": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0185",
   "sources": [
@@ -742,7 +721,7 @@
   ]
  },
  "2026-12-15-artemis-crewed-moon-return-kick-stage": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0181",
   "sources": [
@@ -854,7 +833,7 @@
   ]
  },
  "2026-12-22-voyager-griffin-1-moon-mission-launch": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0218",
   "sources": [
@@ -875,7 +854,7 @@
   ]
  },
  "2026-12-12-spyro-a-realm-beyond-launch-date": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0168",
   "sources": [
@@ -973,7 +952,7 @@
   ]
  },
  "2026-12-25-nasa-artemis-iii-rocket-rollout-launch-pad": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0230",
   "sources": [
@@ -1001,7 +980,7 @@
   ]
  },
  "2026-12-03-openai-funds-aws-credits-for-customers": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0128",
   "sources": [
@@ -1029,7 +1008,7 @@
   ]
  },
  "2026-12-30-nasa-third-spacewalk-spare-pump-module": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "past_due": false,
   "cc": "CC-0245",
   "sources": [
@@ -1039,6 +1018,13 @@
     "title": "Artemis III SLS Short Stack Rolls Out",
     "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
     "date": "2026-12-31"
+   },
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "date": "2027-01-01"
    }
   ]
  },
@@ -1060,6 +1046,55 @@
     "title": "Ruby 4.1.0 addresses the RAMpocalypse",
     "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
     "date": "2026-12-31"
+   }
+  ]
+ },
+ "2026-12-31-claude-desktop-removes-fraud-prevention-test": {
+  "date": "2027-01-02",
+  "past_due": false,
+  "cc": "CC-0249",
+  "sources": [
+   {
+    "outlet": "Claude (official statement)",
+    "tier": "A",
+    "title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+    "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "date": "2027-01-01"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+    "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+    "date": "2027-01-01"
+   },
+   {
+    "outlet": "The Verge",
+    "tier": "B",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "date": "2027-01-01"
+   },
+   {
+    "outlet": "Engadget",
+    "tier": "B",
+    "title": "Latest Stories",
+    "url": "https://www.engadget.com/latest/",
+    "date": "2027-01-01"
+   }
+  ]
+ },
+ "2026-12-31-nasa-restores-space-station-cooling-loop": {
+  "date": "2027-01-02",
+  "past_due": false,
+  "cc": "CC-0247",
+  "sources": [
+   {
+    "outlet": "NASA",
+    "tier": "A",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "url": "https://www.nasa.gov/news-release/nasa/",
+    "date": "2027-01-01"
    }
   ]
  }

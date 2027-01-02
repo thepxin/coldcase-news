@@ -1,18 +1,15 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "jobs": {
   "updates": "done",
-  "tech": "published",
-  "backlog": "done"
+  "tech": "published"
  },
- "ai_day": "2027-01-01",
- "ai_calls": 4,
+ "ai_day": "2027-01-02",
+ "ai_calls": 0,
  "gemini_day": "2027-01-01",
- "gemini_calls": 10,
- "tech_published": 5,
+ "gemini_calls": 12,
+ "tech_published": 1,
  "tech_fields": [
-  "devices",
-  "policy and privacy",
-  "software"
+  "crypto"
  ]
 }

@@ -1,26 +1,28 @@
 ================================================================
-Samsung Galaxy Buds Pro gain a hearing aid feature in the United States
+Ethereum will pause automatic attester slashings on January 7, 2027, the Foundation states
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (188/280):
-Samsung added a hearing aid feature to Galaxy Buds4 Pro and Galaxy Buds3 Pro in the United States starting December 29, 2026.
+X (268/280):
+Ethereum will pause automatic attester slashings on January 7, 2027. The Foundation describes it as a conservative safety measure.
 
-Every line sourced: https://coldcasetech.com/posts/2027-01-01-samsung-galaxy-buds-pro-hearing-aid-feature/
+Open case: due January 7, 2027, at 06:27:35 Coordinated Universal Time. We check every day.
 
-#Samsung #Galaxy
+Every line sourced: https://coldcasetech.com/posts/2027-01-02-ethereum-pause-automatic-attester-slashings/
 
 INSTAGRAM (post this caption with the image from the share kit):
-Samsung added a hearing aid feature to Galaxy Buds4 Pro and Galaxy Buds3 Pro in the United States starting December 29, 2026.
+Ethereum will pause automatic attester slashings on January 7, 2027. The Foundation describes it as a conservative safety measure.
+
+Open case: due January 7, 2027, at 06:27:35 Coordinated Universal Time. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #samsung #galaxy #budspro #gadgets #technews #tech
+#coldcasetech #ethereum #foundation #crypto #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. Samsung stated that the Food and Drug Administration cleared the feature as an over-the-counter hearing aid for adults 18 and older with perceived mild to moderate hearing loss.
-2. Samsung made Hearing Aid, Hearing Test, and Hearing Protection available in the United States starting December 29, 2026.
-3. Using the hearing aid feature requires a Samsung Galaxy phone with Android 17 or above and downloading the Hearing Care app. Would you use this feature?
+1. On December 29, 2026, the Ethereum Foundation announced EIP-8560 to temporarily pause automatic attester slashings while Ethereum moves to post-quantum signatures.
+2. The pause is scheduled for January 7, 2027, at 06:27:35 Coordinated Universal Time, and automatic attester slashings are expected to return in the first quarter of 2027.
+3. The Ethereum Foundation acknowledges that the pause removes an economic deterrent against conflicting votes. Will validators representing a majority of the stake update in time?
