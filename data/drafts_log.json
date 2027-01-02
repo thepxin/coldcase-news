@@ -1,6 +1,13 @@
 {
  "cases/ethereum-heze-upgrade-0x00-validators-2027.md": {
-  "first_seen": "2027-01-02T02:50:45Z"
+  "checked": "2027-01-02T14:43:42Z",
+  "first_seen": "2027-01-02T02:50:45Z",
+  "hash": "2120002384c7c3d8",
+  "reasons": [
+   "\"- A deposit made before Heze is not exempt, and will be lost if it is still waiting in the queue when the upgrade activates ([Ethereum Foundation](https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators)).\" -> the source says: If the deposit queue is long at the time of the upgrade, a 0x00 deposit made before Heze can be processed after it, and will be lost. Top-ups to existing validators, including existing 0x00 validators, continue to work. Deposits that create 0x01 and 0x02 validators are unaffected."
+  ],
+  "rules": 8,
+  "status": "held"
  },
  "cases/helldivers-2-dune-warbond-december-15-verdict.md": {
   "checked": "2026-12-30T14:41:59Z",
@@ -11,9 +18,6 @@
   ],
   "rules": 8,
   "status": "held"
- },
- "cases/nasa-moon-base-1-launch-early-2027-authorization-act.md": {
-  "first_seen": "2027-01-02T02:50:45Z"
  },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
@@ -1422,6 +1426,14 @@
   "hash": "3c4f23a7b831d372",
   "kind": "open",
   "published": "2027-01-02T02:53:36Z",
+  "status": "published"
+ },
+ "published/2027-01-02-nasa-moon-base-1-launch-early-2027-authorization-act.md": {
+  "article": "content/posts/2027-01-02-nasa-moon-base-launch-plan.md",
+  "first_seen": "2027-01-02T02:50:45Z",
+  "hash": "cc4ef591fff0f516",
+  "kind": "open",
+  "published": "2027-01-02T14:45:55Z",
   "status": "published"
  },
  "published/2027-01-02-nist-p-256-ed25519-disallowed-after-december-31-2027.md": {
