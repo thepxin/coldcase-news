@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2027-01-02T06:00:00Z",
+   "outlet": "Wired",
+   "title": "Verizon Promo Codes: $200 Verizon Gift Cards | January 2027",
+   "url": "https://www.wired.com/story/verizon-promo-code/"
+  },
+  {
    "date": "2027-01-02T05:05:00Z",
    "outlet": "NASA",
    "title": "APOD: 2027 January 2 – Galaxies in Space",
@@ -41,14 +47,8 @@
    "outlet": "Engadget",
    "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
    "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
-  },
-  {
-   "date": "2027-01-01T20:00:00Z",
-   "outlet": "9to5Google",
-   "title": "Google botched the Pixel HiLight launch, but potential remains",
-   "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/"
   }
  ],
  "status": "ok",
- "updated": "2027-01-02T05:59:32Z"
+ "updated": "2027-01-02T06:17:54Z"
 }
