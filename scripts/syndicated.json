@@ -1463,5 +1463,10 @@
   "attempts": 1,
   "devto": "https://dev.to/coldcasetech/ethereum-will-pause-automatic-attester-slashings-on-january-7-2027-the-foundation-states-16jl",
   "done": true
+ },
+ "content/posts/2027-01-02-small-elliptic-curves-disallowed-for-new-signatures.md": {
+  "attempts": 1,
+  "devto": "https://dev.to/coldcasetech/p-256-and-ed25519-to-be-disallowed-for-new-signatures-after-december-31-2027-2hoc",
+  "done": true
  }
 }
