@@ -1,30 +1,32 @@
 ================================================================
-P-256 and Ed25519 to be disallowed for new signatures after December 31, 2027
+PlayStation Plus will add Ghost of Yōtei Legends and three other games on January 5
 Share kit with buttons and the Instagram image: https://coldcasetech.com/share/
 (Bluesky and Telegram post automatically.)
 ================================================================
 
-X (247/280):
-P-256 and Ed25519 will be disallowed for new signatures after December 31, 2027. Both curves are now deprecated.
+X (269/280):
+PlayStation Plus will add Ghost of Yōtei Legends and three other games on January 5, 2027. Members may claim them until February 1.
 
-Open case: due After December 31, 2027. We check every day.
+Open case: due Tuesday, January 5, 2027. We check every day.
 
-Every line sourced: https://coldcasetech.com/posts/2027-01-02-small-elliptic-curves-disallowed-for-new-signatures/
+Every line sourced: https://coldcasetech.com/posts/2027-01-02-playstation-plus-adds-ghost-of-yotei-legends/
 
-#QuantumComputing #TechNews
+#PlayStation #PlayStationPlus
 
 INSTAGRAM (post this caption with the image from the share kit):
-P-256 and Ed25519 will be disallowed for new signatures after December 31, 2027. Both curves are now deprecated.
+PlayStation Plus will add Ghost of Yōtei Legends and three other games on January 5, 2027. Members may claim them until February 1.
 
-Open case: due After December 31, 2027. We check every day.
+PlayStation Plus members will receive Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2 from January 5.
+
+Open case: due Tuesday, January 5, 2027. We check every day.
 
 Full story and every source: link in bio.
 
 ColdCaseTech · An independent record of technology's promises
 
-#coldcasetech #quantumcomputing #technews #tech
+#coldcasetech #playstation #playstationplus #ghost #gaming #technews #tech
 
 X REPLIES (post under big accounts' posts about this story; the share kit says which accounts):
-1. On December 30, 2026, the National Institute of Standards and Technology listed P-256 and Ed25519 as deprecated and recommended migrating off them now.
-2. Curves smaller than 384 bits are set to be disallowed after December 31, 2027, except for verifying signatures and recomputing keys for information that is already protected.
-3. Quantum-vulnerable public-key algorithms are planned to be generally disallowed after December 31, 2032. Are organizations ready for that schedule?
+1. On December 30, 2026, PlayStation announced Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2: Whiskers of Winter for PlayStation Plus.
+2. PlayStation states all four games will be available from Tuesday, January 5, 2027, until Monday, February 1. The selection remains announced ahead of that date.
+3. The PlayStation Plus edition of Ghost of Yōtei Legends is standalone and does not include Ghost of Yōtei. Which of the four titles are you planning to claim?

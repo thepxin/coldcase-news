@@ -18,16 +18,6 @@
  "cases/nasa-moon-base-1-launch-early-2027-authorization-act.md": {
   "first_seen": "2027-01-02T02:50:45Z"
  },
- "cases/playstation-plus-january-ghost-of-yotei-legends-january-5.md": {
-  "checked": "2026-12-31T14:43:57Z",
-  "first_seen": "2026-12-31T13:28:33Z",
-  "hash": "0299a21ae88456b1",
-  "reasons": [
-   "Open case: the due date is not stated in the article."
-  ],
-  "rules": 8,
-  "status": "held"
- },
  "published/2026-11-25-AA.md": {
   "article": "content/posts/2026-11-25-nvidia-reinstates-jensen-huang-chief-executive.md",
   "first_seen": "2026-11-25T02:42:00Z",
@@ -1435,6 +1425,14 @@
   "hash": "178ccdcc000c27fb",
   "kind": "open",
   "published": "2027-01-02T05:44:05Z",
+  "status": "published"
+ },
+ "published/2027-01-02-playstation-plus-january-ghost-of-yotei-legends-january-5.md": {
+  "article": "content/posts/2027-01-02-playstation-plus-adds-ghost-of-yotei-legends.md",
+  "first_seen": "2026-12-31T13:28:33Z",
+  "hash": "83239d265064d55e",
+  "kind": "open",
+  "published": "2027-01-02T08:43:39Z",
   "status": "published"
  },
  "ready/claude-chat-titles-unintentionally-sent-to-sift.md": {

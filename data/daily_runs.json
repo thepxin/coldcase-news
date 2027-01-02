@@ -7,11 +7,12 @@
  },
  "ai_day": "2027-01-02",
  "ai_calls": 0,
- "gemini_day": "2027-01-01",
- "gemini_calls": 14,
- "tech_published": 2,
+ "gemini_day": "2027-01-02",
+ "gemini_calls": 2,
+ "tech_published": 3,
  "tech_fields": [
   "crypto",
+  "gaming",
   "quantum"
  ]
 }
