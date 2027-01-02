@@ -1,54 +1,54 @@
 {
  "items": [
   {
-   "date": "2027-01-02T13:15:00Z",
-   "outlet": "Engadget",
-   "title": "5 of the best smartphones we reviewed in 2026",
-   "url": "https://www.engadget.com/2357228/best-smartphones-engadget-reviewed-2026/"
+   "date": "2027-01-02T15:13:42Z",
+   "outlet": "Electrek",
+   "title": "Tesla (TSLA) Q4 2026 deliveries hit record 511,037, beating estimates",
+   "url": "https://electrek.co/2027/01/02/tesla-q4-2026-deliveries-511037-record/"
   },
   {
-   "date": "2027-01-02T13:15:00Z",
+   "date": "2027-01-02T15:00:00Z",
    "outlet": "Engadget",
-   "title": "4 unique Claude AI features you should be using",
-   "url": "https://www.engadget.com/2357370/unique-claude-ai-features-should-be-using/"
+   "title": "How to turn on Safari's new vertical tabs in iOS 27.3",
+   "url": "https://www.engadget.com/2357655/ios-27-how-to-turn-on-safari-vertical-tabs/"
+  },
+  {
+   "date": "2027-01-02T14:45:00Z",
+   "outlet": "Engadget",
+   "title": "Everything we know so far about Sony's PlayStation 6",
+   "url": "https://www.engadget.com/2357683/everything-we-know-so-far-sony-playstation-6/"
+  },
+  {
+   "date": "2027-01-02T14:40:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "China's draft AI law expands Beijing's oversight of 'critical' frontier models — planned legislation authorizes system restriction, interrup",
+   "url": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents"
+  },
+  {
+   "date": "2027-01-02T14:30:00Z",
+   "outlet": "9to5Google",
+   "title": "Samsung leaks show Android-based laptop with One UI instead of Googlebook, new DeX [Gallery]",
+   "url": "https://9to5google.com/2027/01/02/samsung-leaks-show-android-based-laptop-with-one-ui-instead-of-googlebook-new-dex-gallery/"
+  },
+  {
+   "date": "2027-01-02T14:20:00Z",
+   "outlet": "Tom's Hardware",
+   "title": "Go ad-free on Tom's Hardware in 2027 with a Premium subscription",
+   "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/go-ad-free-on-toms-hardware-in-2027-with-a-premium-subscription-get-bonus-content-long-form-deep-dives-and-access-to-our-benchmarking-database"
+  },
+  {
+   "date": "2027-01-02T14:00:00Z",
+   "outlet": "9to5Mac",
+   "title": "Apple @ Work: Apple should rebuild its USB-C multiport adapter to simplify IT deployments",
+   "url": "https://9to5mac.com/2027/01/02/apple-usb-c-adapter-simplify-it-deployments/"
   },
   {
    "date": "2027-01-02T13:00:02Z",
    "outlet": "IEEE Spectrum",
    "title": "Poetry for Engineers: Uncle Jack’s Last Invention",
    "url": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention"
-  },
-  {
-   "date": "2027-01-02T12:40:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up t",
-   "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes"
-  },
-  {
-   "date": "2027-01-02T12:20:00Z",
-   "outlet": "Tom's Hardware",
-   "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also pa",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach"
-  },
-  {
-   "date": "2027-01-02T12:00:00Z",
-   "outlet": "Wired",
-   "title": "6 Best Gaming Monitors We Wholeheartedly Recommend Right Now",
-   "url": "https://www.wired.com/story/best-gaming-monitors/"
-  },
-  {
-   "date": "2027-01-02T11:30:00Z",
-   "outlet": "Wired",
-   "title": "Exoskeletons Are Coming for Your Knees",
-   "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/"
-  },
-  {
-   "date": "2027-01-02T10:15:00Z",
-   "outlet": "The Register",
-   "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
-   "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741"
   }
  ],
  "status": "ok",
- "updated": "2027-01-02T13:34:08Z"
+ "updated": "2027-01-02T15:17:56Z"
 }
